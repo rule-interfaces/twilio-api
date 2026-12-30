@@ -1,0 +1,630 @@
+{
+  "calls": {
+    "DELETE /v1/Credentials/{Sid}": "v1.credential(_:).delete",
+    "DELETE /v1/Services/{ServiceSid}": "v1.service(_:).delete",
+    "DELETE /v1/Services/{ServiceSid}/Channels/{ChannelSid}": "v1.service(_:).channel(_:).delete",
+    "DELETE /v1/Services/{ServiceSid}/Channels/{ChannelSid}/Invites/{Sid}": "v1.service(_:).channel(_:).invite(_:).delete",
+    "DELETE /v1/Services/{ServiceSid}/Channels/{ChannelSid}/Members/{Sid}": "v1.service(_:).channel(_:).member(_:).delete",
+    "DELETE /v1/Services/{ServiceSid}/Channels/{ChannelSid}/Messages/{Sid}": "v1.service(_:).channel(_:).message(_:).delete",
+    "DELETE /v1/Services/{ServiceSid}/Roles/{Sid}": "v1.service(_:).role(_:).delete",
+    "DELETE /v1/Services/{ServiceSid}/Users/{UserSid}": "v1.service(_:).user(_:).delete",
+    "DELETE /v2/Credentials/{Sid}": "v2.credential(_:).delete",
+    "DELETE /v2/Services/{ServiceSid}": "v2.service(_:).delete",
+    "DELETE /v2/Services/{ServiceSid}/Bindings/{Sid}": "v2.service(_:).binding(_:).delete",
+    "DELETE /v2/Services/{ServiceSid}/Channels/{ChannelSid}": "v2.service(_:).channel(_:).delete",
+    "DELETE /v2/Services/{ServiceSid}/Channels/{ChannelSid}/Invites/{Sid}": "v2.service(_:).channel(_:).invite(_:).delete",
+    "DELETE /v2/Services/{ServiceSid}/Channels/{ChannelSid}/Members/{Sid}": "v2.service(_:).channel(_:).member(_:).delete",
+    "DELETE /v2/Services/{ServiceSid}/Channels/{ChannelSid}/Messages/{Sid}": "v2.service(_:).channel(_:).message(_:).delete",
+    "DELETE /v2/Services/{ServiceSid}/Channels/{ChannelSid}/Webhooks/{Sid}": "v2.service(_:).channel(_:).webhook(_:).delete",
+    "DELETE /v2/Services/{ServiceSid}/Roles/{Sid}": "v2.service(_:).role(_:).delete",
+    "DELETE /v2/Services/{ServiceSid}/Users/{UserSid}": "v2.service(_:).user(_:).delete",
+    "DELETE /v2/Services/{ServiceSid}/Users/{UserSid}/Bindings/{Sid}": "v2.service(_:).user(_:).binding(_:).delete",
+    "DELETE /v2/Services/{ServiceSid}/Users/{UserSid}/Channels/{ChannelSid}": "v2.service(_:).user(_:).channel(_:).delete",
+    "GET /v1/Credentials": "v1.credentials.list",
+    "GET /v1/Credentials/{Sid}": "v1.credential(_:).get",
+    "GET /v1/Services": "v1.services.list",
+    "GET /v1/Services/{ServiceSid}": "v1.service(_:).get",
+    "GET /v1/Services/{ServiceSid}/Channels": "v1.service(_:).channels.list",
+    "GET /v1/Services/{ServiceSid}/Channels/{ChannelSid}": "v1.service(_:).channel(_:).get",
+    "GET /v1/Services/{ServiceSid}/Channels/{ChannelSid}/Invites": "v1.service(_:).channel(_:).invites.list",
+    "GET /v1/Services/{ServiceSid}/Channels/{ChannelSid}/Invites/{Sid}": "v1.service(_:).channel(_:).invite(_:).get",
+    "GET /v1/Services/{ServiceSid}/Channels/{ChannelSid}/Members": "v1.service(_:).channel(_:).members.list",
+    "GET /v1/Services/{ServiceSid}/Channels/{ChannelSid}/Members/{Sid}": "v1.service(_:).channel(_:).member(_:).get",
+    "GET /v1/Services/{ServiceSid}/Channels/{ChannelSid}/Messages": "v1.service(_:).channel(_:).messages.list",
+    "GET /v1/Services/{ServiceSid}/Channels/{ChannelSid}/Messages/{Sid}": "v1.service(_:).channel(_:).message(_:).get",
+    "GET /v1/Services/{ServiceSid}/Roles": "v1.service(_:).roles.list",
+    "GET /v1/Services/{ServiceSid}/Roles/{Sid}": "v1.service(_:).role(_:).get",
+    "GET /v1/Services/{ServiceSid}/Users": "v1.service(_:).users.list",
+    "GET /v1/Services/{ServiceSid}/Users/{UserSid}": "v1.service(_:).user(_:).get",
+    "GET /v1/Services/{ServiceSid}/Users/{UserSid}/Channels": "v1.service(_:).user(_:).channels.list",
+    "GET /v2/Credentials": "v2.credentials.list",
+    "GET /v2/Credentials/{Sid}": "v2.credential(_:).get",
+    "GET /v2/Services": "v2.services.list",
+    "GET /v2/Services/{ServiceSid}": "v2.service(_:).get",
+    "GET /v2/Services/{ServiceSid}/Bindings": "v2.service(_:).bindings.list",
+    "GET /v2/Services/{ServiceSid}/Bindings/{Sid}": "v2.service(_:).binding(_:).get",
+    "GET /v2/Services/{ServiceSid}/Channels": "v2.service(_:).channels.list",
+    "GET /v2/Services/{ServiceSid}/Channels/{ChannelSid}": "v2.service(_:).channel(_:).get",
+    "GET /v2/Services/{ServiceSid}/Channels/{ChannelSid}/Invites": "v2.service(_:).channel(_:).invites.list",
+    "GET /v2/Services/{ServiceSid}/Channels/{ChannelSid}/Invites/{Sid}": "v2.service(_:).channel(_:).invite(_:).get",
+    "GET /v2/Services/{ServiceSid}/Channels/{ChannelSid}/Members": "v2.service(_:).channel(_:).members.list",
+    "GET /v2/Services/{ServiceSid}/Channels/{ChannelSid}/Members/{Sid}": "v2.service(_:).channel(_:).member(_:).get",
+    "GET /v2/Services/{ServiceSid}/Channels/{ChannelSid}/Messages": "v2.service(_:).channel(_:).messages.list",
+    "GET /v2/Services/{ServiceSid}/Channels/{ChannelSid}/Messages/{Sid}": "v2.service(_:).channel(_:).message(_:).get",
+    "GET /v2/Services/{ServiceSid}/Channels/{ChannelSid}/Webhooks": "v2.service(_:).channel(_:).webhooks.list",
+    "GET /v2/Services/{ServiceSid}/Channels/{ChannelSid}/Webhooks/{Sid}": "v2.service(_:).channel(_:).webhook(_:).get",
+    "GET /v2/Services/{ServiceSid}/Roles": "v2.service(_:).roles.list",
+    "GET /v2/Services/{ServiceSid}/Roles/{Sid}": "v2.service(_:).role(_:).get",
+    "GET /v2/Services/{ServiceSid}/Users": "v2.service(_:).users.list",
+    "GET /v2/Services/{ServiceSid}/Users/{UserSid}": "v2.service(_:).user(_:).get",
+    "GET /v2/Services/{ServiceSid}/Users/{UserSid}/Bindings": "v2.service(_:).user(_:).bindings.list",
+    "GET /v2/Services/{ServiceSid}/Users/{UserSid}/Bindings/{Sid}": "v2.service(_:).user(_:).binding(_:).get",
+    "GET /v2/Services/{ServiceSid}/Users/{UserSid}/Channels": "v2.service(_:).user(_:).channels.list",
+    "GET /v2/Services/{ServiceSid}/Users/{UserSid}/Channels/{ChannelSid}": "v2.service(_:).user(_:).channel(_:).get",
+    "POST /v1/Credentials": "v1.credentials.create",
+    "POST /v1/Credentials/{Sid}": "v1.credential(_:).update",
+    "POST /v1/Services": "v1.services.create",
+    "POST /v1/Services/{ServiceSid}": "v1.service(_:).update",
+    "POST /v1/Services/{ServiceSid}/Channels": "v1.service(_:).channels.create",
+    "POST /v1/Services/{ServiceSid}/Channels/{ChannelSid}": "v1.service(_:).channel(_:).update",
+    "POST /v1/Services/{ServiceSid}/Channels/{ChannelSid}/Invites": "v1.service(_:).channel(_:).invites.create",
+    "POST /v1/Services/{ServiceSid}/Channels/{ChannelSid}/Members": "v1.service(_:).channel(_:).members.create",
+    "POST /v1/Services/{ServiceSid}/Channels/{ChannelSid}/Members/{Sid}": "v1.service(_:).channel(_:).member(_:).update",
+    "POST /v1/Services/{ServiceSid}/Channels/{ChannelSid}/Messages": "v1.service(_:).channel(_:).messages.create",
+    "POST /v1/Services/{ServiceSid}/Channels/{ChannelSid}/Messages/{Sid}": "v1.service(_:).channel(_:).message(_:).update",
+    "POST /v1/Services/{ServiceSid}/Roles": "v1.service(_:).roles.create",
+    "POST /v1/Services/{ServiceSid}/Roles/{Sid}": "v1.service(_:).role(_:).update",
+    "POST /v1/Services/{ServiceSid}/Users": "v1.service(_:).users.create",
+    "POST /v1/Services/{ServiceSid}/Users/{UserSid}": "v1.service(_:).user(_:).update",
+    "POST /v2/Credentials": "v2.credentials.create",
+    "POST /v2/Credentials/{Sid}": "v2.credential(_:).update",
+    "POST /v2/Services": "v2.services.create",
+    "POST /v2/Services/{ServiceSid}": "v2.service(_:).update",
+    "POST /v2/Services/{ServiceSid}/Channels": "v2.service(_:).channels.create",
+    "POST /v2/Services/{ServiceSid}/Channels/{ChannelSid}": "v2.service(_:).channel(_:).update",
+    "POST /v2/Services/{ServiceSid}/Channels/{ChannelSid}/Invites": "v2.service(_:).channel(_:).invites.create",
+    "POST /v2/Services/{ServiceSid}/Channels/{ChannelSid}/Members": "v2.service(_:).channel(_:).members.create",
+    "POST /v2/Services/{ServiceSid}/Channels/{ChannelSid}/Members/{Sid}": "v2.service(_:).channel(_:).member(_:).update",
+    "POST /v2/Services/{ServiceSid}/Channels/{ChannelSid}/Messages": "v2.service(_:).channel(_:).messages.create",
+    "POST /v2/Services/{ServiceSid}/Channels/{ChannelSid}/Messages/{Sid}": "v2.service(_:).channel(_:).message(_:).update",
+    "POST /v2/Services/{ServiceSid}/Channels/{ChannelSid}/Webhooks": "v2.service(_:).channel(_:).webhooks.create",
+    "POST /v2/Services/{ServiceSid}/Channels/{ChannelSid}/Webhooks/{Sid}": "v2.service(_:).channel(_:).webhook(_:).update",
+    "POST /v2/Services/{ServiceSid}/Roles": "v2.service(_:).roles.create",
+    "POST /v2/Services/{ServiceSid}/Roles/{Sid}": "v2.service(_:).role(_:).update",
+    "POST /v2/Services/{ServiceSid}/Users": "v2.service(_:).users.create",
+    "POST /v2/Services/{ServiceSid}/Users/{UserSid}": "v2.service(_:).user(_:).update",
+    "POST /v2/Services/{ServiceSid}/Users/{UserSid}/Channels/{ChannelSid}": "v2.service(_:).user(_:).channel(_:).update"
+  },
+  "cases": {
+    "Twilio.IP.Messaging.API.V1.Credentials.Request.Create.TypeValue": {
+      "apn": "apn",
+      "fcm": "fcm",
+      "gcm": "gcm"
+    },
+    "Twilio.IP.Messaging.API.V1.Services.Channels.Messages.Request.ListQuery.Order": {
+      "asc": "asc",
+      "desc": "desc"
+    },
+    "Twilio.IP.Messaging.API.V1.Services.Channels.Request.Create.TypeValue": {
+      "private": "private",
+      "public": "public"
+    },
+    "Twilio.IP.Messaging.API.V1.Services.Channels.Request.ListQuery.TypeValue": {
+      "private": "private",
+      "public": "public"
+    },
+    "Twilio.IP.Messaging.API.V1.Services.Request.Update.WebhookMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.IP.Messaging.API.V1.Services.Request.Update.WebhooksOnChannelAddMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.IP.Messaging.API.V1.Services.Request.Update.WebhooksOnChannelAddedMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.IP.Messaging.API.V1.Services.Request.Update.WebhooksOnChannelDestroyMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.IP.Messaging.API.V1.Services.Request.Update.WebhooksOnChannelDestroyedMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.IP.Messaging.API.V1.Services.Request.Update.WebhooksOnChannelUpdateMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.IP.Messaging.API.V1.Services.Request.Update.WebhooksOnChannelUpdatedMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.IP.Messaging.API.V1.Services.Request.Update.WebhooksOnMemberAddMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.IP.Messaging.API.V1.Services.Request.Update.WebhooksOnMemberAddedMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.IP.Messaging.API.V1.Services.Request.Update.WebhooksOnMemberRemoveMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.IP.Messaging.API.V1.Services.Request.Update.WebhooksOnMemberRemovedMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.IP.Messaging.API.V1.Services.Request.Update.WebhooksOnMessageRemoveMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.IP.Messaging.API.V1.Services.Request.Update.WebhooksOnMessageRemovedMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.IP.Messaging.API.V1.Services.Request.Update.WebhooksOnMessageSendMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.IP.Messaging.API.V1.Services.Request.Update.WebhooksOnMessageSentMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.IP.Messaging.API.V1.Services.Request.Update.WebhooksOnMessageUpdateMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.IP.Messaging.API.V1.Services.Request.Update.WebhooksOnMessageUpdatedMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.IP.Messaging.API.V1.Services.Roles.Request.Create.TypeValue": {
+      "channel": "channel",
+      "deployment": "deployment"
+    },
+    "Twilio.IP.Messaging.API.V2.Credentials.Request.Create.TypeValue": {
+      "apn": "apn",
+      "fcm": "fcm",
+      "gcm": "gcm"
+    },
+    "Twilio.IP.Messaging.API.V2.Services.Bindings.Request.ListQuery.BindingType": {
+      "apn": "apn",
+      "fcm": "fcm",
+      "gcm": "gcm"
+    },
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Members.Request.CreateHeaders.Values.XTwilioWebhookEnabled": {
+      "false": "false",
+      "true": "true"
+    },
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Members.Request.DeleteHeaders.Values.XTwilioWebhookEnabled": {
+      "false": "false",
+      "true": "true"
+    },
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Members.Request.UpdateHeaders.Values.XTwilioWebhookEnabled": {
+      "false": "false",
+      "true": "true"
+    },
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Messages.Request.CreateHeaders.Values.XTwilioWebhookEnabled": {
+      "false": "false",
+      "true": "true"
+    },
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Messages.Request.DeleteHeaders.Values.XTwilioWebhookEnabled": {
+      "false": "false",
+      "true": "true"
+    },
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Messages.Request.ListQuery.Order": {
+      "asc": "asc",
+      "desc": "desc"
+    },
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Messages.Request.UpdateHeaders.Values.XTwilioWebhookEnabled": {
+      "false": "false",
+      "true": "true"
+    },
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Request.Create.TypeValue": {
+      "private": "private",
+      "public": "public"
+    },
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Request.CreateHeaders.Values.XTwilioWebhookEnabled": {
+      "false": "false",
+      "true": "true"
+    },
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Request.DeleteHeaders.Values.XTwilioWebhookEnabled": {
+      "false": "false",
+      "true": "true"
+    },
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Request.ListQuery.TypeValue": {
+      "private": "private",
+      "public": "public"
+    },
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Request.UpdateHeaders.Values.XTwilioWebhookEnabled": {
+      "false": "false",
+      "true": "true"
+    },
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Webhooks.Request.Create.ConfigurationMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Webhooks.Request.Create.TypeValue": {
+      "studio": "studio",
+      "trigger": "trigger",
+      "webhook": "webhook"
+    },
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Webhooks.Request.Update.ConfigurationMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.IP.Messaging.API.V2.Services.Request.Update.WebhookMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.IP.Messaging.API.V2.Services.Roles.Request.Create.TypeValue": {
+      "channel": "channel",
+      "deployment": "deployment"
+    },
+    "Twilio.IP.Messaging.API.V2.Services.Users.Bindings.Request.ListQuery.BindingType": {
+      "apn": "apn",
+      "fcm": "fcm",
+      "gcm": "gcm"
+    },
+    "Twilio.IP.Messaging.API.V2.Services.Users.Channels.Request.Update.NotificationLevel": {
+      "default": "default",
+      "muted": "muted"
+    },
+    "Twilio.IP.Messaging.API.V2.Services.Users.Request.CreateHeaders.Values.XTwilioWebhookEnabled": {
+      "false": "false",
+      "true": "true"
+    },
+    "Twilio.IP.Messaging.API.V2.Services.Users.Request.UpdateHeaders.Values.XTwilioWebhookEnabled": {
+      "false": "false",
+      "true": "true"
+    },
+    "Twilio.IP.Messaging.V1Credential.TypeValue": {
+      "apn": "apn",
+      "fcm": "fcm",
+      "gcm": "gcm"
+    },
+    "Twilio.IP.Messaging.V1ServiceChannel.TypeValue": {
+      "private": "private",
+      "public": "public"
+    },
+    "Twilio.IP.Messaging.V1ServiceRole.TypeValue": {
+      "channel": "channel",
+      "deployment": "deployment"
+    },
+    "Twilio.IP.Messaging.V1ServiceUserChannel.Status": {
+      "invited": "invited",
+      "joined": "joined",
+      "not_participating": "notParticipating"
+    },
+    "Twilio.IP.Messaging.V2Credential.TypeValue": {
+      "apn": "apn",
+      "fcm": "fcm",
+      "gcm": "gcm"
+    },
+    "Twilio.IP.Messaging.V2ServiceBinding.BindingType": {
+      "apn": "apn",
+      "fcm": "fcm",
+      "gcm": "gcm"
+    },
+    "Twilio.IP.Messaging.V2ServiceChannel.TypeValue": {
+      "private": "private",
+      "public": "public"
+    },
+    "Twilio.IP.Messaging.V2ServiceRole.TypeValue": {
+      "channel": "channel",
+      "deployment": "deployment"
+    },
+    "Twilio.IP.Messaging.V2ServiceUserBinding.BindingType": {
+      "apn": "apn",
+      "fcm": "fcm",
+      "gcm": "gcm"
+    },
+    "Twilio.IP.Messaging.V2ServiceUserChannel.NotificationLevel": {
+      "default": "default",
+      "muted": "muted"
+    },
+    "Twilio.IP.Messaging.V2ServiceUserChannel.Status": {
+      "invited": "invited",
+      "joined": "joined",
+      "not_participating": "notParticipating"
+    }
+  },
+  "nested": [
+    "Twilio.IP.Messaging.API.V1.Credentials.Reply.List",
+    "Twilio.IP.Messaging.API.V1.Credentials.Reply.List.Meta",
+    "Twilio.IP.Messaging.API.V1.Credentials.Request.Create",
+    "Twilio.IP.Messaging.API.V1.Credentials.Request.Create.TypeValue",
+    "Twilio.IP.Messaging.API.V1.Credentials.Request.ListQuery",
+    "Twilio.IP.Messaging.API.V1.Credentials.Request.Update",
+    "Twilio.IP.Messaging.API.V1.Services.Channels.Invites.Reply.List",
+    "Twilio.IP.Messaging.API.V1.Services.Channels.Invites.Reply.List.Meta",
+    "Twilio.IP.Messaging.API.V1.Services.Channels.Invites.Request.Create",
+    "Twilio.IP.Messaging.API.V1.Services.Channels.Invites.Request.ListQuery",
+    "Twilio.IP.Messaging.API.V1.Services.Channels.Members.Reply.List",
+    "Twilio.IP.Messaging.API.V1.Services.Channels.Members.Reply.List.Meta",
+    "Twilio.IP.Messaging.API.V1.Services.Channels.Members.Request.Create",
+    "Twilio.IP.Messaging.API.V1.Services.Channels.Members.Request.ListQuery",
+    "Twilio.IP.Messaging.API.V1.Services.Channels.Members.Request.Update",
+    "Twilio.IP.Messaging.API.V1.Services.Channels.Messages.Reply.List",
+    "Twilio.IP.Messaging.API.V1.Services.Channels.Messages.Reply.List.Meta",
+    "Twilio.IP.Messaging.API.V1.Services.Channels.Messages.Request.Create",
+    "Twilio.IP.Messaging.API.V1.Services.Channels.Messages.Request.ListQuery",
+    "Twilio.IP.Messaging.API.V1.Services.Channels.Messages.Request.ListQuery.Order",
+    "Twilio.IP.Messaging.API.V1.Services.Channels.Messages.Request.Update",
+    "Twilio.IP.Messaging.API.V1.Services.Channels.Reply.List",
+    "Twilio.IP.Messaging.API.V1.Services.Channels.Reply.List.Meta",
+    "Twilio.IP.Messaging.API.V1.Services.Channels.Request.Create",
+    "Twilio.IP.Messaging.API.V1.Services.Channels.Request.Create.TypeValue",
+    "Twilio.IP.Messaging.API.V1.Services.Channels.Request.ListQuery",
+    "Twilio.IP.Messaging.API.V1.Services.Channels.Request.ListQuery.TypeValue",
+    "Twilio.IP.Messaging.API.V1.Services.Channels.Request.Update",
+    "Twilio.IP.Messaging.API.V1.Services.Reply.List",
+    "Twilio.IP.Messaging.API.V1.Services.Reply.List.Meta",
+    "Twilio.IP.Messaging.API.V1.Services.Request.Create",
+    "Twilio.IP.Messaging.API.V1.Services.Request.ListQuery",
+    "Twilio.IP.Messaging.API.V1.Services.Request.Update",
+    "Twilio.IP.Messaging.API.V1.Services.Request.Update.WebhookMethod",
+    "Twilio.IP.Messaging.API.V1.Services.Request.Update.WebhooksOnChannelAddMethod",
+    "Twilio.IP.Messaging.API.V1.Services.Request.Update.WebhooksOnChannelAddedMethod",
+    "Twilio.IP.Messaging.API.V1.Services.Request.Update.WebhooksOnChannelDestroyMethod",
+    "Twilio.IP.Messaging.API.V1.Services.Request.Update.WebhooksOnChannelDestroyedMethod",
+    "Twilio.IP.Messaging.API.V1.Services.Request.Update.WebhooksOnChannelUpdateMethod",
+    "Twilio.IP.Messaging.API.V1.Services.Request.Update.WebhooksOnChannelUpdatedMethod",
+    "Twilio.IP.Messaging.API.V1.Services.Request.Update.WebhooksOnMemberAddMethod",
+    "Twilio.IP.Messaging.API.V1.Services.Request.Update.WebhooksOnMemberAddedMethod",
+    "Twilio.IP.Messaging.API.V1.Services.Request.Update.WebhooksOnMemberRemoveMethod",
+    "Twilio.IP.Messaging.API.V1.Services.Request.Update.WebhooksOnMemberRemovedMethod",
+    "Twilio.IP.Messaging.API.V1.Services.Request.Update.WebhooksOnMessageRemoveMethod",
+    "Twilio.IP.Messaging.API.V1.Services.Request.Update.WebhooksOnMessageRemovedMethod",
+    "Twilio.IP.Messaging.API.V1.Services.Request.Update.WebhooksOnMessageSendMethod",
+    "Twilio.IP.Messaging.API.V1.Services.Request.Update.WebhooksOnMessageSentMethod",
+    "Twilio.IP.Messaging.API.V1.Services.Request.Update.WebhooksOnMessageUpdateMethod",
+    "Twilio.IP.Messaging.API.V1.Services.Request.Update.WebhooksOnMessageUpdatedMethod",
+    "Twilio.IP.Messaging.API.V1.Services.Roles.Reply.List",
+    "Twilio.IP.Messaging.API.V1.Services.Roles.Reply.List.Meta",
+    "Twilio.IP.Messaging.API.V1.Services.Roles.Request.Create",
+    "Twilio.IP.Messaging.API.V1.Services.Roles.Request.Create.TypeValue",
+    "Twilio.IP.Messaging.API.V1.Services.Roles.Request.ListQuery",
+    "Twilio.IP.Messaging.API.V1.Services.Roles.Request.Update",
+    "Twilio.IP.Messaging.API.V1.Services.Users.Channels.Reply.List",
+    "Twilio.IP.Messaging.API.V1.Services.Users.Channels.Reply.List.Meta",
+    "Twilio.IP.Messaging.API.V1.Services.Users.Channels.Request.ListQuery",
+    "Twilio.IP.Messaging.API.V1.Services.Users.Reply.List",
+    "Twilio.IP.Messaging.API.V1.Services.Users.Reply.List.Meta",
+    "Twilio.IP.Messaging.API.V1.Services.Users.Request.Create",
+    "Twilio.IP.Messaging.API.V1.Services.Users.Request.ListQuery",
+    "Twilio.IP.Messaging.API.V1.Services.Users.Request.Update",
+    "Twilio.IP.Messaging.API.V2.Credentials.Reply.List",
+    "Twilio.IP.Messaging.API.V2.Credentials.Reply.List.Meta",
+    "Twilio.IP.Messaging.API.V2.Credentials.Request.Create",
+    "Twilio.IP.Messaging.API.V2.Credentials.Request.Create.TypeValue",
+    "Twilio.IP.Messaging.API.V2.Credentials.Request.ListQuery",
+    "Twilio.IP.Messaging.API.V2.Credentials.Request.Update",
+    "Twilio.IP.Messaging.API.V2.Services.Bindings.Reply.List",
+    "Twilio.IP.Messaging.API.V2.Services.Bindings.Reply.List.Meta",
+    "Twilio.IP.Messaging.API.V2.Services.Bindings.Request.ListQuery",
+    "Twilio.IP.Messaging.API.V2.Services.Bindings.Request.ListQuery.BindingType",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Invites.Reply.List",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Invites.Reply.List.Meta",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Invites.Request.Create",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Invites.Request.ListQuery",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Members.Reply.List",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Members.Reply.List.Meta",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Members.Request.Create",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Members.Request.CreateHeaders",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Members.Request.CreateHeaders.Values",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Members.Request.CreateHeaders.Values.XTwilioWebhookEnabled",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Members.Request.DeleteHeaders",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Members.Request.DeleteHeaders.Values",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Members.Request.DeleteHeaders.Values.XTwilioWebhookEnabled",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Members.Request.ListQuery",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Members.Request.Update",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Members.Request.UpdateHeaders",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Members.Request.UpdateHeaders.Values",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Members.Request.UpdateHeaders.Values.XTwilioWebhookEnabled",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Messages.Reply.List",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Messages.Reply.List.Meta",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Messages.Request.Create",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Messages.Request.CreateHeaders",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Messages.Request.CreateHeaders.Values",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Messages.Request.CreateHeaders.Values.XTwilioWebhookEnabled",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Messages.Request.DeleteHeaders",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Messages.Request.DeleteHeaders.Values",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Messages.Request.DeleteHeaders.Values.XTwilioWebhookEnabled",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Messages.Request.ListQuery",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Messages.Request.ListQuery.Order",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Messages.Request.Update",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Messages.Request.UpdateHeaders",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Messages.Request.UpdateHeaders.Values",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Messages.Request.UpdateHeaders.Values.XTwilioWebhookEnabled",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Reply.List",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Reply.List.Meta",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Request.Create",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Request.Create.TypeValue",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Request.CreateHeaders",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Request.CreateHeaders.Values",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Request.CreateHeaders.Values.XTwilioWebhookEnabled",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Request.DeleteHeaders",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Request.DeleteHeaders.Values",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Request.DeleteHeaders.Values.XTwilioWebhookEnabled",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Request.ListQuery",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Request.ListQuery.TypeValue",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Request.Update",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Request.UpdateHeaders",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Request.UpdateHeaders.Values",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Request.UpdateHeaders.Values.XTwilioWebhookEnabled",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Webhooks.Reply.List",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Webhooks.Reply.List.Meta",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Webhooks.Request.Create",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Webhooks.Request.Create.ConfigurationMethod",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Webhooks.Request.Create.TypeValue",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Webhooks.Request.ListQuery",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Webhooks.Request.Update",
+    "Twilio.IP.Messaging.API.V2.Services.Channels.Webhooks.Request.Update.ConfigurationMethod",
+    "Twilio.IP.Messaging.API.V2.Services.Reply.List",
+    "Twilio.IP.Messaging.API.V2.Services.Reply.List.Meta",
+    "Twilio.IP.Messaging.API.V2.Services.Request.Create",
+    "Twilio.IP.Messaging.API.V2.Services.Request.ListQuery",
+    "Twilio.IP.Messaging.API.V2.Services.Request.Update",
+    "Twilio.IP.Messaging.API.V2.Services.Request.Update.WebhookMethod",
+    "Twilio.IP.Messaging.API.V2.Services.Roles.Reply.List",
+    "Twilio.IP.Messaging.API.V2.Services.Roles.Reply.List.Meta",
+    "Twilio.IP.Messaging.API.V2.Services.Roles.Request.Create",
+    "Twilio.IP.Messaging.API.V2.Services.Roles.Request.Create.TypeValue",
+    "Twilio.IP.Messaging.API.V2.Services.Roles.Request.ListQuery",
+    "Twilio.IP.Messaging.API.V2.Services.Roles.Request.Update",
+    "Twilio.IP.Messaging.API.V2.Services.Users.Bindings.Reply.List",
+    "Twilio.IP.Messaging.API.V2.Services.Users.Bindings.Reply.List.Meta",
+    "Twilio.IP.Messaging.API.V2.Services.Users.Bindings.Request.ListQuery",
+    "Twilio.IP.Messaging.API.V2.Services.Users.Bindings.Request.ListQuery.BindingType",
+    "Twilio.IP.Messaging.API.V2.Services.Users.Channels.Reply.List",
+    "Twilio.IP.Messaging.API.V2.Services.Users.Channels.Reply.List.Meta",
+    "Twilio.IP.Messaging.API.V2.Services.Users.Channels.Request.ListQuery",
+    "Twilio.IP.Messaging.API.V2.Services.Users.Channels.Request.Update",
+    "Twilio.IP.Messaging.API.V2.Services.Users.Channels.Request.Update.NotificationLevel",
+    "Twilio.IP.Messaging.API.V2.Services.Users.Reply.List",
+    "Twilio.IP.Messaging.API.V2.Services.Users.Reply.List.Meta",
+    "Twilio.IP.Messaging.API.V2.Services.Users.Request.Create",
+    "Twilio.IP.Messaging.API.V2.Services.Users.Request.CreateHeaders",
+    "Twilio.IP.Messaging.API.V2.Services.Users.Request.CreateHeaders.Values",
+    "Twilio.IP.Messaging.API.V2.Services.Users.Request.CreateHeaders.Values.XTwilioWebhookEnabled",
+    "Twilio.IP.Messaging.API.V2.Services.Users.Request.ListQuery",
+    "Twilio.IP.Messaging.API.V2.Services.Users.Request.Update",
+    "Twilio.IP.Messaging.API.V2.Services.Users.Request.UpdateHeaders",
+    "Twilio.IP.Messaging.API.V2.Services.Users.Request.UpdateHeaders.Values",
+    "Twilio.IP.Messaging.API.V2.Services.Users.Request.UpdateHeaders.Values.XTwilioWebhookEnabled",
+    "Twilio.IP.Messaging.V1Credential.TypeValue",
+    "Twilio.IP.Messaging.V1ServiceChannel.TypeValue",
+    "Twilio.IP.Messaging.V1ServiceRole.TypeValue",
+    "Twilio.IP.Messaging.V1ServiceUserChannel.Status",
+    "Twilio.IP.Messaging.V2Credential.TypeValue",
+    "Twilio.IP.Messaging.V2ServiceBinding.BindingType",
+    "Twilio.IP.Messaging.V2ServiceChannel.TypeValue",
+    "Twilio.IP.Messaging.V2ServiceRole.TypeValue",
+    "Twilio.IP.Messaging.V2ServiceUserBinding.BindingType",
+    "Twilio.IP.Messaging.V2ServiceUserChannel.NotificationLevel",
+    "Twilio.IP.Messaging.V2ServiceUserChannel.Status"
+  ],
+  "operations": {
+    "DELETE /v1/Credentials/{Sid}": "v1.credentials.delete(sid:)",
+    "DELETE /v1/Services/{ServiceSid}": "v1.services.delete(serviceSid:)",
+    "DELETE /v1/Services/{ServiceSid}/Channels/{ChannelSid}": "v1.services.channels.delete(serviceSid:channelSid:)",
+    "DELETE /v1/Services/{ServiceSid}/Channels/{ChannelSid}/Invites/{Sid}": "v1.services.channels.invites.delete(serviceSid:channelSid:sid:)",
+    "DELETE /v1/Services/{ServiceSid}/Channels/{ChannelSid}/Members/{Sid}": "v1.services.channels.members.delete(serviceSid:channelSid:sid:)",
+    "DELETE /v1/Services/{ServiceSid}/Channels/{ChannelSid}/Messages/{Sid}": "v1.services.channels.messages.delete(serviceSid:channelSid:sid:)",
+    "DELETE /v1/Services/{ServiceSid}/Roles/{Sid}": "v1.services.roles.delete(serviceSid:sid:)",
+    "DELETE /v1/Services/{ServiceSid}/Users/{UserSid}": "v1.services.users.delete(serviceSid:userSid:)",
+    "DELETE /v2/Credentials/{Sid}": "v2.credentials.delete(sid:)",
+    "DELETE /v2/Services/{ServiceSid}": "v2.services.delete(serviceSid:)",
+    "DELETE /v2/Services/{ServiceSid}/Bindings/{Sid}": "v2.services.bindings.delete(serviceSid:sid:)",
+    "DELETE /v2/Services/{ServiceSid}/Channels/{ChannelSid}": "v2.services.channels.delete(serviceSid:channelSid:_:)",
+    "DELETE /v2/Services/{ServiceSid}/Channels/{ChannelSid}/Invites/{Sid}": "v2.services.channels.invites.delete(serviceSid:channelSid:sid:)",
+    "DELETE /v2/Services/{ServiceSid}/Channels/{ChannelSid}/Members/{Sid}": "v2.services.channels.members.delete(serviceSid:channelSid:sid:_:)",
+    "DELETE /v2/Services/{ServiceSid}/Channels/{ChannelSid}/Messages/{Sid}": "v2.services.channels.messages.delete(serviceSid:channelSid:sid:_:)",
+    "DELETE /v2/Services/{ServiceSid}/Channels/{ChannelSid}/Webhooks/{Sid}": "v2.services.channels.webhooks.delete(serviceSid:channelSid:sid:)",
+    "DELETE /v2/Services/{ServiceSid}/Roles/{Sid}": "v2.services.roles.delete(serviceSid:sid:)",
+    "DELETE /v2/Services/{ServiceSid}/Users/{UserSid}": "v2.services.users.delete(serviceSid:userSid:)",
+    "DELETE /v2/Services/{ServiceSid}/Users/{UserSid}/Bindings/{Sid}": "v2.services.users.bindings.delete(serviceSid:userSid:sid:)",
+    "DELETE /v2/Services/{ServiceSid}/Users/{UserSid}/Channels/{ChannelSid}": "v2.services.users.channels.delete(serviceSid:userSid:channelSid:)",
+    "GET /v1/Credentials": "v1.credentials.list(_:)",
+    "GET /v1/Credentials/{Sid}": "v1.credentials.get(sid:)",
+    "GET /v1/Services": "v1.services.list(_:)",
+    "GET /v1/Services/{ServiceSid}": "v1.services.get(serviceSid:)",
+    "GET /v1/Services/{ServiceSid}/Channels": "v1.services.channels.list(serviceSid:_:)",
+    "GET /v1/Services/{ServiceSid}/Channels/{ChannelSid}": "v1.services.channels.get(serviceSid:channelSid:)",
+    "GET /v1/Services/{ServiceSid}/Channels/{ChannelSid}/Invites": "v1.services.channels.invites.list(serviceSid:channelSid:_:)",
+    "GET /v1/Services/{ServiceSid}/Channels/{ChannelSid}/Invites/{Sid}": "v1.services.channels.invites.get(serviceSid:channelSid:sid:)",
+    "GET /v1/Services/{ServiceSid}/Channels/{ChannelSid}/Members": "v1.services.channels.members.list(serviceSid:channelSid:_:)",
+    "GET /v1/Services/{ServiceSid}/Channels/{ChannelSid}/Members/{Sid}": "v1.services.channels.members.get(serviceSid:channelSid:sid:)",
+    "GET /v1/Services/{ServiceSid}/Channels/{ChannelSid}/Messages": "v1.services.channels.messages.list(serviceSid:channelSid:_:)",
+    "GET /v1/Services/{ServiceSid}/Channels/{ChannelSid}/Messages/{Sid}": "v1.services.channels.messages.get(serviceSid:channelSid:sid:)",
+    "GET /v1/Services/{ServiceSid}/Roles": "v1.services.roles.list(serviceSid:_:)",
+    "GET /v1/Services/{ServiceSid}/Roles/{Sid}": "v1.services.roles.get(serviceSid:sid:)",
+    "GET /v1/Services/{ServiceSid}/Users": "v1.services.users.list(serviceSid:_:)",
+    "GET /v1/Services/{ServiceSid}/Users/{UserSid}": "v1.services.users.get(serviceSid:userSid:)",
+    "GET /v1/Services/{ServiceSid}/Users/{UserSid}/Channels": "v1.services.users.channels.list(serviceSid:userSid:_:)",
+    "GET /v2/Credentials": "v2.credentials.list(_:)",
+    "GET /v2/Credentials/{Sid}": "v2.credentials.get(sid:)",
+    "GET /v2/Services": "v2.services.list(_:)",
+    "GET /v2/Services/{ServiceSid}": "v2.services.get(serviceSid:)",
+    "GET /v2/Services/{ServiceSid}/Bindings": "v2.services.bindings.list(serviceSid:_:)",
+    "GET /v2/Services/{ServiceSid}/Bindings/{Sid}": "v2.services.bindings.get(serviceSid:sid:)",
+    "GET /v2/Services/{ServiceSid}/Channels": "v2.services.channels.list(serviceSid:_:)",
+    "GET /v2/Services/{ServiceSid}/Channels/{ChannelSid}": "v2.services.channels.get(serviceSid:channelSid:)",
+    "GET /v2/Services/{ServiceSid}/Channels/{ChannelSid}/Invites": "v2.services.channels.invites.list(serviceSid:channelSid:_:)",
+    "GET /v2/Services/{ServiceSid}/Channels/{ChannelSid}/Invites/{Sid}": "v2.services.channels.invites.get(serviceSid:channelSid:sid:)",
+    "GET /v2/Services/{ServiceSid}/Channels/{ChannelSid}/Members": "v2.services.channels.members.list(serviceSid:channelSid:_:)",
+    "GET /v2/Services/{ServiceSid}/Channels/{ChannelSid}/Members/{Sid}": "v2.services.channels.members.get(serviceSid:channelSid:sid:)",
+    "GET /v2/Services/{ServiceSid}/Channels/{ChannelSid}/Messages": "v2.services.channels.messages.list(serviceSid:channelSid:_:)",
+    "GET /v2/Services/{ServiceSid}/Channels/{ChannelSid}/Messages/{Sid}": "v2.services.channels.messages.get(serviceSid:channelSid:sid:)",
+    "GET /v2/Services/{ServiceSid}/Channels/{ChannelSid}/Webhooks": "v2.services.channels.webhooks.list(serviceSid:channelSid:_:)",
+    "GET /v2/Services/{ServiceSid}/Channels/{ChannelSid}/Webhooks/{Sid}": "v2.services.channels.webhooks.get(serviceSid:channelSid:sid:)",
+    "GET /v2/Services/{ServiceSid}/Roles": "v2.services.roles.list(serviceSid:_:)",
+    "GET /v2/Services/{ServiceSid}/Roles/{Sid}": "v2.services.roles.get(serviceSid:sid:)",
+    "GET /v2/Services/{ServiceSid}/Users": "v2.services.users.list(serviceSid:_:)",
+    "GET /v2/Services/{ServiceSid}/Users/{UserSid}": "v2.services.users.get(serviceSid:userSid:)",
+    "GET /v2/Services/{ServiceSid}/Users/{UserSid}/Bindings": "v2.services.users.bindings.list(serviceSid:userSid:_:)",
+    "GET /v2/Services/{ServiceSid}/Users/{UserSid}/Bindings/{Sid}": "v2.services.users.bindings.get(serviceSid:userSid:sid:)",
+    "GET /v2/Services/{ServiceSid}/Users/{UserSid}/Channels": "v2.services.users.channels.list(serviceSid:userSid:_:)",
+    "GET /v2/Services/{ServiceSid}/Users/{UserSid}/Channels/{ChannelSid}": "v2.services.users.channels.get(serviceSid:userSid:channelSid:)",
+    "POST /v1/Credentials": "v1.credentials.create(_:)",
+    "POST /v1/Credentials/{Sid}": "v1.credentials.update(sid:_:)",
+    "POST /v1/Services": "v1.services.create(_:)",
+    "POST /v1/Services/{ServiceSid}": "v1.services.update(serviceSid:_:)",
+    "POST /v1/Services/{ServiceSid}/Channels": "v1.services.channels.create(serviceSid:_:)",
+    "POST /v1/Services/{ServiceSid}/Channels/{ChannelSid}": "v1.services.channels.update(serviceSid:channelSid:_:)",
+    "POST /v1/Services/{ServiceSid}/Channels/{ChannelSid}/Invites": "v1.services.channels.invites.create(serviceSid:channelSid:_:)",
+    "POST /v1/Services/{ServiceSid}/Channels/{ChannelSid}/Members": "v1.services.channels.members.create(serviceSid:channelSid:_:)",
+    "POST /v1/Services/{ServiceSid}/Channels/{ChannelSid}/Members/{Sid}": "v1.services.channels.members.update(serviceSid:channelSid:sid:_:)",
+    "POST /v1/Services/{ServiceSid}/Channels/{ChannelSid}/Messages": "v1.services.channels.messages.create(serviceSid:channelSid:_:)",
+    "POST /v1/Services/{ServiceSid}/Channels/{ChannelSid}/Messages/{Sid}": "v1.services.channels.messages.update(serviceSid:channelSid:sid:_:)",
+    "POST /v1/Services/{ServiceSid}/Roles": "v1.services.roles.create(serviceSid:_:)",
+    "POST /v1/Services/{ServiceSid}/Roles/{Sid}": "v1.services.roles.update(serviceSid:sid:_:)",
+    "POST /v1/Services/{ServiceSid}/Users": "v1.services.users.create(serviceSid:_:)",
+    "POST /v1/Services/{ServiceSid}/Users/{UserSid}": "v1.services.users.update(serviceSid:userSid:_:)",
+    "POST /v2/Credentials": "v2.credentials.create(_:)",
+    "POST /v2/Credentials/{Sid}": "v2.credentials.update(sid:_:)",
+    "POST /v2/Services": "v2.services.create(_:)",
+    "POST /v2/Services/{ServiceSid}": "v2.services.update(serviceSid:_:)",
+    "POST /v2/Services/{ServiceSid}/Channels": "v2.services.channels.create(serviceSid:_:_:)",
+    "POST /v2/Services/{ServiceSid}/Channels/{ChannelSid}": "v2.services.channels.update(serviceSid:channelSid:_:_:)",
+    "POST /v2/Services/{ServiceSid}/Channels/{ChannelSid}/Invites": "v2.services.channels.invites.create(serviceSid:channelSid:_:)",
+    "POST /v2/Services/{ServiceSid}/Channels/{ChannelSid}/Members": "v2.services.channels.members.create(serviceSid:channelSid:_:_:)",
+    "POST /v2/Services/{ServiceSid}/Channels/{ChannelSid}/Members/{Sid}": "v2.services.channels.members.update(serviceSid:channelSid:sid:_:_:)",
+    "POST /v2/Services/{ServiceSid}/Channels/{ChannelSid}/Messages": "v2.services.channels.messages.create(serviceSid:channelSid:_:_:)",
+    "POST /v2/Services/{ServiceSid}/Channels/{ChannelSid}/Messages/{Sid}": "v2.services.channels.messages.update(serviceSid:channelSid:sid:_:_:)",
+    "POST /v2/Services/{ServiceSid}/Channels/{ChannelSid}/Webhooks": "v2.services.channels.webhooks.create(serviceSid:channelSid:_:)",
+    "POST /v2/Services/{ServiceSid}/Channels/{ChannelSid}/Webhooks/{Sid}": "v2.services.channels.webhooks.update(serviceSid:channelSid:sid:_:)",
+    "POST /v2/Services/{ServiceSid}/Roles": "v2.services.roles.create(serviceSid:_:)",
+    "POST /v2/Services/{ServiceSid}/Roles/{Sid}": "v2.services.roles.update(serviceSid:sid:_:)",
+    "POST /v2/Services/{ServiceSid}/Users": "v2.services.users.create(serviceSid:_:_:)",
+    "POST /v2/Services/{ServiceSid}/Users/{UserSid}": "v2.services.users.update(serviceSid:userSid:_:_:)",
+    "POST /v2/Services/{ServiceSid}/Users/{UserSid}/Channels/{ChannelSid}": "v2.services.users.channels.update(serviceSid:userSid:channelSid:_:)"
+  },
+  "types": {
+    "ip_messaging.v1.credential": "V1Credential",
+    "ip_messaging.v1.service": "V1Service",
+    "ip_messaging.v1.service.channel": "V1ServiceChannel",
+    "ip_messaging.v1.service.channel.invite": "V1ServiceChannelInvite",
+    "ip_messaging.v1.service.channel.member": "V1ServiceChannelMember",
+    "ip_messaging.v1.service.channel.message": "V1ServiceChannelMessage",
+    "ip_messaging.v1.service.role": "V1ServiceRole",
+    "ip_messaging.v1.service.user": "V1ServiceUser",
+    "ip_messaging.v1.service.user.user_channel": "V1ServiceUserChannel",
+    "ip_messaging.v2.credential": "V2Credential",
+    "ip_messaging.v2.service": "V2Service",
+    "ip_messaging.v2.service.binding": "V2ServiceBinding",
+    "ip_messaging.v2.service.channel": "V2ServiceChannel",
+    "ip_messaging.v2.service.channel.channel_webhook": "V2ServiceChannelWebhook",
+    "ip_messaging.v2.service.channel.invite": "V2ServiceChannelInvite",
+    "ip_messaging.v2.service.channel.member": "V2ServiceChannelMember",
+    "ip_messaging.v2.service.channel.message": "V2ServiceChannelMessage",
+    "ip_messaging.v2.service.role": "V2ServiceRole",
+    "ip_messaging.v2.service.user": "V2ServiceUser",
+    "ip_messaging.v2.service.user.user_binding": "V2ServiceUserBinding",
+    "ip_messaging.v2.service.user.user_channel": "V2ServiceUserChannel"
+  }
+}

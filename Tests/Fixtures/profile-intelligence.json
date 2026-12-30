@@ -1,0 +1,102 @@
+{
+  "namespace": "Twilio.Intelligence",
+  "outer": "Twilio",
+  "module": "Twilio API Intelligence",
+  "typesModule": "Twilio API Intelligence Types",
+  "also": [
+    "Tests/Fixtures/twilio_intelligence_v3.json"
+  ],
+  "paths": {
+    "/v2/Transcripts/{Sid}/Media": "/v2/Transcripts/{TranscriptSid}/Media",
+    "/v2/Services/{Sid}": "/v2/Services/{ServiceSid}",
+    "/v2/Transcripts/{Sid}": "/v2/Transcripts/{TranscriptSid}"
+  },
+  "prefixes": {
+    "intelligence.v2.": ""
+  },
+  "steps": {
+    "/v2/Operators/Custom/{Sid}": "custom",
+    "/v2/Transcripts/{TranscriptSid}": "transcript",
+    "/v2/Operators/{Sid}": "operator",
+    "/v2/Services/{ServiceSid}": "service",
+    "/v2/Services/{ServiceSid}/Operators/{OperatorSid}": "operator",
+    "/v2/Transcripts/{TranscriptSid}/OperatorResults/{OperatorSid}": "operatorResult",
+    "/v2/OperatorTypes/{Sid}": "operatorType",
+    "/v2/Operators/PreBuilt/{Sid}": "preBuilt",
+    "/v3/ControlPlane/Configurations/{id}": "configuration",
+    "/v3/ControlPlane/Operators/{id}": "operator",
+    "/v3/ControlPlane/Operators/{id}/Versions/{version}": "version",
+    "/v3/OperatorResults/{operatorResultId}": "operatorResult",
+    "/v3/Conversations/{id}": "conversation"
+  },
+  "operations": {
+    "POST /v2/Operators/Custom": "create",
+    "GET /v2/Operators/Custom": "list",
+    "POST /v2/Operators/Custom/{Sid}": "update",
+    "GET /v2/Operators/Custom/{Sid}": "get",
+    "GET /v2/Transcripts/{TranscriptSid}/OperatorResults/Encrypted": "get",
+    "GET /v2/Transcripts/{TranscriptSid}/Sentences/Encrypted": "get",
+    "GET /v2/Transcripts/{TranscriptSid}/Media": "get",
+    "GET /v2/Operators/{Sid}": "get",
+    "GET /v2/Operators": "list",
+    "POST /v2/Services/{ServiceSid}/Operators/{OperatorSid}": "create",
+    "GET /v2/Services/{ServiceSid}/Operators": "get",
+    "GET /v2/Transcripts/{TranscriptSid}/OperatorResults": "list",
+    "GET /v2/Transcripts/{TranscriptSid}/OperatorResults/{OperatorSid}": "get",
+    "GET /v2/OperatorTypes": "list",
+    "GET /v2/OperatorTypes/{Sid}": "get",
+    "GET /v2/Operators/PreBuilt/{Sid}": "get",
+    "GET /v2/Operators/PreBuilt": "list",
+    "GET /v2/Transcripts/{TranscriptSid}/Sentences": "list",
+    "POST /v2/Services": "create",
+    "GET /v2/Services": "list",
+    "GET /v2/Services/{ServiceSid}": "get",
+    "POST /v2/Services/{ServiceSid}": "update",
+    "POST /v2/Transcripts": "create",
+    "GET /v2/Transcripts": "list",
+    "GET /v2/Transcripts/{TranscriptSid}": "get",
+    "POST /v3/ControlPlane/Configurations": "create",
+    "GET /v3/ControlPlane/Configurations": "list",
+    "GET /v3/ControlPlane/Configurations/{id}": "get",
+    "PUT /v3/ControlPlane/Configurations/{id}": "update",
+    "GET /v3/ControlPlane/Operators": "list",
+    "POST /v3/ControlPlane/Operators": "create",
+    "GET /v3/ControlPlane/Operators/{id}": "get",
+    "PUT /v3/ControlPlane/Operators/{id}": "update",
+    "GET /v3/ControlPlane/Operators/{id}/Versions": "list",
+    "GET /v3/ControlPlane/Operators/{id}/Versions/{version}": "get",
+    "GET /v3/OperatorResults": "list",
+    "GET /v3/OperatorResults/{operatorResultId}": "get",
+    "GET /v3/Conversations": "list",
+    "GET /v3/Conversations/{id}": "get",
+    "POST /v3/RuleExecutions": "create"
+  },
+  "omitted": [
+    "Access-Control-Allow-Origin",
+    "Access-Control-Allow-Methods",
+    "Access-Control-Allow-Headers",
+    "Access-Control-Allow-Credentials",
+    "Access-Control-Expose-Headers"
+  ],
+  "types": {
+    "Operator": "V3Operator"
+  },
+  "corrections": {
+    "components": {
+      "schemas": {
+        "intelligence.v2.transcript.operator_result": {
+          "properties": {
+            "match_probability": {
+              "type": "string",
+              "format": "decimal"
+            },
+            "predicted_probability": {
+              "type": "string",
+              "format": "decimal"
+            }
+          }
+        }
+      }
+    }
+  }
+}

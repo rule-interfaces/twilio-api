@@ -1,0 +1,1770 @@
+{
+  "calls": {
+    "DELETE /2010-04-01/Accounts/{AccountSid}/Addresses/{AddressSid}.json": "account(_:).address(_:).delete",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/Applications/{Sid}.json": "account(_:).application(_:).delete",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}.json": "account(_:).call(_:).delete",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Recordings/{Sid}.json": "account(_:).call(_:).recording(_:).delete",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/UserDefinedMessageSubscriptions/{Sid}.json": "account(_:).call(_:).userDefinedMessageSubscription(_:).delete",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/Conferences/{ConferenceSid}/Participants/{CallSid}.json": "account(_:).conference(_:).participant(_:).delete",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/Conferences/{ConferenceSid}/Recordings/{Sid}.json": "account(_:).conference(_:).recording(_:).delete",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/ConnectApps/{Sid}.json": "account(_:).connectApp(_:).delete",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers/{ResourceSid}.json": "account(_:).incomingPhoneNumber(_:).delete",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers/{ResourceSid}/AssignedAddOns/{AssignedAddOnSid}.json": "account(_:).incomingPhoneNumber(_:).assignedAddOn(_:).delete",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/Keys/{Sid}.json": "account(_:).key(_:).delete",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/Messages/{MessageSid}.json": "account(_:).message(_:).delete",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/Messages/{MessageSid}/Media/{Sid}.json": "account(_:).message(_:).media(_:).delete",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/OutgoingCallerIds/{Sid}.json": "account(_:).outgoingCallerId(_:).delete",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/Queues/{QueueSid}.json": "account(_:).queue(_:).delete",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/Recordings/{RecordingSid}.json": "account(_:).recording(_:).delete",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/Recordings/{RecordingSid}/AddOnResults/{AddOnResultSid}.json": "account(_:).recording(_:).addOnResult(_:).delete",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/Recordings/{RecordingSid}/AddOnResults/{AddOnResultSid}/Payloads/{PayloadSid}.json": "account(_:).recording(_:).addOnResult(_:).payload(_:).delete",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/Recordings/{RecordingSid}/Transcriptions/{Sid}.json": "account(_:).recording(_:).transcription(_:).delete",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/SIP/CredentialLists/{CredentialListSid}.json": "account(_:).sip.credentialList(_:).delete",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/SIP/CredentialLists/{CredentialListSid}/Credentials/{Sid}.json": "account(_:).sip.credentialList(_:).credential(_:).delete",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}.json": "account(_:).sip.domain(_:).delete",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/Auth/Calls/CredentialListMappings/{Sid}.json": "account(_:).sip.domain(_:).auth.calls.credentialListMapping(_:).delete",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/Auth/Calls/IpAccessControlListMappings/{Sid}.json": "account(_:).sip.domain(_:).auth.calls.ipAccessControlListMapping(_:).delete",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/Auth/Registrations/CredentialListMappings/{Sid}.json": "account(_:).sip.domain(_:).auth.registrations.credentialListMapping(_:).delete",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/CredentialListMappings/{Sid}.json": "account(_:).sip.domain(_:).credentialListMapping(_:).delete",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/IpAccessControlListMappings/{Sid}.json": "account(_:).sip.domain(_:).ipAccessControlListMapping(_:).delete",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/SIP/IpAccessControlLists/{IpAccessControlListSid}.json": "account(_:).sip.ipAccessControlList(_:).delete",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/SIP/IpAccessControlLists/{IpAccessControlListSid}/IpAddresses/{Sid}.json": "account(_:).sip.ipAccessControlList(_:).ipAddress(_:).delete",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/SigningKeys/{Sid}.json": "account(_:).signingKey(_:).delete",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/Transcriptions/{Sid}.json": "account(_:).transcription(_:).delete",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/Usage/Triggers/{Sid}.json": "account(_:).usage.trigger(_:).delete",
+    "GET /2010-04-01/Accounts.json": "accounts.list",
+    "GET /2010-04-01/Accounts/{AccountSid}.json": "account(_:).get",
+    "GET /2010-04-01/Accounts/{AccountSid}/Addresses.json": "account(_:).addresses.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Addresses/{AddressSid}.json": "account(_:).address(_:).get",
+    "GET /2010-04-01/Accounts/{AccountSid}/Addresses/{AddressSid}/DependentPhoneNumbers.json": "account(_:).address(_:).dependentPhoneNumbers.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Applications.json": "account(_:).applications.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Applications/{Sid}.json": "account(_:).application(_:).get",
+    "GET /2010-04-01/Accounts/{AccountSid}/AuthorizedConnectApps.json": "account(_:).authorizedConnectApps.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/AuthorizedConnectApps/{ConnectAppSid}.json": "account(_:).authorizedConnectApp(_:).get",
+    "GET /2010-04-01/Accounts/{AccountSid}/AvailablePhoneNumbers.json": "account(_:).availablePhoneNumbers.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/AvailablePhoneNumbers/{CountryCode}.json": "account(_:).availablePhoneNumber(_:).get",
+    "GET /2010-04-01/Accounts/{AccountSid}/AvailablePhoneNumbers/{CountryCode}/Local.json": "account(_:).availablePhoneNumber(_:).local.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/AvailablePhoneNumbers/{CountryCode}/MachineToMachine.json": "account(_:).availablePhoneNumber(_:).machineToMachine.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/AvailablePhoneNumbers/{CountryCode}/Mobile.json": "account(_:).availablePhoneNumber(_:).mobile.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/AvailablePhoneNumbers/{CountryCode}/National.json": "account(_:).availablePhoneNumber(_:).national.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/AvailablePhoneNumbers/{CountryCode}/SharedCost.json": "account(_:).availablePhoneNumber(_:).sharedCost.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/AvailablePhoneNumbers/{CountryCode}/TollFree.json": "account(_:).availablePhoneNumber(_:).tollFree.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/AvailablePhoneNumbers/{CountryCode}/Voip.json": "account(_:).availablePhoneNumber(_:).voip.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Balance.json": "account(_:).balance.get",
+    "GET /2010-04-01/Accounts/{AccountSid}/Calls.json": "account(_:).calls.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}.json": "account(_:).call(_:).get",
+    "GET /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Events.json": "account(_:).call(_:).events.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Notifications.json": "account(_:).call(_:).notifications.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Notifications/{Sid}.json": "account(_:).call(_:).notification(_:).get",
+    "GET /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Recordings.json": "account(_:).call(_:).recordings.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Recordings/{Sid}.json": "account(_:).call(_:).recording(_:).get",
+    "GET /2010-04-01/Accounts/{AccountSid}/Conferences.json": "account(_:).conferences.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Conferences/{ConferenceSid}.json": "account(_:).conference(_:).get",
+    "GET /2010-04-01/Accounts/{AccountSid}/Conferences/{ConferenceSid}/Participants.json": "account(_:).conference(_:).participants.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Conferences/{ConferenceSid}/Participants/{CallSid}.json": "account(_:).conference(_:).participant(_:).get",
+    "GET /2010-04-01/Accounts/{AccountSid}/Conferences/{ConferenceSid}/Recordings.json": "account(_:).conference(_:).recordings.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Conferences/{ConferenceSid}/Recordings/{Sid}.json": "account(_:).conference(_:).recording(_:).get",
+    "GET /2010-04-01/Accounts/{AccountSid}/ConnectApps.json": "account(_:).connectApps.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/ConnectApps/{Sid}.json": "account(_:).connectApp(_:).get",
+    "GET /2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers.json": "account(_:).incomingPhoneNumbers.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers/Local.json": "account(_:).incomingPhoneNumbers.local.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers/Mobile.json": "account(_:).incomingPhoneNumbers.mobile.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers/TollFree.json": "account(_:).incomingPhoneNumbers.tollFree.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers/{ResourceSid}.json": "account(_:).incomingPhoneNumber(_:).get",
+    "GET /2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers/{ResourceSid}/AssignedAddOns.json": "account(_:).incomingPhoneNumber(_:).assignedAddOns.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers/{ResourceSid}/AssignedAddOns/{AssignedAddOnSid}.json": "account(_:).incomingPhoneNumber(_:).assignedAddOn(_:).get",
+    "GET /2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers/{ResourceSid}/AssignedAddOns/{AssignedAddOnSid}/Extensions.json": "account(_:).incomingPhoneNumber(_:).assignedAddOn(_:).extensions.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers/{ResourceSid}/AssignedAddOns/{AssignedAddOnSid}/Extensions/{Sid}.json": "account(_:).incomingPhoneNumber(_:).assignedAddOn(_:).extension(_:).get",
+    "GET /2010-04-01/Accounts/{AccountSid}/Keys.json": "account(_:).keys.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Keys/{Sid}.json": "account(_:).key(_:).get",
+    "GET /2010-04-01/Accounts/{AccountSid}/Messages.json": "account(_:).messages.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Messages/{MessageSid}.json": "account(_:).message(_:).get",
+    "GET /2010-04-01/Accounts/{AccountSid}/Messages/{MessageSid}/Media.json": "account(_:).message(_:).media.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Messages/{MessageSid}/Media/{Sid}.json": "account(_:).message(_:).media(_:).get",
+    "GET /2010-04-01/Accounts/{AccountSid}/Notifications.json": "account(_:).notifications.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Notifications/{Sid}.json": "account(_:).notification(_:).get",
+    "GET /2010-04-01/Accounts/{AccountSid}/OutgoingCallerIds.json": "account(_:).outgoingCallerIds.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/OutgoingCallerIds/{Sid}.json": "account(_:).outgoingCallerId(_:).get",
+    "GET /2010-04-01/Accounts/{AccountSid}/Queues.json": "account(_:).queues.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Queues/{QueueSid}.json": "account(_:).queue(_:).get",
+    "GET /2010-04-01/Accounts/{AccountSid}/Queues/{QueueSid}/Members.json": "account(_:).queue(_:).members.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Queues/{QueueSid}/Members/{CallSid}.json": "account(_:).queue(_:).member(_:).get",
+    "GET /2010-04-01/Accounts/{AccountSid}/Recordings.json": "account(_:).recordings.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Recordings/{RecordingSid}.json": "account(_:).recording(_:).get",
+    "GET /2010-04-01/Accounts/{AccountSid}/Recordings/{RecordingSid}/AddOnResults.json": "account(_:).recording(_:).addOnResults.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Recordings/{RecordingSid}/AddOnResults/{AddOnResultSid}.json": "account(_:).recording(_:).addOnResult(_:).get",
+    "GET /2010-04-01/Accounts/{AccountSid}/Recordings/{RecordingSid}/AddOnResults/{AddOnResultSid}/Payloads.json": "account(_:).recording(_:).addOnResult(_:).payloads.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Recordings/{RecordingSid}/AddOnResults/{AddOnResultSid}/Payloads/{PayloadSid}.json": "account(_:).recording(_:).addOnResult(_:).payload(_:).get",
+    "GET /2010-04-01/Accounts/{AccountSid}/Recordings/{RecordingSid}/AddOnResults/{AddOnResultSid}/Payloads/{PayloadSid}/Data.json": "account(_:).recording(_:).addOnResult(_:).payload(_:).data.get",
+    "GET /2010-04-01/Accounts/{AccountSid}/Recordings/{RecordingSid}/Transcriptions.json": "account(_:).recording(_:).transcriptions.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Recordings/{RecordingSid}/Transcriptions/{Sid}.json": "account(_:).recording(_:).transcription(_:).get",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/CredentialLists.json": "account(_:).sip.credentialLists.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/CredentialLists/{CredentialListSid}.json": "account(_:).sip.credentialList(_:).get",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/CredentialLists/{CredentialListSid}/Credentials.json": "account(_:).sip.credentialList(_:).credentials.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/CredentialLists/{CredentialListSid}/Credentials/{Sid}.json": "account(_:).sip.credentialList(_:).credential(_:).get",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/Domains.json": "account(_:).sip.domains.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}.json": "account(_:).sip.domain(_:).get",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/Auth/Calls/CredentialListMappings.json": "account(_:).sip.domain(_:).auth.calls.credentialListMappings.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/Auth/Calls/CredentialListMappings/{Sid}.json": "account(_:).sip.domain(_:).auth.calls.credentialListMapping(_:).get",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/Auth/Calls/IpAccessControlListMappings.json": "account(_:).sip.domain(_:).auth.calls.ipAccessControlListMappings.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/Auth/Calls/IpAccessControlListMappings/{Sid}.json": "account(_:).sip.domain(_:).auth.calls.ipAccessControlListMapping(_:).get",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/Auth/Registrations/CredentialListMappings.json": "account(_:).sip.domain(_:).auth.registrations.credentialListMappings.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/Auth/Registrations/CredentialListMappings/{Sid}.json": "account(_:).sip.domain(_:).auth.registrations.credentialListMapping(_:).get",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/CredentialListMappings.json": "account(_:).sip.domain(_:).credentialListMappings.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/CredentialListMappings/{Sid}.json": "account(_:).sip.domain(_:).credentialListMapping(_:).get",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/IpAccessControlListMappings.json": "account(_:).sip.domain(_:).ipAccessControlListMappings.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/IpAccessControlListMappings/{Sid}.json": "account(_:).sip.domain(_:).ipAccessControlListMapping(_:).get",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/IpAccessControlLists.json": "account(_:).sip.ipAccessControlLists.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/IpAccessControlLists/{IpAccessControlListSid}.json": "account(_:).sip.ipAccessControlList(_:).get",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/IpAccessControlLists/{IpAccessControlListSid}/IpAddresses.json": "account(_:).sip.ipAccessControlList(_:).ipAddresses.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/IpAccessControlLists/{IpAccessControlListSid}/IpAddresses/{Sid}.json": "account(_:).sip.ipAccessControlList(_:).ipAddress(_:).get",
+    "GET /2010-04-01/Accounts/{AccountSid}/SMS/ShortCodes.json": "account(_:).sms.shortCodes.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/SMS/ShortCodes/{Sid}.json": "account(_:).sms.shortCode(_:).get",
+    "GET /2010-04-01/Accounts/{AccountSid}/SigningKeys.json": "account(_:).signingKeys.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/SigningKeys/{Sid}.json": "account(_:).signingKey(_:).get",
+    "GET /2010-04-01/Accounts/{AccountSid}/Transcriptions.json": "account(_:).transcriptions.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Transcriptions/{Sid}.json": "account(_:).transcription(_:).get",
+    "GET /2010-04-01/Accounts/{AccountSid}/Usage/Records.json": "account(_:).usage.records.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Usage/Records/AllTime.json": "account(_:).usage.records.allTime.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Usage/Records/Daily.json": "account(_:).usage.records.daily.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Usage/Records/LastMonth.json": "account(_:).usage.records.lastMonth.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Usage/Records/Monthly.json": "account(_:).usage.records.monthly.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Usage/Records/ThisMonth.json": "account(_:).usage.records.thisMonth.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Usage/Records/Today.json": "account(_:).usage.records.today.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Usage/Records/Yearly.json": "account(_:).usage.records.yearly.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Usage/Records/Yesterday.json": "account(_:).usage.records.yesterday.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Usage/Triggers.json": "account(_:).usage.triggers.list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Usage/Triggers/{Sid}.json": "account(_:).usage.trigger(_:).get",
+    "POST /2010-04-01/Accounts.json": "accounts.create",
+    "POST /2010-04-01/Accounts/{AccountSid}.json": "account(_:).update",
+    "POST /2010-04-01/Accounts/{AccountSid}/Addresses.json": "account(_:).addresses.create",
+    "POST /2010-04-01/Accounts/{AccountSid}/Addresses/{AddressSid}.json": "account(_:).address(_:).update",
+    "POST /2010-04-01/Accounts/{AccountSid}/Applications.json": "account(_:).applications.create",
+    "POST /2010-04-01/Accounts/{AccountSid}/Applications/{Sid}.json": "account(_:).application(_:).update",
+    "POST /2010-04-01/Accounts/{AccountSid}/Calls.json": "account(_:).calls.create",
+    "POST /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}.json": "account(_:).call(_:).update",
+    "POST /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Payments.json": "account(_:).call(_:).payments.create",
+    "POST /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Payments/{Sid}.json": "account(_:).call(_:).payment(_:).update",
+    "POST /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Recordings.json": "account(_:).call(_:).recordings.create",
+    "POST /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Recordings/{Sid}.json": "account(_:).call(_:).recording(_:).update",
+    "POST /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Siprec.json": "account(_:).call(_:).siprec.create",
+    "POST /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Siprec/{Sid}.json": "account(_:).call(_:).siprec(_:).update",
+    "POST /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Streams.json": "account(_:).call(_:).streams.create",
+    "POST /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Streams/{Sid}.json": "account(_:).call(_:).stream(_:).update",
+    "POST /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Transcriptions.json": "account(_:).call(_:).transcriptions.create",
+    "POST /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Transcriptions/{Sid}.json": "account(_:).call(_:).transcription(_:).update",
+    "POST /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/UserDefinedMessageSubscriptions.json": "account(_:).call(_:).userDefinedMessageSubscriptions.create",
+    "POST /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/UserDefinedMessages.json": "account(_:).call(_:).createUserDefinedMessage",
+    "POST /2010-04-01/Accounts/{AccountSid}/Conferences/{ConferenceSid}.json": "account(_:).conference(_:).update",
+    "POST /2010-04-01/Accounts/{AccountSid}/Conferences/{ConferenceSid}/Participants.json": "account(_:).conference(_:).participants.create",
+    "POST /2010-04-01/Accounts/{AccountSid}/Conferences/{ConferenceSid}/Participants/{CallSid}.json": "account(_:).conference(_:).participant(_:).update",
+    "POST /2010-04-01/Accounts/{AccountSid}/Conferences/{ConferenceSid}/Recordings/{Sid}.json": "account(_:).conference(_:).recording(_:).update",
+    "POST /2010-04-01/Accounts/{AccountSid}/ConnectApps/{Sid}.json": "account(_:).connectApp(_:).update",
+    "POST /2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers.json": "account(_:).incomingPhoneNumbers.create",
+    "POST /2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers/Local.json": "account(_:).incomingPhoneNumbers.local.create",
+    "POST /2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers/Mobile.json": "account(_:).incomingPhoneNumbers.mobile.create",
+    "POST /2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers/TollFree.json": "account(_:).incomingPhoneNumbers.tollFree.create",
+    "POST /2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers/{ResourceSid}.json": "account(_:).incomingPhoneNumber(_:).update",
+    "POST /2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers/{ResourceSid}/AssignedAddOns.json": "account(_:).incomingPhoneNumber(_:).assignedAddOns.create",
+    "POST /2010-04-01/Accounts/{AccountSid}/Keys.json": "account(_:).keys.create",
+    "POST /2010-04-01/Accounts/{AccountSid}/Keys/{Sid}.json": "account(_:).key(_:).update",
+    "POST /2010-04-01/Accounts/{AccountSid}/Messages.json": "account(_:).messages.create",
+    "POST /2010-04-01/Accounts/{AccountSid}/Messages/{MessageSid}.json": "account(_:).message(_:).update",
+    "POST /2010-04-01/Accounts/{AccountSid}/Messages/{MessageSid}/Feedback.json": "account(_:).message(_:).feedback",
+    "POST /2010-04-01/Accounts/{AccountSid}/OutgoingCallerIds.json": "account(_:).outgoingCallerIds.create",
+    "POST /2010-04-01/Accounts/{AccountSid}/OutgoingCallerIds/{Sid}.json": "account(_:).outgoingCallerId(_:).update",
+    "POST /2010-04-01/Accounts/{AccountSid}/Queues.json": "account(_:).queues.create",
+    "POST /2010-04-01/Accounts/{AccountSid}/Queues/{QueueSid}.json": "account(_:).queue(_:).update",
+    "POST /2010-04-01/Accounts/{AccountSid}/Queues/{QueueSid}/Members/{CallSid}.json": "account(_:).queue(_:).member(_:).update",
+    "POST /2010-04-01/Accounts/{AccountSid}/SIP/CredentialLists.json": "account(_:).sip.credentialLists.create",
+    "POST /2010-04-01/Accounts/{AccountSid}/SIP/CredentialLists/{CredentialListSid}.json": "account(_:).sip.credentialList(_:).update",
+    "POST /2010-04-01/Accounts/{AccountSid}/SIP/CredentialLists/{CredentialListSid}/Credentials.json": "account(_:).sip.credentialList(_:).credentials.create",
+    "POST /2010-04-01/Accounts/{AccountSid}/SIP/CredentialLists/{CredentialListSid}/Credentials/{Sid}.json": "account(_:).sip.credentialList(_:).credential(_:).update",
+    "POST /2010-04-01/Accounts/{AccountSid}/SIP/Domains.json": "account(_:).sip.domains.create",
+    "POST /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}.json": "account(_:).sip.domain(_:).update",
+    "POST /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/Auth/Calls/CredentialListMappings.json": "account(_:).sip.domain(_:).auth.calls.credentialListMappings.create",
+    "POST /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/Auth/Calls/IpAccessControlListMappings.json": "account(_:).sip.domain(_:).auth.calls.ipAccessControlListMappings.create",
+    "POST /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/Auth/Registrations/CredentialListMappings.json": "account(_:).sip.domain(_:).auth.registrations.credentialListMappings.create",
+    "POST /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/CredentialListMappings.json": "account(_:).sip.domain(_:).credentialListMappings.create",
+    "POST /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/IpAccessControlListMappings.json": "account(_:).sip.domain(_:).ipAccessControlListMappings.create",
+    "POST /2010-04-01/Accounts/{AccountSid}/SIP/IpAccessControlLists.json": "account(_:).sip.ipAccessControlLists.create",
+    "POST /2010-04-01/Accounts/{AccountSid}/SIP/IpAccessControlLists/{IpAccessControlListSid}.json": "account(_:).sip.ipAccessControlList(_:).update",
+    "POST /2010-04-01/Accounts/{AccountSid}/SIP/IpAccessControlLists/{IpAccessControlListSid}/IpAddresses.json": "account(_:).sip.ipAccessControlList(_:).ipAddresses.create",
+    "POST /2010-04-01/Accounts/{AccountSid}/SIP/IpAccessControlLists/{IpAccessControlListSid}/IpAddresses/{Sid}.json": "account(_:).sip.ipAccessControlList(_:).ipAddress(_:).update",
+    "POST /2010-04-01/Accounts/{AccountSid}/SMS/ShortCodes/{Sid}.json": "account(_:).sms.shortCode(_:).update",
+    "POST /2010-04-01/Accounts/{AccountSid}/SigningKeys.json": "account(_:).signingKeys.create",
+    "POST /2010-04-01/Accounts/{AccountSid}/SigningKeys/{Sid}.json": "account(_:).signingKey(_:).update",
+    "POST /2010-04-01/Accounts/{AccountSid}/Tokens.json": "account(_:).createToken",
+    "POST /2010-04-01/Accounts/{AccountSid}/Usage/Triggers.json": "account(_:).usage.triggers.create",
+    "POST /2010-04-01/Accounts/{AccountSid}/Usage/Triggers/{Sid}.json": "account(_:).usage.trigger(_:).update"
+  },
+  "cases": {
+    "Twilio.API.Accounts.Applications.Request.Create.SmsFallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.Applications.Request.Create.SmsMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.Applications.Request.Create.StatusCallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.Applications.Request.Create.VoiceFallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.Applications.Request.Create.VoiceMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.Applications.Request.Update.SmsFallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.Applications.Request.Update.SmsMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.Applications.Request.Update.StatusCallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.Applications.Request.Update.VoiceFallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.Applications.Request.Update.VoiceMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.Calls.Payments.Request.Create.BankAccountType": {
+      "commercial-checking": "commercialChecking",
+      "consumer-checking": "consumerChecking",
+      "consumer-savings": "consumerSavings"
+    },
+    "Twilio.API.Accounts.Calls.Payments.Request.Create.Confirmation": {
+      "false": "false",
+      "true": "true"
+    },
+    "Twilio.API.Accounts.Calls.Payments.Request.Create.PaymentMethod": {
+      "ach-debit": "achDebit",
+      "credit-card": "creditCard"
+    },
+    "Twilio.API.Accounts.Calls.Payments.Request.Create.TokenType": {
+      "one-time": "oneTime",
+      "payment-method": "paymentMethod",
+      "reusable": "reusable"
+    },
+    "Twilio.API.Accounts.Calls.Payments.Request.Update.Capture": {
+      "bank-account-number": "bankAccountNumber",
+      "bank-routing-number": "bankRoutingNumber",
+      "expiration-date": "expirationDate",
+      "expiration-date-matcher": "expirationDateMatcher",
+      "payment-card-number": "paymentCardNumber",
+      "payment-card-number-matcher": "paymentCardNumberMatcher",
+      "postal-code": "postalCode",
+      "postal-code-matcher": "postalCodeMatcher",
+      "security-code": "securityCode",
+      "security-code-matcher": "securityCodeMatcher"
+    },
+    "Twilio.API.Accounts.Calls.Payments.Request.Update.Status": {
+      "cancel": "cancel",
+      "complete": "complete"
+    },
+    "Twilio.API.Accounts.Calls.Recordings.Request.Create.RecordingStatusCallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.Calls.Recordings.Request.Update.Status": {
+      "absent": "absent",
+      "completed": "completed",
+      "in-progress": "inProgress",
+      "paused": "paused",
+      "processing": "processing",
+      "stopped": "stopped"
+    },
+    "Twilio.API.Accounts.Calls.Request.Create.AsyncAmdStatusCallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.Calls.Request.Create.FallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.Calls.Request.Create.Method": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.Calls.Request.Create.RecordingStatusCallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.Calls.Request.Create.StatusCallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.Calls.Request.ListQuery.Status": {
+      "busy": "busy",
+      "canceled": "canceled",
+      "completed": "completed",
+      "failed": "failed",
+      "in-progress": "inProgress",
+      "no-answer": "noAnswer",
+      "queued": "queued",
+      "ringing": "ringing"
+    },
+    "Twilio.API.Accounts.Calls.Request.Update.FallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.Calls.Request.Update.Method": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.Calls.Request.Update.Status": {
+      "canceled": "canceled",
+      "completed": "completed"
+    },
+    "Twilio.API.Accounts.Calls.Request.Update.StatusCallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.Calls.Siprec.Request.Create.StatusCallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.Calls.Siprec.Request.Create.Track": {
+      "both_tracks": "bothTracks",
+      "inbound_track": "inboundTrack",
+      "outbound_track": "outboundTrack"
+    },
+    "Twilio.API.Accounts.Calls.Siprec.Request.Update.Status": {
+      "stopped": "stopped"
+    },
+    "Twilio.API.Accounts.Calls.Streams.Request.Create.StatusCallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.Calls.Streams.Request.Create.Track": {
+      "both_tracks": "bothTracks",
+      "inbound_track": "inboundTrack",
+      "outbound_track": "outboundTrack"
+    },
+    "Twilio.API.Accounts.Calls.Streams.Request.Update.Status": {
+      "stopped": "stopped"
+    },
+    "Twilio.API.Accounts.Calls.Transcriptions.Request.Create.StatusCallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.Calls.Transcriptions.Request.Create.Track": {
+      "both_tracks": "bothTracks",
+      "inbound_track": "inboundTrack",
+      "outbound_track": "outboundTrack"
+    },
+    "Twilio.API.Accounts.Calls.Transcriptions.Request.Update.Status": {
+      "stopped": "stopped"
+    },
+    "Twilio.API.Accounts.Calls.UserDefinedMessageSubscriptions.Request.Create.Method": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.Conferences.Participants.Request.Create.AmdStatusCallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.Conferences.Participants.Request.Create.ConferenceRecordingStatusCallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.Conferences.Participants.Request.Create.ConferenceStatusCallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.Conferences.Participants.Request.Create.RecordingStatusCallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.Conferences.Participants.Request.Create.StatusCallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.Conferences.Participants.Request.Create.WaitMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.Conferences.Participants.Request.Update.AnnounceMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.Conferences.Participants.Request.Update.HoldMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.Conferences.Participants.Request.Update.WaitMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.Conferences.Recordings.Request.Update.Status": {
+      "absent": "absent",
+      "completed": "completed",
+      "in-progress": "inProgress",
+      "paused": "paused",
+      "processing": "processing",
+      "stopped": "stopped"
+    },
+    "Twilio.API.Accounts.Conferences.Request.ListQuery.Status": {
+      "completed": "completed",
+      "in-progress": "inProgress",
+      "init": "init"
+    },
+    "Twilio.API.Accounts.Conferences.Request.Update.AnnounceMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.ConnectApps.Request.Update.DeauthorizeCallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.ConnectApps.Request.Update.Permissions": {
+      "get-all": "getAll",
+      "post-all": "postAll"
+    },
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Local.Request.Create.EmergencyStatus": {
+      "Active": "active",
+      "Inactive": "inactive"
+    },
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Local.Request.Create.SmsFallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Local.Request.Create.SmsMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Local.Request.Create.StatusCallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Local.Request.Create.VoiceFallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Local.Request.Create.VoiceMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Local.Request.Create.VoiceReceiveMode": {
+      "fax": "fax",
+      "voice": "voice"
+    },
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Mobile.Request.Create.EmergencyStatus": {
+      "Active": "active",
+      "Inactive": "inactive"
+    },
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Mobile.Request.Create.SmsFallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Mobile.Request.Create.SmsMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Mobile.Request.Create.StatusCallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Mobile.Request.Create.VoiceFallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Mobile.Request.Create.VoiceMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Mobile.Request.Create.VoiceReceiveMode": {
+      "fax": "fax",
+      "voice": "voice"
+    },
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Request.Create.EmergencyStatus": {
+      "Active": "active",
+      "Inactive": "inactive"
+    },
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Request.Create.SmsFallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Request.Create.SmsMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Request.Create.StatusCallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Request.Create.VoiceFallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Request.Create.VoiceMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Request.Create.VoiceReceiveMode": {
+      "fax": "fax",
+      "voice": "voice"
+    },
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Request.Update.EmergencyStatus": {
+      "Active": "active",
+      "Inactive": "inactive"
+    },
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Request.Update.SmsFallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Request.Update.SmsMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Request.Update.StatusCallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Request.Update.VoiceFallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Request.Update.VoiceMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Request.Update.VoiceReceiveMode": {
+      "fax": "fax",
+      "voice": "voice"
+    },
+    "Twilio.API.Accounts.IncomingPhoneNumbers.TollFree.Request.Create.EmergencyStatus": {
+      "Active": "active",
+      "Inactive": "inactive"
+    },
+    "Twilio.API.Accounts.IncomingPhoneNumbers.TollFree.Request.Create.SmsFallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.IncomingPhoneNumbers.TollFree.Request.Create.SmsMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.IncomingPhoneNumbers.TollFree.Request.Create.StatusCallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.IncomingPhoneNumbers.TollFree.Request.Create.VoiceFallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.IncomingPhoneNumbers.TollFree.Request.Create.VoiceMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.IncomingPhoneNumbers.TollFree.Request.Create.VoiceReceiveMode": {
+      "fax": "fax",
+      "voice": "voice"
+    },
+    "Twilio.API.Accounts.Messages.Request.Create.AddressRetention": {
+      "obfuscate": "obfuscate",
+      "retain": "retain"
+    },
+    "Twilio.API.Accounts.Messages.Request.Create.ContentRetention": {
+      "discard": "discard",
+      "retain": "retain"
+    },
+    "Twilio.API.Accounts.Messages.Request.Create.RiskCheck": {
+      "disable": "disable",
+      "enable": "enable"
+    },
+    "Twilio.API.Accounts.Messages.Request.Feedback.Outcome": {
+      "confirmed": "confirmed",
+      "unconfirmed": "unconfirmed"
+    },
+    "Twilio.API.Accounts.OutgoingCallerIds.Request.Create.StatusCallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.Queues.Members.Request.Update.Method": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.Request.ListQuery.Status": {
+      "active": "active",
+      "closed": "closed",
+      "suspended": "suspended"
+    },
+    "Twilio.API.Accounts.Request.Update.Status": {
+      "active": "active",
+      "closed": "closed",
+      "suspended": "suspended"
+    },
+    "Twilio.API.Accounts.SIP.Domains.Request.Create.VoiceFallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.SIP.Domains.Request.Create.VoiceMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.SIP.Domains.Request.Create.VoiceStatusCallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.SIP.Domains.Request.Update.VoiceFallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.SIP.Domains.Request.Update.VoiceMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.SIP.Domains.Request.Update.VoiceStatusCallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.SMS.ShortCodes.Request.Update.SmsFallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.SMS.ShortCodes.Request.Update.SmsMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.Usage.Triggers.Request.Create.CallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.API.Accounts.Usage.Triggers.Request.Create.Recurring": {
+      "alltime": "alltime",
+      "daily": "daily",
+      "monthly": "monthly",
+      "yearly": "yearly"
+    },
+    "Twilio.API.Accounts.Usage.Triggers.Request.Create.TriggerBy": {
+      "count": "count",
+      "price": "price",
+      "usage": "usage"
+    },
+    "Twilio.API.Accounts.Usage.Triggers.Request.ListQuery.Recurring": {
+      "alltime": "alltime",
+      "daily": "daily",
+      "monthly": "monthly",
+      "yearly": "yearly"
+    },
+    "Twilio.API.Accounts.Usage.Triggers.Request.ListQuery.TriggerBy": {
+      "count": "count",
+      "price": "price",
+      "usage": "usage"
+    },
+    "Twilio.API.Accounts.Usage.Triggers.Request.Update.CallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Account.Status": {
+      "active": "active",
+      "closed": "closed",
+      "suspended": "suspended"
+    },
+    "Twilio.Account.TypeValue": {
+      "Full": "full",
+      "Trial": "trial"
+    },
+    "Twilio.AddressDependentPhoneNumber.AddressRequirements": {
+      "any": "any",
+      "foreign": "foreign",
+      "local": "local",
+      "none": "none"
+    },
+    "Twilio.AddressDependentPhoneNumber.EmergencyStatus": {
+      "Active": "active",
+      "Inactive": "inactive"
+    },
+    "Twilio.AddressDependentPhoneNumber.SmsFallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.AddressDependentPhoneNumber.SmsMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.AddressDependentPhoneNumber.StatusCallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.AddressDependentPhoneNumber.VoiceFallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.AddressDependentPhoneNumber.VoiceMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Application.SmsFallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Application.SmsMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Application.StatusCallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Application.VoiceFallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Application.VoiceMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.AuthorizedConnectApp.Permissions": {
+      "get-all": "getAll",
+      "post-all": "postAll"
+    },
+    "Twilio.Call.Status": {
+      "busy": "busy",
+      "canceled": "canceled",
+      "completed": "completed",
+      "failed": "failed",
+      "in-progress": "inProgress",
+      "no-answer": "noAnswer",
+      "queued": "queued",
+      "ringing": "ringing"
+    },
+    "Twilio.CallNotification.RequestMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.CallNotificationInstance.RequestMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.CallRealtimeTranscription.Status": {
+      "in-progress": "inProgress",
+      "stopped": "stopped"
+    },
+    "Twilio.CallRecording.Source": {
+      "Conference": "conference",
+      "DialVerb": "dialVerb",
+      "OutboundAPI": "outboundApi",
+      "RecordVerb": "recordVerb",
+      "StartCallRecordingAPI": "startCallRecordingApi",
+      "StartConferenceRecordingAPI": "startConferenceRecordingApi",
+      "Trunking": "trunking"
+    },
+    "Twilio.CallRecording.Status": {
+      "absent": "absent",
+      "completed": "completed",
+      "in-progress": "inProgress",
+      "paused": "paused",
+      "processing": "processing",
+      "stopped": "stopped"
+    },
+    "Twilio.CallSiprec.Status": {
+      "in-progress": "inProgress",
+      "stopped": "stopped"
+    },
+    "Twilio.CallStream.Status": {
+      "in-progress": "inProgress",
+      "stopped": "stopped"
+    },
+    "Twilio.Conference.ReasonConferenceEnded": {
+      "conference-ended-via-api": "conferenceEndedViaApi",
+      "last-participant-kicked": "lastParticipantKicked",
+      "last-participant-left": "lastParticipantLeft",
+      "participant-with-end-conference-on-exit-kicked": "participantWithEndConferenceOnExitKicked",
+      "participant-with-end-conference-on-exit-left": "participantWithEndConferenceOnExitLeft"
+    },
+    "Twilio.Conference.Status": {
+      "completed": "completed",
+      "in-progress": "inProgress",
+      "init": "init"
+    },
+    "Twilio.ConferenceParticipant.Status": {
+      "complete": "complete",
+      "connected": "connected",
+      "connecting": "connecting",
+      "failed": "failed",
+      "queued": "queued",
+      "ringing": "ringing"
+    },
+    "Twilio.ConferenceRecording.Source": {
+      "Conference": "conference",
+      "DialVerb": "dialVerb",
+      "OutboundAPI": "outboundApi",
+      "RecordVerb": "recordVerb",
+      "StartCallRecordingAPI": "startCallRecordingApi",
+      "StartConferenceRecordingAPI": "startConferenceRecordingApi",
+      "Trunking": "trunking"
+    },
+    "Twilio.ConferenceRecording.Status": {
+      "absent": "absent",
+      "completed": "completed",
+      "in-progress": "inProgress",
+      "paused": "paused",
+      "processing": "processing",
+      "stopped": "stopped"
+    },
+    "Twilio.ConnectApp.DeauthorizeCallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.ConnectApp.Permissions": {
+      "get-all": "getAll",
+      "post-all": "postAll"
+    },
+    "Twilio.IncomingPhoneNumber.AddressRequirements": {
+      "any": "any",
+      "foreign": "foreign",
+      "local": "local",
+      "none": "none"
+    },
+    "Twilio.IncomingPhoneNumber.EmergencyAddressStatus": {
+      "pending-registration": "pendingRegistration",
+      "pending-unregistration": "pendingUnregistration",
+      "registered": "registered",
+      "registration-failure": "registrationFailure",
+      "unregistered": "unregistered",
+      "unregistration-failure": "unregistrationFailure"
+    },
+    "Twilio.IncomingPhoneNumber.EmergencyStatus": {
+      "Active": "active",
+      "Inactive": "inactive"
+    },
+    "Twilio.IncomingPhoneNumber.SmsFallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.IncomingPhoneNumber.SmsMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.IncomingPhoneNumber.StatusCallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.IncomingPhoneNumber.VoiceFallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.IncomingPhoneNumber.VoiceMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.IncomingPhoneNumber.VoiceReceiveMode": {
+      "fax": "fax",
+      "voice": "voice"
+    },
+    "Twilio.IncomingPhoneNumberLocal.AddressRequirements": {
+      "any": "any",
+      "foreign": "foreign",
+      "local": "local",
+      "none": "none"
+    },
+    "Twilio.IncomingPhoneNumberLocal.EmergencyAddressStatus": {
+      "pending-registration": "pendingRegistration",
+      "pending-unregistration": "pendingUnregistration",
+      "registered": "registered",
+      "registration-failure": "registrationFailure",
+      "unregistered": "unregistered",
+      "unregistration-failure": "unregistrationFailure"
+    },
+    "Twilio.IncomingPhoneNumberLocal.EmergencyStatus": {
+      "Active": "active",
+      "Inactive": "inactive"
+    },
+    "Twilio.IncomingPhoneNumberLocal.SmsFallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.IncomingPhoneNumberLocal.SmsMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.IncomingPhoneNumberLocal.StatusCallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.IncomingPhoneNumberLocal.VoiceFallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.IncomingPhoneNumberLocal.VoiceMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.IncomingPhoneNumberLocal.VoiceReceiveMode": {
+      "fax": "fax",
+      "voice": "voice"
+    },
+    "Twilio.IncomingPhoneNumberMobile.AddressRequirements": {
+      "any": "any",
+      "foreign": "foreign",
+      "local": "local",
+      "none": "none"
+    },
+    "Twilio.IncomingPhoneNumberMobile.EmergencyAddressStatus": {
+      "pending-registration": "pendingRegistration",
+      "pending-unregistration": "pendingUnregistration",
+      "registered": "registered",
+      "registration-failure": "registrationFailure",
+      "unregistered": "unregistered",
+      "unregistration-failure": "unregistrationFailure"
+    },
+    "Twilio.IncomingPhoneNumberMobile.EmergencyStatus": {
+      "Active": "active",
+      "Inactive": "inactive"
+    },
+    "Twilio.IncomingPhoneNumberMobile.SmsFallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.IncomingPhoneNumberMobile.SmsMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.IncomingPhoneNumberMobile.StatusCallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.IncomingPhoneNumberMobile.VoiceFallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.IncomingPhoneNumberMobile.VoiceMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.IncomingPhoneNumberMobile.VoiceReceiveMode": {
+      "fax": "fax",
+      "voice": "voice"
+    },
+    "Twilio.IncomingPhoneNumberTollFree.AddressRequirements": {
+      "any": "any",
+      "foreign": "foreign",
+      "local": "local",
+      "none": "none"
+    },
+    "Twilio.IncomingPhoneNumberTollFree.EmergencyAddressStatus": {
+      "pending-registration": "pendingRegistration",
+      "pending-unregistration": "pendingUnregistration",
+      "registered": "registered",
+      "registration-failure": "registrationFailure",
+      "unregistered": "unregistered",
+      "unregistration-failure": "unregistrationFailure"
+    },
+    "Twilio.IncomingPhoneNumberTollFree.EmergencyStatus": {
+      "Active": "active",
+      "Inactive": "inactive"
+    },
+    "Twilio.IncomingPhoneNumberTollFree.SmsFallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.IncomingPhoneNumberTollFree.SmsMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.IncomingPhoneNumberTollFree.StatusCallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.IncomingPhoneNumberTollFree.VoiceFallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.IncomingPhoneNumberTollFree.VoiceMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.IncomingPhoneNumberTollFree.VoiceReceiveMode": {
+      "fax": "fax",
+      "voice": "voice"
+    },
+    "Twilio.Message.Direction": {
+      "inbound": "inbound",
+      "outbound-api": "outboundApi",
+      "outbound-call": "outboundCall",
+      "outbound-reply": "outboundReply"
+    },
+    "Twilio.Message.Status": {
+      "accepted": "accepted",
+      "canceled": "canceled",
+      "delivered": "delivered",
+      "failed": "failed",
+      "partially_delivered": "partiallyDelivered",
+      "queued": "queued",
+      "read": "read",
+      "received": "received",
+      "receiving": "receiving",
+      "scheduled": "scheduled",
+      "sending": "sending",
+      "sent": "sent",
+      "undelivered": "undelivered"
+    },
+    "Twilio.MessageFeedback.Outcome": {
+      "confirmed": "confirmed",
+      "unconfirmed": "unconfirmed"
+    },
+    "Twilio.Notification.RequestMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.NotificationInstance.RequestMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Recording.Source": {
+      "Conference": "conference",
+      "DialVerb": "dialVerb",
+      "OutboundAPI": "outboundApi",
+      "RecordVerb": "recordVerb",
+      "StartCallRecordingAPI": "startCallRecordingApi",
+      "StartConferenceRecordingAPI": "startConferenceRecordingApi",
+      "Trunking": "trunking"
+    },
+    "Twilio.Recording.Status": {
+      "absent": "absent",
+      "completed": "completed",
+      "deleted": "deleted",
+      "in-progress": "inProgress",
+      "paused": "paused",
+      "processing": "processing",
+      "stopped": "stopped"
+    },
+    "Twilio.RecordingAddOnResult.Status": {
+      "canceled": "canceled",
+      "completed": "completed",
+      "deleted": "deleted",
+      "failed": "failed",
+      "in-progress": "inProgress",
+      "init": "init",
+      "processing": "processing",
+      "queued": "queued"
+    },
+    "Twilio.RecordingTranscription.Status": {
+      "completed": "completed",
+      "failed": "failed",
+      "in-progress": "inProgress"
+    },
+    "Twilio.ShortCode.SmsFallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.ShortCode.SmsMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.SipDomain.VoiceFallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.SipDomain.VoiceMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.SipDomain.VoiceStatusCallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Transcription.Status": {
+      "completed": "completed",
+      "failed": "failed",
+      "in-progress": "inProgress"
+    },
+    "Twilio.UsageTrigger.CallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.UsageTrigger.Recurring": {
+      "alltime": "alltime",
+      "daily": "daily",
+      "monthly": "monthly",
+      "yearly": "yearly"
+    },
+    "Twilio.UsageTrigger.TriggerBy": {
+      "count": "count",
+      "price": "price",
+      "usage": "usage"
+    }
+  },
+  "nested": [
+    "Twilio.API.Accounts.Addresses.DependentPhoneNumbers.Reply.List",
+    "Twilio.API.Accounts.Addresses.DependentPhoneNumbers.Request.ListQuery",
+    "Twilio.API.Accounts.Addresses.Reply.List",
+    "Twilio.API.Accounts.Addresses.Request.Create",
+    "Twilio.API.Accounts.Addresses.Request.ListQuery",
+    "Twilio.API.Accounts.Addresses.Request.Update",
+    "Twilio.API.Accounts.Applications.Reply.List",
+    "Twilio.API.Accounts.Applications.Request.Create",
+    "Twilio.API.Accounts.Applications.Request.Create.SmsFallbackMethod",
+    "Twilio.API.Accounts.Applications.Request.Create.SmsMethod",
+    "Twilio.API.Accounts.Applications.Request.Create.StatusCallbackMethod",
+    "Twilio.API.Accounts.Applications.Request.Create.VoiceFallbackMethod",
+    "Twilio.API.Accounts.Applications.Request.Create.VoiceMethod",
+    "Twilio.API.Accounts.Applications.Request.ListQuery",
+    "Twilio.API.Accounts.Applications.Request.Update",
+    "Twilio.API.Accounts.Applications.Request.Update.SmsFallbackMethod",
+    "Twilio.API.Accounts.Applications.Request.Update.SmsMethod",
+    "Twilio.API.Accounts.Applications.Request.Update.StatusCallbackMethod",
+    "Twilio.API.Accounts.Applications.Request.Update.VoiceFallbackMethod",
+    "Twilio.API.Accounts.Applications.Request.Update.VoiceMethod",
+    "Twilio.API.Accounts.AuthorizedConnectApps.Reply.List",
+    "Twilio.API.Accounts.AuthorizedConnectApps.Request.ListQuery",
+    "Twilio.API.Accounts.AvailablePhoneNumbers.Local.Reply.List",
+    "Twilio.API.Accounts.AvailablePhoneNumbers.Local.Request.ListQuery",
+    "Twilio.API.Accounts.AvailablePhoneNumbers.MachineToMachine.Reply.List",
+    "Twilio.API.Accounts.AvailablePhoneNumbers.MachineToMachine.Request.ListQuery",
+    "Twilio.API.Accounts.AvailablePhoneNumbers.Mobile.Reply.List",
+    "Twilio.API.Accounts.AvailablePhoneNumbers.Mobile.Request.ListQuery",
+    "Twilio.API.Accounts.AvailablePhoneNumbers.National.Reply.List",
+    "Twilio.API.Accounts.AvailablePhoneNumbers.National.Request.ListQuery",
+    "Twilio.API.Accounts.AvailablePhoneNumbers.Reply.List",
+    "Twilio.API.Accounts.AvailablePhoneNumbers.Request.ListQuery",
+    "Twilio.API.Accounts.AvailablePhoneNumbers.SharedCost.Reply.List",
+    "Twilio.API.Accounts.AvailablePhoneNumbers.SharedCost.Request.ListQuery",
+    "Twilio.API.Accounts.AvailablePhoneNumbers.TollFree.Reply.List",
+    "Twilio.API.Accounts.AvailablePhoneNumbers.TollFree.Request.ListQuery",
+    "Twilio.API.Accounts.AvailablePhoneNumbers.Voip.Reply.List",
+    "Twilio.API.Accounts.AvailablePhoneNumbers.Voip.Request.ListQuery",
+    "Twilio.API.Accounts.Calls.Events.Reply.List",
+    "Twilio.API.Accounts.Calls.Events.Request.ListQuery",
+    "Twilio.API.Accounts.Calls.Notifications.Reply.List",
+    "Twilio.API.Accounts.Calls.Notifications.Request.ListQuery",
+    "Twilio.API.Accounts.Calls.Payments.Request.Create",
+    "Twilio.API.Accounts.Calls.Payments.Request.Create.BankAccountType",
+    "Twilio.API.Accounts.Calls.Payments.Request.Create.Confirmation",
+    "Twilio.API.Accounts.Calls.Payments.Request.Create.PaymentMethod",
+    "Twilio.API.Accounts.Calls.Payments.Request.Create.TokenType",
+    "Twilio.API.Accounts.Calls.Payments.Request.Update",
+    "Twilio.API.Accounts.Calls.Payments.Request.Update.Capture",
+    "Twilio.API.Accounts.Calls.Payments.Request.Update.Status",
+    "Twilio.API.Accounts.Calls.Recordings.Reply.List",
+    "Twilio.API.Accounts.Calls.Recordings.Request.Create",
+    "Twilio.API.Accounts.Calls.Recordings.Request.Create.RecordingStatusCallbackMethod",
+    "Twilio.API.Accounts.Calls.Recordings.Request.ListQuery",
+    "Twilio.API.Accounts.Calls.Recordings.Request.Update",
+    "Twilio.API.Accounts.Calls.Recordings.Request.Update.Status",
+    "Twilio.API.Accounts.Calls.Reply.List",
+    "Twilio.API.Accounts.Calls.Request.Create",
+    "Twilio.API.Accounts.Calls.Request.Create.AsyncAmdStatusCallbackMethod",
+    "Twilio.API.Accounts.Calls.Request.Create.FallbackMethod",
+    "Twilio.API.Accounts.Calls.Request.Create.Method",
+    "Twilio.API.Accounts.Calls.Request.Create.RecordingStatusCallbackMethod",
+    "Twilio.API.Accounts.Calls.Request.Create.StatusCallbackMethod",
+    "Twilio.API.Accounts.Calls.Request.CreateUserDefinedMessage",
+    "Twilio.API.Accounts.Calls.Request.ListQuery",
+    "Twilio.API.Accounts.Calls.Request.ListQuery.Status",
+    "Twilio.API.Accounts.Calls.Request.Update",
+    "Twilio.API.Accounts.Calls.Request.Update.FallbackMethod",
+    "Twilio.API.Accounts.Calls.Request.Update.Method",
+    "Twilio.API.Accounts.Calls.Request.Update.Status",
+    "Twilio.API.Accounts.Calls.Request.Update.StatusCallbackMethod",
+    "Twilio.API.Accounts.Calls.Siprec.Request.Create",
+    "Twilio.API.Accounts.Calls.Siprec.Request.Create.StatusCallbackMethod",
+    "Twilio.API.Accounts.Calls.Siprec.Request.Create.Track",
+    "Twilio.API.Accounts.Calls.Siprec.Request.Update",
+    "Twilio.API.Accounts.Calls.Siprec.Request.Update.Status",
+    "Twilio.API.Accounts.Calls.Streams.Request.Create",
+    "Twilio.API.Accounts.Calls.Streams.Request.Create.StatusCallbackMethod",
+    "Twilio.API.Accounts.Calls.Streams.Request.Create.Track",
+    "Twilio.API.Accounts.Calls.Streams.Request.Update",
+    "Twilio.API.Accounts.Calls.Streams.Request.Update.Status",
+    "Twilio.API.Accounts.Calls.Transcriptions.Request.Create",
+    "Twilio.API.Accounts.Calls.Transcriptions.Request.Create.StatusCallbackMethod",
+    "Twilio.API.Accounts.Calls.Transcriptions.Request.Create.Track",
+    "Twilio.API.Accounts.Calls.Transcriptions.Request.Update",
+    "Twilio.API.Accounts.Calls.Transcriptions.Request.Update.Status",
+    "Twilio.API.Accounts.Calls.UserDefinedMessageSubscriptions.Request.Create",
+    "Twilio.API.Accounts.Calls.UserDefinedMessageSubscriptions.Request.Create.Method",
+    "Twilio.API.Accounts.Conferences.Participants.Reply.List",
+    "Twilio.API.Accounts.Conferences.Participants.Request.Create",
+    "Twilio.API.Accounts.Conferences.Participants.Request.Create.AmdStatusCallbackMethod",
+    "Twilio.API.Accounts.Conferences.Participants.Request.Create.ConferenceRecordingStatusCallbackMethod",
+    "Twilio.API.Accounts.Conferences.Participants.Request.Create.ConferenceStatusCallbackMethod",
+    "Twilio.API.Accounts.Conferences.Participants.Request.Create.RecordingStatusCallbackMethod",
+    "Twilio.API.Accounts.Conferences.Participants.Request.Create.StatusCallbackMethod",
+    "Twilio.API.Accounts.Conferences.Participants.Request.Create.WaitMethod",
+    "Twilio.API.Accounts.Conferences.Participants.Request.ListQuery",
+    "Twilio.API.Accounts.Conferences.Participants.Request.Update",
+    "Twilio.API.Accounts.Conferences.Participants.Request.Update.AnnounceMethod",
+    "Twilio.API.Accounts.Conferences.Participants.Request.Update.HoldMethod",
+    "Twilio.API.Accounts.Conferences.Participants.Request.Update.WaitMethod",
+    "Twilio.API.Accounts.Conferences.Recordings.Reply.List",
+    "Twilio.API.Accounts.Conferences.Recordings.Request.ListQuery",
+    "Twilio.API.Accounts.Conferences.Recordings.Request.Update",
+    "Twilio.API.Accounts.Conferences.Recordings.Request.Update.Status",
+    "Twilio.API.Accounts.Conferences.Reply.List",
+    "Twilio.API.Accounts.Conferences.Request.ListQuery",
+    "Twilio.API.Accounts.Conferences.Request.ListQuery.Status",
+    "Twilio.API.Accounts.Conferences.Request.Update",
+    "Twilio.API.Accounts.Conferences.Request.Update.AnnounceMethod",
+    "Twilio.API.Accounts.ConnectApps.Reply.List",
+    "Twilio.API.Accounts.ConnectApps.Request.ListQuery",
+    "Twilio.API.Accounts.ConnectApps.Request.Update",
+    "Twilio.API.Accounts.ConnectApps.Request.Update.DeauthorizeCallbackMethod",
+    "Twilio.API.Accounts.ConnectApps.Request.Update.Permissions",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.AssignedAddOns.Extensions.Reply.List",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.AssignedAddOns.Extensions.Request.ListQuery",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.AssignedAddOns.Reply.List",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.AssignedAddOns.Request.Create",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.AssignedAddOns.Request.ListQuery",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Local.Reply.List",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Local.Request.Create",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Local.Request.Create.EmergencyStatus",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Local.Request.Create.SmsFallbackMethod",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Local.Request.Create.SmsMethod",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Local.Request.Create.StatusCallbackMethod",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Local.Request.Create.VoiceFallbackMethod",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Local.Request.Create.VoiceMethod",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Local.Request.Create.VoiceReceiveMode",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Local.Request.ListQuery",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Mobile.Reply.List",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Mobile.Request.Create",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Mobile.Request.Create.EmergencyStatus",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Mobile.Request.Create.SmsFallbackMethod",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Mobile.Request.Create.SmsMethod",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Mobile.Request.Create.StatusCallbackMethod",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Mobile.Request.Create.VoiceFallbackMethod",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Mobile.Request.Create.VoiceMethod",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Mobile.Request.Create.VoiceReceiveMode",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Mobile.Request.ListQuery",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Reply.List",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Request.Create",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Request.Create.EmergencyStatus",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Request.Create.SmsFallbackMethod",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Request.Create.SmsMethod",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Request.Create.StatusCallbackMethod",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Request.Create.VoiceFallbackMethod",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Request.Create.VoiceMethod",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Request.Create.VoiceReceiveMode",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Request.ListQuery",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Request.Update",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Request.Update.EmergencyStatus",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Request.Update.SmsFallbackMethod",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Request.Update.SmsMethod",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Request.Update.StatusCallbackMethod",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Request.Update.VoiceFallbackMethod",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Request.Update.VoiceMethod",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.Request.Update.VoiceReceiveMode",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.TollFree.Reply.List",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.TollFree.Request.Create",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.TollFree.Request.Create.EmergencyStatus",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.TollFree.Request.Create.SmsFallbackMethod",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.TollFree.Request.Create.SmsMethod",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.TollFree.Request.Create.StatusCallbackMethod",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.TollFree.Request.Create.VoiceFallbackMethod",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.TollFree.Request.Create.VoiceMethod",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.TollFree.Request.Create.VoiceReceiveMode",
+    "Twilio.API.Accounts.IncomingPhoneNumbers.TollFree.Request.ListQuery",
+    "Twilio.API.Accounts.Keys.Reply.List",
+    "Twilio.API.Accounts.Keys.Request.Create",
+    "Twilio.API.Accounts.Keys.Request.ListQuery",
+    "Twilio.API.Accounts.Keys.Request.Update",
+    "Twilio.API.Accounts.Messages.Media.Reply.List",
+    "Twilio.API.Accounts.Messages.Media.Request.ListQuery",
+    "Twilio.API.Accounts.Messages.Reply.List",
+    "Twilio.API.Accounts.Messages.Request.Create",
+    "Twilio.API.Accounts.Messages.Request.Create.AddressRetention",
+    "Twilio.API.Accounts.Messages.Request.Create.ContentRetention",
+    "Twilio.API.Accounts.Messages.Request.Create.RiskCheck",
+    "Twilio.API.Accounts.Messages.Request.Feedback",
+    "Twilio.API.Accounts.Messages.Request.Feedback.Outcome",
+    "Twilio.API.Accounts.Messages.Request.ListQuery",
+    "Twilio.API.Accounts.Messages.Request.Update",
+    "Twilio.API.Accounts.Notifications.Reply.List",
+    "Twilio.API.Accounts.Notifications.Request.ListQuery",
+    "Twilio.API.Accounts.OutgoingCallerIds.Reply.List",
+    "Twilio.API.Accounts.OutgoingCallerIds.Request.Create",
+    "Twilio.API.Accounts.OutgoingCallerIds.Request.Create.StatusCallbackMethod",
+    "Twilio.API.Accounts.OutgoingCallerIds.Request.ListQuery",
+    "Twilio.API.Accounts.OutgoingCallerIds.Request.Update",
+    "Twilio.API.Accounts.Queues.Members.Reply.List",
+    "Twilio.API.Accounts.Queues.Members.Request.ListQuery",
+    "Twilio.API.Accounts.Queues.Members.Request.Update",
+    "Twilio.API.Accounts.Queues.Members.Request.Update.Method",
+    "Twilio.API.Accounts.Queues.Reply.List",
+    "Twilio.API.Accounts.Queues.Request.Create",
+    "Twilio.API.Accounts.Queues.Request.ListQuery",
+    "Twilio.API.Accounts.Queues.Request.Update",
+    "Twilio.API.Accounts.Recordings.AddOnResults.Payloads.Reply.List",
+    "Twilio.API.Accounts.Recordings.AddOnResults.Payloads.Request.ListQuery",
+    "Twilio.API.Accounts.Recordings.AddOnResults.Reply.List",
+    "Twilio.API.Accounts.Recordings.AddOnResults.Request.ListQuery",
+    "Twilio.API.Accounts.Recordings.Reply.List",
+    "Twilio.API.Accounts.Recordings.Request.GetQuery",
+    "Twilio.API.Accounts.Recordings.Request.ListQuery",
+    "Twilio.API.Accounts.Recordings.Transcriptions.Reply.List",
+    "Twilio.API.Accounts.Recordings.Transcriptions.Request.ListQuery",
+    "Twilio.API.Accounts.Reply.List",
+    "Twilio.API.Accounts.Request.Create",
+    "Twilio.API.Accounts.Request.CreateToken",
+    "Twilio.API.Accounts.Request.ListQuery",
+    "Twilio.API.Accounts.Request.ListQuery.Status",
+    "Twilio.API.Accounts.Request.Update",
+    "Twilio.API.Accounts.Request.Update.Status",
+    "Twilio.API.Accounts.SIP.CredentialLists.Credentials.Reply.List",
+    "Twilio.API.Accounts.SIP.CredentialLists.Credentials.Request.Create",
+    "Twilio.API.Accounts.SIP.CredentialLists.Credentials.Request.ListQuery",
+    "Twilio.API.Accounts.SIP.CredentialLists.Credentials.Request.Update",
+    "Twilio.API.Accounts.SIP.CredentialLists.Reply.List",
+    "Twilio.API.Accounts.SIP.CredentialLists.Request.Create",
+    "Twilio.API.Accounts.SIP.CredentialLists.Request.ListQuery",
+    "Twilio.API.Accounts.SIP.CredentialLists.Request.Update",
+    "Twilio.API.Accounts.SIP.Domains.Auth.Calls.CredentialListMappings.Reply.List",
+    "Twilio.API.Accounts.SIP.Domains.Auth.Calls.CredentialListMappings.Request.Create",
+    "Twilio.API.Accounts.SIP.Domains.Auth.Calls.CredentialListMappings.Request.ListQuery",
+    "Twilio.API.Accounts.SIP.Domains.Auth.Calls.IpAccessControlListMappings.Reply.List",
+    "Twilio.API.Accounts.SIP.Domains.Auth.Calls.IpAccessControlListMappings.Request.Create",
+    "Twilio.API.Accounts.SIP.Domains.Auth.Calls.IpAccessControlListMappings.Request.ListQuery",
+    "Twilio.API.Accounts.SIP.Domains.Auth.Registrations.CredentialListMappings.Reply.List",
+    "Twilio.API.Accounts.SIP.Domains.Auth.Registrations.CredentialListMappings.Request.Create",
+    "Twilio.API.Accounts.SIP.Domains.Auth.Registrations.CredentialListMappings.Request.ListQuery",
+    "Twilio.API.Accounts.SIP.Domains.CredentialListMappings.Reply.List",
+    "Twilio.API.Accounts.SIP.Domains.CredentialListMappings.Request.Create",
+    "Twilio.API.Accounts.SIP.Domains.CredentialListMappings.Request.ListQuery",
+    "Twilio.API.Accounts.SIP.Domains.IpAccessControlListMappings.Reply.List",
+    "Twilio.API.Accounts.SIP.Domains.IpAccessControlListMappings.Request.Create",
+    "Twilio.API.Accounts.SIP.Domains.IpAccessControlListMappings.Request.ListQuery",
+    "Twilio.API.Accounts.SIP.Domains.Reply.List",
+    "Twilio.API.Accounts.SIP.Domains.Request.Create",
+    "Twilio.API.Accounts.SIP.Domains.Request.Create.VoiceFallbackMethod",
+    "Twilio.API.Accounts.SIP.Domains.Request.Create.VoiceMethod",
+    "Twilio.API.Accounts.SIP.Domains.Request.Create.VoiceStatusCallbackMethod",
+    "Twilio.API.Accounts.SIP.Domains.Request.ListQuery",
+    "Twilio.API.Accounts.SIP.Domains.Request.Update",
+    "Twilio.API.Accounts.SIP.Domains.Request.Update.VoiceFallbackMethod",
+    "Twilio.API.Accounts.SIP.Domains.Request.Update.VoiceMethod",
+    "Twilio.API.Accounts.SIP.Domains.Request.Update.VoiceStatusCallbackMethod",
+    "Twilio.API.Accounts.SIP.IpAccessControlLists.IpAddresses.Reply.List",
+    "Twilio.API.Accounts.SIP.IpAccessControlLists.IpAddresses.Request.Create",
+    "Twilio.API.Accounts.SIP.IpAccessControlLists.IpAddresses.Request.ListQuery",
+    "Twilio.API.Accounts.SIP.IpAccessControlLists.IpAddresses.Request.Update",
+    "Twilio.API.Accounts.SIP.IpAccessControlLists.Reply.List",
+    "Twilio.API.Accounts.SIP.IpAccessControlLists.Request.Create",
+    "Twilio.API.Accounts.SIP.IpAccessControlLists.Request.ListQuery",
+    "Twilio.API.Accounts.SIP.IpAccessControlLists.Request.Update",
+    "Twilio.API.Accounts.SMS.ShortCodes.Reply.List",
+    "Twilio.API.Accounts.SMS.ShortCodes.Request.ListQuery",
+    "Twilio.API.Accounts.SMS.ShortCodes.Request.Update",
+    "Twilio.API.Accounts.SMS.ShortCodes.Request.Update.SmsFallbackMethod",
+    "Twilio.API.Accounts.SMS.ShortCodes.Request.Update.SmsMethod",
+    "Twilio.API.Accounts.SigningKeys.Reply.List",
+    "Twilio.API.Accounts.SigningKeys.Request.Create",
+    "Twilio.API.Accounts.SigningKeys.Request.ListQuery",
+    "Twilio.API.Accounts.SigningKeys.Request.Update",
+    "Twilio.API.Accounts.Transcriptions.Reply.List",
+    "Twilio.API.Accounts.Transcriptions.Request.ListQuery",
+    "Twilio.API.Accounts.Usage.Records.AllTime.Reply.List",
+    "Twilio.API.Accounts.Usage.Records.AllTime.Request.ListQuery",
+    "Twilio.API.Accounts.Usage.Records.Daily.Reply.List",
+    "Twilio.API.Accounts.Usage.Records.Daily.Request.ListQuery",
+    "Twilio.API.Accounts.Usage.Records.LastMonth.Reply.List",
+    "Twilio.API.Accounts.Usage.Records.LastMonth.Request.ListQuery",
+    "Twilio.API.Accounts.Usage.Records.Monthly.Reply.List",
+    "Twilio.API.Accounts.Usage.Records.Monthly.Request.ListQuery",
+    "Twilio.API.Accounts.Usage.Records.Reply.List",
+    "Twilio.API.Accounts.Usage.Records.Request.ListQuery",
+    "Twilio.API.Accounts.Usage.Records.ThisMonth.Reply.List",
+    "Twilio.API.Accounts.Usage.Records.ThisMonth.Request.ListQuery",
+    "Twilio.API.Accounts.Usage.Records.Today.Reply.List",
+    "Twilio.API.Accounts.Usage.Records.Today.Request.ListQuery",
+    "Twilio.API.Accounts.Usage.Records.Yearly.Reply.List",
+    "Twilio.API.Accounts.Usage.Records.Yearly.Request.ListQuery",
+    "Twilio.API.Accounts.Usage.Records.Yesterday.Reply.List",
+    "Twilio.API.Accounts.Usage.Records.Yesterday.Request.ListQuery",
+    "Twilio.API.Accounts.Usage.Triggers.Reply.List",
+    "Twilio.API.Accounts.Usage.Triggers.Request.Create",
+    "Twilio.API.Accounts.Usage.Triggers.Request.Create.CallbackMethod",
+    "Twilio.API.Accounts.Usage.Triggers.Request.Create.Recurring",
+    "Twilio.API.Accounts.Usage.Triggers.Request.Create.TriggerBy",
+    "Twilio.API.Accounts.Usage.Triggers.Request.ListQuery",
+    "Twilio.API.Accounts.Usage.Triggers.Request.ListQuery.Recurring",
+    "Twilio.API.Accounts.Usage.Triggers.Request.ListQuery.TriggerBy",
+    "Twilio.API.Accounts.Usage.Triggers.Request.Update",
+    "Twilio.API.Accounts.Usage.Triggers.Request.Update.CallbackMethod",
+    "Twilio.Account.Status",
+    "Twilio.Account.TypeValue",
+    "Twilio.AddressDependentPhoneNumber.AddressRequirements",
+    "Twilio.AddressDependentPhoneNumber.EmergencyStatus",
+    "Twilio.AddressDependentPhoneNumber.SmsFallbackMethod",
+    "Twilio.AddressDependentPhoneNumber.SmsMethod",
+    "Twilio.AddressDependentPhoneNumber.StatusCallbackMethod",
+    "Twilio.AddressDependentPhoneNumber.VoiceFallbackMethod",
+    "Twilio.AddressDependentPhoneNumber.VoiceMethod",
+    "Twilio.Application.SmsFallbackMethod",
+    "Twilio.Application.SmsMethod",
+    "Twilio.Application.StatusCallbackMethod",
+    "Twilio.Application.VoiceFallbackMethod",
+    "Twilio.Application.VoiceMethod",
+    "Twilio.AuthorizedConnectApp.Permissions",
+    "Twilio.AvailablePhoneNumberLocal.Capabilities",
+    "Twilio.AvailablePhoneNumberMachineToMachine.Capabilities",
+    "Twilio.AvailablePhoneNumberMobile.Capabilities",
+    "Twilio.AvailablePhoneNumberNational.Capabilities",
+    "Twilio.AvailablePhoneNumberSharedCost.Capabilities",
+    "Twilio.AvailablePhoneNumberTollFree.Capabilities",
+    "Twilio.AvailablePhoneNumberVoip.Capabilities",
+    "Twilio.Call.Status",
+    "Twilio.CallNotification.RequestMethod",
+    "Twilio.CallNotificationInstance.RequestMethod",
+    "Twilio.CallRealtimeTranscription.Status",
+    "Twilio.CallRecording.Source",
+    "Twilio.CallRecording.Status",
+    "Twilio.CallSiprec.Status",
+    "Twilio.CallStream.Status",
+    "Twilio.Conference.ReasonConferenceEnded",
+    "Twilio.Conference.Status",
+    "Twilio.ConferenceParticipant.Status",
+    "Twilio.ConferenceRecording.Source",
+    "Twilio.ConferenceRecording.Status",
+    "Twilio.ConnectApp.DeauthorizeCallbackMethod",
+    "Twilio.ConnectApp.Permissions",
+    "Twilio.IncomingPhoneNumber.AddressRequirements",
+    "Twilio.IncomingPhoneNumber.Capabilities",
+    "Twilio.IncomingPhoneNumber.EmergencyAddressStatus",
+    "Twilio.IncomingPhoneNumber.EmergencyStatus",
+    "Twilio.IncomingPhoneNumber.SmsFallbackMethod",
+    "Twilio.IncomingPhoneNumber.SmsMethod",
+    "Twilio.IncomingPhoneNumber.StatusCallbackMethod",
+    "Twilio.IncomingPhoneNumber.VoiceFallbackMethod",
+    "Twilio.IncomingPhoneNumber.VoiceMethod",
+    "Twilio.IncomingPhoneNumber.VoiceReceiveMode",
+    "Twilio.IncomingPhoneNumberLocal.AddressRequirements",
+    "Twilio.IncomingPhoneNumberLocal.Capabilities",
+    "Twilio.IncomingPhoneNumberLocal.EmergencyAddressStatus",
+    "Twilio.IncomingPhoneNumberLocal.EmergencyStatus",
+    "Twilio.IncomingPhoneNumberLocal.SmsFallbackMethod",
+    "Twilio.IncomingPhoneNumberLocal.SmsMethod",
+    "Twilio.IncomingPhoneNumberLocal.StatusCallbackMethod",
+    "Twilio.IncomingPhoneNumberLocal.VoiceFallbackMethod",
+    "Twilio.IncomingPhoneNumberLocal.VoiceMethod",
+    "Twilio.IncomingPhoneNumberLocal.VoiceReceiveMode",
+    "Twilio.IncomingPhoneNumberMobile.AddressRequirements",
+    "Twilio.IncomingPhoneNumberMobile.Capabilities",
+    "Twilio.IncomingPhoneNumberMobile.EmergencyAddressStatus",
+    "Twilio.IncomingPhoneNumberMobile.EmergencyStatus",
+    "Twilio.IncomingPhoneNumberMobile.SmsFallbackMethod",
+    "Twilio.IncomingPhoneNumberMobile.SmsMethod",
+    "Twilio.IncomingPhoneNumberMobile.StatusCallbackMethod",
+    "Twilio.IncomingPhoneNumberMobile.VoiceFallbackMethod",
+    "Twilio.IncomingPhoneNumberMobile.VoiceMethod",
+    "Twilio.IncomingPhoneNumberMobile.VoiceReceiveMode",
+    "Twilio.IncomingPhoneNumberTollFree.AddressRequirements",
+    "Twilio.IncomingPhoneNumberTollFree.Capabilities",
+    "Twilio.IncomingPhoneNumberTollFree.EmergencyAddressStatus",
+    "Twilio.IncomingPhoneNumberTollFree.EmergencyStatus",
+    "Twilio.IncomingPhoneNumberTollFree.SmsFallbackMethod",
+    "Twilio.IncomingPhoneNumberTollFree.SmsMethod",
+    "Twilio.IncomingPhoneNumberTollFree.StatusCallbackMethod",
+    "Twilio.IncomingPhoneNumberTollFree.VoiceFallbackMethod",
+    "Twilio.IncomingPhoneNumberTollFree.VoiceMethod",
+    "Twilio.IncomingPhoneNumberTollFree.VoiceReceiveMode",
+    "Twilio.Message.Direction",
+    "Twilio.Message.Status",
+    "Twilio.MessageFeedback.Outcome",
+    "Twilio.Notification.RequestMethod",
+    "Twilio.NotificationInstance.RequestMethod",
+    "Twilio.Recording.Source",
+    "Twilio.Recording.Status",
+    "Twilio.RecordingAddOnResult.Status",
+    "Twilio.RecordingTranscription.Status",
+    "Twilio.ShortCode.SmsFallbackMethod",
+    "Twilio.ShortCode.SmsMethod",
+    "Twilio.SipDomain.VoiceFallbackMethod",
+    "Twilio.SipDomain.VoiceMethod",
+    "Twilio.SipDomain.VoiceStatusCallbackMethod",
+    "Twilio.Token.IceServers",
+    "Twilio.Transcription.Status",
+    "Twilio.UsageTrigger.CallbackMethod",
+    "Twilio.UsageTrigger.Recurring",
+    "Twilio.UsageTrigger.TriggerBy"
+  ],
+  "operations": {
+    "DELETE /2010-04-01/Accounts/{AccountSid}/Addresses/{AddressSid}.json": "accounts.addresses.delete(accountSid:addressSid:)",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/Applications/{Sid}.json": "accounts.applications.delete(accountSid:sid:)",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}.json": "accounts.calls.delete(accountSid:callSid:)",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Recordings/{Sid}.json": "accounts.calls.recordings.delete(accountSid:callSid:sid:)",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/UserDefinedMessageSubscriptions/{Sid}.json": "accounts.calls.userDefinedMessageSubscriptions.delete(accountSid:callSid:sid:)",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/Conferences/{ConferenceSid}/Participants/{CallSid}.json": "accounts.conferences.participants.delete(accountSid:conferenceSid:callSid:)",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/Conferences/{ConferenceSid}/Recordings/{Sid}.json": "accounts.conferences.recordings.delete(accountSid:conferenceSid:sid:)",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/ConnectApps/{Sid}.json": "accounts.connectApps.delete(accountSid:sid:)",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers/{ResourceSid}.json": "accounts.incomingPhoneNumbers.delete(accountSid:resourceSid:)",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers/{ResourceSid}/AssignedAddOns/{AssignedAddOnSid}.json": "accounts.incomingPhoneNumbers.assignedAddOns.delete(accountSid:resourceSid:assignedAddOnSid:)",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/Keys/{Sid}.json": "accounts.keys.delete(accountSid:sid:)",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/Messages/{MessageSid}.json": "accounts.messages.delete(accountSid:messageSid:)",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/Messages/{MessageSid}/Media/{Sid}.json": "accounts.messages.media.delete(accountSid:messageSid:sid:)",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/OutgoingCallerIds/{Sid}.json": "accounts.outgoingCallerIds.delete(accountSid:sid:)",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/Queues/{QueueSid}.json": "accounts.queues.delete(accountSid:queueSid:)",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/Recordings/{RecordingSid}.json": "accounts.recordings.delete(accountSid:recordingSid:)",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/Recordings/{RecordingSid}/AddOnResults/{AddOnResultSid}.json": "accounts.recordings.addOnResults.delete(accountSid:recordingSid:addOnResultSid:)",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/Recordings/{RecordingSid}/AddOnResults/{AddOnResultSid}/Payloads/{PayloadSid}.json": "accounts.recordings.addOnResults.payloads.delete(accountSid:recordingSid:addOnResultSid:payloadSid:)",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/Recordings/{RecordingSid}/Transcriptions/{Sid}.json": "accounts.recordings.transcriptions.delete(accountSid:recordingSid:sid:)",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/SIP/CredentialLists/{CredentialListSid}.json": "accounts.sip.credentialLists.delete(accountSid:credentialListSid:)",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/SIP/CredentialLists/{CredentialListSid}/Credentials/{Sid}.json": "accounts.sip.credentialLists.credentials.delete(accountSid:credentialListSid:sid:)",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}.json": "accounts.sip.domains.delete(accountSid:domainSid:)",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/Auth/Calls/CredentialListMappings/{Sid}.json": "accounts.sip.domains.auth.calls.credentialListMappings.delete(accountSid:domainSid:sid:)",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/Auth/Calls/IpAccessControlListMappings/{Sid}.json": "accounts.sip.domains.auth.calls.ipAccessControlListMappings.delete(accountSid:domainSid:sid:)",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/Auth/Registrations/CredentialListMappings/{Sid}.json": "accounts.sip.domains.auth.registrations.credentialListMappings.delete(accountSid:domainSid:sid:)",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/CredentialListMappings/{Sid}.json": "accounts.sip.domains.credentialListMappings.delete(accountSid:domainSid:sid:)",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/IpAccessControlListMappings/{Sid}.json": "accounts.sip.domains.ipAccessControlListMappings.delete(accountSid:domainSid:sid:)",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/SIP/IpAccessControlLists/{IpAccessControlListSid}.json": "accounts.sip.ipAccessControlLists.delete(accountSid:ipAccessControlListSid:)",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/SIP/IpAccessControlLists/{IpAccessControlListSid}/IpAddresses/{Sid}.json": "accounts.sip.ipAccessControlLists.ipAddresses.delete(accountSid:ipAccessControlListSid:sid:)",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/SigningKeys/{Sid}.json": "accounts.signingKeys.delete(accountSid:sid:)",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/Transcriptions/{Sid}.json": "accounts.transcriptions.delete(accountSid:sid:)",
+    "DELETE /2010-04-01/Accounts/{AccountSid}/Usage/Triggers/{Sid}.json": "accounts.usage.triggers.delete(accountSid:sid:)",
+    "GET /2010-04-01/Accounts.json": "accounts.list(_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}.json": "accounts.get(accountSid:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Addresses.json": "accounts.addresses.list(accountSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Addresses/{AddressSid}.json": "accounts.addresses.get(accountSid:addressSid:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Addresses/{AddressSid}/DependentPhoneNumbers.json": "accounts.addresses.dependentPhoneNumbers.list(accountSid:addressSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Applications.json": "accounts.applications.list(accountSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Applications/{Sid}.json": "accounts.applications.get(accountSid:sid:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/AuthorizedConnectApps.json": "accounts.authorizedConnectApps.list(accountSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/AuthorizedConnectApps/{ConnectAppSid}.json": "accounts.authorizedConnectApps.get(accountSid:connectAppSid:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/AvailablePhoneNumbers.json": "accounts.availablePhoneNumbers.list(accountSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/AvailablePhoneNumbers/{CountryCode}.json": "accounts.availablePhoneNumbers.get(accountSid:countryCode:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/AvailablePhoneNumbers/{CountryCode}/Local.json": "accounts.availablePhoneNumbers.local.list(accountSid:countryCode:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/AvailablePhoneNumbers/{CountryCode}/MachineToMachine.json": "accounts.availablePhoneNumbers.machineToMachine.list(accountSid:countryCode:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/AvailablePhoneNumbers/{CountryCode}/Mobile.json": "accounts.availablePhoneNumbers.mobile.list(accountSid:countryCode:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/AvailablePhoneNumbers/{CountryCode}/National.json": "accounts.availablePhoneNumbers.national.list(accountSid:countryCode:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/AvailablePhoneNumbers/{CountryCode}/SharedCost.json": "accounts.availablePhoneNumbers.sharedCost.list(accountSid:countryCode:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/AvailablePhoneNumbers/{CountryCode}/TollFree.json": "accounts.availablePhoneNumbers.tollFree.list(accountSid:countryCode:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/AvailablePhoneNumbers/{CountryCode}/Voip.json": "accounts.availablePhoneNumbers.voip.list(accountSid:countryCode:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Balance.json": "accounts.balance.get(accountSid:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Calls.json": "accounts.calls.list(accountSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}.json": "accounts.calls.get(accountSid:callSid:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Events.json": "accounts.calls.events.list(accountSid:callSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Notifications.json": "accounts.calls.notifications.list(accountSid:callSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Notifications/{Sid}.json": "accounts.calls.notifications.get(accountSid:callSid:sid:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Recordings.json": "accounts.calls.recordings.list(accountSid:callSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Recordings/{Sid}.json": "accounts.calls.recordings.get(accountSid:callSid:sid:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Conferences.json": "accounts.conferences.list(accountSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Conferences/{ConferenceSid}.json": "accounts.conferences.get(accountSid:conferenceSid:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Conferences/{ConferenceSid}/Participants.json": "accounts.conferences.participants.list(accountSid:conferenceSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Conferences/{ConferenceSid}/Participants/{CallSid}.json": "accounts.conferences.participants.get(accountSid:conferenceSid:callSid:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Conferences/{ConferenceSid}/Recordings.json": "accounts.conferences.recordings.list(accountSid:conferenceSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Conferences/{ConferenceSid}/Recordings/{Sid}.json": "accounts.conferences.recordings.get(accountSid:conferenceSid:sid:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/ConnectApps.json": "accounts.connectApps.list(accountSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/ConnectApps/{Sid}.json": "accounts.connectApps.get(accountSid:sid:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers.json": "accounts.incomingPhoneNumbers.list(accountSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers/Local.json": "accounts.incomingPhoneNumbers.local.list(accountSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers/Mobile.json": "accounts.incomingPhoneNumbers.mobile.list(accountSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers/TollFree.json": "accounts.incomingPhoneNumbers.tollFree.list(accountSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers/{ResourceSid}.json": "accounts.incomingPhoneNumbers.get(accountSid:resourceSid:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers/{ResourceSid}/AssignedAddOns.json": "accounts.incomingPhoneNumbers.assignedAddOns.list(accountSid:resourceSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers/{ResourceSid}/AssignedAddOns/{AssignedAddOnSid}.json": "accounts.incomingPhoneNumbers.assignedAddOns.get(accountSid:resourceSid:assignedAddOnSid:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers/{ResourceSid}/AssignedAddOns/{AssignedAddOnSid}/Extensions.json": "accounts.incomingPhoneNumbers.assignedAddOns.extensions.list(accountSid:resourceSid:assignedAddOnSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers/{ResourceSid}/AssignedAddOns/{AssignedAddOnSid}/Extensions/{Sid}.json": "accounts.incomingPhoneNumbers.assignedAddOns.extensions.get(accountSid:resourceSid:assignedAddOnSid:sid:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Keys.json": "accounts.keys.list(accountSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Keys/{Sid}.json": "accounts.keys.get(accountSid:sid:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Messages.json": "accounts.messages.list(accountSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Messages/{MessageSid}.json": "accounts.messages.get(accountSid:messageSid:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Messages/{MessageSid}/Media.json": "accounts.messages.media.list(accountSid:messageSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Messages/{MessageSid}/Media/{Sid}.json": "accounts.messages.media.get(accountSid:messageSid:sid:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Notifications.json": "accounts.notifications.list(accountSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Notifications/{Sid}.json": "accounts.notifications.get(accountSid:sid:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/OutgoingCallerIds.json": "accounts.outgoingCallerIds.list(accountSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/OutgoingCallerIds/{Sid}.json": "accounts.outgoingCallerIds.get(accountSid:sid:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Queues.json": "accounts.queues.list(accountSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Queues/{QueueSid}.json": "accounts.queues.get(accountSid:queueSid:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Queues/{QueueSid}/Members.json": "accounts.queues.members.list(accountSid:queueSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Queues/{QueueSid}/Members/{CallSid}.json": "accounts.queues.members.get(accountSid:queueSid:callSid:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Recordings.json": "accounts.recordings.list(accountSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Recordings/{RecordingSid}.json": "accounts.recordings.get(accountSid:recordingSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Recordings/{RecordingSid}/AddOnResults.json": "accounts.recordings.addOnResults.list(accountSid:recordingSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Recordings/{RecordingSid}/AddOnResults/{AddOnResultSid}.json": "accounts.recordings.addOnResults.get(accountSid:recordingSid:addOnResultSid:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Recordings/{RecordingSid}/AddOnResults/{AddOnResultSid}/Payloads.json": "accounts.recordings.addOnResults.payloads.list(accountSid:recordingSid:addOnResultSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Recordings/{RecordingSid}/AddOnResults/{AddOnResultSid}/Payloads/{PayloadSid}.json": "accounts.recordings.addOnResults.payloads.get(accountSid:recordingSid:addOnResultSid:payloadSid:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Recordings/{RecordingSid}/AddOnResults/{AddOnResultSid}/Payloads/{PayloadSid}/Data.json": "accounts.recordings.addOnResults.payloads.data.get(accountSid:recordingSid:addOnResultSid:payloadSid:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Recordings/{RecordingSid}/Transcriptions.json": "accounts.recordings.transcriptions.list(accountSid:recordingSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Recordings/{RecordingSid}/Transcriptions/{Sid}.json": "accounts.recordings.transcriptions.get(accountSid:recordingSid:sid:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/CredentialLists.json": "accounts.sip.credentialLists.list(accountSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/CredentialLists/{CredentialListSid}.json": "accounts.sip.credentialLists.get(accountSid:credentialListSid:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/CredentialLists/{CredentialListSid}/Credentials.json": "accounts.sip.credentialLists.credentials.list(accountSid:credentialListSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/CredentialLists/{CredentialListSid}/Credentials/{Sid}.json": "accounts.sip.credentialLists.credentials.get(accountSid:credentialListSid:sid:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/Domains.json": "accounts.sip.domains.list(accountSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}.json": "accounts.sip.domains.get(accountSid:domainSid:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/Auth/Calls/CredentialListMappings.json": "accounts.sip.domains.auth.calls.credentialListMappings.list(accountSid:domainSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/Auth/Calls/CredentialListMappings/{Sid}.json": "accounts.sip.domains.auth.calls.credentialListMappings.get(accountSid:domainSid:sid:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/Auth/Calls/IpAccessControlListMappings.json": "accounts.sip.domains.auth.calls.ipAccessControlListMappings.list(accountSid:domainSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/Auth/Calls/IpAccessControlListMappings/{Sid}.json": "accounts.sip.domains.auth.calls.ipAccessControlListMappings.get(accountSid:domainSid:sid:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/Auth/Registrations/CredentialListMappings.json": "accounts.sip.domains.auth.registrations.credentialListMappings.list(accountSid:domainSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/Auth/Registrations/CredentialListMappings/{Sid}.json": "accounts.sip.domains.auth.registrations.credentialListMappings.get(accountSid:domainSid:sid:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/CredentialListMappings.json": "accounts.sip.domains.credentialListMappings.list(accountSid:domainSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/CredentialListMappings/{Sid}.json": "accounts.sip.domains.credentialListMappings.get(accountSid:domainSid:sid:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/IpAccessControlListMappings.json": "accounts.sip.domains.ipAccessControlListMappings.list(accountSid:domainSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/IpAccessControlListMappings/{Sid}.json": "accounts.sip.domains.ipAccessControlListMappings.get(accountSid:domainSid:sid:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/IpAccessControlLists.json": "accounts.sip.ipAccessControlLists.list(accountSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/IpAccessControlLists/{IpAccessControlListSid}.json": "accounts.sip.ipAccessControlLists.get(accountSid:ipAccessControlListSid:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/IpAccessControlLists/{IpAccessControlListSid}/IpAddresses.json": "accounts.sip.ipAccessControlLists.ipAddresses.list(accountSid:ipAccessControlListSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/IpAccessControlLists/{IpAccessControlListSid}/IpAddresses/{Sid}.json": "accounts.sip.ipAccessControlLists.ipAddresses.get(accountSid:ipAccessControlListSid:sid:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/SMS/ShortCodes.json": "accounts.sms.shortCodes.list(accountSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/SMS/ShortCodes/{Sid}.json": "accounts.sms.shortCodes.get(accountSid:sid:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/SigningKeys.json": "accounts.signingKeys.list(accountSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/SigningKeys/{Sid}.json": "accounts.signingKeys.get(accountSid:sid:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Transcriptions.json": "accounts.transcriptions.list(accountSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Transcriptions/{Sid}.json": "accounts.transcriptions.get(accountSid:sid:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Usage/Records.json": "accounts.usage.records.list(accountSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Usage/Records/AllTime.json": "accounts.usage.records.allTime.list(accountSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Usage/Records/Daily.json": "accounts.usage.records.daily.list(accountSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Usage/Records/LastMonth.json": "accounts.usage.records.lastMonth.list(accountSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Usage/Records/Monthly.json": "accounts.usage.records.monthly.list(accountSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Usage/Records/ThisMonth.json": "accounts.usage.records.thisMonth.list(accountSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Usage/Records/Today.json": "accounts.usage.records.today.list(accountSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Usage/Records/Yearly.json": "accounts.usage.records.yearly.list(accountSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Usage/Records/Yesterday.json": "accounts.usage.records.yesterday.list(accountSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Usage/Triggers.json": "accounts.usage.triggers.list(accountSid:_:)",
+    "GET /2010-04-01/Accounts/{AccountSid}/Usage/Triggers/{Sid}.json": "accounts.usage.triggers.get(accountSid:sid:)",
+    "POST /2010-04-01/Accounts.json": "accounts.create(_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}.json": "accounts.update(accountSid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/Addresses.json": "accounts.addresses.create(accountSid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/Addresses/{AddressSid}.json": "accounts.addresses.update(accountSid:addressSid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/Applications.json": "accounts.applications.create(accountSid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/Applications/{Sid}.json": "accounts.applications.update(accountSid:sid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/Calls.json": "accounts.calls.create(accountSid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}.json": "accounts.calls.update(accountSid:callSid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Payments.json": "accounts.calls.payments.create(accountSid:callSid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Payments/{Sid}.json": "accounts.calls.payments.update(accountSid:callSid:sid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Recordings.json": "accounts.calls.recordings.create(accountSid:callSid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Recordings/{Sid}.json": "accounts.calls.recordings.update(accountSid:callSid:sid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Siprec.json": "accounts.calls.siprec.create(accountSid:callSid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Siprec/{Sid}.json": "accounts.calls.siprec.update(accountSid:callSid:sid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Streams.json": "accounts.calls.streams.create(accountSid:callSid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Streams/{Sid}.json": "accounts.calls.streams.update(accountSid:callSid:sid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Transcriptions.json": "accounts.calls.transcriptions.create(accountSid:callSid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Transcriptions/{Sid}.json": "accounts.calls.transcriptions.update(accountSid:callSid:sid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/UserDefinedMessageSubscriptions.json": "accounts.calls.userDefinedMessageSubscriptions.create(accountSid:callSid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/UserDefinedMessages.json": "accounts.calls.createUserDefinedMessage(accountSid:callSid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/Conferences/{ConferenceSid}.json": "accounts.conferences.update(accountSid:conferenceSid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/Conferences/{ConferenceSid}/Participants.json": "accounts.conferences.participants.create(accountSid:conferenceSid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/Conferences/{ConferenceSid}/Participants/{CallSid}.json": "accounts.conferences.participants.update(accountSid:conferenceSid:callSid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/Conferences/{ConferenceSid}/Recordings/{Sid}.json": "accounts.conferences.recordings.update(accountSid:conferenceSid:sid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/ConnectApps/{Sid}.json": "accounts.connectApps.update(accountSid:sid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers.json": "accounts.incomingPhoneNumbers.create(accountSid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers/Local.json": "accounts.incomingPhoneNumbers.local.create(accountSid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers/Mobile.json": "accounts.incomingPhoneNumbers.mobile.create(accountSid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers/TollFree.json": "accounts.incomingPhoneNumbers.tollFree.create(accountSid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers/{ResourceSid}.json": "accounts.incomingPhoneNumbers.update(accountSid:resourceSid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers/{ResourceSid}/AssignedAddOns.json": "accounts.incomingPhoneNumbers.assignedAddOns.create(accountSid:resourceSid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/Keys.json": "accounts.keys.create(accountSid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/Keys/{Sid}.json": "accounts.keys.update(accountSid:sid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/Messages.json": "accounts.messages.create(accountSid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/Messages/{MessageSid}.json": "accounts.messages.update(accountSid:messageSid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/Messages/{MessageSid}/Feedback.json": "accounts.messages.feedback(accountSid:messageSid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/OutgoingCallerIds.json": "accounts.outgoingCallerIds.create(accountSid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/OutgoingCallerIds/{Sid}.json": "accounts.outgoingCallerIds.update(accountSid:sid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/Queues.json": "accounts.queues.create(accountSid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/Queues/{QueueSid}.json": "accounts.queues.update(accountSid:queueSid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/Queues/{QueueSid}/Members/{CallSid}.json": "accounts.queues.members.update(accountSid:queueSid:callSid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/SIP/CredentialLists.json": "accounts.sip.credentialLists.create(accountSid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/SIP/CredentialLists/{CredentialListSid}.json": "accounts.sip.credentialLists.update(accountSid:credentialListSid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/SIP/CredentialLists/{CredentialListSid}/Credentials.json": "accounts.sip.credentialLists.credentials.create(accountSid:credentialListSid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/SIP/CredentialLists/{CredentialListSid}/Credentials/{Sid}.json": "accounts.sip.credentialLists.credentials.update(accountSid:credentialListSid:sid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/SIP/Domains.json": "accounts.sip.domains.create(accountSid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}.json": "accounts.sip.domains.update(accountSid:domainSid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/Auth/Calls/CredentialListMappings.json": "accounts.sip.domains.auth.calls.credentialListMappings.create(accountSid:domainSid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/Auth/Calls/IpAccessControlListMappings.json": "accounts.sip.domains.auth.calls.ipAccessControlListMappings.create(accountSid:domainSid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/Auth/Registrations/CredentialListMappings.json": "accounts.sip.domains.auth.registrations.credentialListMappings.create(accountSid:domainSid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/CredentialListMappings.json": "accounts.sip.domains.credentialListMappings.create(accountSid:domainSid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/IpAccessControlListMappings.json": "accounts.sip.domains.ipAccessControlListMappings.create(accountSid:domainSid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/SIP/IpAccessControlLists.json": "accounts.sip.ipAccessControlLists.create(accountSid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/SIP/IpAccessControlLists/{IpAccessControlListSid}.json": "accounts.sip.ipAccessControlLists.update(accountSid:ipAccessControlListSid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/SIP/IpAccessControlLists/{IpAccessControlListSid}/IpAddresses.json": "accounts.sip.ipAccessControlLists.ipAddresses.create(accountSid:ipAccessControlListSid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/SIP/IpAccessControlLists/{IpAccessControlListSid}/IpAddresses/{Sid}.json": "accounts.sip.ipAccessControlLists.ipAddresses.update(accountSid:ipAccessControlListSid:sid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/SMS/ShortCodes/{Sid}.json": "accounts.sms.shortCodes.update(accountSid:sid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/SigningKeys.json": "accounts.signingKeys.create(accountSid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/SigningKeys/{Sid}.json": "accounts.signingKeys.update(accountSid:sid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/Tokens.json": "accounts.createToken(accountSid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/Usage/Triggers.json": "accounts.usage.triggers.create(accountSid:_:)",
+    "POST /2010-04-01/Accounts/{AccountSid}/Usage/Triggers/{Sid}.json": "accounts.usage.triggers.update(accountSid:sid:_:)"
+  },
+  "types": {
+    "api.v2010.account": "Account",
+    "api.v2010.account.address": "Address",
+    "api.v2010.account.address.dependent_phone_number": "AddressDependentPhoneNumber",
+    "api.v2010.account.application": "Application",
+    "api.v2010.account.authorized_connect_app": "AuthorizedConnectApp",
+    "api.v2010.account.available_phone_number_country": "AvailablePhoneNumberCountry",
+    "api.v2010.account.available_phone_number_country.available_phone_number_local": "AvailablePhoneNumberLocal",
+    "api.v2010.account.available_phone_number_country.available_phone_number_machine_to_machine": "AvailablePhoneNumberMachineToMachine",
+    "api.v2010.account.available_phone_number_country.available_phone_number_mobile": "AvailablePhoneNumberMobile",
+    "api.v2010.account.available_phone_number_country.available_phone_number_national": "AvailablePhoneNumberNational",
+    "api.v2010.account.available_phone_number_country.available_phone_number_shared_cost": "AvailablePhoneNumberSharedCost",
+    "api.v2010.account.available_phone_number_country.available_phone_number_toll_free": "AvailablePhoneNumberTollFree",
+    "api.v2010.account.available_phone_number_country.available_phone_number_voip": "AvailablePhoneNumberVoip",
+    "api.v2010.account.balance": "Balance",
+    "api.v2010.account.call": "Call",
+    "api.v2010.account.call.call_event": "CallEvent",
+    "api.v2010.account.call.call_notification": "CallNotification",
+    "api.v2010.account.call.call_notification-instance": "CallNotificationInstance",
+    "api.v2010.account.call.call_recording": "CallRecording",
+    "api.v2010.account.call.payments": "CallPayments",
+    "api.v2010.account.call.realtime_transcription": "CallRealtimeTranscription",
+    "api.v2010.account.call.siprec": "CallSiprec",
+    "api.v2010.account.call.stream": "CallStream",
+    "api.v2010.account.call.user_defined_message": "CallUserDefinedMessage",
+    "api.v2010.account.call.user_defined_message_subscription": "CallUserDefinedMessageSubscription",
+    "api.v2010.account.conference": "Conference",
+    "api.v2010.account.conference.conference_recording": "ConferenceRecording",
+    "api.v2010.account.conference.participant": "ConferenceParticipant",
+    "api.v2010.account.connect_app": "ConnectApp",
+    "api.v2010.account.incoming_phone_number": "IncomingPhoneNumber",
+    "api.v2010.account.incoming_phone_number.incoming_phone_number_assigned_add_on": "IncomingPhoneNumberAssignedAddOn",
+    "api.v2010.account.incoming_phone_number.incoming_phone_number_assigned_add_on.incoming_phone_number_assigned_add_on_extension": "IncomingPhoneNumberAssignedAddOnExtension",
+    "api.v2010.account.incoming_phone_number.incoming_phone_number_local": "IncomingPhoneNumberLocal",
+    "api.v2010.account.incoming_phone_number.incoming_phone_number_mobile": "IncomingPhoneNumberMobile",
+    "api.v2010.account.incoming_phone_number.incoming_phone_number_toll_free": "IncomingPhoneNumberTollFree",
+    "api.v2010.account.key": "Key",
+    "api.v2010.account.message": "Message",
+    "api.v2010.account.message.media": "MessageMedia",
+    "api.v2010.account.message.message_feedback": "MessageFeedback",
+    "api.v2010.account.new_key": "NewKey",
+    "api.v2010.account.new_signing_key": "NewSigningKey",
+    "api.v2010.account.notification": "Notification",
+    "api.v2010.account.notification-instance": "NotificationInstance",
+    "api.v2010.account.outgoing_caller_id": "OutgoingCallerId",
+    "api.v2010.account.queue": "Queue",
+    "api.v2010.account.queue.member": "QueueMember",
+    "api.v2010.account.recording": "Recording",
+    "api.v2010.account.recording.recording_add_on_result": "RecordingAddOnResult",
+    "api.v2010.account.recording.recording_add_on_result.recording_add_on_result_payload": "RecordingAddOnResultPayload",
+    "api.v2010.account.recording.recording_add_on_result.recording_add_on_result_payload.recording_add_on_result_payload_data": "RecordingAddOnResultPayloadData",
+    "api.v2010.account.recording.recording_transcription": "RecordingTranscription",
+    "api.v2010.account.short_code": "ShortCode",
+    "api.v2010.account.signing_key": "SigningKey",
+    "api.v2010.account.sip.sip_credential_list": "SipCredentialList",
+    "api.v2010.account.sip.sip_credential_list.sip_credential": "SipCredentialListSipCredential",
+    "api.v2010.account.sip.sip_domain": "SipDomain",
+    "api.v2010.account.sip.sip_domain.sip_auth.sip_auth_calls.sip_auth_calls_credential_list_mapping": "SipDomainSipAuthCallsCredentialListMapping",
+    "api.v2010.account.sip.sip_domain.sip_auth.sip_auth_calls.sip_auth_calls_ip_access_control_list_mapping": "SipDomainSipAuthCallsIpAccessControlListMapping",
+    "api.v2010.account.sip.sip_domain.sip_auth.sip_auth_registrations.sip_auth_registrations_credential_list_mapping": "SipDomainSipAuthRegistrationsCredentialListMapping",
+    "api.v2010.account.sip.sip_domain.sip_credential_list_mapping": "SipDomainSipCredentialListMapping",
+    "api.v2010.account.sip.sip_domain.sip_ip_access_control_list_mapping": "SipDomainSipIpAccessControlListMapping",
+    "api.v2010.account.sip.sip_ip_access_control_list": "SipIpAccessControlList",
+    "api.v2010.account.sip.sip_ip_access_control_list.sip_ip_address": "SipIpAccessControlListSipIpAddress",
+    "api.v2010.account.token": "Token",
+    "api.v2010.account.transcription": "Transcription",
+    "api.v2010.account.usage.usage_record": "UsageRecord",
+    "api.v2010.account.usage.usage_record.usage_record_all_time": "UsageRecordAllTime",
+    "api.v2010.account.usage.usage_record.usage_record_daily": "UsageRecordDaily",
+    "api.v2010.account.usage.usage_record.usage_record_last_month": "UsageRecordLastMonth",
+    "api.v2010.account.usage.usage_record.usage_record_monthly": "UsageRecordMonthly",
+    "api.v2010.account.usage.usage_record.usage_record_this_month": "UsageRecordThisMonth",
+    "api.v2010.account.usage.usage_record.usage_record_today": "UsageRecordToday",
+    "api.v2010.account.usage.usage_record.usage_record_yearly": "UsageRecordYearly",
+    "api.v2010.account.usage.usage_record.usage_record_yesterday": "UsageRecordYesterday",
+    "api.v2010.account.usage.usage_trigger": "UsageTrigger",
+    "api.v2010.account.validation_request": "ValidationRequest"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "namespace": "Twilio.Wireless",
+  "outer": "Twilio",
+  "module": "Twilio API Wireless",
+  "typesModule": "Twilio API Wireless Types",
+  "paths": {
+    "/v1/Sims/{Sid}": "/v1/Sims/{SimSid}"
+  },
+  "prefixes": {
+    "wireless.v1.": ""
+  },
+  "steps": {
+    "/v1/Commands/{Sid}": "command",
+    "/v1/Sims/{SimSid}": "sim",
+    "/v1/RatePlans/{Sid}": "ratePlan"
+  },
+  "operations": {
+    "GET /v1/UsageRecords": "list",
+    "GET /v1/Commands/{Sid}": "get",
+    "GET /v1/Commands": "list",
+    "POST /v1/Commands": "create",
+    "GET /v1/Sims/{SimSid}/DataSessions": "list",
+    "GET /v1/RatePlans": "list",
+    "POST /v1/RatePlans": "create",
+    "GET /v1/RatePlans/{Sid}": "get",
+    "POST /v1/RatePlans/{Sid}": "update",
+    "GET /v1/Sims/{SimSid}": "get",
+    "POST /v1/Sims/{SimSid}": "update",
+    "GET /v1/Sims": "list",
+    "GET /v1/Sims/{SimSid}/UsageRecords": "list"
+  },
+  "omitted": [
+    "Access-Control-Allow-Origin",
+    "Access-Control-Allow-Methods",
+    "Access-Control-Allow-Headers",
+    "Access-Control-Allow-Credentials",
+    "Access-Control-Expose-Headers"
+  ]
+}

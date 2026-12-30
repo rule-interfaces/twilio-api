@@ -1,0 +1,49 @@
+public import Coder
+public import Decimal
+public import IETF_RFC_3986
+public import ISO_4217
+public import JSON
+import JSON_Decimal
+import JSON_IETF_RFC_3986
+import JSON_ISO_4217
+public import JSON_Macros
+
+extension Twilio.Pricing {
+    @Coded(keys: .snake, nulls: .omitted)
+    public struct V1PhoneNumberCountryInstance: Hashable, Sendable, JSON.Coded {
+        public var country: String?
+        public var isoCountry: String?
+        public var phoneNumberPrices: [Twilio.Pricing.V1PhoneNumberCountryInstance.PhoneNumberPrices]?
+        public var priceUnit: Coder::Coder.Text<ISO.`4217`.Code>?
+        public var url: Coder::Coder.Text<IETF.RFC.`3986`.URI>?
+
+        public init(
+            country: String? = nil,
+            isoCountry: String? = nil,
+            phoneNumberPrices: [Twilio.Pricing.V1PhoneNumberCountryInstance.PhoneNumberPrices]? = nil,
+            priceUnit: Coder::Coder.Text<ISO.`4217`.Code>? = nil,
+            url: Coder::Coder.Text<IETF.RFC.`3986`.URI>? = nil
+        ) {
+            self.country = country
+            self.isoCountry = isoCountry
+            self.phoneNumberPrices = phoneNumberPrices
+            self.priceUnit = priceUnit
+            self.url = url
+        }
+    }
+}
+
+extension Twilio.Pricing.V1PhoneNumberCountryInstance {
+    @Coded(keys: .snake, nulls: .omitted)
+    public struct PhoneNumberPrices: Hashable, Sendable, JSON.Coded {
+        public var basePrice: Coder::Coder.Text<Decimal::Decimal.Format128>?
+        public var currentPrice: Coder::Coder.Text<Decimal::Decimal.Format128>?
+        public var numberType: String?
+
+        public init(basePrice: Coder::Coder.Text<Decimal::Decimal.Format128>? = nil, currentPrice: Coder::Coder.Text<Decimal::Decimal.Format128>? = nil, numberType: String? = nil) {
+            self.basePrice = basePrice
+            self.currentPrice = currentPrice
+            self.numberType = numberType
+        }
+    }
+}

@@ -1,0 +1,34 @@
+{
+  "namespace": "Twilio.Bulkexports",
+  "outer": "Twilio",
+  "module": "Twilio API Bulkexports",
+  "typesModule": "Twilio API Bulkexports Types",
+  "prefixes": {
+    "bulkexports.v1.": ""
+  },
+  "types": {
+    "bulkexports.v1.export.export_custom_job": "ExportCustomJob"
+  },
+  "steps": {
+    "/v1/Exports/{ResourceType}": "export",
+    "/v1/Exports/{ResourceType}/Days/{Day}": "day",
+    "/v1/Exports/Jobs/{JobSid}": "job"
+  },
+  "operations": {
+    "GET /v1/Exports/{ResourceType}/Days/{Day}": "get",
+    "GET /v1/Exports/{ResourceType}/Days": "list",
+    "GET /v1/Exports/{ResourceType}": "get",
+    "GET /v1/Exports/{ResourceType}/Configuration": "get",
+    "POST /v1/Exports/{ResourceType}/Configuration": "update",
+    "GET /v1/Exports/{ResourceType}/Jobs": "list",
+    "POST /v1/Exports/{ResourceType}/Jobs": "create",
+    "GET /v1/Exports/Jobs/{JobSid}": "get"
+  },
+  "omitted": [
+    "Access-Control-Allow-Origin",
+    "Access-Control-Allow-Methods",
+    "Access-Control-Allow-Headers",
+    "Access-Control-Allow-Credentials",
+    "Access-Control-Expose-Headers"
+  ]
+}

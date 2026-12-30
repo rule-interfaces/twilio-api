@@ -1,0 +1,180 @@
+{
+  "calls": {
+    "DELETE /v1/Knowledge/{id}": "v1.knowledge(_:).delete",
+    "DELETE /v2/ControlPlane/KnowledgeBases/{kbId}": "v2.controlPlane.knowledgeBase(_:).delete",
+    "DELETE /v2/KnowledgeBases/{kbId}/Knowledge/{knowledgeId}": "v2.knowledgeBase(_:).knowledge(_:).delete",
+    "GET /v1/Knowledge": "v1.knowledge.list",
+    "GET /v1/Knowledge/{id}": "v1.knowledge(_:).get",
+    "GET /v1/Knowledge/{id}/Chunks": "v1.knowledge(_:).chunks.list",
+    "GET /v1/Knowledge/{id}/Status": "v1.knowledge(_:).status.get",
+    "GET /v2/ControlPlane/KnowledgeBases": "v2.controlPlane.knowledgeBases.list",
+    "GET /v2/ControlPlane/KnowledgeBases/{kbId}": "v2.controlPlane.knowledgeBase(_:).get",
+    "GET /v2/ControlPlane/Operations/{operationId}": "v2.controlPlane.operation(_:).get",
+    "GET /v2/KnowledgeBases/{kbId}/Knowledge": "v2.knowledgeBase(_:).knowledge.list",
+    "GET /v2/KnowledgeBases/{kbId}/Knowledge/{knowledgeId}": "v2.knowledgeBase(_:).knowledge(_:).get",
+    "GET /v2/KnowledgeBases/{kbId}/Knowledge/{knowledgeId}/Chunks": "v2.knowledgeBase(_:).knowledge(_:).chunks.list",
+    "PATCH /v2/ControlPlane/KnowledgeBases/{kbId}": "v2.controlPlane.knowledgeBase(_:).update",
+    "PATCH /v2/KnowledgeBases/{kbId}/Knowledge/{knowledgeId}": "v2.knowledgeBase(_:).knowledge(_:).update",
+    "POST /v1/Knowledge": "v1.knowledge.create",
+    "POST /v2/ControlPlane/KnowledgeBases": "v2.controlPlane.knowledgeBases.create",
+    "POST /v2/KnowledgeBases/{kbId}/Knowledge": "v2.knowledgeBase(_:).knowledge.create",
+    "POST /v2/KnowledgeBases/{kbId}/Search": "v2.knowledgeBase(_:).search",
+    "PUT /v1/Knowledge/{id}": "v1.knowledge(_:).update"
+  },
+  "cases": {
+    "Twilio.Knowledge.API.V2.ControlPlane.KnowledgeBases.Request.ListQuery.OrderBy": {
+      "ASC": "asc",
+      "DESC": "desc"
+    },
+    "Twilio.Knowledge.API.V2.KnowledgeBases.Knowledge.Reply.UpdateReply": {
+      "200": "ok",
+      "202": "accepted"
+    },
+    "Twilio.Knowledge.FileSourceDetails.MimeType": {
+      "application/pdf": "applicationPdf",
+      "text/csv": "textCsv",
+      "text/markdown": "textMarkdown",
+      "text/plain": "textPlain",
+      "text/tab-separated-values": "textTabSeparatedValues"
+    },
+    "Twilio.Knowledge.FileSourceDetails.TypeValue": {
+      "File": "file"
+    },
+    "Twilio.Knowledge.Knowledge.Status": {
+      "COMPLETED": "completed",
+      "FAILED": "failed",
+      "PROCESSING": "processing",
+      "QUEUED": "queued",
+      "SCHEDULED": "scheduled"
+    },
+    "Twilio.Knowledge.KnowledgeBase.Status": {
+      "ACTIVE": "active",
+      "DELETING": "deleting",
+      "FAILED": "failed",
+      "PROVISIONING": "provisioning",
+      "QUEUED": "queued"
+    },
+    "Twilio.Knowledge.KnowledgeSourceTypes": {
+      "FileSourceDetails": "fileSourceDetails",
+      "TextSourceDetails": "textSourceDetails",
+      "WebSourceDetails": "webSourceDetails"
+    },
+    "Twilio.Knowledge.OperationResultResourceId.TypeValue": {
+      "RESOURCE_ID": "resourceId"
+    },
+    "Twilio.Knowledge.OperationStatus.Status": {
+      "CANCELLED": "cancelled",
+      "COMPLETED": "completed",
+      "FAILED": "failed",
+      "PENDING": "pending",
+      "RUNNING": "running"
+    },
+    "Twilio.Knowledge.TextSourceDetails.TypeValue": {
+      "Text": "text"
+    },
+    "Twilio.Knowledge.WebSourceDetails.CrawlPeriod": {
+      "BIWEEKLY": "biweekly",
+      "MONTHLY": "monthly",
+      "NEVER": "never",
+      "WEEKLY": "weekly"
+    },
+    "Twilio.Knowledge.WebSourceDetails.TypeValue": {
+      "Web": "web"
+    }
+  },
+  "nested": [
+    "Twilio.Knowledge.API.V1.Knowledge.Chunks.Reply.List",
+    "Twilio.Knowledge.API.V1.Knowledge.Chunks.Reply.List.Meta",
+    "Twilio.Knowledge.API.V1.Knowledge.Chunks.Request.ListQuery",
+    "Twilio.Knowledge.API.V1.Knowledge.Reply.List",
+    "Twilio.Knowledge.API.V1.Knowledge.Reply.List.Knowledge",
+    "Twilio.Knowledge.API.V1.Knowledge.Reply.List.Meta",
+    "Twilio.Knowledge.API.V1.Knowledge.Request.Create",
+    "Twilio.Knowledge.API.V1.Knowledge.Request.ListQuery",
+    "Twilio.Knowledge.API.V1.Knowledge.Request.Update",
+    "Twilio.Knowledge.API.V2.ControlPlane.KnowledgeBases.Reply.Create",
+    "Twilio.Knowledge.API.V2.ControlPlane.KnowledgeBases.Reply.CreateHeaders",
+    "Twilio.Knowledge.API.V2.ControlPlane.KnowledgeBases.Reply.CreateHeaders.Values",
+    "Twilio.Knowledge.API.V2.ControlPlane.KnowledgeBases.Reply.Delete",
+    "Twilio.Knowledge.API.V2.ControlPlane.KnowledgeBases.Reply.DeleteHeaders",
+    "Twilio.Knowledge.API.V2.ControlPlane.KnowledgeBases.Reply.DeleteHeaders.Values",
+    "Twilio.Knowledge.API.V2.ControlPlane.KnowledgeBases.Reply.GetHeaders",
+    "Twilio.Knowledge.API.V2.ControlPlane.KnowledgeBases.Reply.GetHeaders.Values",
+    "Twilio.Knowledge.API.V2.ControlPlane.KnowledgeBases.Reply.Update",
+    "Twilio.Knowledge.API.V2.ControlPlane.KnowledgeBases.Reply.UpdateHeaders",
+    "Twilio.Knowledge.API.V2.ControlPlane.KnowledgeBases.Reply.UpdateHeaders.Values",
+    "Twilio.Knowledge.API.V2.ControlPlane.KnowledgeBases.Request.Create",
+    "Twilio.Knowledge.API.V2.ControlPlane.KnowledgeBases.Request.ListQuery",
+    "Twilio.Knowledge.API.V2.ControlPlane.KnowledgeBases.Request.ListQuery.OrderBy",
+    "Twilio.Knowledge.API.V2.ControlPlane.KnowledgeBases.Request.Update",
+    "Twilio.Knowledge.API.V2.ControlPlane.KnowledgeBases.Request.UpdateHeaders",
+    "Twilio.Knowledge.API.V2.ControlPlane.KnowledgeBases.Request.UpdateHeaders.Values",
+    "Twilio.Knowledge.API.V2.ControlPlane.Operations.Reply.GetHeaders",
+    "Twilio.Knowledge.API.V2.ControlPlane.Operations.Reply.GetHeaders.Values",
+    "Twilio.Knowledge.API.V2.KnowledgeBases.Knowledge.Chunks.Reply.List",
+    "Twilio.Knowledge.API.V2.KnowledgeBases.Knowledge.Chunks.Request.ListQuery",
+    "Twilio.Knowledge.API.V2.KnowledgeBases.Knowledge.Reply.List",
+    "Twilio.Knowledge.API.V2.KnowledgeBases.Knowledge.Reply.UpdateAccepted",
+    "Twilio.Knowledge.API.V2.KnowledgeBases.Knowledge.Reply.UpdateReply",
+    "Twilio.Knowledge.API.V2.KnowledgeBases.Knowledge.Request.Create",
+    "Twilio.Knowledge.API.V2.KnowledgeBases.Knowledge.Request.ListQuery",
+    "Twilio.Knowledge.API.V2.KnowledgeBases.Knowledge.Request.Update",
+    "Twilio.Knowledge.API.V2.KnowledgeBases.Knowledge.Request.UpdateQuery",
+    "Twilio.Knowledge.API.V2.KnowledgeBases.Reply.Search",
+    "Twilio.Knowledge.API.V2.KnowledgeBases.Request.Search",
+    "Twilio.Knowledge.FileSourceDetails.MimeType",
+    "Twilio.Knowledge.FileSourceDetails.TypeValue",
+    "Twilio.Knowledge.Knowledge.Status",
+    "Twilio.Knowledge.KnowledgeBase.Status",
+    "Twilio.Knowledge.OperationResultResourceId.TypeValue",
+    "Twilio.Knowledge.OperationStatus.Error",
+    "Twilio.Knowledge.OperationStatus.Status",
+    "Twilio.Knowledge.TextSourceDetails.TypeValue",
+    "Twilio.Knowledge.WebSourceDetails.CrawlPeriod",
+    "Twilio.Knowledge.WebSourceDetails.TypeValue"
+  ],
+  "operations": {
+    "DELETE /v1/Knowledge/{id}": "v1.knowledge.delete(id:)",
+    "DELETE /v2/ControlPlane/KnowledgeBases/{kbId}": "v2.controlPlane.knowledgeBases.delete(kbId:)",
+    "DELETE /v2/KnowledgeBases/{kbId}/Knowledge/{knowledgeId}": "v2.knowledgeBases.knowledge.delete(kbId:knowledgeId:)",
+    "GET /v1/Knowledge": "v1.knowledge.list(_:)",
+    "GET /v1/Knowledge/{id}": "v1.knowledge.get(id:)",
+    "GET /v1/Knowledge/{id}/Chunks": "v1.knowledge.chunks.list(id:_:)",
+    "GET /v1/Knowledge/{id}/Status": "v1.knowledge.status.get(id:)",
+    "GET /v2/ControlPlane/KnowledgeBases": "v2.controlPlane.knowledgeBases.list(_:)",
+    "GET /v2/ControlPlane/KnowledgeBases/{kbId}": "v2.controlPlane.knowledgeBases.get(kbId:)",
+    "GET /v2/ControlPlane/Operations/{operationId}": "v2.controlPlane.operations.get(operationId:)",
+    "GET /v2/KnowledgeBases/{kbId}/Knowledge": "v2.knowledgeBases.knowledge.list(kbId:_:)",
+    "GET /v2/KnowledgeBases/{kbId}/Knowledge/{knowledgeId}": "v2.knowledgeBases.knowledge.get(kbId:knowledgeId:)",
+    "GET /v2/KnowledgeBases/{kbId}/Knowledge/{knowledgeId}/Chunks": "v2.knowledgeBases.knowledge.chunks.list(kbId:knowledgeId:_:)",
+    "PATCH /v2/ControlPlane/KnowledgeBases/{kbId}": "v2.controlPlane.knowledgeBases.update(kbId:_:_:)",
+    "PATCH /v2/KnowledgeBases/{kbId}/Knowledge/{knowledgeId}": "v2.knowledgeBases.knowledge.update(kbId:knowledgeId:_:_:)",
+    "POST /v1/Knowledge": "v1.knowledge.create(_:)",
+    "POST /v2/ControlPlane/KnowledgeBases": "v2.controlPlane.knowledgeBases.create(_:)",
+    "POST /v2/KnowledgeBases/{kbId}/Knowledge": "v2.knowledgeBases.knowledge.create(kbId:_:)",
+    "POST /v2/KnowledgeBases/{kbId}/Search": "v2.knowledgeBases.search(kbId:_:)",
+    "PUT /v1/Knowledge/{id}": "v1.knowledge.update(id:_:)"
+  },
+  "types": {
+    "FileSourceDetails": "FileSourceDetails",
+    "Knowledge": "Knowledge",
+    "KnowledgeBase": "KnowledgeBase",
+    "KnowledgeBaseList": "KnowledgeBaseList",
+    "KnowledgeChunk": "KnowledgeChunk",
+    "KnowledgeChunkResult": "KnowledgeChunkResult",
+    "KnowledgeErrorGroup": "KnowledgeErrorGroup",
+    "KnowledgeErrorInstance": "KnowledgeErrorInstance",
+    "KnowledgeMeta": "KnowledgeMeta",
+    "KnowledgeSourceTypes": "KnowledgeSourceTypes",
+    "Meta": "Meta",
+    "OperationResultResourceId": "OperationResultResourceId",
+    "OperationStatus": "OperationStatus",
+    "TextSourceDetails": "TextSourceDetails",
+    "WebSourceDetails": "WebSourceDetails",
+    "WebUrlFilters": "WebUrlFilters",
+    "knowledge.v1.service.create_policy_request": "ServiceCreatePolicyRequest",
+    "knowledge.v1.service.knowledge": "ServiceKnowledge",
+    "knowledge.v1.service.knowledge_chunk": "ServiceKnowledgeChunk",
+    "knowledge.v1.service.knowledge_status": "ServiceKnowledgeStatus"
+  }
+}

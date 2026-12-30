@@ -1,0 +1,51 @@
+{
+  "namespace": "Twilio.Events",
+  "outer": "Twilio",
+  "module": "Twilio API Events",
+  "typesModule": "Twilio API Events Types",
+  "paths": {
+    "/v1/Subscriptions/{Sid}": "/v1/Subscriptions/{SubscriptionSid}"
+  },
+  "prefixes": {
+    "events.v1.": ""
+  },
+  "types": {
+    "events.v1.schema.schema_version": "SchemaVersion",
+    "events.v1.sink.sink_test": "SinkTest",
+    "events.v1.sink.sink_validate": "SinkValidate"
+  },
+  "steps": {
+    "/v1/Types/{Type}": "type",
+    "/v1/Schemas/{Id}": "schema",
+    "/v1/Schemas/{Id}/Versions/{SchemaVersion}": "version",
+    "/v1/Sinks/{Sid}": "sink",
+    "/v1/Subscriptions/{SubscriptionSid}": "subscription",
+    "/v1/Subscriptions/{SubscriptionSid}/SubscribedEvents/{Type}": "subscribedEvent"
+  },
+  "operations": {
+    "GET /v1/Types": "list",
+    "GET /v1/Types/{Type}": "get",
+    "GET /v1/Schemas/{Id}": "get",
+    "GET /v1/Schemas/{Id}/Versions": "list",
+    "GET /v1/Schemas/{Id}/Versions/{SchemaVersion}": "get",
+    "GET /v1/Sinks/{Sid}": "get",
+    "POST /v1/Sinks/{Sid}": "update",
+    "POST /v1/Sinks": "create",
+    "GET /v1/Sinks": "list",
+    "GET /v1/Subscriptions/{SubscriptionSid}/SubscribedEvents": "list",
+    "POST /v1/Subscriptions/{SubscriptionSid}/SubscribedEvents": "create",
+    "GET /v1/Subscriptions/{SubscriptionSid}/SubscribedEvents/{Type}": "get",
+    "POST /v1/Subscriptions/{SubscriptionSid}/SubscribedEvents/{Type}": "update",
+    "GET /v1/Subscriptions": "list",
+    "POST /v1/Subscriptions": "create",
+    "GET /v1/Subscriptions/{SubscriptionSid}": "get",
+    "POST /v1/Subscriptions/{SubscriptionSid}": "update"
+  },
+  "omitted": [
+    "Access-Control-Allow-Origin",
+    "Access-Control-Allow-Methods",
+    "Access-Control-Allow-Headers",
+    "Access-Control-Allow-Credentials",
+    "Access-Control-Expose-Headers"
+  ]
+}

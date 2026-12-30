@@ -1,0 +1,50 @@
+{
+  "calls": {
+    "DELETE /v1/Account/OAuthApps/{sid}": "v1.account.oAuthApp(_:).delete",
+    "DELETE /v1/Keys/{Sid}": "v1.key(_:).delete",
+    "GET /v1/Keys": "v1.keys.list",
+    "GET /v1/Keys/{Sid}": "v1.key(_:).get",
+    "GET /v1/Roles/{RoleSid}/Permissions": "v1.role(_:).permissions.list",
+    "POST /v1/Account/OAuthApps": "v1.account.oAuthApps.create",
+    "POST /v1/Keys": "v1.keys.create",
+    "POST /v1/Keys/{Sid}": "v1.key(_:).update",
+    "POST /v1/token": "v1.token.create",
+    "PUT /v1/Account/OAuthApps/{sid}": "v1.account.oAuthApp(_:).update"
+  },
+  "nested": [
+    "Twilio.IAM.API.V1.Account.OAuthApps.Request.Create",
+    "Twilio.IAM.API.V1.Account.OAuthApps.Request.Create.Policy",
+    "Twilio.IAM.API.V1.Account.OAuthApps.Request.Update",
+    "Twilio.IAM.API.V1.Account.OAuthApps.Request.Update.Policy",
+    "Twilio.IAM.API.V1.Keys.Reply.List",
+    "Twilio.IAM.API.V1.Keys.Reply.List.Meta",
+    "Twilio.IAM.API.V1.Keys.Request.Create",
+    "Twilio.IAM.API.V1.Keys.Request.ListQuery",
+    "Twilio.IAM.API.V1.Keys.Request.Update",
+    "Twilio.IAM.API.V1.Roles.Permissions.Reply.List",
+    "Twilio.IAM.API.V1.Roles.Permissions.Reply.List.Meta",
+    "Twilio.IAM.API.V1.Roles.Permissions.Request.ListQuery",
+    "Twilio.IAM.API.V1.Token.Request.Create",
+    "Twilio.IAM.AccountVendorOauthAppCreateUpdateResponse.Policy"
+  ],
+  "operations": {
+    "DELETE /v1/Account/OAuthApps/{sid}": "v1.account.oAuthApps.delete(sid:)",
+    "DELETE /v1/Keys/{Sid}": "v1.keys.delete(sid:)",
+    "GET /v1/Keys": "v1.keys.list(_:)",
+    "GET /v1/Keys/{Sid}": "v1.keys.get(sid:)",
+    "GET /v1/Roles/{RoleSid}/Permissions": "v1.roles.permissions.list(roleSid:_:)",
+    "POST /v1/Account/OAuthApps": "v1.account.oAuthApps.create(_:)",
+    "POST /v1/Keys": "v1.keys.create(_:)",
+    "POST /v1/Keys/{Sid}": "v1.keys.update(sid:_:)",
+    "POST /v1/token": "v1.token.create(_:)",
+    "PUT /v1/Account/OAuthApps/{sid}": "v1.account.oAuthApps.update(sid:_:)"
+  },
+  "types": {
+    "iam.v1.account.VendorOauthAppCreateUpdateResponse": "AccountVendorOauthAppCreateUpdateResponse",
+    "iam.v1.get_keys": "GetKeys",
+    "iam.v1.key": "Key",
+    "iam.v1.new_key": "NewKey",
+    "iam.v1.role_permission": "RolePermission",
+    "oauth.v1.token": "Token"
+  }
+}

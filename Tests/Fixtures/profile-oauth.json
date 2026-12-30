@@ -1,0 +1,24 @@
+{
+  "namespace": "Twilio.OAuth",
+  "outer": "Twilio",
+  "module": "Twilio API OAuth",
+  "typesModule": "Twilio API OAuth Types",
+  "also": [
+    "Tests/Fixtures/twilio_oauth_v2.json"
+  ],
+  "prefixes": {
+    "oauth.v1.": "v1.",
+    "oauth.v2.": "v2."
+  },
+  "operations": {
+    "GET /v1/authorize": "get",
+    "GET /v2/authorize": "get"
+  },
+  "omitted": [
+    "Access-Control-Allow-Origin",
+    "Access-Control-Allow-Methods",
+    "Access-Control-Allow-Headers",
+    "Access-Control-Allow-Credentials",
+    "Access-Control-Expose-Headers"
+  ]
+}

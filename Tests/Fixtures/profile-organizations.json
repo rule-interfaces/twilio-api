@@ -1,0 +1,34 @@
+{
+  "namespace": "Twilio.Organizations",
+  "outer": "Twilio",
+  "module": "Twilio API Organizations",
+  "typesModule": "Twilio API Organizations Types",
+  "prefixes": {
+    "oauth.v1.": ""
+  },
+  "steps": {
+    "/Organizations/{OrganizationSid}": "organization",
+    "/Organizations/{OrganizationSid}/scim/Users/{UserSid}": "user",
+    "/Organizations/{OrganizationSid}/Accounts/{AccountSid}": "account",
+    "/Organizations/{OrganizationSid}/RoleAssignments/{RoleAssignmentSid}": "roleAssignment"
+  },
+  "operations": {
+    "GET /Organizations/{OrganizationSid}/scim/Users": "list",
+    "POST /Organizations/{OrganizationSid}/scim/Users": "create",
+    "GET /Organizations/{OrganizationSid}/scim/Users/{UserSid}": "get",
+    "PUT /Organizations/{OrganizationSid}/scim/Users/{UserSid}": "update",
+    "PATCH /Organizations/{OrganizationSid}/scim/Users/{UserSid}": "patch",
+    "GET /Organizations/{OrganizationSid}/Accounts": "list",
+    "GET /Organizations/{OrganizationSid}/Accounts/{AccountSid}": "get",
+    "GET /Organizations/{OrganizationSid}/RoleAssignments": "list",
+    "POST /Organizations/{OrganizationSid}/RoleAssignments": "create",
+    "GET /v1/authorize": "get"
+  },
+  "omitted": [
+    "Access-Control-Allow-Origin",
+    "Access-Control-Allow-Methods",
+    "Access-Control-Allow-Headers",
+    "Access-Control-Allow-Credentials",
+    "Access-Control-Expose-Headers"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "namespace": "Twilio.Monitor",
+  "outer": "Twilio",
+  "module": "Twilio API Monitor",
+  "typesModule": "Twilio API Monitor Types",
+  "also": [
+    "Tests/Fixtures/twilio_monitor_v2.json"
+  ],
+  "prefixes": {
+    "monitor.v1.": "v1.",
+    "monitor.v2.": "v2."
+  },
+  "steps": {
+    "/v1/Alerts/{Sid}": "alert",
+    "/v1/Events/{Sid}": "event",
+    "/v2/Alarms/{Sid}": "alarm"
+  },
+  "operations": {
+    "GET /v1/Alerts/{Sid}": "get",
+    "GET /v1/Alerts": "list",
+    "GET /v1/Events/{Sid}": "get",
+    "GET /v1/Events": "list",
+    "GET /v2/Alarms": "list",
+    "POST /v2/Alarms": "create",
+    "GET /v2/Alarms/{Sid}": "get",
+    "PUT /v2/Alarms/{Sid}": "update",
+    "PUT /v2/Alarms/{Sid}/status": "update"
+  },
+  "omitted": [
+    "Access-Control-Allow-Origin",
+    "Access-Control-Allow-Methods",
+    "Access-Control-Allow-Headers",
+    "Access-Control-Allow-Credentials",
+    "Access-Control-Expose-Headers"
+  ]
+}

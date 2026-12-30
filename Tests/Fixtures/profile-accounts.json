@@ -1,0 +1,43 @@
+{
+  "namespace": "Twilio.Accounts",
+  "outer": "Twilio",
+  "module": "Twilio API Accounts",
+  "typesModule": "Twilio API Accounts Types",
+  "prefixes": {
+    "accounts.v1.": ""
+  },
+  "types": {
+    "accounts.v1.credential.credential_aws": "CredentialAws",
+    "accounts.v1.credential.credential_public_key": "CredentialPublicKey"
+  },
+  "steps": {
+    "/v1/Credentials/AWS/{Sid}": "aws",
+    "/v1/Credentials/PublicKeys/{Sid}": "publicKey"
+  },
+  "operations": {
+    "GET /v1/Credentials/AWS": "list",
+    "POST /v1/Credentials/AWS": "create",
+    "GET /v1/Credentials/AWS/{Sid}": "get",
+    "POST /v1/Credentials/AWS/{Sid}": "update",
+    "GET /v1/Credentials/PublicKeys": "list",
+    "POST /v1/Credentials/PublicKeys": "create",
+    "GET /v1/Credentials/PublicKeys/{Sid}": "get",
+    "POST /v1/Credentials/PublicKeys/{Sid}": "update",
+    "PATCH /v1/Messaging/GeoPermissions": "update",
+    "GET /v1/Messaging/GeoPermissions": "get",
+    "GET /v1/Messaging/GeoPermissions/Inheritance": "get",
+    "PUT /v1/Messaging/GeoPermissions/Inheritance": "update",
+    "POST /v1/Messaging/SmsPumpingProtection": "update",
+    "GET /v1/Messaging/SmsPumpingProtection": "get",
+    "POST /v1/SafeList/Numbers": "create",
+    "GET /v1/SafeList/Numbers": "get",
+    "POST /v1/AuthTokens/Secondary": "create"
+  },
+  "omitted": [
+    "Access-Control-Allow-Origin",
+    "Access-Control-Allow-Methods",
+    "Access-Control-Allow-Headers",
+    "Access-Control-Allow-Credentials",
+    "Access-Control-Expose-Headers"
+  ]
+}

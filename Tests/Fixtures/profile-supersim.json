@@ -1,0 +1,80 @@
+{
+  "namespace": "Twilio.Supersim",
+  "outer": "Twilio",
+  "module": "Twilio API Supersim",
+  "typesModule": "Twilio API Supersim Types",
+  "paths": {
+    "/v1/NetworkAccessProfiles/{Sid}": "/v1/NetworkAccessProfiles/{NetworkAccessProfileSid}",
+    "/v1/Sims/{Sid}": "/v1/Sims/{SimSid}"
+  },
+  "prefixes": {
+    "supersim.v1.": ""
+  },
+  "types": {
+    "supersim.v1.network_access_profile.network_access_profile_network": "NetworkAccessProfileNetwork",
+    "supersim.v1.sim.sim_ip_address": "SimIpAddress"
+  },
+  "steps": {
+    "/v1/Sims/{SimSid}": "sim",
+    "/v1/ESimProfiles/{Sid}": "eSimProfile",
+    "/v1/Fleets/{Sid}": "fleet",
+    "/v1/IpCommands/{Sid}": "ipCommand",
+    "/v1/Networks/{Sid}": "network",
+    "/v1/NetworkAccessProfiles/{NetworkAccessProfileSid}": "networkAccessProfile",
+    "/v1/NetworkAccessProfiles/{NetworkAccessProfileSid}/Networks/{Sid}": "network",
+    "/v1/SmsCommands/{Sid}": "smsCommand"
+  },
+  "operations": {
+    "GET /v1/Sims/{SimSid}/BillingPeriods": "list",
+    "POST /v1/ESimProfiles": "create",
+    "GET /v1/ESimProfiles": "list",
+    "GET /v1/ESimProfiles/{Sid}": "get",
+    "POST /v1/Fleets": "create",
+    "GET /v1/Fleets": "list",
+    "GET /v1/Fleets/{Sid}": "get",
+    "POST /v1/Fleets/{Sid}": "update",
+    "POST /v1/IpCommands": "create",
+    "GET /v1/IpCommands": "list",
+    "GET /v1/IpCommands/{Sid}": "get",
+    "GET /v1/Networks/{Sid}": "get",
+    "GET /v1/Networks": "list",
+    "POST /v1/NetworkAccessProfiles": "create",
+    "GET /v1/NetworkAccessProfiles": "list",
+    "GET /v1/NetworkAccessProfiles/{NetworkAccessProfileSid}": "get",
+    "POST /v1/NetworkAccessProfiles/{NetworkAccessProfileSid}": "update",
+    "GET /v1/NetworkAccessProfiles/{NetworkAccessProfileSid}/Networks": "list",
+    "POST /v1/NetworkAccessProfiles/{NetworkAccessProfileSid}/Networks": "create",
+    "GET /v1/NetworkAccessProfiles/{NetworkAccessProfileSid}/Networks/{Sid}": "get",
+    "GET /v1/SettingsUpdates": "list",
+    "POST /v1/Sims": "create",
+    "GET /v1/Sims": "list",
+    "GET /v1/Sims/{SimSid}": "get",
+    "POST /v1/Sims/{SimSid}": "update",
+    "GET /v1/Sims/{SimSid}/IpAddresses": "list",
+    "POST /v1/SmsCommands": "create",
+    "GET /v1/SmsCommands": "list",
+    "GET /v1/SmsCommands/{Sid}": "get",
+    "GET /v1/UsageRecords": "list"
+  },
+  "omitted": [
+    "Access-Control-Allow-Origin",
+    "Access-Control-Allow-Methods",
+    "Access-Control-Allow-Headers",
+    "Access-Control-Allow-Credentials",
+    "Access-Control-Expose-Headers"
+  ],
+  "corrections": {
+    "components": {
+      "schemas": {
+        "supersim.v1.usage_record": {
+          "properties": {
+            "data_total_billed": {
+              "type": "string",
+              "format": "decimal"
+            }
+          }
+        }
+      }
+    }
+  }
+}

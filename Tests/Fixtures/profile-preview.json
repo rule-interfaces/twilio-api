@@ -1,0 +1,70 @@
+{
+  "namespace": "Twilio.Preview",
+  "outer": "Twilio",
+  "module": "Twilio API Preview",
+  "typesModule": "Twilio API Preview Types",
+  "paths": {
+    "/HostedNumbers/AuthorizationDocuments/{Sid}": "/HostedNumbers/AuthorizationDocuments/{SigningDocumentSid}",
+    "/marketplace/AvailableAddOns/{Sid}": "/marketplace/AvailableAddOns/{AvailableAddOnSid}",
+    "/marketplace/InstalledAddOns/{Sid}": "/marketplace/InstalledAddOns/{InstalledAddOnSid}",
+    "/wireless/Sims/{Sid}": "/wireless/Sims/{SimSid}"
+  },
+  "prefixes": {
+    "preview.": ""
+  },
+  "types": {
+    "preview.marketplace.available_add_on.available_add_on_extension": "MarketplaceAvailableAddOnExtension",
+    "preview.marketplace.installed_add_on.installed_add_on_extension": "MarketplaceInstalledAddOnExtension"
+  },
+  "steps": {
+    "/HostedNumbers/AuthorizationDocuments/{SigningDocumentSid}": "authorizationDocument",
+    "/HostedNumbers/HostedNumberOrders/{Sid}": "hostedNumberOrder",
+    "/marketplace/AvailableAddOns/{AvailableAddOnSid}": "availableAddOn",
+    "/marketplace/AvailableAddOns/{AvailableAddOnSid}/Extensions/{Sid}": "extension",
+    "/marketplace/InstalledAddOns/{InstalledAddOnSid}": "installedAddOn",
+    "/marketplace/InstalledAddOns/{InstalledAddOnSid}/Extensions/{Sid}": "extension",
+    "/wireless/Commands/{Sid}": "command",
+    "/wireless/RatePlans/{Sid}": "ratePlan",
+    "/wireless/Sims/{SimSid}": "sim"
+  },
+  "operations": {
+    "GET /HostedNumbers/AuthorizationDocuments/{SigningDocumentSid}": "get",
+    "POST /HostedNumbers/AuthorizationDocuments/{SigningDocumentSid}": "update",
+    "GET /HostedNumbers/AuthorizationDocuments": "list",
+    "POST /HostedNumbers/AuthorizationDocuments": "create",
+    "GET /HostedNumbers/AuthorizationDocuments/{SigningDocumentSid}/DependentHostedNumberOrders": "list",
+    "GET /HostedNumbers/HostedNumberOrders/{Sid}": "get",
+    "POST /HostedNumbers/HostedNumberOrders/{Sid}": "update",
+    "GET /HostedNumbers/HostedNumberOrders": "list",
+    "POST /HostedNumbers/HostedNumberOrders": "create",
+    "GET /marketplace/AvailableAddOns/{AvailableAddOnSid}": "get",
+    "GET /marketplace/AvailableAddOns": "list",
+    "GET /marketplace/AvailableAddOns/{AvailableAddOnSid}/Extensions/{Sid}": "get",
+    "GET /marketplace/AvailableAddOns/{AvailableAddOnSid}/Extensions": "list",
+    "POST /marketplace/InstalledAddOns": "create",
+    "GET /marketplace/InstalledAddOns": "list",
+    "GET /marketplace/InstalledAddOns/{InstalledAddOnSid}": "get",
+    "POST /marketplace/InstalledAddOns/{InstalledAddOnSid}": "update",
+    "GET /marketplace/InstalledAddOns/{InstalledAddOnSid}/Extensions/{Sid}": "get",
+    "POST /marketplace/InstalledAddOns/{InstalledAddOnSid}/Extensions/{Sid}": "update",
+    "GET /marketplace/InstalledAddOns/{InstalledAddOnSid}/Extensions": "list",
+    "GET /wireless/Commands/{Sid}": "get",
+    "GET /wireless/Commands": "list",
+    "POST /wireless/Commands": "create",
+    "GET /wireless/RatePlans": "list",
+    "POST /wireless/RatePlans": "create",
+    "GET /wireless/RatePlans/{Sid}": "get",
+    "POST /wireless/RatePlans/{Sid}": "update",
+    "GET /wireless/Sims/{SimSid}": "get",
+    "POST /wireless/Sims/{SimSid}": "update",
+    "GET /wireless/Sims": "list",
+    "GET /wireless/Sims/{SimSid}/Usage": "get"
+  },
+  "omitted": [
+    "Access-Control-Allow-Origin",
+    "Access-Control-Allow-Methods",
+    "Access-Control-Allow-Headers",
+    "Access-Control-Allow-Credentials",
+    "Access-Control-Expose-Headers"
+  ]
+}

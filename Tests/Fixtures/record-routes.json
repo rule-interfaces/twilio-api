@@ -1,0 +1,40 @@
+{
+  "calls": {
+    "GET /v2/PhoneNumbers/{PhoneNumber}": "v2.phoneNumber(_:).get",
+    "GET /v2/SipDomains/{SipDomain}": "v2.sipDomain(_:).get",
+    "GET /v2/Trunks/{SipTrunkDomain}": "v2.trunk(_:).get",
+    "GET /v3/PhoneNumbers/{phoneNumber}": "v3.phoneNumber(_:).get",
+    "GET /v3/ShortCodes/{isoCountryCode}/{shortCode}": "v3.shortCode(_:_:).get",
+    "POST /v2/PhoneNumbers/{PhoneNumber}": "v2.phoneNumber(_:).update",
+    "POST /v2/SipDomains/{SipDomain}": "v2.sipDomain(_:).update",
+    "POST /v2/Trunks/{SipTrunkDomain}": "v2.trunk(_:).update",
+    "POST /v3/PhoneNumbers/{phoneNumber}": "v3.phoneNumber(_:).update",
+    "POST /v3/ShortCodes/{isoCountryCode}/{shortCode}": "v3.shortCode(_:_:).update"
+  },
+  "nested": [
+    "Twilio.Routes.API.V2.PhoneNumbers.Request.Update",
+    "Twilio.Routes.API.V2.SipDomains.Request.Update",
+    "Twilio.Routes.API.V2.Trunks.Request.Update",
+    "Twilio.Routes.API.V3.PhoneNumbers.Request.Update",
+    "Twilio.Routes.API.V3.ShortCodes.Request.Update"
+  ],
+  "operations": {
+    "GET /v2/PhoneNumbers/{PhoneNumber}": "v2.phoneNumbers.get(phoneNumber:)",
+    "GET /v2/SipDomains/{SipDomain}": "v2.sipDomains.get(sipDomain:)",
+    "GET /v2/Trunks/{SipTrunkDomain}": "v2.trunks.get(sipTrunkDomain:)",
+    "GET /v3/PhoneNumbers/{phoneNumber}": "v3.phoneNumbers.get(phoneNumber:)",
+    "GET /v3/ShortCodes/{isoCountryCode}/{shortCode}": "v3.shortCodes.get(isoCountryCode:shortCode:)",
+    "POST /v2/PhoneNumbers/{PhoneNumber}": "v2.phoneNumbers.update(phoneNumber:_:)",
+    "POST /v2/SipDomains/{SipDomain}": "v2.sipDomains.update(sipDomain:_:)",
+    "POST /v2/Trunks/{SipTrunkDomain}": "v2.trunks.update(sipTrunkDomain:_:)",
+    "POST /v3/PhoneNumbers/{phoneNumber}": "v3.phoneNumbers.update(phoneNumber:_:)",
+    "POST /v3/ShortCodes/{isoCountryCode}/{shortCode}": "v3.shortCodes.update(isoCountryCode:shortCode:_:)"
+  },
+  "types": {
+    "routes.v2.phone_number": "V2PhoneNumber",
+    "routes.v2.sip_domain": "V2SipDomain",
+    "routes.v2.trunks": "V2Trunks",
+    "routes.v3.phone_number": "V3PhoneNumber",
+    "routes.v3.short_code": "V3ShortCode"
+  }
+}

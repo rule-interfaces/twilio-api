@@ -1,0 +1,40 @@
+{
+  "namespace": "Twilio.Lookups",
+  "outer": "Twilio",
+  "module": "Twilio API Lookups",
+  "typesModule": "Twilio API Lookups Types",
+  "also": [
+    "Tests/Fixtures/twilio_lookups_v2.json"
+  ],
+  "prefixes": {
+    "lookups.v1.": ""
+  },
+  "steps": {
+    "/v1/PhoneNumbers/{PhoneNumber}": "phoneNumber",
+    "/v2/PhoneNumbers/{PhoneNumber}": "phoneNumber",
+    "/v2/Jobs/{JobSid}": "job",
+    "/v2/RateLimits/Fields/{Field}": "field",
+    "/v2/RateLimits/Fields/{Field}/Bucket/{Bucket}": "bucket",
+    "/v2/PhoneNumbers/{PhoneNumber}/Overrides/{Field}": "override"
+  },
+  "operations": {
+    "GET /v1/PhoneNumbers/{PhoneNumber}": "get",
+    "GET /v2/PhoneNumbers/{PhoneNumber}": "get",
+    "POST /v2/Jobs": "create",
+    "GET /v2/Jobs": "list",
+    "GET /v2/Jobs/{JobSid}": "get",
+    "GET /v2/RateLimits": "get",
+    "GET /v2/RateLimits/Fields/{Field}/Bucket/{Bucket}": "get",
+    "PUT /v2/RateLimits/Fields/{Field}/Bucket/{Bucket}": "update",
+    "GET /v2/PhoneNumbers/{PhoneNumber}/Overrides/{Field}": "get",
+    "POST /v2/PhoneNumbers/{PhoneNumber}/Overrides/{Field}": "create",
+    "PUT /v2/PhoneNumbers/{PhoneNumber}/Overrides/{Field}": "update"
+  },
+  "omitted": [
+    "Access-Control-Allow-Origin",
+    "Access-Control-Allow-Methods",
+    "Access-Control-Allow-Headers",
+    "Access-Control-Allow-Credentials",
+    "Access-Control-Expose-Headers"
+  ]
+}

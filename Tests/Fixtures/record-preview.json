@@ -1,0 +1,306 @@
+{
+  "calls": {
+    "DELETE /HostedNumbers/AuthorizationDocuments/{SigningDocumentSid}": "hostedNumbers.authorizationDocument(_:).delete",
+    "DELETE /HostedNumbers/HostedNumberOrders/{Sid}": "hostedNumbers.hostedNumberOrder(_:).delete",
+    "DELETE /marketplace/InstalledAddOns/{InstalledAddOnSid}": "marketplace.installedAddOn(_:).delete",
+    "DELETE /wireless/RatePlans/{Sid}": "wireless.ratePlan(_:).delete",
+    "GET /HostedNumbers/AuthorizationDocuments": "hostedNumbers.authorizationDocuments.list",
+    "GET /HostedNumbers/AuthorizationDocuments/{SigningDocumentSid}": "hostedNumbers.authorizationDocument(_:).get",
+    "GET /HostedNumbers/AuthorizationDocuments/{SigningDocumentSid}/DependentHostedNumberOrders": "hostedNumbers.authorizationDocument(_:).dependentHostedNumberOrders.list",
+    "GET /HostedNumbers/HostedNumberOrders": "hostedNumbers.hostedNumberOrders.list",
+    "GET /HostedNumbers/HostedNumberOrders/{Sid}": "hostedNumbers.hostedNumberOrder(_:).get",
+    "GET /marketplace/AvailableAddOns": "marketplace.availableAddOns.list",
+    "GET /marketplace/AvailableAddOns/{AvailableAddOnSid}": "marketplace.availableAddOn(_:).get",
+    "GET /marketplace/AvailableAddOns/{AvailableAddOnSid}/Extensions": "marketplace.availableAddOn(_:).extensions.list",
+    "GET /marketplace/AvailableAddOns/{AvailableAddOnSid}/Extensions/{Sid}": "marketplace.availableAddOn(_:).extension(_:).get",
+    "GET /marketplace/InstalledAddOns": "marketplace.installedAddOns.list",
+    "GET /marketplace/InstalledAddOns/{InstalledAddOnSid}": "marketplace.installedAddOn(_:).get",
+    "GET /marketplace/InstalledAddOns/{InstalledAddOnSid}/Extensions": "marketplace.installedAddOn(_:).extensions.list",
+    "GET /marketplace/InstalledAddOns/{InstalledAddOnSid}/Extensions/{Sid}": "marketplace.installedAddOn(_:).extension(_:).get",
+    "GET /wireless/Commands": "wireless.commands.list",
+    "GET /wireless/Commands/{Sid}": "wireless.command(_:).get",
+    "GET /wireless/RatePlans": "wireless.ratePlans.list",
+    "GET /wireless/RatePlans/{Sid}": "wireless.ratePlan(_:).get",
+    "GET /wireless/Sims": "wireless.sims.list",
+    "GET /wireless/Sims/{SimSid}": "wireless.sim(_:).get",
+    "GET /wireless/Sims/{SimSid}/Usage": "wireless.sim(_:).usage.get",
+    "POST /HostedNumbers/AuthorizationDocuments": "hostedNumbers.authorizationDocuments.create",
+    "POST /HostedNumbers/AuthorizationDocuments/{SigningDocumentSid}": "hostedNumbers.authorizationDocument(_:).update",
+    "POST /HostedNumbers/HostedNumberOrders": "hostedNumbers.hostedNumberOrders.create",
+    "POST /HostedNumbers/HostedNumberOrders/{Sid}": "hostedNumbers.hostedNumberOrder(_:).update",
+    "POST /marketplace/InstalledAddOns": "marketplace.installedAddOns.create",
+    "POST /marketplace/InstalledAddOns/{InstalledAddOnSid}": "marketplace.installedAddOn(_:).update",
+    "POST /marketplace/InstalledAddOns/{InstalledAddOnSid}/Extensions/{Sid}": "marketplace.installedAddOn(_:).extension(_:).update",
+    "POST /wireless/Commands": "wireless.commands.create",
+    "POST /wireless/RatePlans": "wireless.ratePlans.create",
+    "POST /wireless/RatePlans/{Sid}": "wireless.ratePlan(_:).update",
+    "POST /wireless/Sims/{SimSid}": "wireless.sim(_:).update"
+  },
+  "cases": {
+    "Twilio.Preview.API.HostedNumbers.AuthorizationDocuments.DependentHostedNumberOrders.Request.ListQuery.Status": {
+      "action-required": "actionRequired",
+      "carrier-processing": "carrierProcessing",
+      "completed": "completed",
+      "failed": "failed",
+      "pending-loa": "pendingLoa",
+      "pending-verification": "pendingVerification",
+      "received": "received",
+      "testing": "testing",
+      "twilio-processing": "twilioProcessing",
+      "verified": "verified"
+    },
+    "Twilio.Preview.API.HostedNumbers.AuthorizationDocuments.Request.ListQuery.Status": {
+      "canceled": "canceled",
+      "failed": "failed",
+      "opened": "opened",
+      "signed": "signed",
+      "signing": "signing"
+    },
+    "Twilio.Preview.API.HostedNumbers.AuthorizationDocuments.Request.Update.Status": {
+      "canceled": "canceled",
+      "failed": "failed",
+      "opened": "opened",
+      "signed": "signed",
+      "signing": "signing"
+    },
+    "Twilio.Preview.API.HostedNumbers.HostedNumberOrders.Request.Create.SmsFallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Preview.API.HostedNumbers.HostedNumberOrders.Request.Create.SmsMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Preview.API.HostedNumbers.HostedNumberOrders.Request.Create.StatusCallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Preview.API.HostedNumbers.HostedNumberOrders.Request.Create.VerificationType": {
+      "phone-bill": "phoneBill",
+      "phone-call": "phoneCall"
+    },
+    "Twilio.Preview.API.HostedNumbers.HostedNumberOrders.Request.ListQuery.Status": {
+      "action-required": "actionRequired",
+      "carrier-processing": "carrierProcessing",
+      "completed": "completed",
+      "failed": "failed",
+      "pending-loa": "pendingLoa",
+      "pending-verification": "pendingVerification",
+      "received": "received",
+      "testing": "testing",
+      "twilio-processing": "twilioProcessing",
+      "verified": "verified"
+    },
+    "Twilio.Preview.API.HostedNumbers.HostedNumberOrders.Request.Update.Status": {
+      "action-required": "actionRequired",
+      "carrier-processing": "carrierProcessing",
+      "completed": "completed",
+      "failed": "failed",
+      "pending-loa": "pendingLoa",
+      "pending-verification": "pendingVerification",
+      "received": "received",
+      "testing": "testing",
+      "twilio-processing": "twilioProcessing",
+      "verified": "verified"
+    },
+    "Twilio.Preview.API.HostedNumbers.HostedNumberOrders.Request.Update.VerificationType": {
+      "phone-bill": "phoneBill",
+      "phone-call": "phoneCall"
+    },
+    "Twilio.Preview.API.Wireless.Sims.Request.Update.CommandsCallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Preview.API.Wireless.Sims.Request.Update.SmsFallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Preview.API.Wireless.Sims.Request.Update.SmsMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Preview.API.Wireless.Sims.Request.Update.VoiceFallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Preview.API.Wireless.Sims.Request.Update.VoiceMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Preview.HostedNumbersAuthorizationDocument.Status": {
+      "canceled": "canceled",
+      "failed": "failed",
+      "opened": "opened",
+      "signed": "signed",
+      "signing": "signing"
+    },
+    "Twilio.Preview.HostedNumbersAuthorizationDocumentDependentHostedNumberOrder.Status": {
+      "action-required": "actionRequired",
+      "carrier-processing": "carrierProcessing",
+      "completed": "completed",
+      "failed": "failed",
+      "pending-loa": "pendingLoa",
+      "pending-verification": "pendingVerification",
+      "received": "received",
+      "testing": "testing",
+      "twilio-processing": "twilioProcessing",
+      "verified": "verified"
+    },
+    "Twilio.Preview.HostedNumbersAuthorizationDocumentDependentHostedNumberOrder.VerificationType": {
+      "phone-bill": "phoneBill",
+      "phone-call": "phoneCall"
+    },
+    "Twilio.Preview.HostedNumbersHostedNumberOrder.Status": {
+      "action-required": "actionRequired",
+      "carrier-processing": "carrierProcessing",
+      "completed": "completed",
+      "failed": "failed",
+      "pending-loa": "pendingLoa",
+      "pending-verification": "pendingVerification",
+      "received": "received",
+      "testing": "testing",
+      "twilio-processing": "twilioProcessing",
+      "verified": "verified"
+    },
+    "Twilio.Preview.HostedNumbersHostedNumberOrder.VerificationType": {
+      "phone-bill": "phoneBill",
+      "phone-call": "phoneCall"
+    },
+    "Twilio.Preview.WirelessSim.SmsFallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Preview.WirelessSim.SmsMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Preview.WirelessSim.VoiceFallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Preview.WirelessSim.VoiceMethod": {
+      "GET": "get",
+      "POST": "post"
+    }
+  },
+  "nested": [
+    "Twilio.Preview.API.HostedNumbers.AuthorizationDocuments.DependentHostedNumberOrders.Reply.List",
+    "Twilio.Preview.API.HostedNumbers.AuthorizationDocuments.DependentHostedNumberOrders.Reply.List.Meta",
+    "Twilio.Preview.API.HostedNumbers.AuthorizationDocuments.DependentHostedNumberOrders.Request.ListQuery",
+    "Twilio.Preview.API.HostedNumbers.AuthorizationDocuments.DependentHostedNumberOrders.Request.ListQuery.Status",
+    "Twilio.Preview.API.HostedNumbers.AuthorizationDocuments.Reply.List",
+    "Twilio.Preview.API.HostedNumbers.AuthorizationDocuments.Reply.List.Meta",
+    "Twilio.Preview.API.HostedNumbers.AuthorizationDocuments.Request.Create",
+    "Twilio.Preview.API.HostedNumbers.AuthorizationDocuments.Request.ListQuery",
+    "Twilio.Preview.API.HostedNumbers.AuthorizationDocuments.Request.ListQuery.Status",
+    "Twilio.Preview.API.HostedNumbers.AuthorizationDocuments.Request.Update",
+    "Twilio.Preview.API.HostedNumbers.AuthorizationDocuments.Request.Update.Status",
+    "Twilio.Preview.API.HostedNumbers.HostedNumberOrders.Reply.List",
+    "Twilio.Preview.API.HostedNumbers.HostedNumberOrders.Reply.List.Meta",
+    "Twilio.Preview.API.HostedNumbers.HostedNumberOrders.Request.Create",
+    "Twilio.Preview.API.HostedNumbers.HostedNumberOrders.Request.Create.SmsFallbackMethod",
+    "Twilio.Preview.API.HostedNumbers.HostedNumberOrders.Request.Create.SmsMethod",
+    "Twilio.Preview.API.HostedNumbers.HostedNumberOrders.Request.Create.StatusCallbackMethod",
+    "Twilio.Preview.API.HostedNumbers.HostedNumberOrders.Request.Create.VerificationType",
+    "Twilio.Preview.API.HostedNumbers.HostedNumberOrders.Request.ListQuery",
+    "Twilio.Preview.API.HostedNumbers.HostedNumberOrders.Request.ListQuery.Status",
+    "Twilio.Preview.API.HostedNumbers.HostedNumberOrders.Request.Update",
+    "Twilio.Preview.API.HostedNumbers.HostedNumberOrders.Request.Update.Status",
+    "Twilio.Preview.API.HostedNumbers.HostedNumberOrders.Request.Update.VerificationType",
+    "Twilio.Preview.API.Marketplace.AvailableAddOns.Extensions.Reply.List",
+    "Twilio.Preview.API.Marketplace.AvailableAddOns.Extensions.Reply.List.Meta",
+    "Twilio.Preview.API.Marketplace.AvailableAddOns.Extensions.Request.ListQuery",
+    "Twilio.Preview.API.Marketplace.AvailableAddOns.Reply.List",
+    "Twilio.Preview.API.Marketplace.AvailableAddOns.Reply.List.Meta",
+    "Twilio.Preview.API.Marketplace.AvailableAddOns.Request.ListQuery",
+    "Twilio.Preview.API.Marketplace.InstalledAddOns.Extensions.Reply.List",
+    "Twilio.Preview.API.Marketplace.InstalledAddOns.Extensions.Reply.List.Meta",
+    "Twilio.Preview.API.Marketplace.InstalledAddOns.Extensions.Request.ListQuery",
+    "Twilio.Preview.API.Marketplace.InstalledAddOns.Extensions.Request.Update",
+    "Twilio.Preview.API.Marketplace.InstalledAddOns.Reply.List",
+    "Twilio.Preview.API.Marketplace.InstalledAddOns.Reply.List.Meta",
+    "Twilio.Preview.API.Marketplace.InstalledAddOns.Request.Create",
+    "Twilio.Preview.API.Marketplace.InstalledAddOns.Request.ListQuery",
+    "Twilio.Preview.API.Marketplace.InstalledAddOns.Request.Update",
+    "Twilio.Preview.API.Wireless.Commands.Reply.List",
+    "Twilio.Preview.API.Wireless.Commands.Reply.List.Meta",
+    "Twilio.Preview.API.Wireless.Commands.Request.Create",
+    "Twilio.Preview.API.Wireless.Commands.Request.ListQuery",
+    "Twilio.Preview.API.Wireless.RatePlans.Reply.List",
+    "Twilio.Preview.API.Wireless.RatePlans.Reply.List.Meta",
+    "Twilio.Preview.API.Wireless.RatePlans.Request.Create",
+    "Twilio.Preview.API.Wireless.RatePlans.Request.ListQuery",
+    "Twilio.Preview.API.Wireless.RatePlans.Request.Update",
+    "Twilio.Preview.API.Wireless.Sims.Reply.List",
+    "Twilio.Preview.API.Wireless.Sims.Reply.List.Meta",
+    "Twilio.Preview.API.Wireless.Sims.Request.ListQuery",
+    "Twilio.Preview.API.Wireless.Sims.Request.Update",
+    "Twilio.Preview.API.Wireless.Sims.Request.Update.CommandsCallbackMethod",
+    "Twilio.Preview.API.Wireless.Sims.Request.Update.SmsFallbackMethod",
+    "Twilio.Preview.API.Wireless.Sims.Request.Update.SmsMethod",
+    "Twilio.Preview.API.Wireless.Sims.Request.Update.VoiceFallbackMethod",
+    "Twilio.Preview.API.Wireless.Sims.Request.Update.VoiceMethod",
+    "Twilio.Preview.API.Wireless.Sims.Usage.Request.GetQuery",
+    "Twilio.Preview.HostedNumbersAuthorizationDocument.Status",
+    "Twilio.Preview.HostedNumbersAuthorizationDocumentDependentHostedNumberOrder.Capabilities",
+    "Twilio.Preview.HostedNumbersAuthorizationDocumentDependentHostedNumberOrder.Status",
+    "Twilio.Preview.HostedNumbersAuthorizationDocumentDependentHostedNumberOrder.VerificationType",
+    "Twilio.Preview.HostedNumbersHostedNumberOrder.Capabilities",
+    "Twilio.Preview.HostedNumbersHostedNumberOrder.Status",
+    "Twilio.Preview.HostedNumbersHostedNumberOrder.VerificationType",
+    "Twilio.Preview.WirelessSim.SmsFallbackMethod",
+    "Twilio.Preview.WirelessSim.SmsMethod",
+    "Twilio.Preview.WirelessSim.VoiceFallbackMethod",
+    "Twilio.Preview.WirelessSim.VoiceMethod"
+  ],
+  "operations": {
+    "DELETE /HostedNumbers/AuthorizationDocuments/{SigningDocumentSid}": "hostedNumbers.authorizationDocuments.delete(signingDocumentSid:)",
+    "DELETE /HostedNumbers/HostedNumberOrders/{Sid}": "hostedNumbers.hostedNumberOrders.delete(sid:)",
+    "DELETE /marketplace/InstalledAddOns/{InstalledAddOnSid}": "marketplace.installedAddOns.delete(installedAddOnSid:)",
+    "DELETE /wireless/RatePlans/{Sid}": "wireless.ratePlans.delete(sid:)",
+    "GET /HostedNumbers/AuthorizationDocuments": "hostedNumbers.authorizationDocuments.list(_:)",
+    "GET /HostedNumbers/AuthorizationDocuments/{SigningDocumentSid}": "hostedNumbers.authorizationDocuments.get(signingDocumentSid:)",
+    "GET /HostedNumbers/AuthorizationDocuments/{SigningDocumentSid}/DependentHostedNumberOrders": "hostedNumbers.authorizationDocuments.dependentHostedNumberOrders.list(signingDocumentSid:_:)",
+    "GET /HostedNumbers/HostedNumberOrders": "hostedNumbers.hostedNumberOrders.list(_:)",
+    "GET /HostedNumbers/HostedNumberOrders/{Sid}": "hostedNumbers.hostedNumberOrders.get(sid:)",
+    "GET /marketplace/AvailableAddOns": "marketplace.availableAddOns.list(_:)",
+    "GET /marketplace/AvailableAddOns/{AvailableAddOnSid}": "marketplace.availableAddOns.get(availableAddOnSid:)",
+    "GET /marketplace/AvailableAddOns/{AvailableAddOnSid}/Extensions": "marketplace.availableAddOns.extensions.list(availableAddOnSid:_:)",
+    "GET /marketplace/AvailableAddOns/{AvailableAddOnSid}/Extensions/{Sid}": "marketplace.availableAddOns.extensions.get(availableAddOnSid:sid:)",
+    "GET /marketplace/InstalledAddOns": "marketplace.installedAddOns.list(_:)",
+    "GET /marketplace/InstalledAddOns/{InstalledAddOnSid}": "marketplace.installedAddOns.get(installedAddOnSid:)",
+    "GET /marketplace/InstalledAddOns/{InstalledAddOnSid}/Extensions": "marketplace.installedAddOns.extensions.list(installedAddOnSid:_:)",
+    "GET /marketplace/InstalledAddOns/{InstalledAddOnSid}/Extensions/{Sid}": "marketplace.installedAddOns.extensions.get(installedAddOnSid:sid:)",
+    "GET /wireless/Commands": "wireless.commands.list(_:)",
+    "GET /wireless/Commands/{Sid}": "wireless.commands.get(sid:)",
+    "GET /wireless/RatePlans": "wireless.ratePlans.list(_:)",
+    "GET /wireless/RatePlans/{Sid}": "wireless.ratePlans.get(sid:)",
+    "GET /wireless/Sims": "wireless.sims.list(_:)",
+    "GET /wireless/Sims/{SimSid}": "wireless.sims.get(simSid:)",
+    "GET /wireless/Sims/{SimSid}/Usage": "wireless.sims.usage.get(simSid:_:)",
+    "POST /HostedNumbers/AuthorizationDocuments": "hostedNumbers.authorizationDocuments.create(_:)",
+    "POST /HostedNumbers/AuthorizationDocuments/{SigningDocumentSid}": "hostedNumbers.authorizationDocuments.update(signingDocumentSid:_:)",
+    "POST /HostedNumbers/HostedNumberOrders": "hostedNumbers.hostedNumberOrders.create(_:)",
+    "POST /HostedNumbers/HostedNumberOrders/{Sid}": "hostedNumbers.hostedNumberOrders.update(sid:_:)",
+    "POST /marketplace/InstalledAddOns": "marketplace.installedAddOns.create(_:)",
+    "POST /marketplace/InstalledAddOns/{InstalledAddOnSid}": "marketplace.installedAddOns.update(installedAddOnSid:_:)",
+    "POST /marketplace/InstalledAddOns/{InstalledAddOnSid}/Extensions/{Sid}": "marketplace.installedAddOns.extensions.update(installedAddOnSid:sid:_:)",
+    "POST /wireless/Commands": "wireless.commands.create(_:)",
+    "POST /wireless/RatePlans": "wireless.ratePlans.create(_:)",
+    "POST /wireless/RatePlans/{Sid}": "wireless.ratePlans.update(sid:_:)",
+    "POST /wireless/Sims/{SimSid}": "wireless.sims.update(simSid:_:)"
+  },
+  "types": {
+    "preview.hosted_numbers.authorization_document": "HostedNumbersAuthorizationDocument",
+    "preview.hosted_numbers.authorization_document.dependent_hosted_number_order": "HostedNumbersAuthorizationDocumentDependentHostedNumberOrder",
+    "preview.hosted_numbers.hosted_number_order": "HostedNumbersHostedNumberOrder",
+    "preview.marketplace.available_add_on": "MarketplaceAvailableAddOn",
+    "preview.marketplace.available_add_on.available_add_on_extension": "MarketplaceAvailableAddOnExtension",
+    "preview.marketplace.installed_add_on": "MarketplaceInstalledAddOn",
+    "preview.marketplace.installed_add_on.installed_add_on_extension": "MarketplaceInstalledAddOnExtension",
+    "preview.wireless.command": "WirelessCommand",
+    "preview.wireless.rate_plan": "WirelessRatePlan",
+    "preview.wireless.sim": "WirelessSim",
+    "preview.wireless.sim.usage": "WirelessSimUsage"
+  }
+}

@@ -1,0 +1,403 @@
+{
+  "calls": {
+    "DELETE /v1/Webhooks/AuthProfiles/{authProfileId}": "v1.webhooks.authProfile(_:).delete",
+    "DELETE /v1/Webhooks/Rules/{ruleId}": "v1.webhooks.rule(_:).delete",
+    "DELETE /v1/Webhooks/Settings/{settingId}": "v1.webhooks.setting(_:).delete",
+    "DELETE /v1/Webhooks/SharedKeys/{sharedKeyId}": "v1.webhooks.sharedKey(_:).delete",
+    "GET /v1/Webhooks/AuthProfiles": "v1.webhooks.authProfiles.list",
+    "GET /v1/Webhooks/AuthProfiles/{authProfileId}": "v1.webhooks.authProfile(_:).get",
+    "GET /v1/Webhooks/EdgeZones": "v1.webhooks.edgeZones.list",
+    "GET /v1/Webhooks/Operations": "v1.webhooks.operations.list",
+    "GET /v1/Webhooks/Operations/{operationId}": "v1.webhooks.operation(_:).get",
+    "GET /v1/Webhooks/Rules": "v1.webhooks.rules.list",
+    "GET /v1/Webhooks/Rules/{ruleId}": "v1.webhooks.rule(_:).get",
+    "GET /v1/Webhooks/Settings": "v1.webhooks.settings.list",
+    "GET /v1/Webhooks/Settings/{settingId}": "v1.webhooks.setting(_:).get",
+    "GET /v1/Webhooks/SharedKeys": "v1.webhooks.sharedKeys.list",
+    "GET /v1/Webhooks/SharedKeys/{sharedKeyId}": "v1.webhooks.sharedKey(_:).get",
+    "PATCH /v1/Webhooks/AuthProfiles/{authProfileId}": "v1.webhooks.authProfile(_:).update",
+    "PATCH /v1/Webhooks/Rules/{ruleId}": "v1.webhooks.rule(_:).update",
+    "PATCH /v1/Webhooks/Settings/{settingId}": "v1.webhooks.setting(_:).update",
+    "PATCH /v1/Webhooks/SharedKeys/{sharedKeyId}": "v1.webhooks.sharedKey(_:).update",
+    "POST /v1/Webhooks/AuthProfiles": "v1.webhooks.authProfiles.create",
+    "POST /v1/Webhooks/Rules": "v1.webhooks.rules.create",
+    "POST /v1/Webhooks/Settings": "v1.webhooks.settings.create",
+    "POST /v1/Webhooks/SharedKeys": "v1.webhooks.sharedKeys.create",
+    "POST /v1/Webhooks/Tests": "v1.webhooks.tests.create"
+  },
+  "cases": {
+    "Twilio.Webhooks.API.V1.Webhooks.Operations.Request.ListQuery.Status": {
+      "CANCELLED": "cancelled",
+      "COMPLETED": "completed",
+      "FAILED": "failed",
+      "PENDING": "pending",
+      "RUNNING": "running"
+    },
+    "Twilio.Webhooks.API.V1.Webhooks.Settings.Request.ListQuery.TypeValue": {
+      "CUSTOMER": "customer",
+      "SYSTEM": "system"
+    },
+    "Twilio.Webhooks.API.V1.Webhooks.Tests.Request.Create.Method": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Webhooks.AccountAuthTokenSignature.Algorithm": {
+      "HMAC_SHA1": "hmacSha1",
+      "HMAC_SHA256": "hmacSha256"
+    },
+    "Twilio.Webhooks.AccountAuthTokenSignature.TypeValue": {
+      "ACCOUNT_AUTH_TOKEN": "accountAuthToken"
+    },
+    "Twilio.Webhooks.AuthProfile": {
+      "BasicAuthProfile": "basicAuthProfile",
+      "DigestAuthProfile": "digestAuthProfile",
+      "OAuth2AuthProfile": "oAuth2AuthProfile"
+    },
+    "Twilio.Webhooks.AuthProfileRef.Source": {
+      "REFERENCE": "reference"
+    },
+    "Twilio.Webhooks.AuthProfileSummary.TypeValue": {
+      "BASIC": "basic",
+      "DIGEST": "digest",
+      "OAUTH2": "oauth2"
+    },
+    "Twilio.Webhooks.AuthSetting": {
+      "AuthProfileRef": "authProfileRef",
+      "InlineAuth": "inlineAuth"
+    },
+    "Twilio.Webhooks.BasicAuthProfile.TypeValue": {
+      "BASIC": "basic"
+    },
+    "Twilio.Webhooks.BasicCredentials.Scheme": {
+      "BASIC": "basic"
+    },
+    "Twilio.Webhooks.DefaultRule.MatchType": {
+      "DEFAULT": "default"
+    },
+    "Twilio.Webhooks.DigestAuthProfile.TypeValue": {
+      "DIGEST": "digest"
+    },
+    "Twilio.Webhooks.DigestCredentials.Scheme": {
+      "DIGEST": "digest"
+    },
+    "Twilio.Webhooks.ExactMatchRule.MatchType": {
+      "EXACT_MATCH": "exactMatch"
+    },
+    "Twilio.Webhooks.InlineAuth.Source": {
+      "INLINE": "inline"
+    },
+    "Twilio.Webhooks.InlineAuth.Value": {
+      "BasicCredentials": "basicCredentials",
+      "DigestCredentials": "digestCredentials",
+      "NoCredentials": "noCredentials",
+      "OAuth2Credentials": "oAuth2Credentials"
+    },
+    "Twilio.Webhooks.NoCredentials.Scheme": {
+      "NONE": "none"
+    },
+    "Twilio.Webhooks.NoSignature.TypeValue": {
+      "NONE": "none"
+    },
+    "Twilio.Webhooks.OAuth2AuthProfile.ClientCredentialsAuthMethod": {
+      "CLIENT_SECRET_BASIC": "clientSecretBasic",
+      "CLIENT_SECRET_POST": "clientSecretPost"
+    },
+    "Twilio.Webhooks.OAuth2AuthProfile.TypeValue": {
+      "OAUTH2": "oauth2"
+    },
+    "Twilio.Webhooks.OAuth2Credentials.ClientCredentialsAuthMethod": {
+      "CLIENT_SECRET_BASIC": "clientSecretBasic",
+      "CLIENT_SECRET_POST": "clientSecretPost"
+    },
+    "Twilio.Webhooks.OAuth2Credentials.Scheme": {
+      "OAUTH2": "oauth2"
+    },
+    "Twilio.Webhooks.Operation.Status": {
+      "CANCELLED": "cancelled",
+      "COMPLETED": "completed",
+      "FAILED": "failed",
+      "PENDING": "pending",
+      "RUNNING": "running"
+    },
+    "Twilio.Webhooks.PatchDefaultRule.MatchType": {
+      "DEFAULT": "default"
+    },
+    "Twilio.Webhooks.PatchExactMatchRule.MatchType": {
+      "EXACT_MATCH": "exactMatch"
+    },
+    "Twilio.Webhooks.PatchPrefixMatchRule.MatchType": {
+      "PREFIX_MATCH": "prefixMatch"
+    },
+    "Twilio.Webhooks.PatchRule": {
+      "PatchDefaultRule": "patchDefaultRule",
+      "PatchExactMatchRule": "patchExactMatchRule",
+      "PatchMetadataOnlyRule": "patchMetadataOnlyRule",
+      "PatchPrefixMatchRule": "patchPrefixMatchRule"
+    },
+    "Twilio.Webhooks.PostAuthProfile": {
+      "PostBasicAuthProfile": "postBasicAuthProfile",
+      "PostDigestAuthProfile": "postDigestAuthProfile",
+      "PostOAuth2AuthProfile": "postOAuth2AuthProfile"
+    },
+    "Twilio.Webhooks.PostAuthSetting": {
+      "AuthProfileRef": "authProfileRef",
+      "PostInlineAuth": "postInlineAuth"
+    },
+    "Twilio.Webhooks.PostBasicAuthProfile.TypeValue": {
+      "BASIC": "basic"
+    },
+    "Twilio.Webhooks.PostBasicCredentials.Scheme": {
+      "BASIC": "basic"
+    },
+    "Twilio.Webhooks.PostDefaultRule.MatchType": {
+      "DEFAULT": "default"
+    },
+    "Twilio.Webhooks.PostDigestAuthProfile.TypeValue": {
+      "DIGEST": "digest"
+    },
+    "Twilio.Webhooks.PostDigestCredentials.Scheme": {
+      "DIGEST": "digest"
+    },
+    "Twilio.Webhooks.PostExactMatchRule.MatchType": {
+      "EXACT_MATCH": "exactMatch"
+    },
+    "Twilio.Webhooks.PostInlineAuth.Source": {
+      "INLINE": "inline"
+    },
+    "Twilio.Webhooks.PostInlineAuth.Value": {
+      "NoCredentials": "noCredentials",
+      "PostBasicCredentials": "postBasicCredentials",
+      "PostDigestCredentials": "postDigestCredentials",
+      "PostOAuth2Credentials": "postOAuth2Credentials"
+    },
+    "Twilio.Webhooks.PostOAuth2AuthProfile.ClientCredentialsAuthMethod": {
+      "CLIENT_SECRET_BASIC": "clientSecretBasic",
+      "CLIENT_SECRET_POST": "clientSecretPost"
+    },
+    "Twilio.Webhooks.PostOAuth2AuthProfile.TypeValue": {
+      "OAUTH2": "oauth2"
+    },
+    "Twilio.Webhooks.PostOAuth2Credentials.ClientCredentialsAuthMethod": {
+      "CLIENT_SECRET_BASIC": "clientSecretBasic",
+      "CLIENT_SECRET_POST": "clientSecretPost"
+    },
+    "Twilio.Webhooks.PostOAuth2Credentials.Scheme": {
+      "OAUTH2": "oauth2"
+    },
+    "Twilio.Webhooks.PostPrefixMatchRule.MatchType": {
+      "PREFIX_MATCH": "prefixMatch"
+    },
+    "Twilio.Webhooks.PostRule": {
+      "PostDefaultRule": "postDefaultRule",
+      "PostExactMatchRule": "postExactMatchRule",
+      "PostPrefixMatchRule": "postPrefixMatchRule"
+    },
+    "Twilio.Webhooks.PrefixMatchRule.MatchType": {
+      "PREFIX_MATCH": "prefixMatch"
+    },
+    "Twilio.Webhooks.RetryPolicy.RetryOn": {
+      "ALL": "all",
+      "CONNECTION_TIMEOUT": "connectionTimeout",
+      "HTTP_4XX": "http4Xx",
+      "HTTP_5XX": "http5Xx",
+      "READ_TIMEOUT": "readTimeout"
+    },
+    "Twilio.Webhooks.Rule": {
+      "DefaultRule": "defaultRule",
+      "ExactMatchRule": "exactMatchRule",
+      "PrefixMatchRule": "prefixMatchRule"
+    },
+    "Twilio.Webhooks.Setting.TypeValue": {
+      "CUSTOMER": "customer",
+      "SYSTEM": "system"
+    },
+    "Twilio.Webhooks.SharedKeySignature.Algorithm": {
+      "HMAC_SHA1": "hmacSha1",
+      "HMAC_SHA256": "hmacSha256"
+    },
+    "Twilio.Webhooks.SharedKeySignature.TypeValue": {
+      "SHARED_KEY": "sharedKey"
+    },
+    "Twilio.Webhooks.SignatureSetting": {
+      "AccountAuthTokenSignature": "accountAuthTokenSignature",
+      "NoSignature": "noSignature",
+      "SharedKeySignature": "sharedKeySignature"
+    },
+    "Twilio.Webhooks.TestDeliveryResult.Outcome": {
+      "DELIVERED": "delivered",
+      "FAILED": "failed"
+    }
+  },
+  "nested": [
+    "Twilio.Webhooks.API.V1.Webhooks.AuthProfiles.Reply.CreateHeaders",
+    "Twilio.Webhooks.API.V1.Webhooks.AuthProfiles.Reply.CreateHeaders.Values",
+    "Twilio.Webhooks.API.V1.Webhooks.AuthProfiles.Request.CreateHeaders",
+    "Twilio.Webhooks.API.V1.Webhooks.AuthProfiles.Request.CreateHeaders.Values",
+    "Twilio.Webhooks.API.V1.Webhooks.AuthProfiles.Request.ListQuery",
+    "Twilio.Webhooks.API.V1.Webhooks.AuthProfiles.Request.Update",
+    "Twilio.Webhooks.API.V1.Webhooks.EdgeZones.Request.ListQuery",
+    "Twilio.Webhooks.API.V1.Webhooks.Operations.Request.ListQuery",
+    "Twilio.Webhooks.API.V1.Webhooks.Operations.Request.ListQuery.Status",
+    "Twilio.Webhooks.API.V1.Webhooks.Rules.Reply.CreateHeaders",
+    "Twilio.Webhooks.API.V1.Webhooks.Rules.Reply.CreateHeaders.Values",
+    "Twilio.Webhooks.API.V1.Webhooks.Rules.Reply.DeleteHeaders",
+    "Twilio.Webhooks.API.V1.Webhooks.Rules.Reply.DeleteHeaders.Values",
+    "Twilio.Webhooks.API.V1.Webhooks.Rules.Reply.UpdateHeaders",
+    "Twilio.Webhooks.API.V1.Webhooks.Rules.Reply.UpdateHeaders.Values",
+    "Twilio.Webhooks.API.V1.Webhooks.Rules.Request.CreateHeaders",
+    "Twilio.Webhooks.API.V1.Webhooks.Rules.Request.CreateHeaders.Values",
+    "Twilio.Webhooks.API.V1.Webhooks.Rules.Request.DeleteHeaders",
+    "Twilio.Webhooks.API.V1.Webhooks.Rules.Request.DeleteHeaders.Values",
+    "Twilio.Webhooks.API.V1.Webhooks.Rules.Request.ListQuery",
+    "Twilio.Webhooks.API.V1.Webhooks.Rules.Request.UpdateHeaders",
+    "Twilio.Webhooks.API.V1.Webhooks.Rules.Request.UpdateHeaders.Values",
+    "Twilio.Webhooks.API.V1.Webhooks.Settings.Reply.CreateHeaders",
+    "Twilio.Webhooks.API.V1.Webhooks.Settings.Reply.CreateHeaders.Values",
+    "Twilio.Webhooks.API.V1.Webhooks.Settings.Request.Create",
+    "Twilio.Webhooks.API.V1.Webhooks.Settings.Request.CreateHeaders",
+    "Twilio.Webhooks.API.V1.Webhooks.Settings.Request.CreateHeaders.Values",
+    "Twilio.Webhooks.API.V1.Webhooks.Settings.Request.ListQuery",
+    "Twilio.Webhooks.API.V1.Webhooks.Settings.Request.ListQuery.TypeValue",
+    "Twilio.Webhooks.API.V1.Webhooks.Settings.Request.Update",
+    "Twilio.Webhooks.API.V1.Webhooks.SharedKeys.Reply.CreateHeaders",
+    "Twilio.Webhooks.API.V1.Webhooks.SharedKeys.Reply.CreateHeaders.Values",
+    "Twilio.Webhooks.API.V1.Webhooks.SharedKeys.Request.Create",
+    "Twilio.Webhooks.API.V1.Webhooks.SharedKeys.Request.CreateHeaders",
+    "Twilio.Webhooks.API.V1.Webhooks.SharedKeys.Request.CreateHeaders.Values",
+    "Twilio.Webhooks.API.V1.Webhooks.SharedKeys.Request.ListQuery",
+    "Twilio.Webhooks.API.V1.Webhooks.SharedKeys.Request.Update",
+    "Twilio.Webhooks.API.V1.Webhooks.Tests.Request.Create",
+    "Twilio.Webhooks.API.V1.Webhooks.Tests.Request.Create.Method",
+    "Twilio.Webhooks.AccountAuthTokenSignature.Algorithm",
+    "Twilio.Webhooks.AccountAuthTokenSignature.TypeValue",
+    "Twilio.Webhooks.AuthProfileRef.Source",
+    "Twilio.Webhooks.AuthProfileSummary.TypeValue",
+    "Twilio.Webhooks.BasicAuthProfile.TypeValue",
+    "Twilio.Webhooks.BasicCredentials.Scheme",
+    "Twilio.Webhooks.DefaultRule.MatchType",
+    "Twilio.Webhooks.DigestAuthProfile.TypeValue",
+    "Twilio.Webhooks.DigestCredentials.Scheme",
+    "Twilio.Webhooks.ExactMatchRule.MatchType",
+    "Twilio.Webhooks.InlineAuth.Source",
+    "Twilio.Webhooks.InlineAuth.Value",
+    "Twilio.Webhooks.NoCredentials.Scheme",
+    "Twilio.Webhooks.NoSignature.TypeValue",
+    "Twilio.Webhooks.OAuth2AuthProfile.ClientCredentialsAuthMethod",
+    "Twilio.Webhooks.OAuth2AuthProfile.TypeValue",
+    "Twilio.Webhooks.OAuth2Credentials.ClientCredentialsAuthMethod",
+    "Twilio.Webhooks.OAuth2Credentials.Scheme",
+    "Twilio.Webhooks.Operation.Status",
+    "Twilio.Webhooks.PatchDefaultRule.MatchType",
+    "Twilio.Webhooks.PatchExactMatchRule.MatchType",
+    "Twilio.Webhooks.PatchPrefixMatchRule.MatchType",
+    "Twilio.Webhooks.PostBasicAuthProfile.TypeValue",
+    "Twilio.Webhooks.PostBasicCredentials.Scheme",
+    "Twilio.Webhooks.PostDefaultRule.MatchType",
+    "Twilio.Webhooks.PostDigestAuthProfile.TypeValue",
+    "Twilio.Webhooks.PostDigestCredentials.Scheme",
+    "Twilio.Webhooks.PostExactMatchRule.MatchType",
+    "Twilio.Webhooks.PostInlineAuth.Source",
+    "Twilio.Webhooks.PostInlineAuth.Value",
+    "Twilio.Webhooks.PostOAuth2AuthProfile.ClientCredentialsAuthMethod",
+    "Twilio.Webhooks.PostOAuth2AuthProfile.TypeValue",
+    "Twilio.Webhooks.PostOAuth2Credentials.ClientCredentialsAuthMethod",
+    "Twilio.Webhooks.PostOAuth2Credentials.Scheme",
+    "Twilio.Webhooks.PostPrefixMatchRule.MatchType",
+    "Twilio.Webhooks.PrefixMatchRule.MatchType",
+    "Twilio.Webhooks.RetryPolicy.RetryOn",
+    "Twilio.Webhooks.Setting.TypeValue",
+    "Twilio.Webhooks.SharedKeySignature.Algorithm",
+    "Twilio.Webhooks.SharedKeySignature.TypeValue",
+    "Twilio.Webhooks.TestDeliveryResult.Outcome",
+    "Twilio.Webhooks.TestDeliveryResult.Response",
+    "Twilio.Webhooks.TestDeliveryResult.Timing"
+  ],
+  "operations": {
+    "DELETE /v1/Webhooks/AuthProfiles/{authProfileId}": "v1.webhooks.authProfiles.delete(authProfileId:)",
+    "DELETE /v1/Webhooks/Rules/{ruleId}": "v1.webhooks.rules.delete(ruleId:_:)",
+    "DELETE /v1/Webhooks/Settings/{settingId}": "v1.webhooks.settings.delete(settingId:)",
+    "DELETE /v1/Webhooks/SharedKeys/{sharedKeyId}": "v1.webhooks.sharedKeys.delete(sharedKeyId:)",
+    "GET /v1/Webhooks/AuthProfiles": "v1.webhooks.authProfiles.list(_:)",
+    "GET /v1/Webhooks/AuthProfiles/{authProfileId}": "v1.webhooks.authProfiles.get(authProfileId:)",
+    "GET /v1/Webhooks/EdgeZones": "v1.webhooks.edgeZones.list(_:)",
+    "GET /v1/Webhooks/Operations": "v1.webhooks.operations.list(_:)",
+    "GET /v1/Webhooks/Operations/{operationId}": "v1.webhooks.operations.get(operationId:)",
+    "GET /v1/Webhooks/Rules": "v1.webhooks.rules.list(_:)",
+    "GET /v1/Webhooks/Rules/{ruleId}": "v1.webhooks.rules.get(ruleId:)",
+    "GET /v1/Webhooks/Settings": "v1.webhooks.settings.list(_:)",
+    "GET /v1/Webhooks/Settings/{settingId}": "v1.webhooks.settings.get(settingId:)",
+    "GET /v1/Webhooks/SharedKeys": "v1.webhooks.sharedKeys.list(_:)",
+    "GET /v1/Webhooks/SharedKeys/{sharedKeyId}": "v1.webhooks.sharedKeys.get(sharedKeyId:)",
+    "PATCH /v1/Webhooks/AuthProfiles/{authProfileId}": "v1.webhooks.authProfiles.update(authProfileId:_:)",
+    "PATCH /v1/Webhooks/Rules/{ruleId}": "v1.webhooks.rules.update(ruleId:_:_:)",
+    "PATCH /v1/Webhooks/Settings/{settingId}": "v1.webhooks.settings.update(settingId:_:)",
+    "PATCH /v1/Webhooks/SharedKeys/{sharedKeyId}": "v1.webhooks.sharedKeys.update(sharedKeyId:_:)",
+    "POST /v1/Webhooks/AuthProfiles": "v1.webhooks.authProfiles.create(_:_:)",
+    "POST /v1/Webhooks/Rules": "v1.webhooks.rules.create(_:_:)",
+    "POST /v1/Webhooks/Settings": "v1.webhooks.settings.create(_:_:)",
+    "POST /v1/Webhooks/SharedKeys": "v1.webhooks.sharedKeys.create(_:_:)",
+    "POST /v1/Webhooks/Tests": "v1.webhooks.tests.create(_:)"
+  },
+  "types": {
+    "AccountAuthTokenSignature": "AccountAuthTokenSignature",
+    "AuthProfile": "AuthProfile",
+    "AuthProfileList": "AuthProfileList",
+    "AuthProfileRef": "AuthProfileRef",
+    "AuthProfileSummary": "AuthProfileSummary",
+    "AuthSetting": "AuthSetting",
+    "BasicAuthProfile": "BasicAuthProfile",
+    "BasicCredentials": "BasicCredentials",
+    "ConnectionSetting": "ConnectionSetting",
+    "DefaultRule": "DefaultRule",
+    "DigestAuthProfile": "DigestAuthProfile",
+    "DigestCredentials": "DigestCredentials",
+    "EdgeLocation": "EdgeLocation",
+    "EdgeZone": "EdgeZone",
+    "EdgeZones": "EdgeZones",
+    "EdgeZonesList": "EdgeZonesList",
+    "ExactMatchRule": "ExactMatchRule",
+    "InlineAuth": "InlineAuth",
+    "NoCredentials": "NoCredentials",
+    "NoSignature": "NoSignature",
+    "OAuth2AuthProfile": "OAuth2AuthProfile",
+    "OAuth2Credentials": "OAuth2Credentials",
+    "Operation": "Operation",
+    "OperationError": "OperationError",
+    "OperationsList": "OperationsList",
+    "PaginationMeta": "PaginationMeta",
+    "PatchDefaultRule": "PatchDefaultRule",
+    "PatchExactMatchRule": "PatchExactMatchRule",
+    "PatchMetadataOnlyRule": "PatchMetadataOnlyRule",
+    "PatchPrefixMatchRule": "PatchPrefixMatchRule",
+    "PatchRule": "PatchRule",
+    "PostAuthProfile": "PostAuthProfile",
+    "PostAuthSetting": "PostAuthSetting",
+    "PostBasicAuthProfile": "PostBasicAuthProfile",
+    "PostBasicCredentials": "PostBasicCredentials",
+    "PostDefaultRule": "PostDefaultRule",
+    "PostDigestAuthProfile": "PostDigestAuthProfile",
+    "PostDigestCredentials": "PostDigestCredentials",
+    "PostExactMatchRule": "PostExactMatchRule",
+    "PostInlineAuth": "PostInlineAuth",
+    "PostOAuth2AuthProfile": "PostOAuth2AuthProfile",
+    "PostOAuth2Credentials": "PostOAuth2Credentials",
+    "PostPrefixMatchRule": "PostPrefixMatchRule",
+    "PostRule": "PostRule",
+    "PrefixMatchRule": "PrefixMatchRule",
+    "RetryPolicy": "RetryPolicy",
+    "Rule": "Rule",
+    "RuleOperationResponse": "RuleOperationResponse",
+    "RulesList": "RulesList",
+    "Setting": "Setting",
+    "SettingReference": "SettingReference",
+    "SettingsList": "SettingsList",
+    "SharedKey": "SharedKey",
+    "SharedKeySignature": "SharedKeySignature",
+    "SharedKeySummary": "SharedKeySummary",
+    "SharedKeyWithSecret": "SharedKeyWithSecret",
+    "SharedKeysList": "SharedKeysList",
+    "SignatureSetting": "SignatureSetting",
+    "TestDeliveryResult": "TestDeliveryResult",
+    "TestResult": "TestResult"
+  }
+}

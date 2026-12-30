@@ -1,0 +1,65 @@
+{
+  "namespace": "Twilio.Voice",
+  "outer": "Twilio",
+  "module": "Twilio API Voice",
+  "typesModule": "Twilio API Voice Types",
+  "paths": {
+    "/v1/ConnectionPolicies/{Sid}": "/v1/ConnectionPolicies/{ConnectionPolicySid}"
+  },
+  "prefixes": {
+    "voice.v1.": ""
+  },
+  "types": {
+    "voice.v1.connection_policy.connection_policy_target": "ConnectionPolicyTarget",
+    "voice.v1.dialing_permissions.dialing_permissions_country": "DialingPermissionsCountry",
+    "voice.v1.dialing_permissions.dialing_permissions_country-instance": "DialingPermissionsCountryInstance",
+    "voice.v1.dialing_permissions.dialing_permissions_country_bulk_update": "DialingPermissionsCountryBulkUpdate",
+    "voice.v1.dialing_permissions.dialing_permissions_country.dialing_permissions_hrs_prefixes": "DialingPermissionsCountryDialingPermissionsHrsPrefixes",
+    "voice.v1.dialing_permissions.dialing_permissions_settings": "DialingPermissionsSettings"
+  },
+  "steps": {
+    "/v1/Archives/{Date}": "archive",
+    "/v1/Archives/{Date}/Calls/{Sid}": "call",
+    "/v1/ByocTrunks/{Sid}": "byocTrunk",
+    "/v1/ConnectionPolicies/{ConnectionPolicySid}": "connectionPolicy",
+    "/v1/ConnectionPolicies/{ConnectionPolicySid}/Targets/{Sid}": "target",
+    "/v1/DialingPermissions/Countries/{IsoCode}": "country",
+    "/v1/IpRecords/{Sid}": "ipRecord",
+    "/v1/SourceIpMappings/{Sid}": "sourceIpMapping"
+  },
+  "operations": {
+    "POST /v1/ByocTrunks": "create",
+    "GET /v1/ByocTrunks": "list",
+    "GET /v1/ByocTrunks/{Sid}": "get",
+    "POST /v1/ByocTrunks/{Sid}": "update",
+    "POST /v1/ConnectionPolicies": "create",
+    "GET /v1/ConnectionPolicies": "list",
+    "GET /v1/ConnectionPolicies/{ConnectionPolicySid}": "get",
+    "POST /v1/ConnectionPolicies/{ConnectionPolicySid}": "update",
+    "POST /v1/ConnectionPolicies/{ConnectionPolicySid}/Targets": "create",
+    "GET /v1/ConnectionPolicies/{ConnectionPolicySid}/Targets": "list",
+    "GET /v1/ConnectionPolicies/{ConnectionPolicySid}/Targets/{Sid}": "get",
+    "POST /v1/ConnectionPolicies/{ConnectionPolicySid}/Targets/{Sid}": "update",
+    "GET /v1/DialingPermissions/Countries/{IsoCode}": "get",
+    "GET /v1/DialingPermissions/Countries": "list",
+    "POST /v1/DialingPermissions/BulkCountryUpdates": "create",
+    "GET /v1/DialingPermissions/Countries/{IsoCode}/HighRiskSpecialPrefixes": "list",
+    "GET /v1/Settings": "get",
+    "POST /v1/Settings": "update",
+    "POST /v1/IpRecords": "create",
+    "GET /v1/IpRecords": "list",
+    "GET /v1/IpRecords/{Sid}": "get",
+    "POST /v1/IpRecords/{Sid}": "update",
+    "POST /v1/SourceIpMappings": "create",
+    "GET /v1/SourceIpMappings": "list",
+    "GET /v1/SourceIpMappings/{Sid}": "get",
+    "POST /v1/SourceIpMappings/{Sid}": "update"
+  },
+  "omitted": [
+    "Access-Control-Allow-Origin",
+    "Access-Control-Allow-Methods",
+    "Access-Control-Allow-Headers",
+    "Access-Control-Allow-Credentials",
+    "Access-Control-Expose-Headers"
+  ]
+}

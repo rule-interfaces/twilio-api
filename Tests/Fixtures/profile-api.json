@@ -1,0 +1,483 @@
+{
+  "namespace": "Twilio",
+  "outer": "Twilio",
+  "module": "Twilio API",
+  "typesModule": "Twilio API Types",
+  "root": "/2010-04-01",
+  "spelling": {
+    "ending": ".json"
+  },
+  "paths": {
+    "/2010-04-01/Accounts/{Sid}.json": "/2010-04-01/Accounts/{AccountSid}.json",
+    "/2010-04-01/Accounts/{AccountSid}/Addresses/{Sid}.json": "/2010-04-01/Accounts/{AccountSid}/Addresses/{AddressSid}.json",
+    "/2010-04-01/Accounts/{AccountSid}/Calls/{Sid}.json": "/2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}.json",
+    "/2010-04-01/Accounts/{AccountSid}/Conferences/{Sid}.json": "/2010-04-01/Accounts/{AccountSid}/Conferences/{ConferenceSid}.json",
+    "/2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers/{Sid}.json": "/2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers/{ResourceSid}.json",
+    "/2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers/{ResourceSid}/AssignedAddOns/{Sid}.json": "/2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers/{ResourceSid}/AssignedAddOns/{AssignedAddOnSid}.json",
+    "/2010-04-01/Accounts/{AccountSid}/Messages/{Sid}.json": "/2010-04-01/Accounts/{AccountSid}/Messages/{MessageSid}.json",
+    "/2010-04-01/Accounts/{AccountSid}/Queues/{Sid}.json": "/2010-04-01/Accounts/{AccountSid}/Queues/{QueueSid}.json",
+    "/2010-04-01/Accounts/{AccountSid}/Recordings/{Sid}.json": "/2010-04-01/Accounts/{AccountSid}/Recordings/{RecordingSid}.json",
+    "/2010-04-01/Accounts/{AccountSid}/Recordings/{ReferenceSid}/AddOnResults/{Sid}.json": "/2010-04-01/Accounts/{AccountSid}/Recordings/{RecordingSid}/AddOnResults/{AddOnResultSid}.json",
+    "/2010-04-01/Accounts/{AccountSid}/Recordings/{ReferenceSid}/AddOnResults.json": "/2010-04-01/Accounts/{AccountSid}/Recordings/{RecordingSid}/AddOnResults.json",
+    "/2010-04-01/Accounts/{AccountSid}/Recordings/{ReferenceSid}/AddOnResults/{AddOnResultSid}/Payloads/{Sid}.json": "/2010-04-01/Accounts/{AccountSid}/Recordings/{RecordingSid}/AddOnResults/{AddOnResultSid}/Payloads/{PayloadSid}.json",
+    "/2010-04-01/Accounts/{AccountSid}/Recordings/{ReferenceSid}/AddOnResults/{AddOnResultSid}/Payloads.json": "/2010-04-01/Accounts/{AccountSid}/Recordings/{RecordingSid}/AddOnResults/{AddOnResultSid}/Payloads.json",
+    "/2010-04-01/Accounts/{AccountSid}/Recordings/{ReferenceSid}/AddOnResults/{AddOnResultSid}/Payloads/{PayloadSid}/Data.json": "/2010-04-01/Accounts/{AccountSid}/Recordings/{RecordingSid}/AddOnResults/{AddOnResultSid}/Payloads/{PayloadSid}/Data.json",
+    "/2010-04-01/Accounts/{AccountSid}/SIP/CredentialLists/{Sid}.json": "/2010-04-01/Accounts/{AccountSid}/SIP/CredentialLists/{CredentialListSid}.json",
+    "/2010-04-01/Accounts/{AccountSid}/SIP/Domains/{Sid}.json": "/2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}.json",
+    "/2010-04-01/Accounts/{AccountSid}/SIP/IpAccessControlLists/{Sid}.json": "/2010-04-01/Accounts/{AccountSid}/SIP/IpAccessControlLists/{IpAccessControlListSid}.json"
+  },
+  "prefixes": {
+    "api.v2010.account.": "",
+    "api.v2010.": ""
+  },
+  "types": {
+    "api.v2010.account.call.call_event": "CallEvent",
+    "api.v2010.account.call.call_notification": "CallNotification",
+    "api.v2010.account.call.call_notification-instance": "CallNotificationInstance",
+    "api.v2010.account.call.call_recording": "CallRecording",
+    "api.v2010.account.conference.conference_recording": "ConferenceRecording",
+    "api.v2010.account.incoming_phone_number.incoming_phone_number_assigned_add_on": "IncomingPhoneNumberAssignedAddOn",
+    "api.v2010.account.incoming_phone_number.incoming_phone_number_assigned_add_on.incoming_phone_number_assigned_add_on_extension": "IncomingPhoneNumberAssignedAddOnExtension",
+    "api.v2010.account.incoming_phone_number.incoming_phone_number_local": "IncomingPhoneNumberLocal",
+    "api.v2010.account.incoming_phone_number.incoming_phone_number_mobile": "IncomingPhoneNumberMobile",
+    "api.v2010.account.incoming_phone_number.incoming_phone_number_toll_free": "IncomingPhoneNumberTollFree",
+    "api.v2010.account.message.message_feedback": "MessageFeedback",
+    "api.v2010.account.recording.recording_add_on_result": "RecordingAddOnResult",
+    "api.v2010.account.recording.recording_add_on_result.recording_add_on_result_payload": "RecordingAddOnResultPayload",
+    "api.v2010.account.recording.recording_add_on_result.recording_add_on_result_payload.recording_add_on_result_payload_data": "RecordingAddOnResultPayloadData",
+    "api.v2010.account.recording.recording_transcription": "RecordingTranscription",
+    "api.v2010.account.sip.sip_domain.sip_auth.sip_auth_calls.sip_auth_calls_credential_list_mapping": "SipDomainSipAuthCallsCredentialListMapping",
+    "api.v2010.account.sip.sip_domain.sip_auth.sip_auth_calls.sip_auth_calls_ip_access_control_list_mapping": "SipDomainSipAuthCallsIpAccessControlListMapping",
+    "api.v2010.account.sip.sip_domain.sip_auth.sip_auth_registrations.sip_auth_registrations_credential_list_mapping": "SipDomainSipAuthRegistrationsCredentialListMapping",
+    "api.v2010.account.sip.sip_credential_list.sip_credential": "SipCredentialListSipCredential",
+    "api.v2010.account.sip.sip_credential_list": "SipCredentialList",
+    "api.v2010.account.sip.sip_domain.sip_credential_list_mapping": "SipDomainSipCredentialListMapping",
+    "api.v2010.account.sip.sip_domain": "SipDomain",
+    "api.v2010.account.sip.sip_ip_access_control_list": "SipIpAccessControlList",
+    "api.v2010.account.sip.sip_domain.sip_ip_access_control_list_mapping": "SipDomainSipIpAccessControlListMapping",
+    "api.v2010.account.sip.sip_ip_access_control_list.sip_ip_address": "SipIpAccessControlListSipIpAddress",
+    "api.v2010.account.usage.usage_record": "UsageRecord",
+    "api.v2010.account.usage.usage_record.usage_record_all_time": "UsageRecordAllTime",
+    "api.v2010.account.usage.usage_record.usage_record_daily": "UsageRecordDaily",
+    "api.v2010.account.usage.usage_record.usage_record_last_month": "UsageRecordLastMonth",
+    "api.v2010.account.usage.usage_record.usage_record_monthly": "UsageRecordMonthly",
+    "api.v2010.account.usage.usage_record.usage_record_this_month": "UsageRecordThisMonth",
+    "api.v2010.account.usage.usage_record.usage_record_today": "UsageRecordToday",
+    "api.v2010.account.usage.usage_record.usage_record_yearly": "UsageRecordYearly",
+    "api.v2010.account.usage.usage_record.usage_record_yesterday": "UsageRecordYesterday",
+    "api.v2010.account.usage.usage_trigger": "UsageTrigger",
+    "api.v2010.account.available_phone_number_country.available_phone_number_local": "AvailablePhoneNumberLocal",
+    "api.v2010.account.available_phone_number_country.available_phone_number_machine_to_machine": "AvailablePhoneNumberMachineToMachine",
+    "api.v2010.account.available_phone_number_country.available_phone_number_mobile": "AvailablePhoneNumberMobile",
+    "api.v2010.account.available_phone_number_country.available_phone_number_national": "AvailablePhoneNumberNational",
+    "api.v2010.account.available_phone_number_country.available_phone_number_shared_cost": "AvailablePhoneNumberSharedCost",
+    "api.v2010.account.available_phone_number_country.available_phone_number_toll_free": "AvailablePhoneNumberTollFree",
+    "api.v2010.account.available_phone_number_country.available_phone_number_voip": "AvailablePhoneNumberVoip"
+  },
+  "steps": {
+    "/2010-04-01/Accounts/{AccountSid}": "account",
+    "/2010-04-01/Accounts/{AccountSid}/Addresses/{AddressSid}": "address",
+    "/2010-04-01/Accounts/{AccountSid}/Applications/{Sid}": "application",
+    "/2010-04-01/Accounts/{AccountSid}/AuthorizedConnectApps/{ConnectAppSid}": "authorizedConnectApp",
+    "/2010-04-01/Accounts/{AccountSid}/AvailablePhoneNumbers/{CountryCode}": "availablePhoneNumber",
+    "/2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}": "call",
+    "/2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Notifications/{Sid}": "notification",
+    "/2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Recordings/{Sid}": "recording",
+    "/2010-04-01/Accounts/{AccountSid}/Conferences/{ConferenceSid}": "conference",
+    "/2010-04-01/Accounts/{AccountSid}/Conferences/{ConferenceSid}/Recordings/{Sid}": "recording",
+    "/2010-04-01/Accounts/{AccountSid}/ConnectApps/{Sid}": "connectApp",
+    "/2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers/{ResourceSid}": "incomingPhoneNumber",
+    "/2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers/{ResourceSid}/AssignedAddOns/{AssignedAddOnSid}": "assignedAddOn",
+    "/2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers/{ResourceSid}/AssignedAddOns/{AssignedAddOnSid}/Extensions/{Sid}": "extension",
+    "/2010-04-01/Accounts/{AccountSid}/Keys/{Sid}": "key",
+    "/2010-04-01/Accounts/{AccountSid}/Messages/{MessageSid}": "message",
+    "/2010-04-01/Accounts/{AccountSid}/Messages/{MessageSid}/Media/{Sid}": "media",
+    "/2010-04-01/Accounts/{AccountSid}/Queues/{QueueSid}": "queue",
+    "/2010-04-01/Accounts/{AccountSid}/Queues/{QueueSid}/Members/{CallSid}": "member",
+    "/2010-04-01/Accounts/{AccountSid}/Notifications/{Sid}": "notification",
+    "/2010-04-01/Accounts/{AccountSid}/OutgoingCallerIds/{Sid}": "outgoingCallerId",
+    "/2010-04-01/Accounts/{AccountSid}/Conferences/{ConferenceSid}/Participants/{CallSid}": "participant",
+    "/2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Payments/{Sid}": "payment",
+    "/2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Transcriptions/{Sid}": "transcription",
+    "/2010-04-01/Accounts/{AccountSid}/Recordings/{RecordingSid}": "recording",
+    "/2010-04-01/Accounts/{AccountSid}/Recordings/{RecordingSid}/AddOnResults/{AddOnResultSid}": "addOnResult",
+    "/2010-04-01/Accounts/{AccountSid}/Recordings/{RecordingSid}/AddOnResults/{AddOnResultSid}/Payloads/{PayloadSid}": "payload",
+    "/2010-04-01/Accounts/{AccountSid}/Recordings/{RecordingSid}/Transcriptions/{Sid}": "transcription",
+    "/2010-04-01/Accounts/{AccountSid}/SMS/ShortCodes/{Sid}": "shortCode",
+    "/2010-04-01/Accounts/{AccountSid}/SigningKeys/{Sid}": "signingKey",
+    "/2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}": "domain",
+    "/2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/Auth/Calls/CredentialListMappings/{Sid}": "credentialListMapping",
+    "/2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/Auth/Calls/IpAccessControlListMappings/{Sid}": "ipAccessControlListMapping",
+    "/2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/Auth/Registrations/CredentialListMappings/{Sid}": "credentialListMapping",
+    "/2010-04-01/Accounts/{AccountSid}/SIP/CredentialLists/{CredentialListSid}": "credentialList",
+    "/2010-04-01/Accounts/{AccountSid}/SIP/CredentialLists/{CredentialListSid}/Credentials/{Sid}": "credential",
+    "/2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/CredentialListMappings/{Sid}": "credentialListMapping",
+    "/2010-04-01/Accounts/{AccountSid}/SIP/IpAccessControlLists/{IpAccessControlListSid}": "ipAccessControlList",
+    "/2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/IpAccessControlListMappings/{Sid}": "ipAccessControlListMapping",
+    "/2010-04-01/Accounts/{AccountSid}/SIP/IpAccessControlLists/{IpAccessControlListSid}/IpAddresses/{Sid}": "ipAddress",
+    "/2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Siprec/{Sid}": "siprec",
+    "/2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Streams/{Sid}": "stream",
+    "/2010-04-01/Accounts/{AccountSid}/Transcriptions/{Sid}": "transcription",
+    "/2010-04-01/Accounts/{AccountSid}/Usage/Triggers/{Sid}": "trigger",
+    "/2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/UserDefinedMessageSubscriptions/{Sid}": "userDefinedMessageSubscription"
+  },
+  "operations": {
+    "POST /2010-04-01/Accounts.json": "create",
+    "GET /2010-04-01/Accounts.json": "list",
+    "GET /2010-04-01/Accounts/{AccountSid}.json": "get",
+    "POST /2010-04-01/Accounts/{AccountSid}.json": "update",
+    "POST /2010-04-01/Accounts/{AccountSid}/Addresses.json": "create",
+    "GET /2010-04-01/Accounts/{AccountSid}/Addresses.json": "list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Addresses/{AddressSid}.json": "get",
+    "POST /2010-04-01/Accounts/{AccountSid}/Addresses/{AddressSid}.json": "update",
+    "POST /2010-04-01/Accounts/{AccountSid}/Applications.json": "create",
+    "GET /2010-04-01/Accounts/{AccountSid}/Applications.json": "list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Applications/{Sid}.json": "get",
+    "POST /2010-04-01/Accounts/{AccountSid}/Applications/{Sid}.json": "update",
+    "GET /2010-04-01/Accounts/{AccountSid}/AuthorizedConnectApps/{ConnectAppSid}.json": "get",
+    "GET /2010-04-01/Accounts/{AccountSid}/AuthorizedConnectApps.json": "list",
+    "GET /2010-04-01/Accounts/{AccountSid}/AvailablePhoneNumbers.json": "list",
+    "GET /2010-04-01/Accounts/{AccountSid}/AvailablePhoneNumbers/{CountryCode}.json": "get",
+    "GET /2010-04-01/Accounts/{AccountSid}/AvailablePhoneNumbers/{CountryCode}/Local.json": "list",
+    "GET /2010-04-01/Accounts/{AccountSid}/AvailablePhoneNumbers/{CountryCode}/MachineToMachine.json": "list",
+    "GET /2010-04-01/Accounts/{AccountSid}/AvailablePhoneNumbers/{CountryCode}/Mobile.json": "list",
+    "GET /2010-04-01/Accounts/{AccountSid}/AvailablePhoneNumbers/{CountryCode}/National.json": "list",
+    "GET /2010-04-01/Accounts/{AccountSid}/AvailablePhoneNumbers/{CountryCode}/SharedCost.json": "list",
+    "GET /2010-04-01/Accounts/{AccountSid}/AvailablePhoneNumbers/{CountryCode}/TollFree.json": "list",
+    "GET /2010-04-01/Accounts/{AccountSid}/AvailablePhoneNumbers/{CountryCode}/Voip.json": "list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Balance.json": "get",
+    "POST /2010-04-01/Accounts/{AccountSid}/Calls.json": "create",
+    "GET /2010-04-01/Accounts/{AccountSid}/Calls.json": "list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}.json": "get",
+    "POST /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}.json": "update",
+    "GET /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Events.json": "list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Notifications/{Sid}.json": "get",
+    "GET /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Notifications.json": "list",
+    "POST /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Recordings.json": "create",
+    "GET /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Recordings.json": "list",
+    "POST /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Recordings/{Sid}.json": "update",
+    "GET /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Recordings/{Sid}.json": "get",
+    "GET /2010-04-01/Accounts/{AccountSid}/Conferences/{ConferenceSid}.json": "get",
+    "POST /2010-04-01/Accounts/{AccountSid}/Conferences/{ConferenceSid}.json": "update",
+    "GET /2010-04-01/Accounts/{AccountSid}/Conferences.json": "list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Conferences/{ConferenceSid}/Recordings.json": "list",
+    "POST /2010-04-01/Accounts/{AccountSid}/Conferences/{ConferenceSid}/Recordings/{Sid}.json": "update",
+    "GET /2010-04-01/Accounts/{AccountSid}/Conferences/{ConferenceSid}/Recordings/{Sid}.json": "get",
+    "GET /2010-04-01/Accounts/{AccountSid}/ConnectApps/{Sid}.json": "get",
+    "POST /2010-04-01/Accounts/{AccountSid}/ConnectApps/{Sid}.json": "update",
+    "GET /2010-04-01/Accounts/{AccountSid}/ConnectApps.json": "list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Addresses/{AddressSid}/DependentPhoneNumbers.json": "list",
+    "POST /2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers/{ResourceSid}.json": "update",
+    "GET /2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers/{ResourceSid}.json": "get",
+    "GET /2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers.json": "list",
+    "POST /2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers.json": "create",
+    "GET /2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers/{ResourceSid}/AssignedAddOns/{AssignedAddOnSid}.json": "get",
+    "GET /2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers/{ResourceSid}/AssignedAddOns.json": "list",
+    "POST /2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers/{ResourceSid}/AssignedAddOns.json": "create",
+    "GET /2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers/{ResourceSid}/AssignedAddOns/{AssignedAddOnSid}/Extensions/{Sid}.json": "get",
+    "GET /2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers/{ResourceSid}/AssignedAddOns/{AssignedAddOnSid}/Extensions.json": "list",
+    "GET /2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers/Local.json": "list",
+    "POST /2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers/Local.json": "create",
+    "GET /2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers/Mobile.json": "list",
+    "POST /2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers/Mobile.json": "create",
+    "GET /2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers/TollFree.json": "list",
+    "POST /2010-04-01/Accounts/{AccountSid}/IncomingPhoneNumbers/TollFree.json": "create",
+    "GET /2010-04-01/Accounts/{AccountSid}/Keys/{Sid}.json": "get",
+    "POST /2010-04-01/Accounts/{AccountSid}/Keys/{Sid}.json": "update",
+    "GET /2010-04-01/Accounts/{AccountSid}/Keys.json": "list",
+    "POST /2010-04-01/Accounts/{AccountSid}/Keys.json": "create",
+    "GET /2010-04-01/Accounts/{AccountSid}/Messages/{MessageSid}/Media/{Sid}.json": "get",
+    "GET /2010-04-01/Accounts/{AccountSid}/Messages/{MessageSid}/Media.json": "list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Queues/{QueueSid}/Members/{CallSid}.json": "get",
+    "POST /2010-04-01/Accounts/{AccountSid}/Queues/{QueueSid}/Members/{CallSid}.json": "update",
+    "GET /2010-04-01/Accounts/{AccountSid}/Queues/{QueueSid}/Members.json": "list",
+    "POST /2010-04-01/Accounts/{AccountSid}/Messages.json": "create",
+    "GET /2010-04-01/Accounts/{AccountSid}/Messages.json": "list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Messages/{MessageSid}.json": "get",
+    "POST /2010-04-01/Accounts/{AccountSid}/Messages/{MessageSid}.json": "update",
+    "POST /2010-04-01/Accounts/{AccountSid}/SigningKeys.json": "create",
+    "GET /2010-04-01/Accounts/{AccountSid}/SigningKeys.json": "list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Notifications/{Sid}.json": "get",
+    "GET /2010-04-01/Accounts/{AccountSid}/Notifications.json": "list",
+    "GET /2010-04-01/Accounts/{AccountSid}/OutgoingCallerIds/{Sid}.json": "get",
+    "POST /2010-04-01/Accounts/{AccountSid}/OutgoingCallerIds/{Sid}.json": "update",
+    "GET /2010-04-01/Accounts/{AccountSid}/OutgoingCallerIds.json": "list",
+    "POST /2010-04-01/Accounts/{AccountSid}/OutgoingCallerIds.json": "create",
+    "GET /2010-04-01/Accounts/{AccountSid}/Conferences/{ConferenceSid}/Participants/{CallSid}.json": "get",
+    "POST /2010-04-01/Accounts/{AccountSid}/Conferences/{ConferenceSid}/Participants/{CallSid}.json": "update",
+    "POST /2010-04-01/Accounts/{AccountSid}/Conferences/{ConferenceSid}/Participants.json": "create",
+    "GET /2010-04-01/Accounts/{AccountSid}/Conferences/{ConferenceSid}/Participants.json": "list",
+    "POST /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Payments.json": "create",
+    "POST /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Payments/{Sid}.json": "update",
+    "GET /2010-04-01/Accounts/{AccountSid}/Queues/{QueueSid}.json": "get",
+    "POST /2010-04-01/Accounts/{AccountSid}/Queues/{QueueSid}.json": "update",
+    "GET /2010-04-01/Accounts/{AccountSid}/Queues.json": "list",
+    "POST /2010-04-01/Accounts/{AccountSid}/Queues.json": "create",
+    "POST /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Transcriptions.json": "create",
+    "POST /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Transcriptions/{Sid}.json": "update",
+    "GET /2010-04-01/Accounts/{AccountSid}/Recordings/{RecordingSid}.json": "get",
+    "GET /2010-04-01/Accounts/{AccountSid}/Recordings.json": "list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Recordings/{RecordingSid}/AddOnResults/{AddOnResultSid}.json": "get",
+    "GET /2010-04-01/Accounts/{AccountSid}/Recordings/{RecordingSid}/AddOnResults.json": "list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Recordings/{RecordingSid}/AddOnResults/{AddOnResultSid}/Payloads/{PayloadSid}.json": "get",
+    "GET /2010-04-01/Accounts/{AccountSid}/Recordings/{RecordingSid}/AddOnResults/{AddOnResultSid}/Payloads.json": "list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Recordings/{RecordingSid}/AddOnResults/{AddOnResultSid}/Payloads/{PayloadSid}/Data.json": "get",
+    "GET /2010-04-01/Accounts/{AccountSid}/Recordings/{RecordingSid}/Transcriptions/{Sid}.json": "get",
+    "GET /2010-04-01/Accounts/{AccountSid}/Recordings/{RecordingSid}/Transcriptions.json": "list",
+    "GET /2010-04-01/Accounts/{AccountSid}/SMS/ShortCodes/{Sid}.json": "get",
+    "POST /2010-04-01/Accounts/{AccountSid}/SMS/ShortCodes/{Sid}.json": "update",
+    "GET /2010-04-01/Accounts/{AccountSid}/SMS/ShortCodes.json": "list",
+    "GET /2010-04-01/Accounts/{AccountSid}/SigningKeys/{Sid}.json": "get",
+    "POST /2010-04-01/Accounts/{AccountSid}/SigningKeys/{Sid}.json": "update",
+    "POST /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/Auth/Calls/CredentialListMappings.json": "create",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/Auth/Calls/CredentialListMappings.json": "list",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/Auth/Calls/CredentialListMappings/{Sid}.json": "get",
+    "POST /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/Auth/Calls/IpAccessControlListMappings.json": "create",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/Auth/Calls/IpAccessControlListMappings.json": "list",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/Auth/Calls/IpAccessControlListMappings/{Sid}.json": "get",
+    "POST /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/Auth/Registrations/CredentialListMappings.json": "create",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/Auth/Registrations/CredentialListMappings.json": "list",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/Auth/Registrations/CredentialListMappings/{Sid}.json": "get",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/CredentialLists/{CredentialListSid}/Credentials.json": "list",
+    "POST /2010-04-01/Accounts/{AccountSid}/SIP/CredentialLists/{CredentialListSid}/Credentials.json": "create",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/CredentialLists/{CredentialListSid}/Credentials/{Sid}.json": "get",
+    "POST /2010-04-01/Accounts/{AccountSid}/SIP/CredentialLists/{CredentialListSid}/Credentials/{Sid}.json": "update",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/CredentialLists.json": "list",
+    "POST /2010-04-01/Accounts/{AccountSid}/SIP/CredentialLists.json": "create",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/CredentialLists/{CredentialListSid}.json": "get",
+    "POST /2010-04-01/Accounts/{AccountSid}/SIP/CredentialLists/{CredentialListSid}.json": "update",
+    "POST /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/CredentialListMappings.json": "create",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/CredentialListMappings.json": "list",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/CredentialListMappings/{Sid}.json": "get",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/Domains.json": "list",
+    "POST /2010-04-01/Accounts/{AccountSid}/SIP/Domains.json": "create",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}.json": "get",
+    "POST /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}.json": "update",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/IpAccessControlLists.json": "list",
+    "POST /2010-04-01/Accounts/{AccountSid}/SIP/IpAccessControlLists.json": "create",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/IpAccessControlLists/{IpAccessControlListSid}.json": "get",
+    "POST /2010-04-01/Accounts/{AccountSid}/SIP/IpAccessControlLists/{IpAccessControlListSid}.json": "update",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/IpAccessControlListMappings/{Sid}.json": "get",
+    "POST /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/IpAccessControlListMappings.json": "create",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/Domains/{DomainSid}/IpAccessControlListMappings.json": "list",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/IpAccessControlLists/{IpAccessControlListSid}/IpAddresses.json": "list",
+    "POST /2010-04-01/Accounts/{AccountSid}/SIP/IpAccessControlLists/{IpAccessControlListSid}/IpAddresses.json": "create",
+    "GET /2010-04-01/Accounts/{AccountSid}/SIP/IpAccessControlLists/{IpAccessControlListSid}/IpAddresses/{Sid}.json": "get",
+    "POST /2010-04-01/Accounts/{AccountSid}/SIP/IpAccessControlLists/{IpAccessControlListSid}/IpAddresses/{Sid}.json": "update",
+    "POST /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Siprec.json": "create",
+    "POST /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Siprec/{Sid}.json": "update",
+    "POST /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Streams.json": "create",
+    "POST /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/Streams/{Sid}.json": "update",
+    "POST /2010-04-01/Accounts/{AccountSid}/Tokens.json": "createToken",
+    "GET /2010-04-01/Accounts/{AccountSid}/Transcriptions/{Sid}.json": "get",
+    "GET /2010-04-01/Accounts/{AccountSid}/Transcriptions.json": "list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Usage/Records.json": "list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Usage/Records/AllTime.json": "list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Usage/Records/Daily.json": "list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Usage/Records/LastMonth.json": "list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Usage/Records/Monthly.json": "list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Usage/Records/ThisMonth.json": "list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Usage/Records/Today.json": "list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Usage/Records/Yearly.json": "list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Usage/Records/Yesterday.json": "list",
+    "GET /2010-04-01/Accounts/{AccountSid}/Usage/Triggers/{Sid}.json": "get",
+    "POST /2010-04-01/Accounts/{AccountSid}/Usage/Triggers/{Sid}.json": "update",
+    "POST /2010-04-01/Accounts/{AccountSid}/Usage/Triggers.json": "create",
+    "GET /2010-04-01/Accounts/{AccountSid}/Usage/Triggers.json": "list",
+    "POST /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/UserDefinedMessages.json": "createUserDefinedMessage",
+    "POST /2010-04-01/Accounts/{AccountSid}/Calls/{CallSid}/UserDefinedMessageSubscriptions.json": "create"
+  },
+  "omitted": [
+    "Access-Control-Allow-Origin",
+    "Access-Control-Allow-Methods",
+    "Access-Control-Allow-Headers",
+    "Access-Control-Allow-Credentials",
+    "Access-Control-Expose-Headers"
+  ],
+  "corrections": {
+    "components": {
+      "schemas": {
+        "api.v2010.account.available_phone_number_country.available_phone_number_local": {
+          "properties": {
+            "latitude": {
+              "type": "string",
+              "format": "decimal"
+            },
+            "longitude": {
+              "type": "string",
+              "format": "decimal"
+            }
+          }
+        },
+        "api.v2010.account.available_phone_number_country.available_phone_number_machine_to_machine": {
+          "properties": {
+            "latitude": {
+              "type": "string",
+              "format": "decimal"
+            },
+            "longitude": {
+              "type": "string",
+              "format": "decimal"
+            }
+          }
+        },
+        "api.v2010.account.available_phone_number_country.available_phone_number_mobile": {
+          "properties": {
+            "latitude": {
+              "type": "string",
+              "format": "decimal"
+            },
+            "longitude": {
+              "type": "string",
+              "format": "decimal"
+            }
+          }
+        },
+        "api.v2010.account.available_phone_number_country.available_phone_number_national": {
+          "properties": {
+            "latitude": {
+              "type": "string",
+              "format": "decimal"
+            },
+            "longitude": {
+              "type": "string",
+              "format": "decimal"
+            }
+          }
+        },
+        "api.v2010.account.available_phone_number_country.available_phone_number_shared_cost": {
+          "properties": {
+            "latitude": {
+              "type": "string",
+              "format": "decimal"
+            },
+            "longitude": {
+              "type": "string",
+              "format": "decimal"
+            }
+          }
+        },
+        "api.v2010.account.available_phone_number_country.available_phone_number_toll_free": {
+          "properties": {
+            "latitude": {
+              "type": "string",
+              "format": "decimal"
+            },
+            "longitude": {
+              "type": "string",
+              "format": "decimal"
+            }
+          }
+        },
+        "api.v2010.account.available_phone_number_country.available_phone_number_voip": {
+          "properties": {
+            "latitude": {
+              "type": "string",
+              "format": "decimal"
+            },
+            "longitude": {
+              "type": "string",
+              "format": "decimal"
+            }
+          }
+        },
+        "api.v2010.account.call.call_recording": {
+          "properties": {
+            "price": {
+              "type": "string",
+              "format": "decimal"
+            }
+          }
+        },
+        "api.v2010.account.recording.recording_transcription": {
+          "properties": {
+            "price": {
+              "type": "string",
+              "format": "decimal"
+            }
+          }
+        },
+        "api.v2010.account.transcription": {
+          "properties": {
+            "price": {
+              "type": "string",
+              "format": "decimal"
+            }
+          }
+        },
+        "api.v2010.account.usage.usage_record": {
+          "properties": {
+            "price": {
+              "type": "string",
+              "format": "decimal"
+            }
+          }
+        },
+        "api.v2010.account.usage.usage_record.usage_record_all_time": {
+          "properties": {
+            "price": {
+              "type": "string",
+              "format": "decimal"
+            }
+          }
+        },
+        "api.v2010.account.usage.usage_record.usage_record_daily": {
+          "properties": {
+            "price": {
+              "type": "string",
+              "format": "decimal"
+            }
+          }
+        },
+        "api.v2010.account.usage.usage_record.usage_record_last_month": {
+          "properties": {
+            "price": {
+              "type": "string",
+              "format": "decimal"
+            }
+          }
+        },
+        "api.v2010.account.usage.usage_record.usage_record_monthly": {
+          "properties": {
+            "price": {
+              "type": "string",
+              "format": "decimal"
+            }
+          }
+        },
+        "api.v2010.account.usage.usage_record.usage_record_this_month": {
+          "properties": {
+            "price": {
+              "type": "string",
+              "format": "decimal"
+            }
+          }
+        },
+        "api.v2010.account.usage.usage_record.usage_record_today": {
+          "properties": {
+            "price": {
+              "type": "string",
+              "format": "decimal"
+            }
+          }
+        },
+        "api.v2010.account.usage.usage_record.usage_record_yearly": {
+          "properties": {
+            "price": {
+              "type": "string",
+              "format": "decimal"
+            }
+          }
+        },
+        "api.v2010.account.usage.usage_record.usage_record_yesterday": {
+          "properties": {
+            "price": {
+              "type": "string",
+              "format": "decimal"
+            }
+          }
+        }
+      }
+    }
+  }
+}

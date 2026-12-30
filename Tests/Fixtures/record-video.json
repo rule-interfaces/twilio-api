@@ -1,0 +1,385 @@
+{
+  "calls": {
+    "DELETE /v1/CompositionHooks/{Sid}": "v1.compositionHook(_:).delete",
+    "DELETE /v1/Compositions/{Sid}": "v1.composition(_:).delete",
+    "DELETE /v1/Recordings/{Sid}": "v1.recording(_:).delete",
+    "DELETE /v1/Rooms/{RoomSid}/Recordings/{Sid}": "v1.room(_:).recording(_:).delete",
+    "GET /v1/CompositionHooks": "v1.compositionHooks.list",
+    "GET /v1/CompositionHooks/{Sid}": "v1.compositionHook(_:).get",
+    "GET /v1/CompositionSettings/Default": "v1.compositionSettings.default.get",
+    "GET /v1/Compositions": "v1.compositions.list",
+    "GET /v1/Compositions/{Sid}": "v1.composition(_:).get",
+    "GET /v1/RecordingSettings/Default": "v1.recordingSettings.default.get",
+    "GET /v1/Recordings": "v1.recordings.list",
+    "GET /v1/Recordings/{Sid}": "v1.recording(_:).get",
+    "GET /v1/Rooms": "v1.rooms.list",
+    "GET /v1/Rooms/{RoomSid}": "v1.room(_:).get",
+    "GET /v1/Rooms/{RoomSid}/Participants": "v1.room(_:).participants.list",
+    "GET /v1/Rooms/{RoomSid}/Participants/{ParticipantSid}": "v1.room(_:).participant(_:).get",
+    "GET /v1/Rooms/{RoomSid}/Participants/{ParticipantSid}/PublishedTracks": "v1.room(_:).participant(_:).publishedTracks.list",
+    "GET /v1/Rooms/{RoomSid}/Participants/{ParticipantSid}/PublishedTracks/{Sid}": "v1.room(_:).participant(_:).publishedTrack(_:).get",
+    "GET /v1/Rooms/{RoomSid}/Participants/{ParticipantSid}/SubscribeRules": "v1.room(_:).participant(_:).subscribeRules.get",
+    "GET /v1/Rooms/{RoomSid}/Participants/{ParticipantSid}/SubscribedTracks": "v1.room(_:).participant(_:).subscribedTracks.list",
+    "GET /v1/Rooms/{RoomSid}/Participants/{ParticipantSid}/SubscribedTracks/{Sid}": "v1.room(_:).participant(_:).subscribedTrack(_:).get",
+    "GET /v1/Rooms/{RoomSid}/RecordingRules": "v1.room(_:).recordingRules.get",
+    "GET /v1/Rooms/{RoomSid}/Recordings": "v1.room(_:).recordings.list",
+    "GET /v1/Rooms/{RoomSid}/Recordings/{Sid}": "v1.room(_:).recording(_:).get",
+    "GET /v1/Rooms/{RoomSid}/Transcriptions": "v1.room(_:).transcriptions.list",
+    "GET /v1/Rooms/{RoomSid}/Transcriptions/{Ttid}": "v1.room(_:).transcription(_:).get",
+    "POST /v1/CompositionHooks": "v1.compositionHooks.create",
+    "POST /v1/CompositionHooks/{Sid}": "v1.compositionHook(_:).update",
+    "POST /v1/CompositionSettings/Default": "v1.compositionSettings.default.create",
+    "POST /v1/Compositions": "v1.compositions.create",
+    "POST /v1/RecordingSettings/Default": "v1.recordingSettings.default.create",
+    "POST /v1/Rooms": "v1.rooms.create",
+    "POST /v1/Rooms/{RoomSid}": "v1.room(_:).update",
+    "POST /v1/Rooms/{RoomSid}/Participants/{ParticipantSid}": "v1.room(_:).participant(_:).update",
+    "POST /v1/Rooms/{RoomSid}/Participants/{ParticipantSid}/Anonymize": "v1.room(_:).participant(_:).anonymize",
+    "POST /v1/Rooms/{RoomSid}/Participants/{ParticipantSid}/SubscribeRules": "v1.room(_:).participant(_:).subscribeRules.update",
+    "POST /v1/Rooms/{RoomSid}/RecordingRules": "v1.room(_:).recordingRules.update",
+    "POST /v1/Rooms/{RoomSid}/Transcriptions": "v1.room(_:).transcriptions.create",
+    "POST /v1/Rooms/{RoomSid}/Transcriptions/{Ttid}": "v1.room(_:).transcription(_:).update"
+  },
+  "cases": {
+    "Twilio.Video.API.V1.CompositionHooks.Request.Create.Format": {
+      "mp4": "mp4",
+      "webm": "webm"
+    },
+    "Twilio.Video.API.V1.CompositionHooks.Request.Create.StatusCallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Video.API.V1.CompositionHooks.Request.Update.Format": {
+      "mp4": "mp4",
+      "webm": "webm"
+    },
+    "Twilio.Video.API.V1.CompositionHooks.Request.Update.StatusCallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Video.API.V1.Compositions.Request.Create.Format": {
+      "mp4": "mp4",
+      "webm": "webm"
+    },
+    "Twilio.Video.API.V1.Compositions.Request.Create.StatusCallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Video.API.V1.Compositions.Request.ListQuery.Status": {
+      "completed": "completed",
+      "deleted": "deleted",
+      "enqueued": "enqueued",
+      "failed": "failed",
+      "processing": "processing"
+    },
+    "Twilio.Video.API.V1.Recordings.Request.ListQuery.MediaType": {
+      "audio": "audio",
+      "data": "data",
+      "video": "video"
+    },
+    "Twilio.Video.API.V1.Recordings.Request.ListQuery.Status": {
+      "completed": "completed",
+      "deleted": "deleted",
+      "failed": "failed",
+      "processing": "processing"
+    },
+    "Twilio.Video.API.V1.Rooms.Participants.Request.ListQuery.Status": {
+      "connected": "connected",
+      "disconnected": "disconnected",
+      "reconnecting": "reconnecting"
+    },
+    "Twilio.Video.API.V1.Rooms.Participants.Request.Update.Status": {
+      "connected": "connected",
+      "disconnected": "disconnected",
+      "reconnecting": "reconnecting"
+    },
+    "Twilio.Video.API.V1.Rooms.Recordings.Request.ListQuery.Status": {
+      "completed": "completed",
+      "deleted": "deleted",
+      "failed": "failed",
+      "processing": "processing"
+    },
+    "Twilio.Video.API.V1.Rooms.Request.Create.StatusCallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Video.API.V1.Rooms.Request.Create.TypeValue": {
+      "go": "go",
+      "group": "group",
+      "group-small": "groupSmall",
+      "peer-to-peer": "peerToPeer"
+    },
+    "Twilio.Video.API.V1.Rooms.Request.Create.VideoCodecs": {
+      "H264": "h264",
+      "VP8": "vp8"
+    },
+    "Twilio.Video.API.V1.Rooms.Request.ListQuery.Status": {
+      "completed": "completed",
+      "failed": "failed",
+      "in-progress": "inProgress"
+    },
+    "Twilio.Video.API.V1.Rooms.Request.Update.Status": {
+      "completed": "completed",
+      "failed": "failed",
+      "in-progress": "inProgress"
+    },
+    "Twilio.Video.API.V1.Rooms.Transcriptions.Request.Update.Status": {
+      "failed": "failed",
+      "started": "started",
+      "stopped": "stopped"
+    },
+    "Twilio.Video.Composition.Format": {
+      "mp4": "mp4",
+      "webm": "webm"
+    },
+    "Twilio.Video.Composition.Status": {
+      "completed": "completed",
+      "deleted": "deleted",
+      "enqueued": "enqueued",
+      "failed": "failed",
+      "processing": "processing"
+    },
+    "Twilio.Video.Composition.StatusCallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Video.CompositionHook.Format": {
+      "mp4": "mp4",
+      "webm": "webm"
+    },
+    "Twilio.Video.CompositionHook.StatusCallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Video.Recording.CodecValue": {
+      "H264": "h264",
+      "OPUS": "opus",
+      "PCMU": "pcmu",
+      "VP8": "vp8"
+    },
+    "Twilio.Video.Recording.ContainerFormat": {
+      "mka": "mka",
+      "mkv": "mkv"
+    },
+    "Twilio.Video.Recording.Status": {
+      "completed": "completed",
+      "deleted": "deleted",
+      "failed": "failed",
+      "processing": "processing"
+    },
+    "Twilio.Video.Recording.StatusCallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Video.Recording.TypeValue": {
+      "audio": "audio",
+      "data": "data",
+      "video": "video"
+    },
+    "Twilio.Video.Room.Status": {
+      "completed": "completed",
+      "failed": "failed",
+      "in-progress": "inProgress"
+    },
+    "Twilio.Video.Room.StatusCallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Video.Room.TypeValue": {
+      "go": "go",
+      "group": "group",
+      "group-small": "groupSmall",
+      "peer-to-peer": "peerToPeer"
+    },
+    "Twilio.Video.Room.VideoCodecs": {
+      "H264": "h264",
+      "VP8": "vp8"
+    },
+    "Twilio.Video.RoomParticipant.Status": {
+      "connected": "connected",
+      "disconnected": "disconnected",
+      "reconnecting": "reconnecting"
+    },
+    "Twilio.Video.RoomParticipantAnonymize.Status": {
+      "connected": "connected",
+      "disconnected": "disconnected"
+    },
+    "Twilio.Video.RoomParticipantPublishedTrack.Kind": {
+      "audio": "audio",
+      "data": "data",
+      "video": "video"
+    },
+    "Twilio.Video.RoomParticipantSubscribedTrack.Kind": {
+      "audio": "audio",
+      "data": "data",
+      "video": "video"
+    },
+    "Twilio.Video.RoomRecording.CodecValue": {
+      "H264": "h264",
+      "OPUS": "opus",
+      "PCMU": "pcmu",
+      "VP8": "vp8"
+    },
+    "Twilio.Video.RoomRecording.ContainerFormat": {
+      "mka": "mka",
+      "mkv": "mkv"
+    },
+    "Twilio.Video.RoomRecording.Status": {
+      "completed": "completed",
+      "deleted": "deleted",
+      "failed": "failed",
+      "processing": "processing"
+    },
+    "Twilio.Video.RoomRecording.TypeValue": {
+      "audio": "audio",
+      "data": "data",
+      "video": "video"
+    },
+    "Twilio.Video.RoomTranscriptions.Status": {
+      "failed": "failed",
+      "started": "started",
+      "stopped": "stopped"
+    }
+  },
+  "nested": [
+    "Twilio.Video.API.V1.CompositionHooks.Reply.List",
+    "Twilio.Video.API.V1.CompositionHooks.Reply.List.Meta",
+    "Twilio.Video.API.V1.CompositionHooks.Request.Create",
+    "Twilio.Video.API.V1.CompositionHooks.Request.Create.Format",
+    "Twilio.Video.API.V1.CompositionHooks.Request.Create.StatusCallbackMethod",
+    "Twilio.Video.API.V1.CompositionHooks.Request.ListQuery",
+    "Twilio.Video.API.V1.CompositionHooks.Request.Update",
+    "Twilio.Video.API.V1.CompositionHooks.Request.Update.Format",
+    "Twilio.Video.API.V1.CompositionHooks.Request.Update.StatusCallbackMethod",
+    "Twilio.Video.API.V1.CompositionSettings.Default.Request.Create",
+    "Twilio.Video.API.V1.Compositions.Reply.List",
+    "Twilio.Video.API.V1.Compositions.Reply.List.Meta",
+    "Twilio.Video.API.V1.Compositions.Request.Create",
+    "Twilio.Video.API.V1.Compositions.Request.Create.Format",
+    "Twilio.Video.API.V1.Compositions.Request.Create.StatusCallbackMethod",
+    "Twilio.Video.API.V1.Compositions.Request.ListQuery",
+    "Twilio.Video.API.V1.Compositions.Request.ListQuery.Status",
+    "Twilio.Video.API.V1.RecordingSettings.Default.Request.Create",
+    "Twilio.Video.API.V1.Recordings.Reply.List",
+    "Twilio.Video.API.V1.Recordings.Reply.List.Meta",
+    "Twilio.Video.API.V1.Recordings.Request.ListQuery",
+    "Twilio.Video.API.V1.Recordings.Request.ListQuery.MediaType",
+    "Twilio.Video.API.V1.Recordings.Request.ListQuery.Status",
+    "Twilio.Video.API.V1.Rooms.Participants.PublishedTracks.Reply.List",
+    "Twilio.Video.API.V1.Rooms.Participants.PublishedTracks.Reply.List.Meta",
+    "Twilio.Video.API.V1.Rooms.Participants.PublishedTracks.Request.ListQuery",
+    "Twilio.Video.API.V1.Rooms.Participants.Reply.List",
+    "Twilio.Video.API.V1.Rooms.Participants.Reply.List.Meta",
+    "Twilio.Video.API.V1.Rooms.Participants.Request.ListQuery",
+    "Twilio.Video.API.V1.Rooms.Participants.Request.ListQuery.Status",
+    "Twilio.Video.API.V1.Rooms.Participants.Request.Update",
+    "Twilio.Video.API.V1.Rooms.Participants.Request.Update.Status",
+    "Twilio.Video.API.V1.Rooms.Participants.SubscribeRules.Request.Update",
+    "Twilio.Video.API.V1.Rooms.Participants.SubscribedTracks.Reply.List",
+    "Twilio.Video.API.V1.Rooms.Participants.SubscribedTracks.Reply.List.Meta",
+    "Twilio.Video.API.V1.Rooms.Participants.SubscribedTracks.Request.ListQuery",
+    "Twilio.Video.API.V1.Rooms.RecordingRules.Request.Update",
+    "Twilio.Video.API.V1.Rooms.Recordings.Reply.List",
+    "Twilio.Video.API.V1.Rooms.Recordings.Reply.List.Meta",
+    "Twilio.Video.API.V1.Rooms.Recordings.Request.ListQuery",
+    "Twilio.Video.API.V1.Rooms.Recordings.Request.ListQuery.Status",
+    "Twilio.Video.API.V1.Rooms.Reply.List",
+    "Twilio.Video.API.V1.Rooms.Reply.List.Meta",
+    "Twilio.Video.API.V1.Rooms.Request.Create",
+    "Twilio.Video.API.V1.Rooms.Request.Create.StatusCallbackMethod",
+    "Twilio.Video.API.V1.Rooms.Request.Create.TypeValue",
+    "Twilio.Video.API.V1.Rooms.Request.Create.VideoCodecs",
+    "Twilio.Video.API.V1.Rooms.Request.ListQuery",
+    "Twilio.Video.API.V1.Rooms.Request.ListQuery.Status",
+    "Twilio.Video.API.V1.Rooms.Request.Update",
+    "Twilio.Video.API.V1.Rooms.Request.Update.Status",
+    "Twilio.Video.API.V1.Rooms.Transcriptions.Reply.List",
+    "Twilio.Video.API.V1.Rooms.Transcriptions.Reply.List.Meta",
+    "Twilio.Video.API.V1.Rooms.Transcriptions.Request.Create",
+    "Twilio.Video.API.V1.Rooms.Transcriptions.Request.ListQuery",
+    "Twilio.Video.API.V1.Rooms.Transcriptions.Request.Update",
+    "Twilio.Video.API.V1.Rooms.Transcriptions.Request.Update.Status",
+    "Twilio.Video.Composition.Format",
+    "Twilio.Video.Composition.Status",
+    "Twilio.Video.Composition.StatusCallbackMethod",
+    "Twilio.Video.CompositionHook.Format",
+    "Twilio.Video.CompositionHook.StatusCallbackMethod",
+    "Twilio.Video.Recording.CodecValue",
+    "Twilio.Video.Recording.ContainerFormat",
+    "Twilio.Video.Recording.Status",
+    "Twilio.Video.Recording.StatusCallbackMethod",
+    "Twilio.Video.Recording.TypeValue",
+    "Twilio.Video.Room.Status",
+    "Twilio.Video.Room.StatusCallbackMethod",
+    "Twilio.Video.Room.TypeValue",
+    "Twilio.Video.Room.VideoCodecs",
+    "Twilio.Video.RoomParticipant.Status",
+    "Twilio.Video.RoomParticipantAnonymize.Status",
+    "Twilio.Video.RoomParticipantPublishedTrack.Kind",
+    "Twilio.Video.RoomParticipantSubscribeRule.Rules",
+    "Twilio.Video.RoomParticipantSubscribedTrack.Kind",
+    "Twilio.Video.RoomRecording.CodecValue",
+    "Twilio.Video.RoomRecording.ContainerFormat",
+    "Twilio.Video.RoomRecording.Status",
+    "Twilio.Video.RoomRecording.TypeValue",
+    "Twilio.Video.RoomRecordingRule.Rules",
+    "Twilio.Video.RoomTranscriptions.Status"
+  ],
+  "operations": {
+    "DELETE /v1/CompositionHooks/{Sid}": "v1.compositionHooks.delete(sid:)",
+    "DELETE /v1/Compositions/{Sid}": "v1.compositions.delete(sid:)",
+    "DELETE /v1/Recordings/{Sid}": "v1.recordings.delete(sid:)",
+    "DELETE /v1/Rooms/{RoomSid}/Recordings/{Sid}": "v1.rooms.recordings.delete(roomSid:sid:)",
+    "GET /v1/CompositionHooks": "v1.compositionHooks.list(_:)",
+    "GET /v1/CompositionHooks/{Sid}": "v1.compositionHooks.get(sid:)",
+    "GET /v1/CompositionSettings/Default": "v1.compositionSettings.default.get()",
+    "GET /v1/Compositions": "v1.compositions.list(_:)",
+    "GET /v1/Compositions/{Sid}": "v1.compositions.get(sid:)",
+    "GET /v1/RecordingSettings/Default": "v1.recordingSettings.default.get()",
+    "GET /v1/Recordings": "v1.recordings.list(_:)",
+    "GET /v1/Recordings/{Sid}": "v1.recordings.get(sid:)",
+    "GET /v1/Rooms": "v1.rooms.list(_:)",
+    "GET /v1/Rooms/{RoomSid}": "v1.rooms.get(roomSid:)",
+    "GET /v1/Rooms/{RoomSid}/Participants": "v1.rooms.participants.list(roomSid:_:)",
+    "GET /v1/Rooms/{RoomSid}/Participants/{ParticipantSid}": "v1.rooms.participants.get(roomSid:participantSid:)",
+    "GET /v1/Rooms/{RoomSid}/Participants/{ParticipantSid}/PublishedTracks": "v1.rooms.participants.publishedTracks.list(roomSid:participantSid:_:)",
+    "GET /v1/Rooms/{RoomSid}/Participants/{ParticipantSid}/PublishedTracks/{Sid}": "v1.rooms.participants.publishedTracks.get(roomSid:participantSid:sid:)",
+    "GET /v1/Rooms/{RoomSid}/Participants/{ParticipantSid}/SubscribeRules": "v1.rooms.participants.subscribeRules.get(roomSid:participantSid:)",
+    "GET /v1/Rooms/{RoomSid}/Participants/{ParticipantSid}/SubscribedTracks": "v1.rooms.participants.subscribedTracks.list(roomSid:participantSid:_:)",
+    "GET /v1/Rooms/{RoomSid}/Participants/{ParticipantSid}/SubscribedTracks/{Sid}": "v1.rooms.participants.subscribedTracks.get(roomSid:participantSid:sid:)",
+    "GET /v1/Rooms/{RoomSid}/RecordingRules": "v1.rooms.recordingRules.get(roomSid:)",
+    "GET /v1/Rooms/{RoomSid}/Recordings": "v1.rooms.recordings.list(roomSid:_:)",
+    "GET /v1/Rooms/{RoomSid}/Recordings/{Sid}": "v1.rooms.recordings.get(roomSid:sid:)",
+    "GET /v1/Rooms/{RoomSid}/Transcriptions": "v1.rooms.transcriptions.list(roomSid:_:)",
+    "GET /v1/Rooms/{RoomSid}/Transcriptions/{Ttid}": "v1.rooms.transcriptions.get(roomSid:ttid:)",
+    "POST /v1/CompositionHooks": "v1.compositionHooks.create(_:)",
+    "POST /v1/CompositionHooks/{Sid}": "v1.compositionHooks.update(sid:_:)",
+    "POST /v1/CompositionSettings/Default": "v1.compositionSettings.default.create(_:)",
+    "POST /v1/Compositions": "v1.compositions.create(_:)",
+    "POST /v1/RecordingSettings/Default": "v1.recordingSettings.default.create(_:)",
+    "POST /v1/Rooms": "v1.rooms.create(_:)",
+    "POST /v1/Rooms/{RoomSid}": "v1.rooms.update(roomSid:_:)",
+    "POST /v1/Rooms/{RoomSid}/Participants/{ParticipantSid}": "v1.rooms.participants.update(roomSid:participantSid:_:)",
+    "POST /v1/Rooms/{RoomSid}/Participants/{ParticipantSid}/Anonymize": "v1.rooms.participants.anonymize(roomSid:participantSid:)",
+    "POST /v1/Rooms/{RoomSid}/Participants/{ParticipantSid}/SubscribeRules": "v1.rooms.participants.subscribeRules.update(roomSid:participantSid:_:)",
+    "POST /v1/Rooms/{RoomSid}/RecordingRules": "v1.rooms.recordingRules.update(roomSid:_:)",
+    "POST /v1/Rooms/{RoomSid}/Transcriptions": "v1.rooms.transcriptions.create(roomSid:_:)",
+    "POST /v1/Rooms/{RoomSid}/Transcriptions/{Ttid}": "v1.rooms.transcriptions.update(roomSid:ttid:_:)"
+  },
+  "types": {
+    "video.v1.composition": "Composition",
+    "video.v1.composition_hook": "CompositionHook",
+    "video.v1.composition_settings": "CompositionSettings",
+    "video.v1.recording": "Recording",
+    "video.v1.recording_settings": "RecordingSettings",
+    "video.v1.room": "Room",
+    "video.v1.room.room_participant": "RoomParticipant",
+    "video.v1.room.room_participant.room_participant_anonymize": "RoomParticipantAnonymize",
+    "video.v1.room.room_participant.room_participant_published_track": "RoomParticipantPublishedTrack",
+    "video.v1.room.room_participant.room_participant_subscribe_rule": "RoomParticipantSubscribeRule",
+    "video.v1.room.room_participant.room_participant_subscribed_track": "RoomParticipantSubscribedTrack",
+    "video.v1.room.room_recording": "RoomRecording",
+    "video.v1.room.room_recording_rule": "RoomRecordingRule",
+    "video.v1.room.room_transcriptions": "RoomTranscriptions"
+  }
+}

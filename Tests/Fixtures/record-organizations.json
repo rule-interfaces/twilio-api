@@ -1,0 +1,72 @@
+{
+  "calls": {
+    "DELETE /Organizations/{OrganizationSid}/RoleAssignments/{RoleAssignmentSid}": "organization(_:).roleAssignment(_:).delete",
+    "DELETE /Organizations/{OrganizationSid}/scim/Users/{UserSid}": "organization(_:).scim.user(_:).delete",
+    "GET /Organizations/{OrganizationSid}/Accounts": "organization(_:).accounts.list",
+    "GET /Organizations/{OrganizationSid}/Accounts/{AccountSid}": "organization(_:).account(_:).get",
+    "GET /Organizations/{OrganizationSid}/RoleAssignments": "organization(_:).roleAssignments.list",
+    "GET /Organizations/{OrganizationSid}/scim/Users": "organization(_:).scim.users.list",
+    "GET /Organizations/{OrganizationSid}/scim/Users/{UserSid}": "organization(_:).scim.user(_:).get",
+    "GET /v1/authorize": "v1.authorize.get",
+    "PATCH /Organizations/{OrganizationSid}/scim/Users/{UserSid}": "organization(_:).scim.user(_:).patch",
+    "POST /Organizations/{OrganizationSid}/RoleAssignments": "organization(_:).roleAssignments.create",
+    "POST /Organizations/{OrganizationSid}/scim/Users": "organization(_:).scim.users.create",
+    "POST /v1/token": "v1.token.create",
+    "PUT /Organizations/{OrganizationSid}/scim/Users/{UserSid}": "organization(_:).scim.user(_:).update"
+  },
+  "cases": {
+    "Twilio.Organizations.PublicApiAccountResponse.Status": {
+      "active": "active",
+      "closed": "closed",
+      "pending_closure": "pendingClosure",
+      "suspended": "suspended"
+    }
+  },
+  "nested": [
+    "Twilio.Organizations.API.Organizations.Accounts.Request.ListQuery",
+    "Twilio.Organizations.API.Organizations.RoleAssignments.Request.Create",
+    "Twilio.Organizations.API.Organizations.RoleAssignments.Request.ListQuery",
+    "Twilio.Organizations.API.Organizations.Scim.Users.Request.Create",
+    "Twilio.Organizations.API.Organizations.Scim.Users.Request.ListQuery",
+    "Twilio.Organizations.API.Organizations.Scim.Users.Request.Patch",
+    "Twilio.Organizations.API.Organizations.Scim.Users.Request.PatchHeaders",
+    "Twilio.Organizations.API.Organizations.Scim.Users.Request.PatchHeaders.Values",
+    "Twilio.Organizations.API.Organizations.Scim.Users.Request.Update",
+    "Twilio.Organizations.API.Organizations.Scim.Users.Request.UpdateHeaders",
+    "Twilio.Organizations.API.Organizations.Scim.Users.Request.UpdateHeaders.Values",
+    "Twilio.Organizations.API.V1.Authorize.Request.GetQuery",
+    "Twilio.Organizations.API.V1.Token.Request.Create",
+    "Twilio.Organizations.PublicApiAccountResponse.Status",
+    "Twilio.Organizations.PublicApiAccountResponsePage.Meta",
+    "Twilio.Organizations.PublicApiCreateRoleAssignmentResponsePage.Meta"
+  ],
+  "operations": {
+    "DELETE /Organizations/{OrganizationSid}/RoleAssignments/{RoleAssignmentSid}": "organizations.roleAssignments.delete(organizationSid:roleAssignmentSid:)",
+    "DELETE /Organizations/{OrganizationSid}/scim/Users/{UserSid}": "organizations.scim.users.delete(organizationSid:userSid:)",
+    "GET /Organizations/{OrganizationSid}/Accounts": "organizations.accounts.list(organizationSid:_:)",
+    "GET /Organizations/{OrganizationSid}/Accounts/{AccountSid}": "organizations.accounts.get(organizationSid:accountSid:)",
+    "GET /Organizations/{OrganizationSid}/RoleAssignments": "organizations.roleAssignments.list(organizationSid:_:)",
+    "GET /Organizations/{OrganizationSid}/scim/Users": "organizations.scim.users.list(organizationSid:_:)",
+    "GET /Organizations/{OrganizationSid}/scim/Users/{UserSid}": "organizations.scim.users.get(organizationSid:userSid:)",
+    "GET /v1/authorize": "v1.authorize.get(_:)",
+    "PATCH /Organizations/{OrganizationSid}/scim/Users/{UserSid}": "organizations.scim.users.patch(organizationSid:userSid:_:_:)",
+    "POST /Organizations/{OrganizationSid}/RoleAssignments": "organizations.roleAssignments.create(organizationSid:_:)",
+    "POST /Organizations/{OrganizationSid}/scim/Users": "organizations.scim.users.create(organizationSid:_:)",
+    "POST /v1/token": "v1.token.create(_:)",
+    "PUT /Organizations/{OrganizationSid}/scim/Users/{UserSid}": "organizations.scim.users.update(organizationSid:userSid:_:_:)"
+  },
+  "types": {
+    "PublicApiAccountResponse": "PublicApiAccountResponse",
+    "PublicApiAccountResponsePage": "PublicApiAccountResponsePage",
+    "PublicApiCreateRoleAssignmentResponsePage": "PublicApiCreateRoleAssignmentResponsePage",
+    "PublicApiRoleAssignmentResponse": "PublicApiRoleAssignmentResponse",
+    "ScimEmailAddress": "ScimEmailAddress",
+    "ScimMeta": "ScimMeta",
+    "ScimName": "ScimName",
+    "ScimPatchOperation": "ScimPatchOperation",
+    "ScimUser": "ScimUser",
+    "ScimUserPage": "ScimUserPage",
+    "oauth.v1.authorize": "Authorize",
+    "oauth.v1.token": "Token"
+  }
+}

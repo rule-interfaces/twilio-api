@@ -1,0 +1,51 @@
+{
+  "namespace": "Twilio.Proxy",
+  "outer": "Twilio",
+  "module": "Twilio API Proxy",
+  "typesModule": "Twilio API Proxy Types",
+  "paths": {
+    "/v1/Services/{ServiceSid}/Sessions/{SessionSid}/Participants/{Sid}": "/v1/Services/{ServiceSid}/Sessions/{SessionSid}/Participants/{ParticipantSid}",
+    "/v1/Services/{Sid}": "/v1/Services/{ServiceSid}",
+    "/v1/Services/{ServiceSid}/Sessions/{Sid}": "/v1/Services/{ServiceSid}/Sessions/{SessionSid}"
+  },
+  "prefixes": {
+    "proxy.v1.": ""
+  },
+  "steps": {
+    "/v1/Services/{ServiceSid}": "service",
+    "/v1/Services/{ServiceSid}/Sessions/{SessionSid}": "session",
+    "/v1/Services/{ServiceSid}/Sessions/{SessionSid}/Interactions/{Sid}": "interaction",
+    "/v1/Services/{ServiceSid}/Sessions/{SessionSid}/Participants/{ParticipantSid}": "participant",
+    "/v1/Services/{ServiceSid}/Sessions/{SessionSid}/Participants/{ParticipantSid}/MessageInteractions/{Sid}": "messageInteraction",
+    "/v1/Services/{ServiceSid}/PhoneNumbers/{Sid}": "phoneNumber"
+  },
+  "operations": {
+    "GET /v1/Services/{ServiceSid}/Sessions/{SessionSid}/Interactions/{Sid}": "get",
+    "GET /v1/Services/{ServiceSid}/Sessions/{SessionSid}/Interactions": "list",
+    "POST /v1/Services/{ServiceSid}/Sessions/{SessionSid}/Participants/{ParticipantSid}/MessageInteractions": "create",
+    "GET /v1/Services/{ServiceSid}/Sessions/{SessionSid}/Participants/{ParticipantSid}/MessageInteractions": "list",
+    "GET /v1/Services/{ServiceSid}/Sessions/{SessionSid}/Participants/{ParticipantSid}/MessageInteractions/{Sid}": "get",
+    "GET /v1/Services/{ServiceSid}/Sessions/{SessionSid}/Participants/{ParticipantSid}": "get",
+    "GET /v1/Services/{ServiceSid}/Sessions/{SessionSid}/Participants": "list",
+    "POST /v1/Services/{ServiceSid}/Sessions/{SessionSid}/Participants": "create",
+    "POST /v1/Services/{ServiceSid}/PhoneNumbers": "create",
+    "GET /v1/Services/{ServiceSid}/PhoneNumbers": "list",
+    "GET /v1/Services/{ServiceSid}/PhoneNumbers/{Sid}": "get",
+    "POST /v1/Services/{ServiceSid}/PhoneNumbers/{Sid}": "update",
+    "GET /v1/Services/{ServiceSid}": "get",
+    "POST /v1/Services/{ServiceSid}": "update",
+    "GET /v1/Services": "list",
+    "POST /v1/Services": "create",
+    "GET /v1/Services/{ServiceSid}/Sessions/{SessionSid}": "get",
+    "POST /v1/Services/{ServiceSid}/Sessions/{SessionSid}": "update",
+    "GET /v1/Services/{ServiceSid}/Sessions": "list",
+    "POST /v1/Services/{ServiceSid}/Sessions": "create"
+  },
+  "omitted": [
+    "Access-Control-Allow-Origin",
+    "Access-Control-Allow-Methods",
+    "Access-Control-Allow-Headers",
+    "Access-Control-Allow-Credentials",
+    "Access-Control-Expose-Headers"
+  ]
+}

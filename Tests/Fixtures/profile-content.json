@@ -1,0 +1,47 @@
+{
+  "namespace": "Twilio.Content",
+  "outer": "Twilio",
+  "module": "Twilio API Content",
+  "typesModule": "Twilio API Content Types",
+  "also": [
+    "Tests/Fixtures/twilio_content_v2.json"
+  ],
+  "paths": {
+    "/v1/Content/{Sid}/ApprovalRequests": "/v1/Content/{ContentSid}/ApprovalRequests",
+    "/v1/Content/{Sid}": "/v1/Content/{ContentSid}"
+  },
+  "renames": {
+    "Tests/Fixtures/twilio_content_v2.json": {
+      "content.v1.content.approval_fetch": "v2.content.v1.content.approval_fetch",
+      "content.v1.content": "v2.content.v1.content",
+      "content.v1.content_and_approvals": "v2.content.v1.content_and_approvals",
+      "content.v1.legacy_content": "v2.content.v1.legacy_content"
+    }
+  },
+  "prefixes": {
+    "content.v1.": ""
+  },
+  "steps": {
+    "/v1/Content/{ContentSid}": "content"
+  },
+  "operations": {
+    "POST /v1/Content/{ContentSid}/ApprovalRequests/whatsapp": "create",
+    "PATCH /v1/Content/{ContentSid}/ApprovalRequests/whatsapp": "update",
+    "GET /v1/Content/{ContentSid}/ApprovalRequests": "get",
+    "GET /v1/Content/{ContentSid}": "get",
+    "PUT /v1/Content/{ContentSid}": "update",
+    "POST /v1/Content": "create",
+    "GET /v1/Content": "list",
+    "GET /v1/ContentAndApprovals": "list",
+    "GET /v1/LegacyContent": "list",
+    "GET /v2/Content": "list",
+    "GET /v2/ContentAndApprovals": "list"
+  },
+  "omitted": [
+    "Access-Control-Allow-Origin",
+    "Access-Control-Allow-Methods",
+    "Access-Control-Allow-Headers",
+    "Access-Control-Allow-Credentials",
+    "Access-Control-Expose-Headers"
+  ]
+}

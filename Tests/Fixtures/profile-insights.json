@@ -1,0 +1,76 @@
+{
+  "namespace": "Twilio.Insights",
+  "outer": "Twilio",
+  "module": "Twilio API Insights",
+  "typesModule": "Twilio API Insights Types",
+  "also": [
+    "Tests/Fixtures/twilio_insights_v2.json",
+    "Tests/Fixtures/twilio_insights_v3.json"
+  ],
+  "paths": {
+    "/v1/Voice/{Sid}": "/v1/Voice/{CallSid}"
+  },
+  "prefixes": {
+    "insights.v1.": "v1.",
+    "insights.v2.": "v2."
+  },
+  "types": {
+    "insights.v1.conference.conference_participant": "V1ConferenceParticipant"
+  },
+  "steps": {
+    "/v1/Voice/{CallSid}": "voice",
+    "/v1/Conferences/{ConferenceSid}": "conference",
+    "/v1/Conferences/{ConferenceSid}/Participants/{ParticipantSid}": "participant",
+    "/v1/Video/Rooms/{RoomSid}": "room",
+    "/v1/Video/Rooms/{RoomSid}/Participants/{ParticipantSid}": "participant",
+    "/v2/Voice/Reports/{reportId}": "report",
+    "/v2/Voice/Reports/PhoneNumbers/Inbound/{reportId}": "inbound",
+    "/v2/Voice/Reports/PhoneNumbers/Outbound/{reportId}": "outbound",
+    "/v3/InsightsDomains/Conversations/QueryJobs/{operationId}": "queryJob",
+    "/v3/ControlPlane/ConversationInsights/CustomFieldMappings/{mappingId}": "customFieldMapping"
+  },
+  "operations": {
+    "GET /v1/Voice/Settings": "get",
+    "POST /v1/Voice/Settings": "update",
+    "POST /v1/Voice/{CallSid}/Annotation": "update",
+    "GET /v1/Voice/{CallSid}/Annotation": "get",
+    "GET /v1/Voice/{CallSid}": "get",
+    "GET /v1/Voice/Summaries": "list",
+    "GET /v1/Conferences/{ConferenceSid}": "get",
+    "GET /v1/Conferences": "list",
+    "GET /v1/Conferences/{ConferenceSid}/Participants/{ParticipantSid}": "get",
+    "GET /v1/Conferences/{ConferenceSid}/Participants": "list",
+    "GET /v1/Voice/{CallSid}/Events": "list",
+    "GET /v1/Voice/{CallSid}/Metrics": "list",
+    "GET /v1/Voice/{CallSid}/Summary": "get",
+    "GET /v1/Video/Rooms/{RoomSid}/Participants/{ParticipantSid}": "get",
+    "GET /v1/Video/Rooms/{RoomSid}/Participants": "list",
+    "GET /v1/Video/Rooms/{RoomSid}": "get",
+    "GET /v1/Video/Rooms": "list",
+    "POST /v2/Voice/Reports": "create",
+    "GET /v2/Voice/Reports/{reportId}": "get",
+    "POST /v2/Voice/Reports/PhoneNumbers/Inbound": "create",
+    "GET /v2/Voice/Reports/PhoneNumbers/Inbound/{reportId}": "list",
+    "POST /v2/Voice/Reports/PhoneNumbers/Outbound": "create",
+    "GET /v2/Voice/Reports/PhoneNumbers/Outbound/{reportId}": "list",
+    "POST /v3/InsightsDomains/Conversations/Query": "create",
+    "GET /v3/InsightsDomains/Conversations/Query": "get",
+    "GET /v3/InsightsDomains/Conversations/Metadata": "get",
+    "POST /v3/InsightsDomains/Conversations/QueryJobs": "create",
+    "GET /v3/InsightsDomains/Conversations/QueryJobs": "list",
+    "GET /v3/InsightsDomains/Conversations/QueryJobs/{operationId}": "get",
+    "GET /v3/InsightsDomains/Conversations/QueryJobs/{operationId}/Results": "get",
+    "POST /v3/ControlPlane/ConversationInsights/CustomFieldMappings": "create",
+    "GET /v3/ControlPlane/ConversationInsights/CustomFieldMappings": "list",
+    "GET /v3/ControlPlane/ConversationInsights/CustomFieldMappings/{mappingId}": "get",
+    "PATCH /v3/ControlPlane/ConversationInsights/CustomFieldMappings/{mappingId}": "update",
+    "GET /v3/ControlPlane/ConversationInsights/CustomFieldMappingsCapacity": "get"
+  },
+  "omitted": [
+    "Access-Control-Allow-Origin",
+    "Access-Control-Allow-Methods",
+    "Access-Control-Allow-Headers",
+    "Access-Control-Allow-Credentials",
+    "Access-Control-Expose-Headers"
+  ]
+}

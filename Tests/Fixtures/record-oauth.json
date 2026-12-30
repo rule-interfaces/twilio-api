@@ -1,0 +1,27 @@
+{
+  "calls": {
+    "GET /v1/authorize": "v1.authorize.get",
+    "GET /v2/authorize": "v2.authorize.get",
+    "POST /v1/token": "v1.token.create",
+    "POST /v2/token": "v2.token.create"
+  },
+  "nested": [
+    "Twilio.OAuth.API.V1.Authorize.Request.GetQuery",
+    "Twilio.OAuth.API.V1.Token.Request.Create",
+    "Twilio.OAuth.API.V2.Authorize.Request.GetQuery",
+    "Twilio.OAuth.API.V2.Token.Request.Create",
+    "Twilio.OAuth.API.V2.Token.Request.CreateQuery"
+  ],
+  "operations": {
+    "GET /v1/authorize": "v1.authorize.get(_:)",
+    "GET /v2/authorize": "v2.authorize.get(_:)",
+    "POST /v1/token": "v1.token.create(_:)",
+    "POST /v2/token": "v2.token.create(_:_:)"
+  },
+  "types": {
+    "V2Oauth2TokenResponse": "V2Oauth2TokenResponse",
+    "oauth.v1.authorize": "V1Authorize",
+    "oauth.v1.token": "V1Token",
+    "oauth.v2.authorize": "V2Authorize"
+  }
+}

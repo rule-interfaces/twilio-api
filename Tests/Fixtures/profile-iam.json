@@ -1,0 +1,31 @@
+{
+  "namespace": "Twilio.IAM",
+  "outer": "Twilio",
+  "module": "Twilio API IAM",
+  "typesModule": "Twilio API IAM Types",
+  "prefixes": {
+    "iam.v1.": "",
+    "oauth.v1.": ""
+  },
+  "steps": {
+    "/v1/Keys/{Sid}": "key",
+    "/v1/Roles/{RoleSid}": "role",
+    "/v1/Account/OAuthApps/{sid}": "oAuthApp"
+  },
+  "operations": {
+    "GET /v1/Keys": "list",
+    "POST /v1/Keys": "create",
+    "GET /v1/Keys/{Sid}": "get",
+    "POST /v1/Keys/{Sid}": "update",
+    "GET /v1/Roles/{RoleSid}/Permissions": "list",
+    "PUT /v1/Account/OAuthApps/{sid}": "update",
+    "POST /v1/Account/OAuthApps": "create"
+  },
+  "omitted": [
+    "Access-Control-Allow-Origin",
+    "Access-Control-Allow-Methods",
+    "Access-Control-Allow-Headers",
+    "Access-Control-Allow-Credentials",
+    "Access-Control-Expose-Headers"
+  ]
+}

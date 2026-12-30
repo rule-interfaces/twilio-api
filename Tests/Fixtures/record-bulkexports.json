@@ -1,0 +1,42 @@
+{
+  "calls": {
+    "DELETE /v1/Exports/Jobs/{JobSid}": "v1.exports.job(_:).delete",
+    "GET /v1/Exports/Jobs/{JobSid}": "v1.exports.job(_:).get",
+    "GET /v1/Exports/{ResourceType}": "v1.export(_:).get",
+    "GET /v1/Exports/{ResourceType}/Configuration": "v1.export(_:).configuration.get",
+    "GET /v1/Exports/{ResourceType}/Days": "v1.export(_:).days.list",
+    "GET /v1/Exports/{ResourceType}/Days/{Day}": "v1.export(_:).day(_:).get",
+    "GET /v1/Exports/{ResourceType}/Jobs": "v1.export(_:).jobs.list",
+    "POST /v1/Exports/{ResourceType}/Configuration": "v1.export(_:).configuration.update",
+    "POST /v1/Exports/{ResourceType}/Jobs": "v1.export(_:).jobs.create"
+  },
+  "nested": [
+    "Twilio.Bulkexports.API.V1.Exports.Configuration.Request.Update",
+    "Twilio.Bulkexports.API.V1.Exports.Days.Reply.List",
+    "Twilio.Bulkexports.API.V1.Exports.Days.Reply.List.Meta",
+    "Twilio.Bulkexports.API.V1.Exports.Days.Request.ListQuery",
+    "Twilio.Bulkexports.API.V1.Exports.Jobs.Reply.List",
+    "Twilio.Bulkexports.API.V1.Exports.Jobs.Reply.List.Meta",
+    "Twilio.Bulkexports.API.V1.Exports.Jobs.Request.Create",
+    "Twilio.Bulkexports.API.V1.Exports.Jobs.Request.ListQuery"
+  ],
+  "operations": {
+    "DELETE /v1/Exports/Jobs/{JobSid}": "v1.exports.jobs.delete(jobSid:)",
+    "GET /v1/Exports/Jobs/{JobSid}": "v1.exports.jobs.get(jobSid:)",
+    "GET /v1/Exports/{ResourceType}": "v1.exports.get(resourceType:)",
+    "GET /v1/Exports/{ResourceType}/Configuration": "v1.exports.configuration.get(resourceType:)",
+    "GET /v1/Exports/{ResourceType}/Days": "v1.exports.days.list(resourceType:_:)",
+    "GET /v1/Exports/{ResourceType}/Days/{Day}": "v1.exports.days.get(resourceType:day:)",
+    "GET /v1/Exports/{ResourceType}/Jobs": "v1.exports.jobs.list(resourceType:_:)",
+    "POST /v1/Exports/{ResourceType}/Configuration": "v1.exports.configuration.update(resourceType:_:)",
+    "POST /v1/Exports/{ResourceType}/Jobs": "v1.exports.jobs.create(resourceType:_:)"
+  },
+  "types": {
+    "bulkexports.v1.export": "Export",
+    "bulkexports.v1.export.day": "ExportDay",
+    "bulkexports.v1.export.day-instance": "ExportDayInstance",
+    "bulkexports.v1.export.export_custom_job": "ExportCustomJob",
+    "bulkexports.v1.export.job": "ExportJob",
+    "bulkexports.v1.export_configuration": "ExportConfiguration"
+  }
+}

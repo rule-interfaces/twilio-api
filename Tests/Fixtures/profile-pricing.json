@@ -1,0 +1,303 @@
+{
+  "namespace": "Twilio.Pricing",
+  "outer": "Twilio",
+  "module": "Twilio API Pricing",
+  "typesModule": "Twilio API Pricing Types",
+  "also": [
+    "Tests/Fixtures/twilio_pricing_v2.json"
+  ],
+  "prefixes": {
+    "pricing.v1.": "v1.",
+    "pricing.v2.": "v2."
+  },
+  "types": {
+    "pricing.v1.messaging.messaging_country": "V1MessagingCountry",
+    "pricing.v1.messaging.messaging_country-instance": "V1MessagingCountryInstance",
+    "pricing.v1.phone_number.phone_number_country": "V1PhoneNumberCountry",
+    "pricing.v1.phone_number.phone_number_country-instance": "V1PhoneNumberCountryInstance",
+    "pricing.v1.voice.voice_country": "V1VoiceCountry",
+    "pricing.v1.voice.voice_country-instance": "V1VoiceCountryInstance",
+    "pricing.v1.voice.voice_number": "V1VoiceNumber",
+    "pricing.v2.voice.voice_country": "V2VoiceCountry",
+    "pricing.v2.voice.voice_country-instance": "V2VoiceCountryInstance",
+    "pricing.v2.voice.voice_number": "V2VoiceNumber"
+  },
+  "steps": {
+    "/v1/Messaging/Countries/{IsoCountry}": "country",
+    "/v1/PhoneNumbers/Countries/{IsoCountry}": "country",
+    "/v1/Voice/Countries/{IsoCountry}": "country",
+    "/v1/Voice/Numbers/{Number}": "number",
+    "/v2/Trunking/Countries/{IsoCountry}": "country",
+    "/v2/Trunking/Numbers/{DestinationNumber}": "number",
+    "/v2/Voice/Countries/{IsoCountry}": "country",
+    "/v2/Voice/Numbers/{DestinationNumber}": "number"
+  },
+  "operations": {
+    "GET /v1/Messaging/Countries": "list",
+    "GET /v1/Messaging/Countries/{IsoCountry}": "get",
+    "GET /v1/PhoneNumbers/Countries": "list",
+    "GET /v1/PhoneNumbers/Countries/{IsoCountry}": "get",
+    "GET /v1/Voice/Countries": "list",
+    "GET /v1/Voice/Countries/{IsoCountry}": "get",
+    "GET /v1/Voice/Numbers/{Number}": "get",
+    "GET /v2/Trunking/Countries": "list",
+    "GET /v2/Trunking/Countries/{IsoCountry}": "get",
+    "GET /v2/Trunking/Numbers/{DestinationNumber}": "get",
+    "GET /v2/Voice/Countries": "list",
+    "GET /v2/Voice/Countries/{IsoCountry}": "get",
+    "GET /v2/Voice/Numbers/{DestinationNumber}": "get"
+  },
+  "omitted": [
+    "Access-Control-Allow-Origin",
+    "Access-Control-Allow-Methods",
+    "Access-Control-Allow-Headers",
+    "Access-Control-Allow-Credentials",
+    "Access-Control-Expose-Headers"
+  ],
+  "corrections": {
+    "components": {
+      "schemas": {
+        "pricing.v1.messaging.messaging_country-instance": {
+          "properties": {
+            "inbound_sms_prices": {
+              "items": {
+                "properties": {
+                  "base_price": {
+                    "type": "string",
+                    "format": "decimal"
+                  },
+                  "current_price": {
+                    "type": "string",
+                    "format": "decimal"
+                  }
+                }
+              }
+            },
+            "outbound_sms_prices": {
+              "items": {
+                "properties": {
+                  "prices": {
+                    "items": {
+                      "properties": {
+                        "base_price": {
+                          "type": "string",
+                          "format": "decimal"
+                        },
+                        "current_price": {
+                          "type": "string",
+                          "format": "decimal"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "pricing.v1.phone_number.phone_number_country-instance": {
+          "properties": {
+            "phone_number_prices": {
+              "items": {
+                "properties": {
+                  "base_price": {
+                    "type": "string",
+                    "format": "decimal"
+                  },
+                  "current_price": {
+                    "type": "string",
+                    "format": "decimal"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "pricing.v1.voice.voice_country-instance": {
+          "properties": {
+            "inbound_call_prices": {
+              "items": {
+                "properties": {
+                  "base_price": {
+                    "type": "string",
+                    "format": "decimal"
+                  },
+                  "current_price": {
+                    "type": "string",
+                    "format": "decimal"
+                  }
+                }
+              }
+            },
+            "outbound_prefix_prices": {
+              "items": {
+                "properties": {
+                  "base_price": {
+                    "type": "string",
+                    "format": "decimal"
+                  },
+                  "current_price": {
+                    "type": "string",
+                    "format": "decimal"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "pricing.v1.voice.voice_number": {
+          "properties": {
+            "inbound_call_price": {
+              "properties": {
+                "base_price": {
+                  "type": "string",
+                  "format": "decimal"
+                },
+                "current_price": {
+                  "type": "string",
+                  "format": "decimal"
+                }
+              }
+            },
+            "outbound_call_price": {
+              "properties": {
+                "base_price": {
+                  "type": "string",
+                  "format": "decimal"
+                },
+                "current_price": {
+                  "type": "string",
+                  "format": "decimal"
+                }
+              }
+            }
+          }
+        },
+        "pricing.v2.trunking_country-instance": {
+          "properties": {
+            "originating_call_prices": {
+              "items": {
+                "properties": {
+                  "base_price": {
+                    "type": "string",
+                    "format": "decimal"
+                  },
+                  "current_price": {
+                    "type": "string",
+                    "format": "decimal"
+                  }
+                }
+              }
+            },
+            "terminating_prefix_prices": {
+              "items": {
+                "properties": {
+                  "base_price": {
+                    "type": "string",
+                    "format": "decimal"
+                  },
+                  "current_price": {
+                    "type": "string",
+                    "format": "decimal"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "pricing.v2.trunking_number": {
+          "properties": {
+            "originating_call_price": {
+              "properties": {
+                "base_price": {
+                  "type": "string",
+                  "format": "decimal"
+                },
+                "current_price": {
+                  "type": "string",
+                  "format": "decimal"
+                }
+              }
+            },
+            "terminating_prefix_prices": {
+              "items": {
+                "properties": {
+                  "base_price": {
+                    "type": "string",
+                    "format": "decimal"
+                  },
+                  "current_price": {
+                    "type": "string",
+                    "format": "decimal"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "pricing.v2.voice.voice_country-instance": {
+          "properties": {
+            "inbound_call_prices": {
+              "items": {
+                "properties": {
+                  "base_price": {
+                    "type": "string",
+                    "format": "decimal"
+                  },
+                  "current_price": {
+                    "type": "string",
+                    "format": "decimal"
+                  }
+                }
+              }
+            },
+            "outbound_prefix_prices": {
+              "items": {
+                "properties": {
+                  "base_price": {
+                    "type": "string",
+                    "format": "decimal"
+                  },
+                  "current_price": {
+                    "type": "string",
+                    "format": "decimal"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "pricing.v2.voice.voice_number": {
+          "properties": {
+            "inbound_call_price": {
+              "properties": {
+                "base_price": {
+                  "type": "string",
+                  "format": "decimal"
+                },
+                "current_price": {
+                  "type": "string",
+                  "format": "decimal"
+                }
+              }
+            },
+            "outbound_call_prices": {
+              "items": {
+                "properties": {
+                  "base_price": {
+                    "type": "string",
+                    "format": "decimal"
+                  },
+                  "current_price": {
+                    "type": "string",
+                    "format": "decimal"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "calls": {
+    "DELETE /v1/Commands/{Sid}": "v1.command(_:).delete",
+    "DELETE /v1/RatePlans/{Sid}": "v1.ratePlan(_:).delete",
+    "DELETE /v1/Sims/{SimSid}": "v1.sim(_:).delete",
+    "GET /v1/Commands": "v1.commands.list",
+    "GET /v1/Commands/{Sid}": "v1.command(_:).get",
+    "GET /v1/RatePlans": "v1.ratePlans.list",
+    "GET /v1/RatePlans/{Sid}": "v1.ratePlan(_:).get",
+    "GET /v1/Sims": "v1.sims.list",
+    "GET /v1/Sims/{SimSid}": "v1.sim(_:).get",
+    "GET /v1/Sims/{SimSid}/DataSessions": "v1.sim(_:).dataSessions.list",
+    "GET /v1/Sims/{SimSid}/UsageRecords": "v1.sim(_:).usageRecords.list",
+    "GET /v1/UsageRecords": "v1.usageRecords.list",
+    "POST /v1/Commands": "v1.commands.create",
+    "POST /v1/RatePlans": "v1.ratePlans.create",
+    "POST /v1/RatePlans/{Sid}": "v1.ratePlan(_:).update",
+    "POST /v1/Sims/{SimSid}": "v1.sim(_:).update"
+  },
+  "cases": {
+    "Twilio.Wireless.API.V1.Commands.Request.Create.CallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Wireless.API.V1.Commands.Request.Create.CommandMode": {
+      "binary": "binary",
+      "text": "text"
+    },
+    "Twilio.Wireless.API.V1.Commands.Request.ListQuery.Direction": {
+      "from_sim": "fromSim",
+      "to_sim": "toSim"
+    },
+    "Twilio.Wireless.API.V1.Commands.Request.ListQuery.Status": {
+      "delivered": "delivered",
+      "failed": "failed",
+      "queued": "queued",
+      "received": "received",
+      "sent": "sent"
+    },
+    "Twilio.Wireless.API.V1.Commands.Request.ListQuery.Transport": {
+      "ip": "ip",
+      "sms": "sms"
+    },
+    "Twilio.Wireless.API.V1.RatePlans.Request.Create.DataLimitStrategy": {
+      "block": "block",
+      "throttle": "throttle"
+    },
+    "Twilio.Wireless.API.V1.Sims.Request.ListQuery.Status": {
+      "active": "active",
+      "canceled": "canceled",
+      "deactivated": "deactivated",
+      "new": "new",
+      "ready": "ready",
+      "scheduled": "scheduled",
+      "suspended": "suspended",
+      "updating": "updating"
+    },
+    "Twilio.Wireless.API.V1.Sims.Request.Update.CallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Wireless.API.V1.Sims.Request.Update.CommandsCallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Wireless.API.V1.Sims.Request.Update.SmsFallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Wireless.API.V1.Sims.Request.Update.SmsMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Wireless.API.V1.Sims.Request.Update.Status": {
+      "active": "active",
+      "canceled": "canceled",
+      "deactivated": "deactivated",
+      "new": "new",
+      "ready": "ready",
+      "scheduled": "scheduled",
+      "suspended": "suspended",
+      "updating": "updating"
+    },
+    "Twilio.Wireless.API.V1.Sims.Request.Update.VoiceFallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Wireless.API.V1.Sims.Request.Update.VoiceMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Wireless.API.V1.Sims.UsageRecords.Request.ListQuery.Granularity": {
+      "all": "all",
+      "daily": "daily",
+      "hourly": "hourly"
+    },
+    "Twilio.Wireless.API.V1.UsageRecords.Request.ListQuery.Granularity": {
+      "all": "all",
+      "daily": "daily",
+      "hourly": "hourly"
+    },
+    "Twilio.Wireless.Command.CommandMode": {
+      "binary": "binary",
+      "text": "text"
+    },
+    "Twilio.Wireless.Command.Direction": {
+      "from_sim": "fromSim",
+      "to_sim": "toSim"
+    },
+    "Twilio.Wireless.Command.Status": {
+      "delivered": "delivered",
+      "failed": "failed",
+      "queued": "queued",
+      "received": "received",
+      "sent": "sent"
+    },
+    "Twilio.Wireless.Command.Transport": {
+      "ip": "ip",
+      "sms": "sms"
+    },
+    "Twilio.Wireless.Sim.CommandsCallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Wireless.Sim.SmsFallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Wireless.Sim.SmsMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Wireless.Sim.Status": {
+      "active": "active",
+      "canceled": "canceled",
+      "deactivated": "deactivated",
+      "new": "new",
+      "ready": "ready",
+      "scheduled": "scheduled",
+      "suspended": "suspended",
+      "updating": "updating"
+    },
+    "Twilio.Wireless.Sim.VoiceFallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Wireless.Sim.VoiceMethod": {
+      "GET": "get",
+      "POST": "post"
+    }
+  },
+  "nested": [
+    "Twilio.Wireless.API.V1.Commands.Reply.List",
+    "Twilio.Wireless.API.V1.Commands.Reply.List.Meta",
+    "Twilio.Wireless.API.V1.Commands.Request.Create",
+    "Twilio.Wireless.API.V1.Commands.Request.Create.CallbackMethod",
+    "Twilio.Wireless.API.V1.Commands.Request.Create.CommandMode",
+    "Twilio.Wireless.API.V1.Commands.Request.ListQuery",
+    "Twilio.Wireless.API.V1.Commands.Request.ListQuery.Direction",
+    "Twilio.Wireless.API.V1.Commands.Request.ListQuery.Status",
+    "Twilio.Wireless.API.V1.Commands.Request.ListQuery.Transport",
+    "Twilio.Wireless.API.V1.RatePlans.Reply.List",
+    "Twilio.Wireless.API.V1.RatePlans.Reply.List.Meta",
+    "Twilio.Wireless.API.V1.RatePlans.Request.Create",
+    "Twilio.Wireless.API.V1.RatePlans.Request.Create.DataLimitStrategy",
+    "Twilio.Wireless.API.V1.RatePlans.Request.ListQuery",
+    "Twilio.Wireless.API.V1.RatePlans.Request.Update",
+    "Twilio.Wireless.API.V1.Sims.DataSessions.Reply.List",
+    "Twilio.Wireless.API.V1.Sims.DataSessions.Reply.List.Meta",
+    "Twilio.Wireless.API.V1.Sims.DataSessions.Request.ListQuery",
+    "Twilio.Wireless.API.V1.Sims.Reply.List",
+    "Twilio.Wireless.API.V1.Sims.Reply.List.Meta",
+    "Twilio.Wireless.API.V1.Sims.Request.ListQuery",
+    "Twilio.Wireless.API.V1.Sims.Request.ListQuery.Status",
+    "Twilio.Wireless.API.V1.Sims.Request.Update",
+    "Twilio.Wireless.API.V1.Sims.Request.Update.CallbackMethod",
+    "Twilio.Wireless.API.V1.Sims.Request.Update.CommandsCallbackMethod",
+    "Twilio.Wireless.API.V1.Sims.Request.Update.SmsFallbackMethod",
+    "Twilio.Wireless.API.V1.Sims.Request.Update.SmsMethod",
+    "Twilio.Wireless.API.V1.Sims.Request.Update.Status",
+    "Twilio.Wireless.API.V1.Sims.Request.Update.VoiceFallbackMethod",
+    "Twilio.Wireless.API.V1.Sims.Request.Update.VoiceMethod",
+    "Twilio.Wireless.API.V1.Sims.UsageRecords.Reply.List",
+    "Twilio.Wireless.API.V1.Sims.UsageRecords.Reply.List.Meta",
+    "Twilio.Wireless.API.V1.Sims.UsageRecords.Request.ListQuery",
+    "Twilio.Wireless.API.V1.Sims.UsageRecords.Request.ListQuery.Granularity",
+    "Twilio.Wireless.API.V1.UsageRecords.Reply.List",
+    "Twilio.Wireless.API.V1.UsageRecords.Reply.List.Meta",
+    "Twilio.Wireless.API.V1.UsageRecords.Request.ListQuery",
+    "Twilio.Wireless.API.V1.UsageRecords.Request.ListQuery.Granularity",
+    "Twilio.Wireless.Command.CommandMode",
+    "Twilio.Wireless.Command.Direction",
+    "Twilio.Wireless.Command.Status",
+    "Twilio.Wireless.Command.Transport",
+    "Twilio.Wireless.Sim.CommandsCallbackMethod",
+    "Twilio.Wireless.Sim.SmsFallbackMethod",
+    "Twilio.Wireless.Sim.SmsMethod",
+    "Twilio.Wireless.Sim.Status",
+    "Twilio.Wireless.Sim.VoiceFallbackMethod",
+    "Twilio.Wireless.Sim.VoiceMethod"
+  ],
+  "operations": {
+    "DELETE /v1/Commands/{Sid}": "v1.commands.delete(sid:)",
+    "DELETE /v1/RatePlans/{Sid}": "v1.ratePlans.delete(sid:)",
+    "DELETE /v1/Sims/{SimSid}": "v1.sims.delete(simSid:)",
+    "GET /v1/Commands": "v1.commands.list(_:)",
+    "GET /v1/Commands/{Sid}": "v1.commands.get(sid:)",
+    "GET /v1/RatePlans": "v1.ratePlans.list(_:)",
+    "GET /v1/RatePlans/{Sid}": "v1.ratePlans.get(sid:)",
+    "GET /v1/Sims": "v1.sims.list(_:)",
+    "GET /v1/Sims/{SimSid}": "v1.sims.get(simSid:)",
+    "GET /v1/Sims/{SimSid}/DataSessions": "v1.sims.dataSessions.list(simSid:_:)",
+    "GET /v1/Sims/{SimSid}/UsageRecords": "v1.sims.usageRecords.list(simSid:_:)",
+    "GET /v1/UsageRecords": "v1.usageRecords.list(_:)",
+    "POST /v1/Commands": "v1.commands.create(_:)",
+    "POST /v1/RatePlans": "v1.ratePlans.create(_:)",
+    "POST /v1/RatePlans/{Sid}": "v1.ratePlans.update(sid:_:)",
+    "POST /v1/Sims/{SimSid}": "v1.sims.update(simSid:_:)"
+  },
+  "types": {
+    "wireless.v1.account_usage_record": "AccountUsageRecord",
+    "wireless.v1.command": "Command",
+    "wireless.v1.rate_plan": "RatePlan",
+    "wireless.v1.sim": "Sim",
+    "wireless.v1.sim.data_session": "SimDataSession",
+    "wireless.v1.sim.usage_record": "SimUsageRecord"
+  }
+}

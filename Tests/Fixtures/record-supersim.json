@@ -1,0 +1,319 @@
+{
+  "calls": {
+    "DELETE /v1/NetworkAccessProfiles/{NetworkAccessProfileSid}/Networks/{Sid}": "v1.networkAccessProfile(_:).network(_:).delete",
+    "GET /v1/ESimProfiles": "v1.eSimProfiles.list",
+    "GET /v1/ESimProfiles/{Sid}": "v1.eSimProfile(_:).get",
+    "GET /v1/Fleets": "v1.fleets.list",
+    "GET /v1/Fleets/{Sid}": "v1.fleet(_:).get",
+    "GET /v1/IpCommands": "v1.ipCommands.list",
+    "GET /v1/IpCommands/{Sid}": "v1.ipCommand(_:).get",
+    "GET /v1/NetworkAccessProfiles": "v1.networkAccessProfiles.list",
+    "GET /v1/NetworkAccessProfiles/{NetworkAccessProfileSid}": "v1.networkAccessProfile(_:).get",
+    "GET /v1/NetworkAccessProfiles/{NetworkAccessProfileSid}/Networks": "v1.networkAccessProfile(_:).networks.list",
+    "GET /v1/NetworkAccessProfiles/{NetworkAccessProfileSid}/Networks/{Sid}": "v1.networkAccessProfile(_:).network(_:).get",
+    "GET /v1/Networks": "v1.networks.list",
+    "GET /v1/Networks/{Sid}": "v1.network(_:).get",
+    "GET /v1/SettingsUpdates": "v1.settingsUpdates.list",
+    "GET /v1/Sims": "v1.sims.list",
+    "GET /v1/Sims/{SimSid}": "v1.sim(_:).get",
+    "GET /v1/Sims/{SimSid}/BillingPeriods": "v1.sim(_:).billingPeriods.list",
+    "GET /v1/Sims/{SimSid}/IpAddresses": "v1.sim(_:).ipAddresses.list",
+    "GET /v1/SmsCommands": "v1.smsCommands.list",
+    "GET /v1/SmsCommands/{Sid}": "v1.smsCommand(_:).get",
+    "GET /v1/UsageRecords": "v1.usageRecords.list",
+    "POST /v1/ESimProfiles": "v1.eSimProfiles.create",
+    "POST /v1/Fleets": "v1.fleets.create",
+    "POST /v1/Fleets/{Sid}": "v1.fleet(_:).update",
+    "POST /v1/IpCommands": "v1.ipCommands.create",
+    "POST /v1/NetworkAccessProfiles": "v1.networkAccessProfiles.create",
+    "POST /v1/NetworkAccessProfiles/{NetworkAccessProfileSid}": "v1.networkAccessProfile(_:).update",
+    "POST /v1/NetworkAccessProfiles/{NetworkAccessProfileSid}/Networks": "v1.networkAccessProfile(_:).networks.create",
+    "POST /v1/Sims": "v1.sims.create",
+    "POST /v1/Sims/{SimSid}": "v1.sim(_:).update",
+    "POST /v1/SmsCommands": "v1.smsCommands.create"
+  },
+  "cases": {
+    "Twilio.Supersim.API.V1.ESimProfiles.Request.Create.CallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Supersim.API.V1.ESimProfiles.Request.ListQuery.Status": {
+      "available": "available",
+      "downloaded": "downloaded",
+      "failed": "failed",
+      "installed": "installed",
+      "new": "new",
+      "reserving": "reserving"
+    },
+    "Twilio.Supersim.API.V1.Fleets.Request.Create.IpCommandsMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Supersim.API.V1.Fleets.Request.Create.SmsCommandsMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Supersim.API.V1.Fleets.Request.Update.IpCommandsMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Supersim.API.V1.Fleets.Request.Update.SmsCommandsMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Supersim.API.V1.IpCommands.Request.Create.CallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Supersim.API.V1.IpCommands.Request.Create.PayloadType": {
+      "binary": "binary",
+      "text": "text"
+    },
+    "Twilio.Supersim.API.V1.IpCommands.Request.ListQuery.Direction": {
+      "from_sim": "fromSim",
+      "to_sim": "toSim"
+    },
+    "Twilio.Supersim.API.V1.IpCommands.Request.ListQuery.Status": {
+      "failed": "failed",
+      "queued": "queued",
+      "received": "received",
+      "sent": "sent"
+    },
+    "Twilio.Supersim.API.V1.SettingsUpdates.Request.ListQuery.Status": {
+      "failed": "failed",
+      "in-progress": "inProgress",
+      "scheduled": "scheduled",
+      "successful": "successful"
+    },
+    "Twilio.Supersim.API.V1.Sims.Request.ListQuery.Status": {
+      "active": "active",
+      "inactive": "inactive",
+      "new": "new",
+      "ready": "ready",
+      "scheduled": "scheduled"
+    },
+    "Twilio.Supersim.API.V1.Sims.Request.Update.CallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Supersim.API.V1.Sims.Request.Update.Status": {
+      "active": "active",
+      "inactive": "inactive",
+      "ready": "ready"
+    },
+    "Twilio.Supersim.API.V1.SmsCommands.Request.Create.CallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Supersim.API.V1.SmsCommands.Request.ListQuery.Direction": {
+      "from_sim": "fromSim",
+      "to_sim": "toSim"
+    },
+    "Twilio.Supersim.API.V1.SmsCommands.Request.ListQuery.Status": {
+      "delivered": "delivered",
+      "failed": "failed",
+      "queued": "queued",
+      "received": "received",
+      "sent": "sent"
+    },
+    "Twilio.Supersim.API.V1.UsageRecords.Request.ListQuery.Granularity": {
+      "all": "all",
+      "day": "day",
+      "hour": "hour"
+    },
+    "Twilio.Supersim.API.V1.UsageRecords.Request.ListQuery.Group": {
+      "fleet": "fleet",
+      "isoCountry": "isoCountry",
+      "network": "network",
+      "sim": "sim"
+    },
+    "Twilio.Supersim.EsimProfile.Status": {
+      "available": "available",
+      "downloaded": "downloaded",
+      "failed": "failed",
+      "installed": "installed",
+      "new": "new",
+      "reserving": "reserving"
+    },
+    "Twilio.Supersim.Fleet.IpCommandsMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Supersim.Fleet.SmsCommandsMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Supersim.IpCommand.Direction": {
+      "from_sim": "fromSim",
+      "to_sim": "toSim"
+    },
+    "Twilio.Supersim.IpCommand.PayloadType": {
+      "binary": "binary",
+      "text": "text"
+    },
+    "Twilio.Supersim.IpCommand.Status": {
+      "failed": "failed",
+      "queued": "queued",
+      "received": "received",
+      "sent": "sent"
+    },
+    "Twilio.Supersim.SettingsUpdate.Status": {
+      "failed": "failed",
+      "in-progress": "inProgress",
+      "scheduled": "scheduled",
+      "successful": "successful"
+    },
+    "Twilio.Supersim.Sim.Status": {
+      "active": "active",
+      "inactive": "inactive",
+      "new": "new",
+      "ready": "ready",
+      "scheduled": "scheduled"
+    },
+    "Twilio.Supersim.SimBillingPeriod.PeriodType": {
+      "active": "active",
+      "ready": "ready"
+    },
+    "Twilio.Supersim.SimIpAddress.IpAddressVersion": {
+      "IPv4": "ipv4",
+      "IPv6": "ipv6"
+    },
+    "Twilio.Supersim.SmsCommand.Direction": {
+      "from_sim": "fromSim",
+      "to_sim": "toSim"
+    },
+    "Twilio.Supersim.SmsCommand.Status": {
+      "delivered": "delivered",
+      "failed": "failed",
+      "queued": "queued",
+      "received": "received",
+      "sent": "sent"
+    }
+  },
+  "nested": [
+    "Twilio.Supersim.API.V1.ESimProfiles.Reply.List",
+    "Twilio.Supersim.API.V1.ESimProfiles.Reply.List.Meta",
+    "Twilio.Supersim.API.V1.ESimProfiles.Request.Create",
+    "Twilio.Supersim.API.V1.ESimProfiles.Request.Create.CallbackMethod",
+    "Twilio.Supersim.API.V1.ESimProfiles.Request.ListQuery",
+    "Twilio.Supersim.API.V1.ESimProfiles.Request.ListQuery.Status",
+    "Twilio.Supersim.API.V1.Fleets.Reply.List",
+    "Twilio.Supersim.API.V1.Fleets.Reply.List.Meta",
+    "Twilio.Supersim.API.V1.Fleets.Request.Create",
+    "Twilio.Supersim.API.V1.Fleets.Request.Create.IpCommandsMethod",
+    "Twilio.Supersim.API.V1.Fleets.Request.Create.SmsCommandsMethod",
+    "Twilio.Supersim.API.V1.Fleets.Request.ListQuery",
+    "Twilio.Supersim.API.V1.Fleets.Request.Update",
+    "Twilio.Supersim.API.V1.Fleets.Request.Update.IpCommandsMethod",
+    "Twilio.Supersim.API.V1.Fleets.Request.Update.SmsCommandsMethod",
+    "Twilio.Supersim.API.V1.IpCommands.Reply.List",
+    "Twilio.Supersim.API.V1.IpCommands.Reply.List.Meta",
+    "Twilio.Supersim.API.V1.IpCommands.Request.Create",
+    "Twilio.Supersim.API.V1.IpCommands.Request.Create.CallbackMethod",
+    "Twilio.Supersim.API.V1.IpCommands.Request.Create.PayloadType",
+    "Twilio.Supersim.API.V1.IpCommands.Request.ListQuery",
+    "Twilio.Supersim.API.V1.IpCommands.Request.ListQuery.Direction",
+    "Twilio.Supersim.API.V1.IpCommands.Request.ListQuery.Status",
+    "Twilio.Supersim.API.V1.NetworkAccessProfiles.Networks.Reply.List",
+    "Twilio.Supersim.API.V1.NetworkAccessProfiles.Networks.Reply.List.Meta",
+    "Twilio.Supersim.API.V1.NetworkAccessProfiles.Networks.Request.Create",
+    "Twilio.Supersim.API.V1.NetworkAccessProfiles.Networks.Request.ListQuery",
+    "Twilio.Supersim.API.V1.NetworkAccessProfiles.Reply.List",
+    "Twilio.Supersim.API.V1.NetworkAccessProfiles.Reply.List.Meta",
+    "Twilio.Supersim.API.V1.NetworkAccessProfiles.Request.Create",
+    "Twilio.Supersim.API.V1.NetworkAccessProfiles.Request.ListQuery",
+    "Twilio.Supersim.API.V1.NetworkAccessProfiles.Request.Update",
+    "Twilio.Supersim.API.V1.Networks.Reply.List",
+    "Twilio.Supersim.API.V1.Networks.Reply.List.Meta",
+    "Twilio.Supersim.API.V1.Networks.Request.ListQuery",
+    "Twilio.Supersim.API.V1.SettingsUpdates.Reply.List",
+    "Twilio.Supersim.API.V1.SettingsUpdates.Reply.List.Meta",
+    "Twilio.Supersim.API.V1.SettingsUpdates.Request.ListQuery",
+    "Twilio.Supersim.API.V1.SettingsUpdates.Request.ListQuery.Status",
+    "Twilio.Supersim.API.V1.Sims.BillingPeriods.Reply.List",
+    "Twilio.Supersim.API.V1.Sims.BillingPeriods.Reply.List.Meta",
+    "Twilio.Supersim.API.V1.Sims.BillingPeriods.Request.ListQuery",
+    "Twilio.Supersim.API.V1.Sims.IpAddresses.Reply.List",
+    "Twilio.Supersim.API.V1.Sims.IpAddresses.Reply.List.Meta",
+    "Twilio.Supersim.API.V1.Sims.IpAddresses.Request.ListQuery",
+    "Twilio.Supersim.API.V1.Sims.Reply.List",
+    "Twilio.Supersim.API.V1.Sims.Reply.List.Meta",
+    "Twilio.Supersim.API.V1.Sims.Request.Create",
+    "Twilio.Supersim.API.V1.Sims.Request.ListQuery",
+    "Twilio.Supersim.API.V1.Sims.Request.ListQuery.Status",
+    "Twilio.Supersim.API.V1.Sims.Request.Update",
+    "Twilio.Supersim.API.V1.Sims.Request.Update.CallbackMethod",
+    "Twilio.Supersim.API.V1.Sims.Request.Update.Status",
+    "Twilio.Supersim.API.V1.SmsCommands.Reply.List",
+    "Twilio.Supersim.API.V1.SmsCommands.Reply.List.Meta",
+    "Twilio.Supersim.API.V1.SmsCommands.Request.Create",
+    "Twilio.Supersim.API.V1.SmsCommands.Request.Create.CallbackMethod",
+    "Twilio.Supersim.API.V1.SmsCommands.Request.ListQuery",
+    "Twilio.Supersim.API.V1.SmsCommands.Request.ListQuery.Direction",
+    "Twilio.Supersim.API.V1.SmsCommands.Request.ListQuery.Status",
+    "Twilio.Supersim.API.V1.UsageRecords.Reply.List",
+    "Twilio.Supersim.API.V1.UsageRecords.Reply.List.Meta",
+    "Twilio.Supersim.API.V1.UsageRecords.Request.ListQuery",
+    "Twilio.Supersim.API.V1.UsageRecords.Request.ListQuery.Granularity",
+    "Twilio.Supersim.API.V1.UsageRecords.Request.ListQuery.Group",
+    "Twilio.Supersim.EsimProfile.Status",
+    "Twilio.Supersim.Fleet.IpCommandsMethod",
+    "Twilio.Supersim.Fleet.SmsCommandsMethod",
+    "Twilio.Supersim.IpCommand.Direction",
+    "Twilio.Supersim.IpCommand.PayloadType",
+    "Twilio.Supersim.IpCommand.Status",
+    "Twilio.Supersim.SettingsUpdate.Status",
+    "Twilio.Supersim.Sim.Status",
+    "Twilio.Supersim.SimBillingPeriod.PeriodType",
+    "Twilio.Supersim.SimIpAddress.IpAddressVersion",
+    "Twilio.Supersim.SmsCommand.Direction",
+    "Twilio.Supersim.SmsCommand.Status"
+  ],
+  "operations": {
+    "DELETE /v1/NetworkAccessProfiles/{NetworkAccessProfileSid}/Networks/{Sid}": "v1.networkAccessProfiles.networks.delete(networkAccessProfileSid:sid:)",
+    "GET /v1/ESimProfiles": "v1.eSimProfiles.list(_:)",
+    "GET /v1/ESimProfiles/{Sid}": "v1.eSimProfiles.get(sid:)",
+    "GET /v1/Fleets": "v1.fleets.list(_:)",
+    "GET /v1/Fleets/{Sid}": "v1.fleets.get(sid:)",
+    "GET /v1/IpCommands": "v1.ipCommands.list(_:)",
+    "GET /v1/IpCommands/{Sid}": "v1.ipCommands.get(sid:)",
+    "GET /v1/NetworkAccessProfiles": "v1.networkAccessProfiles.list(_:)",
+    "GET /v1/NetworkAccessProfiles/{NetworkAccessProfileSid}": "v1.networkAccessProfiles.get(networkAccessProfileSid:)",
+    "GET /v1/NetworkAccessProfiles/{NetworkAccessProfileSid}/Networks": "v1.networkAccessProfiles.networks.list(networkAccessProfileSid:_:)",
+    "GET /v1/NetworkAccessProfiles/{NetworkAccessProfileSid}/Networks/{Sid}": "v1.networkAccessProfiles.networks.get(networkAccessProfileSid:sid:)",
+    "GET /v1/Networks": "v1.networks.list(_:)",
+    "GET /v1/Networks/{Sid}": "v1.networks.get(sid:)",
+    "GET /v1/SettingsUpdates": "v1.settingsUpdates.list(_:)",
+    "GET /v1/Sims": "v1.sims.list(_:)",
+    "GET /v1/Sims/{SimSid}": "v1.sims.get(simSid:)",
+    "GET /v1/Sims/{SimSid}/BillingPeriods": "v1.sims.billingPeriods.list(simSid:_:)",
+    "GET /v1/Sims/{SimSid}/IpAddresses": "v1.sims.ipAddresses.list(simSid:_:)",
+    "GET /v1/SmsCommands": "v1.smsCommands.list(_:)",
+    "GET /v1/SmsCommands/{Sid}": "v1.smsCommands.get(sid:)",
+    "GET /v1/UsageRecords": "v1.usageRecords.list(_:)",
+    "POST /v1/ESimProfiles": "v1.eSimProfiles.create(_:)",
+    "POST /v1/Fleets": "v1.fleets.create(_:)",
+    "POST /v1/Fleets/{Sid}": "v1.fleets.update(sid:_:)",
+    "POST /v1/IpCommands": "v1.ipCommands.create(_:)",
+    "POST /v1/NetworkAccessProfiles": "v1.networkAccessProfiles.create(_:)",
+    "POST /v1/NetworkAccessProfiles/{NetworkAccessProfileSid}": "v1.networkAccessProfiles.update(networkAccessProfileSid:_:)",
+    "POST /v1/NetworkAccessProfiles/{NetworkAccessProfileSid}/Networks": "v1.networkAccessProfiles.networks.create(networkAccessProfileSid:_:)",
+    "POST /v1/Sims": "v1.sims.create(_:)",
+    "POST /v1/Sims/{SimSid}": "v1.sims.update(simSid:_:)",
+    "POST /v1/SmsCommands": "v1.smsCommands.create(_:)"
+  },
+  "types": {
+    "supersim.v1.esim_profile": "EsimProfile",
+    "supersim.v1.fleet": "Fleet",
+    "supersim.v1.ip_command": "IpCommand",
+    "supersim.v1.network": "Network",
+    "supersim.v1.network_access_profile": "NetworkAccessProfile",
+    "supersim.v1.network_access_profile.network_access_profile_network": "NetworkAccessProfileNetwork",
+    "supersim.v1.settings_update": "SettingsUpdate",
+    "supersim.v1.sim": "Sim",
+    "supersim.v1.sim.billing_period": "SimBillingPeriod",
+    "supersim.v1.sim.sim_ip_address": "SimIpAddress",
+    "supersim.v1.sms_command": "SmsCommand",
+    "supersim.v1.usage_record": "UsageRecord"
+  }
+}

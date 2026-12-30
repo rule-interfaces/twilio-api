@@ -1,0 +1,28 @@
+{
+  "calls": {
+    "GET /v1/Users/{Sid}": "v1.user(_:).get",
+    "POST /v1/Users/{Sid}": "v1.user(_:).update"
+  },
+  "cases": {
+    "Twilio.Frontline.API.V1.Users.Request.Update.State": {
+      "active": "active",
+      "deactivated": "deactivated"
+    },
+    "Twilio.Frontline.User.State": {
+      "active": "active",
+      "deactivated": "deactivated"
+    }
+  },
+  "nested": [
+    "Twilio.Frontline.API.V1.Users.Request.Update",
+    "Twilio.Frontline.API.V1.Users.Request.Update.State",
+    "Twilio.Frontline.User.State"
+  ],
+  "operations": {
+    "GET /v1/Users/{Sid}": "v1.users.get(sid:)",
+    "POST /v1/Users/{Sid}": "v1.users.update(sid:_:)"
+  },
+  "types": {
+    "frontline.v1.user": "User"
+  }
+}

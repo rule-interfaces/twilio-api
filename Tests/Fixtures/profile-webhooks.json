@@ -1,0 +1,35 @@
+{
+  "namespace": "Twilio.Webhooks",
+  "outer": "Twilio",
+  "module": "Twilio API Webhooks",
+  "typesModule": "Twilio API Webhooks Types",
+  "steps": {
+    "/v1/Webhooks/SharedKeys/{sharedKeyId}": "sharedKey",
+    "/v1/Webhooks/AuthProfiles/{authProfileId}": "authProfile",
+    "/v1/Webhooks/Settings/{settingId}": "setting",
+    "/v1/Webhooks/Rules/{ruleId}": "rule",
+    "/v1/Webhooks/Operations/{operationId}": "operation"
+  },
+  "operations": {
+    "GET /v1/Webhooks/SharedKeys": "list",
+    "POST /v1/Webhooks/SharedKeys": "create",
+    "GET /v1/Webhooks/SharedKeys/{sharedKeyId}": "get",
+    "PATCH /v1/Webhooks/SharedKeys/{sharedKeyId}": "update",
+    "GET /v1/Webhooks/AuthProfiles": "list",
+    "POST /v1/Webhooks/AuthProfiles": "create",
+    "GET /v1/Webhooks/AuthProfiles/{authProfileId}": "get",
+    "PATCH /v1/Webhooks/AuthProfiles/{authProfileId}": "update",
+    "GET /v1/Webhooks/Settings": "list",
+    "POST /v1/Webhooks/Settings": "create",
+    "GET /v1/Webhooks/Settings/{settingId}": "get",
+    "PATCH /v1/Webhooks/Settings/{settingId}": "update",
+    "GET /v1/Webhooks/Rules": "list",
+    "POST /v1/Webhooks/Rules": "create",
+    "GET /v1/Webhooks/Rules/{ruleId}": "get",
+    "PATCH /v1/Webhooks/Rules/{ruleId}": "update",
+    "GET /v1/Webhooks/Operations": "list",
+    "GET /v1/Webhooks/Operations/{operationId}": "get",
+    "POST /v1/Webhooks/Tests": "create",
+    "GET /v1/Webhooks/EdgeZones": "list"
+  }
+}

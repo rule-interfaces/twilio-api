@@ -1,0 +1,307 @@
+public import Coder
+import Coder_Macros
+public import Form
+import Form_IETF_RFC_3986
+public import Form_Macros
+public import HTTP
+public import HTTP_Router
+public import HTTP_Router_Form
+public import HTTP_Router_Interface
+public import HTTP_Router_JSON
+public import IETF_RFC_3986
+import IETF_RFC_9110
+public import Interface
+public import JSON
+import JSON_IETF_RFC_3986
+public import JSON_Macros
+public import Twilio_API_Chat_Types
+
+extension TwilioChatContracts.API.V2.Services {
+    @Interface(.concrete, inputConformances: ["Swift.Hashable", "Swift.Sendable"])
+    public struct Users: Users.Interface, Sendable {
+        public protocol Interface {
+            var bindings: TwilioChatContracts.API.V2.Services.Users.Bindings { get }
+            var channels: TwilioChatContracts.API.V2.Services.Users.Channels { get }
+            func list(
+                serviceSid: String,
+                _ query: TwilioChatContracts.API.V2.Services.Users.Request.ListQuery
+            ) async throws(Twilio.Chat.Failure) -> TwilioChatContracts.API.V2.Services.Users.Reply.List
+            func create(
+                serviceSid: String,
+                _ headers: TwilioChatContracts.API.V2.Services.Users.Request.CreateHeaders,
+                _ request: TwilioChatContracts.API.V2.Services.Users.Request.Create
+            ) async throws(Twilio.Chat.Failure) -> Twilio.Chat.V2ServiceUser
+            func get(serviceSid: String, userSid: String) async throws(Twilio.Chat.Failure) -> Twilio.Chat.V2ServiceUser
+            func update(
+                serviceSid: String,
+                userSid: String,
+                _ headers: TwilioChatContracts.API.V2.Services.Users.Request.UpdateHeaders,
+                _ request: TwilioChatContracts.API.V2.Services.Users.Request.Update
+            ) async throws(Twilio.Chat.Failure) -> Twilio.Chat.V2ServiceUser
+            func delete(serviceSid: String, userSid: String) async throws(Twilio.Chat.Failure)
+        }
+    }
+}
+
+extension TwilioChatContracts.API.V2.Services.Users: HTTP.Interface {}
+
+extension TwilioChatContracts.API.V2.Services.Users.List: HTTP.Operation {
+    @HTTP.Route<Input>.Builder
+    public static var route: HTTP.Route<Input> {
+        .get
+        "v2/Services"
+        \.serviceSid
+        "Users"
+        HTTP.Query.form(TwilioChatContracts.API.V2.Services.Users.Request.ListQuery.self)
+    }
+}
+
+extension TwilioChatContracts.API.V2.Services.Users.Create: HTTP.Operation {
+    @HTTP.Route<Input>.Builder
+    public static var route: HTTP.Route<Input> {
+        .post
+        "v2/Services"
+        \.serviceSid
+        "Users"
+        HTTP.Header.record(TwilioChatContracts.API.V2.Services.Users.Request.CreateHeaders.self)
+        HTTP.Body.form(TwilioChatContracts.API.V2.Services.Users.Request.Create.self)
+    }
+}
+
+extension TwilioChatContracts.API.V2.Services.Users.Get: HTTP.Operation {
+    @HTTP.Route<Input>.Builder
+    public static var route: HTTP.Route<Input> {
+        .get
+        "v2/Services"
+        \.serviceSid
+        "Users"
+        \.userSid
+    }
+}
+
+extension TwilioChatContracts.API.V2.Services.Users.Update: HTTP.Operation {
+    @HTTP.Route<Input>.Builder
+    public static var route: HTTP.Route<Input> {
+        .post
+        "v2/Services"
+        \.serviceSid
+        "Users"
+        \.userSid
+        HTTP.Header.record(TwilioChatContracts.API.V2.Services.Users.Request.UpdateHeaders.self)
+        HTTP.Body.form(TwilioChatContracts.API.V2.Services.Users.Request.Update.self)
+    }
+}
+
+extension TwilioChatContracts.API.V2.Services.Users.Delete: HTTP.Acknowledged {
+    @HTTP.Route<Input>.Builder
+    public static var route: HTTP.Route<Input> {
+        .delete
+        "v2/Services"
+        \.serviceSid
+        "Users"
+        \.userSid
+    }
+}
+
+extension TwilioChatContracts.API.V2.Services.Users {
+    public enum Request {}
+}
+
+extension TwilioChatContracts.API.V2.Services.Users.Request {
+    @Form(keys: .snake, arrays: .repeated)
+    public struct ListQuery: Hashable, Sendable, Form.Coded {
+        @Named("PageSize")
+        public var pageSize: Int64?
+        @Named("Page")
+        public var page: Int64?
+        @Named("PageToken")
+        public var pageToken: String?
+
+        public init(pageSize: Int64? = nil, page: Int64? = nil, pageToken: String? = nil) {
+            self.pageSize = pageSize
+            self.page = page
+            self.pageToken = pageToken
+        }
+    }
+}
+
+extension TwilioChatContracts.API.V2.Services.Users.Request {
+    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+        public var xTwilioWebhookEnabled: TwilioChatContracts.API.V2.Services.Users.Request.CreateHeaders.Values.XTwilioWebhookEnabled?
+
+        public init(xTwilioWebhookEnabled: TwilioChatContracts.API.V2.Services.Users.Request.CreateHeaders.Values.XTwilioWebhookEnabled? = nil) {
+            self.xTwilioWebhookEnabled = xTwilioWebhookEnabled
+        }
+    }
+}
+
+extension TwilioChatContracts.API.V2.Services.Users.Request {
+    @Form(keys: .snake, arrays: .repeated)
+    public struct Create: Hashable, Sendable, Form.Coded {
+        @Named("Identity")
+        public var identity: String
+        @Named("RoleSid")
+        public var roleSid: String?
+        @Named("Attributes")
+        public var attributes: String?
+        @Named("FriendlyName")
+        public var friendlyName: String?
+
+        public init(identity: String, roleSid: String? = nil, attributes: String? = nil, friendlyName: String? = nil) {
+            self.identity = identity
+            self.roleSid = roleSid
+            self.attributes = attributes
+            self.friendlyName = friendlyName
+        }
+    }
+}
+
+extension TwilioChatContracts.API.V2.Services.Users.Request {
+    public struct UpdateHeaders: Hashable, Sendable, HTTP.Header.Record {
+        public var xTwilioWebhookEnabled: TwilioChatContracts.API.V2.Services.Users.Request.UpdateHeaders.Values.XTwilioWebhookEnabled?
+
+        public init(xTwilioWebhookEnabled: TwilioChatContracts.API.V2.Services.Users.Request.UpdateHeaders.Values.XTwilioWebhookEnabled? = nil) {
+            self.xTwilioWebhookEnabled = xTwilioWebhookEnabled
+        }
+    }
+}
+
+extension TwilioChatContracts.API.V2.Services.Users.Request {
+    @Form(keys: .snake, arrays: .repeated)
+    public struct Update: Hashable, Sendable, Form.Coded {
+        @Named("RoleSid")
+        public var roleSid: String?
+        @Named("Attributes")
+        public var attributes: String?
+        @Named("FriendlyName")
+        public var friendlyName: String?
+
+        public init(roleSid: String? = nil, attributes: String? = nil, friendlyName: String? = nil) {
+            self.roleSid = roleSid
+            self.attributes = attributes
+            self.friendlyName = friendlyName
+        }
+    }
+}
+
+extension TwilioChatContracts.API.V2.Services.Users {
+    public enum Reply {}
+}
+
+extension TwilioChatContracts.API.V2.Services.Users.Reply {
+    @Coded(keys: .snake, nulls: .omitted)
+    public struct List: Hashable, Sendable, JSON.Coded {
+        public var users: [Twilio.Chat.V2ServiceUser]?
+        public var meta: TwilioChatContracts.API.V2.Services.Users.Reply.List.Meta?
+
+        public init(users: [Twilio.Chat.V2ServiceUser]? = nil, meta: TwilioChatContracts.API.V2.Services.Users.Reply.List.Meta? = nil) {
+            self.users = users
+            self.meta = meta
+        }
+    }
+}
+
+extension TwilioChatContracts.API.V2.Services.Users.Reply.List {
+    @Coded(keys: .snake, nulls: .omitted)
+    public struct Meta: Hashable, Sendable, JSON.Coded {
+        public var firstPageUrl: Coder::Coder.Text<IETF.RFC.`3986`.URI>?
+        public var key: String?
+        public var nextPageUrl: Coder::Coder.Text<IETF.RFC.`3986`.URI>?
+        public var page: Int64?
+        public var pageSize: Int64?
+        public var previousPageUrl: Coder::Coder.Text<IETF.RFC.`3986`.URI>?
+        public var url: Coder::Coder.Text<IETF.RFC.`3986`.URI>?
+
+        public init(
+            firstPageUrl: Coder::Coder.Text<IETF.RFC.`3986`.URI>? = nil,
+            key: String? = nil,
+            nextPageUrl: Coder::Coder.Text<IETF.RFC.`3986`.URI>? = nil,
+            page: Int64? = nil,
+            pageSize: Int64? = nil,
+            previousPageUrl: Coder::Coder.Text<IETF.RFC.`3986`.URI>? = nil,
+            url: Coder::Coder.Text<IETF.RFC.`3986`.URI>? = nil
+        ) {
+            self.firstPageUrl = firstPageUrl
+            self.key = key
+            self.nextPageUrl = nextPageUrl
+            self.page = page
+            self.pageSize = pageSize
+            self.previousPageUrl = previousPageUrl
+            self.url = url
+        }
+    }
+}
+
+extension TwilioChatContracts.API.V2.Services.Users.Request.CreateHeaders.Values.XTwilioWebhookEnabled {
+    public var description: String { rawValue }
+}
+
+extension TwilioChatContracts.API.V2.Services.Users.Request.CreateHeaders.Values {
+    public enum XTwilioWebhookEnabled: String, Hashable, Sendable, Form.Coded, CustomStringConvertible {
+        case `true`
+        case `false`
+    }
+}
+
+extension TwilioChatContracts.API.V2.Services.Users.Request.CreateHeaders {
+    public static var names: [String] { ["X-Twilio-Webhook-Enabled"] }
+    public static var lists: [String] { [] }
+    public static var prefixes: [String] { [] }
+
+    public init(values: Values, prefixed: [String: [String: String]]) {
+        self.init(xTwilioWebhookEnabled: values.xTwilioWebhookEnabled)
+    }
+
+    public var values: Values { .init(xTwilioWebhookEnabled: xTwilioWebhookEnabled) }
+
+    public var prefixed: [String: [String: String]] { [:] }
+}
+
+extension TwilioChatContracts.API.V2.Services.Users.Request.CreateHeaders {
+    @Form(keys: .snake, arrays: .repeated)
+    public struct Values: Hashable, Sendable, Form.Coded {
+        @Named("X-Twilio-Webhook-Enabled")
+        public var xTwilioWebhookEnabled: TwilioChatContracts.API.V2.Services.Users.Request.CreateHeaders.Values.XTwilioWebhookEnabled?
+
+        public init(xTwilioWebhookEnabled: TwilioChatContracts.API.V2.Services.Users.Request.CreateHeaders.Values.XTwilioWebhookEnabled? = nil) {
+            self.xTwilioWebhookEnabled = xTwilioWebhookEnabled
+        }
+    }
+}
+
+extension TwilioChatContracts.API.V2.Services.Users.Request.UpdateHeaders.Values.XTwilioWebhookEnabled {
+    public var description: String { rawValue }
+}
+
+extension TwilioChatContracts.API.V2.Services.Users.Request.UpdateHeaders.Values {
+    public enum XTwilioWebhookEnabled: String, Hashable, Sendable, Form.Coded, CustomStringConvertible {
+        case `true`
+        case `false`
+    }
+}
+
+extension TwilioChatContracts.API.V2.Services.Users.Request.UpdateHeaders {
+    public static var names: [String] { ["X-Twilio-Webhook-Enabled"] }
+    public static var lists: [String] { [] }
+    public static var prefixes: [String] { [] }
+
+    public init(values: Values, prefixed: [String: [String: String]]) {
+        self.init(xTwilioWebhookEnabled: values.xTwilioWebhookEnabled)
+    }
+
+    public var values: Values { .init(xTwilioWebhookEnabled: xTwilioWebhookEnabled) }
+
+    public var prefixed: [String: [String: String]] { [:] }
+}
+
+extension TwilioChatContracts.API.V2.Services.Users.Request.UpdateHeaders {
+    @Form(keys: .snake, arrays: .repeated)
+    public struct Values: Hashable, Sendable, Form.Coded {
+        @Named("X-Twilio-Webhook-Enabled")
+        public var xTwilioWebhookEnabled: TwilioChatContracts.API.V2.Services.Users.Request.UpdateHeaders.Values.XTwilioWebhookEnabled?
+
+        public init(xTwilioWebhookEnabled: TwilioChatContracts.API.V2.Services.Users.Request.UpdateHeaders.Values.XTwilioWebhookEnabled? = nil) {
+            self.xTwilioWebhookEnabled = xTwilioWebhookEnabled
+        }
+    }
+}

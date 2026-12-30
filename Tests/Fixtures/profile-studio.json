@@ -1,0 +1,90 @@
+{
+  "namespace": "Twilio.Studio",
+  "outer": "Twilio",
+  "module": "Twilio API Studio",
+  "typesModule": "Twilio API Studio Types",
+  "also": [
+    "Tests/Fixtures/twilio_studio_v2.json"
+  ],
+  "paths": {
+    "/v1/Flows/{FlowSid}/Engagements/{Sid}": "/v1/Flows/{FlowSid}/Engagements/{EngagementSid}",
+    "/v1/Flows/{FlowSid}/Executions/{Sid}": "/v1/Flows/{FlowSid}/Executions/{ExecutionSid}",
+    "/v1/Flows/{FlowSid}/Executions/{ExecutionSid}/Steps/{Sid}": "/v1/Flows/{FlowSid}/Executions/{ExecutionSid}/Steps/{StepSid}",
+    "/v1/Flows/{Sid}": "/v1/Flows/{FlowSid}",
+    "/v1/Flows/{FlowSid}/Engagements/{EngagementSid}/Steps/{Sid}": "/v1/Flows/{FlowSid}/Engagements/{EngagementSid}/Steps/{StepSid}",
+    "/v2/Flows/{FlowSid}/Executions/{Sid}": "/v2/Flows/{FlowSid}/Executions/{ExecutionSid}",
+    "/v2/Flows/{FlowSid}/Executions/{ExecutionSid}/Steps/{Sid}": "/v2/Flows/{FlowSid}/Executions/{ExecutionSid}/Steps/{StepSid}",
+    "/v2/Flows/{Sid}": "/v2/Flows/{FlowSid}",
+    "/v2/Flows/{Sid}/Revisions": "/v2/Flows/{FlowSid}/Revisions",
+    "/v2/Flows/{Sid}/Revisions/{Revision}": "/v2/Flows/{FlowSid}/Revisions/{Revision}",
+    "/v2/Flows/{Sid}/TestUsers": "/v2/Flows/{FlowSid}/TestUsers"
+  },
+  "prefixes": {
+    "studio.v1.": "v1.",
+    "studio.v2.": "v2."
+  },
+  "types": {
+    "studio.v1.flow.engagement.engagement_context": "V1FlowEngagementContext",
+    "studio.v1.flow.execution.execution_context": "V1FlowExecutionContext",
+    "studio.v1.flow.execution.execution_step": "V1FlowExecutionStep",
+    "studio.v1.flow.execution.execution_step.execution_step_context": "V1FlowExecutionStepContext",
+    "studio.v1.flow.engagement.step.step_context": "V1FlowEngagementStepContext",
+    "studio.v2.flow.execution.execution_context": "V2FlowExecutionContext",
+    "studio.v2.flow.execution.execution_step": "V2FlowExecutionStep",
+    "studio.v2.flow.execution.execution_step.execution_step_context": "V2FlowExecutionStepContext",
+    "studio.v2.flow.flow_revision": "V2FlowRevision"
+  },
+  "steps": {
+    "/v1/Flows/{FlowSid}": "flow",
+    "/v1/Flows/{FlowSid}/Engagements/{EngagementSid}": "engagement",
+    "/v1/Flows/{FlowSid}/Executions/{ExecutionSid}": "execution",
+    "/v1/Flows/{FlowSid}/Executions/{ExecutionSid}/Steps/{StepSid}": "step",
+    "/v1/Flows/{FlowSid}/Engagements/{EngagementSid}/Steps/{StepSid}": "step",
+    "/v2/Flows/{FlowSid}": "flow",
+    "/v2/Flows/{FlowSid}/Executions/{ExecutionSid}": "execution",
+    "/v2/Flows/{FlowSid}/Executions/{ExecutionSid}/Steps/{StepSid}": "step",
+    "/v2/Flows/{FlowSid}/Revisions/{Revision}": "revision"
+  },
+  "operations": {
+    "GET /v1/Flows/{FlowSid}/Engagements": "list",
+    "POST /v1/Flows/{FlowSid}/Engagements": "create",
+    "GET /v1/Flows/{FlowSid}/Engagements/{EngagementSid}": "get",
+    "GET /v1/Flows/{FlowSid}/Engagements/{EngagementSid}/Context": "get",
+    "GET /v1/Flows/{FlowSid}/Executions": "list",
+    "POST /v1/Flows/{FlowSid}/Executions": "create",
+    "GET /v1/Flows/{FlowSid}/Executions/{ExecutionSid}": "get",
+    "POST /v1/Flows/{FlowSid}/Executions/{ExecutionSid}": "update",
+    "GET /v1/Flows/{FlowSid}/Executions/{ExecutionSid}/Context": "get",
+    "GET /v1/Flows/{FlowSid}/Executions/{ExecutionSid}/Steps": "list",
+    "GET /v1/Flows/{FlowSid}/Executions/{ExecutionSid}/Steps/{StepSid}": "get",
+    "GET /v1/Flows/{FlowSid}/Executions/{ExecutionSid}/Steps/{StepSid}/Context": "get",
+    "GET /v1/Flows": "list",
+    "GET /v1/Flows/{FlowSid}": "get",
+    "GET /v1/Flows/{FlowSid}/Engagements/{EngagementSid}/Steps": "list",
+    "GET /v1/Flows/{FlowSid}/Engagements/{EngagementSid}/Steps/{StepSid}": "get",
+    "GET /v1/Flows/{FlowSid}/Engagements/{EngagementSid}/Steps/{StepSid}/Context": "get",
+    "GET /v2/Flows/{FlowSid}/Executions": "list",
+    "POST /v2/Flows/{FlowSid}/Executions": "create",
+    "GET /v2/Flows/{FlowSid}/Executions/{ExecutionSid}": "get",
+    "POST /v2/Flows/{FlowSid}/Executions/{ExecutionSid}": "update",
+    "GET /v2/Flows/{FlowSid}/Executions/{ExecutionSid}/Context": "get",
+    "GET /v2/Flows/{FlowSid}/Executions/{ExecutionSid}/Steps": "list",
+    "GET /v2/Flows/{FlowSid}/Executions/{ExecutionSid}/Steps/{StepSid}": "get",
+    "GET /v2/Flows/{FlowSid}/Executions/{ExecutionSid}/Steps/{StepSid}/Context": "get",
+    "POST /v2/Flows": "create",
+    "GET /v2/Flows": "list",
+    "POST /v2/Flows/{FlowSid}": "update",
+    "GET /v2/Flows/{FlowSid}": "get",
+    "GET /v2/Flows/{FlowSid}/Revisions": "list",
+    "GET /v2/Flows/{FlowSid}/Revisions/{Revision}": "get",
+    "GET /v2/Flows/{FlowSid}/TestUsers": "get",
+    "POST /v2/Flows/{FlowSid}/TestUsers": "update"
+  },
+  "omitted": [
+    "Access-Control-Allow-Origin",
+    "Access-Control-Allow-Methods",
+    "Access-Control-Allow-Headers",
+    "Access-Control-Allow-Credentials",
+    "Access-Control-Expose-Headers"
+  ]
+}

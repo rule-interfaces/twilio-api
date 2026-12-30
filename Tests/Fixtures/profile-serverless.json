@@ -1,0 +1,77 @@
+{
+  "namespace": "Twilio.Serverless",
+  "outer": "Twilio",
+  "module": "Twilio API Serverless",
+  "typesModule": "Twilio API Serverless Types",
+  "paths": {
+    "/v1/Services/{ServiceSid}/Assets/{Sid}": "/v1/Services/{ServiceSid}/Assets/{AssetSid}",
+    "/v1/Services/{ServiceSid}/Environments/{Sid}": "/v1/Services/{ServiceSid}/Environments/{EnvironmentSid}",
+    "/v1/Services/{ServiceSid}/Functions/{Sid}": "/v1/Services/{ServiceSid}/Functions/{FunctionSid}",
+    "/v1/Services/{Sid}": "/v1/Services/{ServiceSid}"
+  },
+  "prefixes": {
+    "serverless.v1.": ""
+  },
+  "types": {
+    "serverless.v1.service.asset.asset_version": "ServiceAssetVersion",
+    "serverless.v1.service.build.build_status": "ServiceBuildStatus",
+    "serverless.v1.service.build.build_status_details": "ServiceBuildStatusDetails",
+    "serverless.v1.service.function.function_version": "ServiceFunctionVersion",
+    "serverless.v1.service.function.function_version.function_version_content": "ServiceFunctionVersionContent"
+  },
+  "steps": {
+    "/v1/Services/{ServiceSid}": "service",
+    "/v1/Services/{ServiceSid}/Assets/{AssetSid}": "asset",
+    "/v1/Services/{ServiceSid}/Assets/{AssetSid}/Versions/{Sid}": "version",
+    "/v1/Services/{ServiceSid}/Builds/{Sid}": "build",
+    "/v1/Services/{ServiceSid}/Environments/{EnvironmentSid}": "environment",
+    "/v1/Services/{ServiceSid}/Environments/{EnvironmentSid}/Deployments/{Sid}": "deployment",
+    "/v1/Services/{ServiceSid}/Functions/{FunctionSid}": "function",
+    "/v1/Services/{ServiceSid}/Functions/{FunctionSid}/Versions/{Sid}": "version",
+    "/v1/Services/{ServiceSid}/Environments/{EnvironmentSid}/Logs/{Sid}": "log",
+    "/v1/Services/{ServiceSid}/Environments/{EnvironmentSid}/Variables/{Sid}": "variable"
+  },
+  "operations": {
+    "GET /v1/Services/{ServiceSid}/Assets": "list",
+    "POST /v1/Services/{ServiceSid}/Assets": "create",
+    "GET /v1/Services/{ServiceSid}/Assets/{AssetSid}": "get",
+    "POST /v1/Services/{ServiceSid}/Assets/{AssetSid}": "update",
+    "GET /v1/Services/{ServiceSid}/Assets/{AssetSid}/Versions": "list",
+    "GET /v1/Services/{ServiceSid}/Assets/{AssetSid}/Versions/{Sid}": "get",
+    "GET /v1/Services/{ServiceSid}/Builds": "list",
+    "POST /v1/Services/{ServiceSid}/Builds": "create",
+    "GET /v1/Services/{ServiceSid}/Builds/{Sid}": "get",
+    "GET /v1/Services/{ServiceSid}/Builds/{Sid}/Status": "get",
+    "GET /v1/Services/{ServiceSid}/Builds/{Sid}/StatusDetails": "get",
+    "GET /v1/Services/{ServiceSid}/Environments/{EnvironmentSid}/Deployments": "list",
+    "POST /v1/Services/{ServiceSid}/Environments/{EnvironmentSid}/Deployments": "create",
+    "GET /v1/Services/{ServiceSid}/Environments/{EnvironmentSid}/Deployments/{Sid}": "get",
+    "GET /v1/Services/{ServiceSid}/Environments": "list",
+    "POST /v1/Services/{ServiceSid}/Environments": "create",
+    "GET /v1/Services/{ServiceSid}/Environments/{EnvironmentSid}": "get",
+    "GET /v1/Services/{ServiceSid}/Functions": "list",
+    "POST /v1/Services/{ServiceSid}/Functions": "create",
+    "GET /v1/Services/{ServiceSid}/Functions/{FunctionSid}": "get",
+    "POST /v1/Services/{ServiceSid}/Functions/{FunctionSid}": "update",
+    "GET /v1/Services/{ServiceSid}/Functions/{FunctionSid}/Versions": "list",
+    "GET /v1/Services/{ServiceSid}/Functions/{FunctionSid}/Versions/{Sid}": "get",
+    "GET /v1/Services/{ServiceSid}/Functions/{FunctionSid}/Versions/{Sid}/Content": "get",
+    "GET /v1/Services/{ServiceSid}/Environments/{EnvironmentSid}/Logs": "list",
+    "GET /v1/Services/{ServiceSid}/Environments/{EnvironmentSid}/Logs/{Sid}": "get",
+    "GET /v1/Services": "list",
+    "POST /v1/Services": "create",
+    "GET /v1/Services/{ServiceSid}": "get",
+    "POST /v1/Services/{ServiceSid}": "update",
+    "GET /v1/Services/{ServiceSid}/Environments/{EnvironmentSid}/Variables": "list",
+    "POST /v1/Services/{ServiceSid}/Environments/{EnvironmentSid}/Variables": "create",
+    "GET /v1/Services/{ServiceSid}/Environments/{EnvironmentSid}/Variables/{Sid}": "get",
+    "POST /v1/Services/{ServiceSid}/Environments/{EnvironmentSid}/Variables/{Sid}": "update"
+  },
+  "omitted": [
+    "Access-Control-Allow-Origin",
+    "Access-Control-Allow-Methods",
+    "Access-Control-Allow-Headers",
+    "Access-Control-Allow-Credentials",
+    "Access-Control-Expose-Headers"
+  ]
+}

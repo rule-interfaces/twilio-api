@@ -1,0 +1,49 @@
+{
+  "namespace": "Twilio.Marketplace",
+  "outer": "Twilio",
+  "module": "Twilio API Marketplace",
+  "typesModule": "Twilio API Marketplace Types",
+  "paths": {
+    "/v1/AvailableAddOns/{Sid}": "/v1/AvailableAddOns/{AvailableAddOnSid}",
+    "/v1/InstalledAddOns/{Sid}": "/v1/InstalledAddOns/{InstalledAddOnSid}"
+  },
+  "prefixes": {
+    "marketplace.v1.": ""
+  },
+  "types": {
+    "marketplace.v1.available_add_on.available_add_on_extension": "AvailableAddOnExtension",
+    "marketplace.v1.installed_add_on.installed_add_on_extension": "InstalledAddOnExtension",
+    "marketplace.v1.installed_add_on.installed_add_on_usage": "InstalledAddOnUsage"
+  },
+  "steps": {
+    "/v1/AvailableAddOns/{AvailableAddOnSid}": "availableAddOn",
+    "/v1/AvailableAddOns/{AvailableAddOnSid}/Extensions/{Sid}": "extension",
+    "/v1/InstalledAddOns/{InstalledAddOnSid}": "installedAddOn",
+    "/v1/InstalledAddOns/{InstalledAddOnSid}/Extensions/{Sid}": "extension",
+    "/v1/Listing/{Sid}": "listing"
+  },
+  "operations": {
+    "GET /v1/AvailableAddOns": "list",
+    "GET /v1/AvailableAddOns/{AvailableAddOnSid}": "get",
+    "GET /v1/AvailableAddOns/{AvailableAddOnSid}/Extensions": "list",
+    "GET /v1/AvailableAddOns/{AvailableAddOnSid}/Extensions/{Sid}": "get",
+    "POST /v1/InstalledAddOns": "create",
+    "GET /v1/InstalledAddOns": "list",
+    "GET /v1/InstalledAddOns/{InstalledAddOnSid}": "get",
+    "POST /v1/InstalledAddOns/{InstalledAddOnSid}": "update",
+    "GET /v1/InstalledAddOns/{InstalledAddOnSid}/Extensions": "list",
+    "GET /v1/InstalledAddOns/{InstalledAddOnSid}/Extensions/{Sid}": "get",
+    "POST /v1/InstalledAddOns/{InstalledAddOnSid}/Extensions/{Sid}": "update",
+    "POST /v1/Listings": "create",
+    "GET /v1/Listings": "get",
+    "POST /v1/Listing/{Sid}": "update",
+    "GET /v1/Listing/{Sid}": "get"
+  },
+  "omitted": [
+    "Access-Control-Allow-Origin",
+    "Access-Control-Allow-Methods",
+    "Access-Control-Allow-Headers",
+    "Access-Control-Allow-Credentials",
+    "Access-Control-Expose-Headers"
+  ]
+}

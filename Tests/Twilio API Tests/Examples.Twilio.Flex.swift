@@ -1,0 +1,37 @@
+import Twilio_API_Flex
+
+extension Examples {
+    static let flex: [String: Reading] = [
+        "flex_v1 flex.v1.channel": reading(Twilio.Flex.V1Channel.self),
+        "flex_v1 flex.v1.configuration": reading(Twilio.Flex.V1Configuration.self),
+        "flex_v1 flex.v1.plugin_configuration.configured_plugin": reading(Twilio.Flex.V1PluginConfigurationConfiguredPlugin.self),
+        "flex_v1 flex.v1.flex_flow": reading(Twilio.Flex.V1FlexFlow.self),
+        "flex_v1 flex.v1.insights_assessments": reading(Twilio.Flex.V1InsightsAssessments.self),
+        "flex_v1 flex.v1.insights_assessments_comment": reading(Twilio.Flex.V1InsightsAssessmentsComment.self),
+        "flex_v1 flex.v1.insights_conversations": reading(Twilio.Flex.V1InsightsConversations.self),
+        "flex_v1 flex.v1.insights_questionnaires": reading(Twilio.Flex.V1InsightsQuestionnaires.self),
+        "flex_v1 flex.v1.insights_questionnaires_category": reading(Twilio.Flex.V1InsightsQuestionnairesCategory.self),
+        "flex_v1 flex.v1.insights_questionnaires_question": reading(Twilio.Flex.V1InsightsQuestionnairesQuestion.self),
+        "flex_v1 flex.v1.insights_segments": reading(Twilio.Flex.V1InsightsSegments.self),
+        "flex_v1 flex.v1.insights_session": reading(Twilio.Flex.V1InsightsSession.self),
+        "flex_v1 flex.v1.insights_settings_answersets": reading(Twilio.Flex.V1InsightsSettingsAnswersets.self),
+        "flex_v1 flex.v1.insights_settings_comment": reading(Twilio.Flex.V1InsightsSettingsComment.self),
+        "flex_v1 flex.v1.insights_user_roles": reading(Twilio.Flex.V1InsightsUserRoles.self),
+        "flex_v1 flex.v1.interaction": reading(Twilio.Flex.V1Interaction.self),
+        "flex_v1 flex.v1.interaction.interaction_channel": reading(Twilio.Flex.V1InteractionChannel.self),
+        "flex_v1 flex.v1.interaction.interaction_channel.interaction_channel_invite": reading(Twilio.Flex.V1InteractionChannelInvite.self),
+        "flex_v1 flex.v1.interaction.interaction_channel.interaction_channel_participant": reading(Twilio.Flex.V1InteractionChannelParticipant.self),
+        "flex_v1 flex.v1.interaction.interaction_channel.interaction_transfer": reading(Twilio.Flex.V1InteractionChannelInteractionTransfer.self),
+        "flex_v1 flex.v1.plugin": reading(Twilio.Flex.V1Plugin.self),
+        "flex_v1 flex.v1.plugin_archive": reading(Twilio.Flex.V1PluginArchive.self),
+        "flex_v1 flex.v1.plugin_configuration": reading(Twilio.Flex.V1PluginConfiguration.self),
+        "flex_v1 flex.v1.plugin_configuration_archive": reading(Twilio.Flex.V1PluginConfigurationArchive.self),
+        "flex_v1 flex.v1.plugin_release": reading(Twilio.Flex.V1PluginRelease.self),
+        "flex_v1 flex.v1.plugin.plugin_version": reading(Twilio.Flex.V1PluginVersion.self),
+        "flex_v1 flex.v1.plugin_version_archive": reading(Twilio.Flex.V1PluginVersionArchive.self),
+        "flex_v1 flex.v1.provisioning_status": reading(Twilio.Flex.V1ProvisioningStatus.self),
+        "flex_v1 flex.v1.web_channel": reading(Twilio.Flex.V1WebChannel.self),
+        "flex_v2 flex.v2.flex_user": reading(Twilio.Flex.V2FlexUser.self),
+        "flex_v2 flex.v2.web_channel": reading(Twilio.Flex.V2WebChannel.self),
+    ]
+}

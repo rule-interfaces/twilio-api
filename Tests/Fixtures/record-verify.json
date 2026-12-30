@@ -1,0 +1,510 @@
+{
+  "calls": {
+    "DELETE /v2/SafeList/Numbers/{PhoneNumber}": "v2.safeList.number(_:).delete",
+    "DELETE /v2/Services/{ServiceSid}": "v2.service(_:).delete",
+    "DELETE /v2/Services/{ServiceSid}/Entities/{Identity}": "v2.service(_:).entity(_:).delete",
+    "DELETE /v2/Services/{ServiceSid}/Entities/{Identity}/Factors/{Sid}": "v2.service(_:).entity(_:).factor(_:).delete",
+    "DELETE /v2/Services/{ServiceSid}/MessagingConfigurations/{Country}": "v2.service(_:).messagingConfiguration(_:).delete",
+    "DELETE /v2/Services/{ServiceSid}/RateLimits/{RateLimitSid}": "v2.service(_:).rateLimit(_:).delete",
+    "DELETE /v2/Services/{ServiceSid}/RateLimits/{RateLimitSid}/Buckets/{Sid}": "v2.service(_:).rateLimit(_:).bucket(_:).delete",
+    "DELETE /v2/Services/{ServiceSid}/Webhooks/{Sid}": "v2.service(_:).webhook(_:).delete",
+    "GET /v2/Attempts": "v2.attempts.list",
+    "GET /v2/Attempts/Summary": "v2.attempts.summary.get",
+    "GET /v2/Attempts/{Sid}": "v2.attempt(_:).get",
+    "GET /v2/Forms/{FormType}": "v2.form(_:).get",
+    "GET /v2/SafeList/Numbers/{PhoneNumber}": "v2.safeList.number(_:).get",
+    "GET /v2/Services": "v2.services.list",
+    "GET /v2/Services/{ServiceSid}": "v2.service(_:).get",
+    "GET /v2/Services/{ServiceSid}/AccessTokens/{Sid}": "v2.service(_:).accessToken(_:).get",
+    "GET /v2/Services/{ServiceSid}/AitProtection/{Channel}": "v2.service(_:).aitProtection(_:).get",
+    "GET /v2/Services/{ServiceSid}/Entities": "v2.service(_:).entities.list",
+    "GET /v2/Services/{ServiceSid}/Entities/{Identity}": "v2.service(_:).entity(_:).get",
+    "GET /v2/Services/{ServiceSid}/Entities/{Identity}/Challenges": "v2.service(_:).entity(_:).challenges.list",
+    "GET /v2/Services/{ServiceSid}/Entities/{Identity}/Challenges/{ChallengeSid}": "v2.service(_:).entity(_:).challenge(_:).get",
+    "GET /v2/Services/{ServiceSid}/Entities/{Identity}/Factors": "v2.service(_:).entity(_:).factors.list",
+    "GET /v2/Services/{ServiceSid}/Entities/{Identity}/Factors/{Sid}": "v2.service(_:).entity(_:).factor(_:).get",
+    "GET /v2/Services/{ServiceSid}/MessagingConfigurations": "v2.service(_:).messagingConfigurations.list",
+    "GET /v2/Services/{ServiceSid}/MessagingConfigurations/{Country}": "v2.service(_:).messagingConfiguration(_:).get",
+    "GET /v2/Services/{ServiceSid}/RateLimits": "v2.service(_:).rateLimits.list",
+    "GET /v2/Services/{ServiceSid}/RateLimits/{RateLimitSid}": "v2.service(_:).rateLimit(_:).get",
+    "GET /v2/Services/{ServiceSid}/RateLimits/{RateLimitSid}/Buckets": "v2.service(_:).rateLimit(_:).buckets.list",
+    "GET /v2/Services/{ServiceSid}/RateLimits/{RateLimitSid}/Buckets/{Sid}": "v2.service(_:).rateLimit(_:).bucket(_:).get",
+    "GET /v2/Services/{ServiceSid}/Verifications/{Sid}": "v2.service(_:).verification(_:).get",
+    "GET /v2/Services/{ServiceSid}/Webhooks": "v2.service(_:).webhooks.list",
+    "GET /v2/Services/{ServiceSid}/Webhooks/{Sid}": "v2.service(_:).webhook(_:).get",
+    "GET /v2/Templates": "v2.templates.list",
+    "POST /v2/SafeList/Numbers": "v2.safeList.numbers.create",
+    "POST /v2/Services": "v2.services.create",
+    "POST /v2/Services/{ServiceSid}": "v2.service(_:).update",
+    "POST /v2/Services/{ServiceSid}/AccessTokens": "v2.service(_:).accessTokens.create",
+    "POST /v2/Services/{ServiceSid}/Entities": "v2.service(_:).entities.create",
+    "POST /v2/Services/{ServiceSid}/Entities/{Identity}/Challenges": "v2.service(_:).entity(_:).challenges.create",
+    "POST /v2/Services/{ServiceSid}/Entities/{Identity}/Challenges/{ChallengeSid}": "v2.service(_:).entity(_:).challenge(_:).update",
+    "POST /v2/Services/{ServiceSid}/Entities/{Identity}/Challenges/{ChallengeSid}/Notifications": "v2.service(_:).entity(_:).challenge(_:).createNotification",
+    "POST /v2/Services/{ServiceSid}/Entities/{Identity}/Factors": "v2.service(_:).entity(_:).factors.create",
+    "POST /v2/Services/{ServiceSid}/Entities/{Identity}/Factors/{Sid}": "v2.service(_:).entity(_:).factor(_:).update",
+    "POST /v2/Services/{ServiceSid}/MessagingConfigurations": "v2.service(_:).messagingConfigurations.create",
+    "POST /v2/Services/{ServiceSid}/MessagingConfigurations/{Country}": "v2.service(_:).messagingConfiguration(_:).update",
+    "POST /v2/Services/{ServiceSid}/Passkeys/ApproveChallenge": "v2.service(_:).passkeys.approveChallenge.create",
+    "POST /v2/Services/{ServiceSid}/Passkeys/Challenges": "v2.service(_:).passkeys.challenges.create",
+    "POST /v2/Services/{ServiceSid}/Passkeys/Factors": "v2.service(_:).passkeys.factors.create",
+    "POST /v2/Services/{ServiceSid}/Passkeys/VerifyFactor": "v2.service(_:).passkeys.verifyFactor.create",
+    "POST /v2/Services/{ServiceSid}/RateLimits": "v2.service(_:).rateLimits.create",
+    "POST /v2/Services/{ServiceSid}/RateLimits/{RateLimitSid}": "v2.service(_:).rateLimit(_:).update",
+    "POST /v2/Services/{ServiceSid}/RateLimits/{RateLimitSid}/Buckets": "v2.service(_:).rateLimit(_:).buckets.create",
+    "POST /v2/Services/{ServiceSid}/RateLimits/{RateLimitSid}/Buckets/{Sid}": "v2.service(_:).rateLimit(_:).bucket(_:).update",
+    "POST /v2/Services/{ServiceSid}/VerificationCheck": "v2.service(_:).verificationCheck",
+    "POST /v2/Services/{ServiceSid}/Verifications": "v2.service(_:).verifications.create",
+    "POST /v2/Services/{ServiceSid}/Verifications/{Sid}": "v2.service(_:).verification(_:).update",
+    "POST /v2/Services/{ServiceSid}/Webhooks": "v2.service(_:).webhooks.create",
+    "POST /v2/Services/{ServiceSid}/Webhooks/{Sid}": "v2.service(_:).webhook(_:).update",
+    "PUT /v2/Services/{ServiceSid}/AitProtection/{Channel}": "v2.service(_:).aitProtection(_:).update"
+  },
+  "cases": {
+    "Twilio.Verify.API.V2.Attempts.Request.ListQuery.Channel": {
+      "call": "call",
+      "email": "email",
+      "rbm": "rbm",
+      "sms": "sms",
+      "whatsapp": "whatsapp"
+    },
+    "Twilio.Verify.API.V2.Attempts.Request.ListQuery.Status": {
+      "converted": "converted",
+      "unconverted": "unconverted"
+    },
+    "Twilio.Verify.API.V2.Attempts.Summary.Request.GetQuery.Channel": {
+      "call": "call",
+      "email": "email",
+      "rbm": "rbm",
+      "sms": "sms",
+      "whatsapp": "whatsapp"
+    },
+    "Twilio.Verify.API.V2.Services.AccessTokens.Request.Create.FactorType": {
+      "push": "push"
+    },
+    "Twilio.Verify.API.V2.Services.AitProtection.Request.Update.Mode": {
+      "basic": "basic",
+      "max": "max",
+      "standard": "standard"
+    },
+    "Twilio.Verify.API.V2.Services.Entities.Challenges.Request.ListQuery.Order": {
+      "asc": "asc",
+      "desc": "desc"
+    },
+    "Twilio.Verify.API.V2.Services.Entities.Challenges.Request.ListQuery.Status": {
+      "approved": "approved",
+      "denied": "denied",
+      "expired": "expired",
+      "pending": "pending"
+    },
+    "Twilio.Verify.API.V2.Services.Entities.Factors.Request.Create.ConfigAlg": {
+      "sha1": "sha1",
+      "sha256": "sha256",
+      "sha512": "sha512"
+    },
+    "Twilio.Verify.API.V2.Services.Entities.Factors.Request.Create.ConfigNotificationPlatform": {
+      "apn": "apn",
+      "fcm": "fcm",
+      "none": "none"
+    },
+    "Twilio.Verify.API.V2.Services.Entities.Factors.Request.Create.FactorType": {
+      "passkeys": "passkeys",
+      "push": "push",
+      "totp": "totp"
+    },
+    "Twilio.Verify.API.V2.Services.Entities.Factors.Request.Update.ConfigAlg": {
+      "sha1": "sha1",
+      "sha256": "sha256",
+      "sha512": "sha512"
+    },
+    "Twilio.Verify.API.V2.Services.Passkeys.ApproveChallenge.Reply.Create.FactorType": {
+      "passkeys": "passkeys",
+      "push": "push",
+      "totp": "totp"
+    },
+    "Twilio.Verify.API.V2.Services.Passkeys.ApproveChallenge.Reply.Create.RespondedReason": {
+      "none": "none",
+      "not_needed": "notNeeded",
+      "not_requested": "notRequested"
+    },
+    "Twilio.Verify.API.V2.Services.Passkeys.ApproveChallenge.Reply.Create.Status": {
+      "approved": "approved",
+      "denied": "denied",
+      "expired": "expired",
+      "pending": "pending"
+    },
+    "Twilio.Verify.API.V2.Services.Passkeys.ApproveChallenge.Request.Create.AuthenticatorAttachment": {
+      "cross-platform": "crossPlatform",
+      "platform": "platform"
+    },
+    "Twilio.Verify.API.V2.Services.Passkeys.ApproveChallenge.Request.Create.TypeValue": {
+      "public-key": "publicKey"
+    },
+    "Twilio.Verify.API.V2.Services.Passkeys.Challenges.Reply.Create.FactorType": {
+      "passkeys": "passkeys",
+      "push": "push",
+      "totp": "totp"
+    },
+    "Twilio.Verify.API.V2.Services.Passkeys.Challenges.Reply.Create.RespondedReason": {
+      "none": "none",
+      "not_needed": "notNeeded",
+      "not_requested": "notRequested"
+    },
+    "Twilio.Verify.API.V2.Services.Passkeys.Challenges.Reply.Create.Status": {
+      "approved": "approved",
+      "denied": "denied",
+      "expired": "expired",
+      "pending": "pending"
+    },
+    "Twilio.Verify.API.V2.Services.Passkeys.Factors.Reply.Create.FactorType": {
+      "passkeys": "passkeys",
+      "push": "push",
+      "totp": "totp"
+    },
+    "Twilio.Verify.API.V2.Services.Passkeys.Factors.Reply.Create.Status": {
+      "unverified": "unverified",
+      "verified": "verified"
+    },
+    "Twilio.Verify.API.V2.Services.Passkeys.Factors.Request.Create.Config.AuthenticatorAttachment": {
+      "any": "any",
+      "cross-platform": "crossPlatform",
+      "platform": "platform"
+    },
+    "Twilio.Verify.API.V2.Services.Passkeys.Factors.Request.Create.Config.DiscoverableCredentials": {
+      "discouraged": "discouraged",
+      "preferred": "preferred",
+      "required": "required"
+    },
+    "Twilio.Verify.API.V2.Services.Passkeys.Factors.Request.Create.Config.UserVerification": {
+      "discouraged": "discouraged",
+      "preferred": "preferred",
+      "required": "required"
+    },
+    "Twilio.Verify.API.V2.Services.Passkeys.VerifyFactor.Reply.Create.FactorType": {
+      "passkeys": "passkeys",
+      "push": "push",
+      "totp": "totp"
+    },
+    "Twilio.Verify.API.V2.Services.Passkeys.VerifyFactor.Reply.Create.Status": {
+      "unverified": "unverified",
+      "verified": "verified"
+    },
+    "Twilio.Verify.API.V2.Services.Passkeys.VerifyFactor.Request.Create.AuthenticatorAttachment": {
+      "cross-platform": "crossPlatform",
+      "platform": "platform"
+    },
+    "Twilio.Verify.API.V2.Services.Passkeys.VerifyFactor.Request.Create.Response.Transports": {
+      "ble": "ble",
+      "hybrid": "hybrid",
+      "internal": "internal",
+      "nfc": "nfc",
+      "smart-card": "smartCard",
+      "usb": "usb"
+    },
+    "Twilio.Verify.API.V2.Services.Passkeys.VerifyFactor.Request.Create.TypeValue": {
+      "public-key": "publicKey"
+    },
+    "Twilio.Verify.API.V2.Services.Verifications.Request.Create.RiskCheck": {
+      "disable": "disable",
+      "enable": "enable"
+    },
+    "Twilio.Verify.API.V2.Services.Verifications.Request.Update.Status": {
+      "approved": "approved",
+      "canceled": "canceled"
+    },
+    "Twilio.Verify.API.V2.Services.Webhooks.Request.Create.Status": {
+      "disabled": "disabled",
+      "enabled": "enabled"
+    },
+    "Twilio.Verify.API.V2.Services.Webhooks.Request.Create.Version": {
+      "v1": "v1",
+      "v2": "v2"
+    },
+    "Twilio.Verify.API.V2.Services.Webhooks.Request.Update.Status": {
+      "disabled": "disabled",
+      "enabled": "enabled"
+    },
+    "Twilio.Verify.API.V2.Services.Webhooks.Request.Update.Version": {
+      "v1": "v1",
+      "v2": "v2"
+    },
+    "Twilio.Verify.ServiceEntityChallenge.FactorType": {
+      "passkeys": "passkeys",
+      "push": "push",
+      "totp": "totp"
+    },
+    "Twilio.Verify.ServiceEntityChallenge.RespondedReason": {
+      "none": "none",
+      "not_needed": "notNeeded",
+      "not_requested": "notRequested"
+    },
+    "Twilio.Verify.ServiceEntityChallenge.Status": {
+      "approved": "approved",
+      "denied": "denied",
+      "expired": "expired",
+      "pending": "pending"
+    },
+    "Twilio.Verify.ServiceEntityFactor.FactorType": {
+      "passkeys": "passkeys",
+      "push": "push",
+      "totp": "totp"
+    },
+    "Twilio.Verify.ServiceEntityFactor.Status": {
+      "unverified": "unverified",
+      "verified": "verified"
+    },
+    "Twilio.Verify.ServiceEntityNewFactor.FactorType": {
+      "passkeys": "passkeys",
+      "push": "push",
+      "totp": "totp"
+    },
+    "Twilio.Verify.ServiceEntityNewFactor.Status": {
+      "unverified": "unverified",
+      "verified": "verified"
+    },
+    "Twilio.Verify.ServiceVerification.Channel": {
+      "call": "call",
+      "email": "email",
+      "sms": "sms",
+      "sna": "sna",
+      "whatsapp": "whatsapp"
+    },
+    "Twilio.Verify.ServiceVerificationCheck.Channel": {
+      "call": "call",
+      "email": "email",
+      "sms": "sms",
+      "sna": "sna",
+      "whatsapp": "whatsapp"
+    },
+    "Twilio.Verify.ServiceWebhook.Status": {
+      "disabled": "disabled",
+      "enabled": "enabled"
+    },
+    "Twilio.Verify.ServiceWebhook.Version": {
+      "v1": "v1",
+      "v2": "v2"
+    },
+    "Twilio.Verify.ServiceWebhook.WebhookMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Verify.VerificationAttempt.Channel": {
+      "call": "call",
+      "email": "email",
+      "rbm": "rbm",
+      "sms": "sms",
+      "whatsapp": "whatsapp"
+    },
+    "Twilio.Verify.VerificationAttempt.ConversionStatus": {
+      "converted": "converted",
+      "unconverted": "unconverted"
+    }
+  },
+  "nested": [
+    "Twilio.Verify.API.V2.Attempts.Reply.List",
+    "Twilio.Verify.API.V2.Attempts.Reply.List.Meta",
+    "Twilio.Verify.API.V2.Attempts.Request.ListQuery",
+    "Twilio.Verify.API.V2.Attempts.Request.ListQuery.Channel",
+    "Twilio.Verify.API.V2.Attempts.Request.ListQuery.Status",
+    "Twilio.Verify.API.V2.Attempts.Summary.Request.GetQuery",
+    "Twilio.Verify.API.V2.Attempts.Summary.Request.GetQuery.Channel",
+    "Twilio.Verify.API.V2.SafeList.Numbers.Request.Create",
+    "Twilio.Verify.API.V2.Services.AccessTokens.Request.Create",
+    "Twilio.Verify.API.V2.Services.AccessTokens.Request.Create.FactorType",
+    "Twilio.Verify.API.V2.Services.AitProtection.Request.Update",
+    "Twilio.Verify.API.V2.Services.AitProtection.Request.Update.Mode",
+    "Twilio.Verify.API.V2.Services.Entities.Challenges.Reply.GetHeaders",
+    "Twilio.Verify.API.V2.Services.Entities.Challenges.Reply.GetHeaders.Values",
+    "Twilio.Verify.API.V2.Services.Entities.Challenges.Reply.List",
+    "Twilio.Verify.API.V2.Services.Entities.Challenges.Reply.List.Meta",
+    "Twilio.Verify.API.V2.Services.Entities.Challenges.Reply.UpdateHeaders",
+    "Twilio.Verify.API.V2.Services.Entities.Challenges.Reply.UpdateHeaders.Values",
+    "Twilio.Verify.API.V2.Services.Entities.Challenges.Request.Create",
+    "Twilio.Verify.API.V2.Services.Entities.Challenges.Request.CreateNotification",
+    "Twilio.Verify.API.V2.Services.Entities.Challenges.Request.ListQuery",
+    "Twilio.Verify.API.V2.Services.Entities.Challenges.Request.ListQuery.Order",
+    "Twilio.Verify.API.V2.Services.Entities.Challenges.Request.ListQuery.Status",
+    "Twilio.Verify.API.V2.Services.Entities.Challenges.Request.Update",
+    "Twilio.Verify.API.V2.Services.Entities.Factors.Reply.List",
+    "Twilio.Verify.API.V2.Services.Entities.Factors.Reply.List.Meta",
+    "Twilio.Verify.API.V2.Services.Entities.Factors.Reply.UpdateHeaders",
+    "Twilio.Verify.API.V2.Services.Entities.Factors.Reply.UpdateHeaders.Values",
+    "Twilio.Verify.API.V2.Services.Entities.Factors.Request.Create",
+    "Twilio.Verify.API.V2.Services.Entities.Factors.Request.Create.ConfigAlg",
+    "Twilio.Verify.API.V2.Services.Entities.Factors.Request.Create.ConfigNotificationPlatform",
+    "Twilio.Verify.API.V2.Services.Entities.Factors.Request.Create.FactorType",
+    "Twilio.Verify.API.V2.Services.Entities.Factors.Request.ListQuery",
+    "Twilio.Verify.API.V2.Services.Entities.Factors.Request.Update",
+    "Twilio.Verify.API.V2.Services.Entities.Factors.Request.Update.ConfigAlg",
+    "Twilio.Verify.API.V2.Services.Entities.Reply.List",
+    "Twilio.Verify.API.V2.Services.Entities.Reply.List.Meta",
+    "Twilio.Verify.API.V2.Services.Entities.Request.Create",
+    "Twilio.Verify.API.V2.Services.Entities.Request.ListQuery",
+    "Twilio.Verify.API.V2.Services.MessagingConfigurations.Reply.List",
+    "Twilio.Verify.API.V2.Services.MessagingConfigurations.Reply.List.Meta",
+    "Twilio.Verify.API.V2.Services.MessagingConfigurations.Request.Create",
+    "Twilio.Verify.API.V2.Services.MessagingConfigurations.Request.ListQuery",
+    "Twilio.Verify.API.V2.Services.MessagingConfigurations.Request.Update",
+    "Twilio.Verify.API.V2.Services.Passkeys.ApproveChallenge.Reply.Create",
+    "Twilio.Verify.API.V2.Services.Passkeys.ApproveChallenge.Reply.Create.FactorType",
+    "Twilio.Verify.API.V2.Services.Passkeys.ApproveChallenge.Reply.Create.RespondedReason",
+    "Twilio.Verify.API.V2.Services.Passkeys.ApproveChallenge.Reply.Create.Status",
+    "Twilio.Verify.API.V2.Services.Passkeys.ApproveChallenge.Request.Create",
+    "Twilio.Verify.API.V2.Services.Passkeys.ApproveChallenge.Request.Create.AuthenticatorAttachment",
+    "Twilio.Verify.API.V2.Services.Passkeys.ApproveChallenge.Request.Create.Response",
+    "Twilio.Verify.API.V2.Services.Passkeys.ApproveChallenge.Request.Create.TypeValue",
+    "Twilio.Verify.API.V2.Services.Passkeys.Challenges.Reply.Create",
+    "Twilio.Verify.API.V2.Services.Passkeys.Challenges.Reply.Create.FactorType",
+    "Twilio.Verify.API.V2.Services.Passkeys.Challenges.Reply.Create.RespondedReason",
+    "Twilio.Verify.API.V2.Services.Passkeys.Challenges.Reply.Create.Status",
+    "Twilio.Verify.API.V2.Services.Passkeys.Challenges.Request.Create",
+    "Twilio.Verify.API.V2.Services.Passkeys.Factors.Reply.Create",
+    "Twilio.Verify.API.V2.Services.Passkeys.Factors.Reply.Create.FactorType",
+    "Twilio.Verify.API.V2.Services.Passkeys.Factors.Reply.Create.Status",
+    "Twilio.Verify.API.V2.Services.Passkeys.Factors.Request.Create",
+    "Twilio.Verify.API.V2.Services.Passkeys.Factors.Request.Create.Config",
+    "Twilio.Verify.API.V2.Services.Passkeys.Factors.Request.Create.Config.AuthenticatorAttachment",
+    "Twilio.Verify.API.V2.Services.Passkeys.Factors.Request.Create.Config.DiscoverableCredentials",
+    "Twilio.Verify.API.V2.Services.Passkeys.Factors.Request.Create.Config.RelyingParty",
+    "Twilio.Verify.API.V2.Services.Passkeys.Factors.Request.Create.Config.UserVerification",
+    "Twilio.Verify.API.V2.Services.Passkeys.VerifyFactor.Reply.Create",
+    "Twilio.Verify.API.V2.Services.Passkeys.VerifyFactor.Reply.Create.FactorType",
+    "Twilio.Verify.API.V2.Services.Passkeys.VerifyFactor.Reply.Create.Status",
+    "Twilio.Verify.API.V2.Services.Passkeys.VerifyFactor.Request.Create",
+    "Twilio.Verify.API.V2.Services.Passkeys.VerifyFactor.Request.Create.AuthenticatorAttachment",
+    "Twilio.Verify.API.V2.Services.Passkeys.VerifyFactor.Request.Create.Response",
+    "Twilio.Verify.API.V2.Services.Passkeys.VerifyFactor.Request.Create.Response.Transports",
+    "Twilio.Verify.API.V2.Services.Passkeys.VerifyFactor.Request.Create.TypeValue",
+    "Twilio.Verify.API.V2.Services.RateLimits.Buckets.Reply.List",
+    "Twilio.Verify.API.V2.Services.RateLimits.Buckets.Reply.List.Meta",
+    "Twilio.Verify.API.V2.Services.RateLimits.Buckets.Request.Create",
+    "Twilio.Verify.API.V2.Services.RateLimits.Buckets.Request.ListQuery",
+    "Twilio.Verify.API.V2.Services.RateLimits.Buckets.Request.Update",
+    "Twilio.Verify.API.V2.Services.RateLimits.Reply.List",
+    "Twilio.Verify.API.V2.Services.RateLimits.Reply.List.Meta",
+    "Twilio.Verify.API.V2.Services.RateLimits.Request.Create",
+    "Twilio.Verify.API.V2.Services.RateLimits.Request.ListQuery",
+    "Twilio.Verify.API.V2.Services.RateLimits.Request.Update",
+    "Twilio.Verify.API.V2.Services.Reply.List",
+    "Twilio.Verify.API.V2.Services.Reply.List.Meta",
+    "Twilio.Verify.API.V2.Services.Request.Create",
+    "Twilio.Verify.API.V2.Services.Request.ListQuery",
+    "Twilio.Verify.API.V2.Services.Request.Update",
+    "Twilio.Verify.API.V2.Services.Request.VerificationCheck",
+    "Twilio.Verify.API.V2.Services.Verifications.Reply.CreateHeaders",
+    "Twilio.Verify.API.V2.Services.Verifications.Reply.CreateHeaders.Values",
+    "Twilio.Verify.API.V2.Services.Verifications.Request.Create",
+    "Twilio.Verify.API.V2.Services.Verifications.Request.Create.RiskCheck",
+    "Twilio.Verify.API.V2.Services.Verifications.Request.Update",
+    "Twilio.Verify.API.V2.Services.Verifications.Request.Update.Status",
+    "Twilio.Verify.API.V2.Services.Webhooks.Reply.List",
+    "Twilio.Verify.API.V2.Services.Webhooks.Reply.List.Meta",
+    "Twilio.Verify.API.V2.Services.Webhooks.Request.Create",
+    "Twilio.Verify.API.V2.Services.Webhooks.Request.Create.Status",
+    "Twilio.Verify.API.V2.Services.Webhooks.Request.Create.Version",
+    "Twilio.Verify.API.V2.Services.Webhooks.Request.ListQuery",
+    "Twilio.Verify.API.V2.Services.Webhooks.Request.Update",
+    "Twilio.Verify.API.V2.Services.Webhooks.Request.Update.Status",
+    "Twilio.Verify.API.V2.Services.Webhooks.Request.Update.Version",
+    "Twilio.Verify.API.V2.Templates.Reply.List",
+    "Twilio.Verify.API.V2.Templates.Reply.List.Meta",
+    "Twilio.Verify.API.V2.Templates.Request.ListQuery",
+    "Twilio.Verify.Service.Email",
+    "Twilio.Verify.ServiceEntityChallenge.FactorType",
+    "Twilio.Verify.ServiceEntityChallenge.RespondedReason",
+    "Twilio.Verify.ServiceEntityChallenge.Status",
+    "Twilio.Verify.ServiceEntityFactor.FactorType",
+    "Twilio.Verify.ServiceEntityFactor.Status",
+    "Twilio.Verify.ServiceEntityNewFactor.FactorType",
+    "Twilio.Verify.ServiceEntityNewFactor.Status",
+    "Twilio.Verify.ServiceVerification.Channel",
+    "Twilio.Verify.ServiceVerificationCheck.Channel",
+    "Twilio.Verify.ServiceWebhook.Status",
+    "Twilio.Verify.ServiceWebhook.Version",
+    "Twilio.Verify.ServiceWebhook.WebhookMethod",
+    "Twilio.Verify.VerificationAttempt.Channel",
+    "Twilio.Verify.VerificationAttempt.ConversionStatus"
+  ],
+  "operations": {
+    "DELETE /v2/SafeList/Numbers/{PhoneNumber}": "v2.safeList.numbers.delete(phoneNumber:)",
+    "DELETE /v2/Services/{ServiceSid}": "v2.services.delete(serviceSid:)",
+    "DELETE /v2/Services/{ServiceSid}/Entities/{Identity}": "v2.services.entities.delete(serviceSid:identity:)",
+    "DELETE /v2/Services/{ServiceSid}/Entities/{Identity}/Factors/{Sid}": "v2.services.entities.factors.delete(serviceSid:identity:sid:)",
+    "DELETE /v2/Services/{ServiceSid}/MessagingConfigurations/{Country}": "v2.services.messagingConfigurations.delete(serviceSid:country:)",
+    "DELETE /v2/Services/{ServiceSid}/RateLimits/{RateLimitSid}": "v2.services.rateLimits.delete(serviceSid:rateLimitSid:)",
+    "DELETE /v2/Services/{ServiceSid}/RateLimits/{RateLimitSid}/Buckets/{Sid}": "v2.services.rateLimits.buckets.delete(serviceSid:rateLimitSid:sid:)",
+    "DELETE /v2/Services/{ServiceSid}/Webhooks/{Sid}": "v2.services.webhooks.delete(serviceSid:sid:)",
+    "GET /v2/Attempts": "v2.attempts.list(_:)",
+    "GET /v2/Attempts/Summary": "v2.attempts.summary.get(_:)",
+    "GET /v2/Attempts/{Sid}": "v2.attempts.get(sid:)",
+    "GET /v2/Forms/{FormType}": "v2.forms.get(formType:)",
+    "GET /v2/SafeList/Numbers/{PhoneNumber}": "v2.safeList.numbers.get(phoneNumber:)",
+    "GET /v2/Services": "v2.services.list(_:)",
+    "GET /v2/Services/{ServiceSid}": "v2.services.get(serviceSid:)",
+    "GET /v2/Services/{ServiceSid}/AccessTokens/{Sid}": "v2.services.accessTokens.get(serviceSid:sid:)",
+    "GET /v2/Services/{ServiceSid}/AitProtection/{Channel}": "v2.services.aitProtection.get(serviceSid:channel:)",
+    "GET /v2/Services/{ServiceSid}/Entities": "v2.services.entities.list(serviceSid:_:)",
+    "GET /v2/Services/{ServiceSid}/Entities/{Identity}": "v2.services.entities.get(serviceSid:identity:)",
+    "GET /v2/Services/{ServiceSid}/Entities/{Identity}/Challenges": "v2.services.entities.challenges.list(serviceSid:identity:_:)",
+    "GET /v2/Services/{ServiceSid}/Entities/{Identity}/Challenges/{ChallengeSid}": "v2.services.entities.challenges.get(serviceSid:identity:challengeSid:)",
+    "GET /v2/Services/{ServiceSid}/Entities/{Identity}/Factors": "v2.services.entities.factors.list(serviceSid:identity:_:)",
+    "GET /v2/Services/{ServiceSid}/Entities/{Identity}/Factors/{Sid}": "v2.services.entities.factors.get(serviceSid:identity:sid:)",
+    "GET /v2/Services/{ServiceSid}/MessagingConfigurations": "v2.services.messagingConfigurations.list(serviceSid:_:)",
+    "GET /v2/Services/{ServiceSid}/MessagingConfigurations/{Country}": "v2.services.messagingConfigurations.get(serviceSid:country:)",
+    "GET /v2/Services/{ServiceSid}/RateLimits": "v2.services.rateLimits.list(serviceSid:_:)",
+    "GET /v2/Services/{ServiceSid}/RateLimits/{RateLimitSid}": "v2.services.rateLimits.get(serviceSid:rateLimitSid:)",
+    "GET /v2/Services/{ServiceSid}/RateLimits/{RateLimitSid}/Buckets": "v2.services.rateLimits.buckets.list(serviceSid:rateLimitSid:_:)",
+    "GET /v2/Services/{ServiceSid}/RateLimits/{RateLimitSid}/Buckets/{Sid}": "v2.services.rateLimits.buckets.get(serviceSid:rateLimitSid:sid:)",
+    "GET /v2/Services/{ServiceSid}/Verifications/{Sid}": "v2.services.verifications.get(serviceSid:sid:)",
+    "GET /v2/Services/{ServiceSid}/Webhooks": "v2.services.webhooks.list(serviceSid:_:)",
+    "GET /v2/Services/{ServiceSid}/Webhooks/{Sid}": "v2.services.webhooks.get(serviceSid:sid:)",
+    "GET /v2/Templates": "v2.templates.list(_:)",
+    "POST /v2/SafeList/Numbers": "v2.safeList.numbers.create(_:)",
+    "POST /v2/Services": "v2.services.create(_:)",
+    "POST /v2/Services/{ServiceSid}": "v2.services.update(serviceSid:_:)",
+    "POST /v2/Services/{ServiceSid}/AccessTokens": "v2.services.accessTokens.create(serviceSid:_:)",
+    "POST /v2/Services/{ServiceSid}/Entities": "v2.services.entities.create(serviceSid:_:)",
+    "POST /v2/Services/{ServiceSid}/Entities/{Identity}/Challenges": "v2.services.entities.challenges.create(serviceSid:identity:_:)",
+    "POST /v2/Services/{ServiceSid}/Entities/{Identity}/Challenges/{ChallengeSid}": "v2.services.entities.challenges.update(serviceSid:identity:challengeSid:_:)",
+    "POST /v2/Services/{ServiceSid}/Entities/{Identity}/Challenges/{ChallengeSid}/Notifications": "v2.services.entities.challenges.createNotification(serviceSid:identity:challengeSid:_:)",
+    "POST /v2/Services/{ServiceSid}/Entities/{Identity}/Factors": "v2.services.entities.factors.create(serviceSid:identity:_:)",
+    "POST /v2/Services/{ServiceSid}/Entities/{Identity}/Factors/{Sid}": "v2.services.entities.factors.update(serviceSid:identity:sid:_:)",
+    "POST /v2/Services/{ServiceSid}/MessagingConfigurations": "v2.services.messagingConfigurations.create(serviceSid:_:)",
+    "POST /v2/Services/{ServiceSid}/MessagingConfigurations/{Country}": "v2.services.messagingConfigurations.update(serviceSid:country:_:)",
+    "POST /v2/Services/{ServiceSid}/Passkeys/ApproveChallenge": "v2.services.passkeys.approveChallenge.create(serviceSid:_:)",
+    "POST /v2/Services/{ServiceSid}/Passkeys/Challenges": "v2.services.passkeys.challenges.create(serviceSid:_:)",
+    "POST /v2/Services/{ServiceSid}/Passkeys/Factors": "v2.services.passkeys.factors.create(serviceSid:_:)",
+    "POST /v2/Services/{ServiceSid}/Passkeys/VerifyFactor": "v2.services.passkeys.verifyFactor.create(serviceSid:_:)",
+    "POST /v2/Services/{ServiceSid}/RateLimits": "v2.services.rateLimits.create(serviceSid:_:)",
+    "POST /v2/Services/{ServiceSid}/RateLimits/{RateLimitSid}": "v2.services.rateLimits.update(serviceSid:rateLimitSid:_:)",
+    "POST /v2/Services/{ServiceSid}/RateLimits/{RateLimitSid}/Buckets": "v2.services.rateLimits.buckets.create(serviceSid:rateLimitSid:_:)",
+    "POST /v2/Services/{ServiceSid}/RateLimits/{RateLimitSid}/Buckets/{Sid}": "v2.services.rateLimits.buckets.update(serviceSid:rateLimitSid:sid:_:)",
+    "POST /v2/Services/{ServiceSid}/VerificationCheck": "v2.services.verificationCheck(serviceSid:_:)",
+    "POST /v2/Services/{ServiceSid}/Verifications": "v2.services.verifications.create(serviceSid:_:)",
+    "POST /v2/Services/{ServiceSid}/Verifications/{Sid}": "v2.services.verifications.update(serviceSid:sid:_:)",
+    "POST /v2/Services/{ServiceSid}/Webhooks": "v2.services.webhooks.create(serviceSid:_:)",
+    "POST /v2/Services/{ServiceSid}/Webhooks/{Sid}": "v2.services.webhooks.update(serviceSid:sid:_:)",
+    "PUT /v2/Services/{ServiceSid}/AitProtection/{Channel}": "v2.services.aitProtection.update(serviceSid:channel:_:)"
+  },
+  "types": {
+    "verify.v2.form": "Form",
+    "verify.v2.safelist": "Safelist",
+    "verify.v2.service": "Service",
+    "verify.v2.service.access_token": "ServiceAccessToken",
+    "verify.v2.service.ait_protection": "ServiceAitProtection",
+    "verify.v2.service.entity": "ServiceEntity",
+    "verify.v2.service.entity.challenge": "ServiceEntityChallenge",
+    "verify.v2.service.entity.challenge.notification": "ServiceEntityChallengeNotification",
+    "verify.v2.service.entity.factor": "ServiceEntityFactor",
+    "verify.v2.service.entity.new_factor": "ServiceEntityNewFactor",
+    "verify.v2.service.messaging_configuration": "ServiceMessagingConfiguration",
+    "verify.v2.service.rate_limit": "ServiceRateLimit",
+    "verify.v2.service.rate_limit.bucket": "ServiceRateLimitBucket",
+    "verify.v2.service.verification": "ServiceVerification",
+    "verify.v2.service.verification_check": "ServiceVerificationCheck",
+    "verify.v2.service.webhook": "ServiceWebhook",
+    "verify.v2.verification_attempt": "VerificationAttempt",
+    "verify.v2.verification_attempts_summary": "VerificationAttemptsSummary",
+    "verify.v2.verification_template": "VerificationTemplate"
+  }
+}

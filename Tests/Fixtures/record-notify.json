@@ -1,0 +1,92 @@
+{
+  "calls": {
+    "DELETE /v1/Credentials/{Sid}": "v1.credential(_:).delete",
+    "DELETE /v1/Services/{ServiceSid}": "v1.service(_:).delete",
+    "DELETE /v1/Services/{ServiceSid}/Bindings/{Sid}": "v1.service(_:).binding(_:).delete",
+    "GET /v1/Credentials": "v1.credentials.list",
+    "GET /v1/Credentials/{Sid}": "v1.credential(_:).get",
+    "GET /v1/Services": "v1.services.list",
+    "GET /v1/Services/{ServiceSid}": "v1.service(_:).get",
+    "GET /v1/Services/{ServiceSid}/Bindings": "v1.service(_:).bindings.list",
+    "GET /v1/Services/{ServiceSid}/Bindings/{Sid}": "v1.service(_:).binding(_:).get",
+    "POST /v1/Credentials": "v1.credentials.create",
+    "POST /v1/Credentials/{Sid}": "v1.credential(_:).update",
+    "POST /v1/Services": "v1.services.create",
+    "POST /v1/Services/{ServiceSid}": "v1.service(_:).update",
+    "POST /v1/Services/{ServiceSid}/Bindings": "v1.service(_:).bindings.create",
+    "POST /v1/Services/{ServiceSid}/Notifications": "v1.service(_:).createNotification"
+  },
+  "cases": {
+    "Twilio.Notify.API.V1.Credentials.Request.Create.TypeValue": {
+      "apn": "apn",
+      "fcm": "fcm",
+      "gcm": "gcm"
+    },
+    "Twilio.Notify.API.V1.Services.Bindings.Request.Create.BindingType": {
+      "alexa": "alexa",
+      "apn": "apn",
+      "facebook-messenger": "facebookMessenger",
+      "fcm": "fcm",
+      "gcm": "gcm",
+      "sms": "sms"
+    },
+    "Twilio.Notify.API.V1.Services.Request.CreateNotification.Priority": {
+      "high": "high",
+      "low": "low"
+    },
+    "Twilio.Notify.Credential.TypeValue": {
+      "apn": "apn",
+      "fcm": "fcm",
+      "gcm": "gcm"
+    },
+    "Twilio.Notify.ServiceNotification.Priority": {
+      "high": "high",
+      "low": "low"
+    }
+  },
+  "nested": [
+    "Twilio.Notify.API.V1.Credentials.Reply.List",
+    "Twilio.Notify.API.V1.Credentials.Reply.List.Meta",
+    "Twilio.Notify.API.V1.Credentials.Request.Create",
+    "Twilio.Notify.API.V1.Credentials.Request.Create.TypeValue",
+    "Twilio.Notify.API.V1.Credentials.Request.ListQuery",
+    "Twilio.Notify.API.V1.Credentials.Request.Update",
+    "Twilio.Notify.API.V1.Services.Bindings.Reply.List",
+    "Twilio.Notify.API.V1.Services.Bindings.Reply.List.Meta",
+    "Twilio.Notify.API.V1.Services.Bindings.Request.Create",
+    "Twilio.Notify.API.V1.Services.Bindings.Request.Create.BindingType",
+    "Twilio.Notify.API.V1.Services.Bindings.Request.ListQuery",
+    "Twilio.Notify.API.V1.Services.Reply.List",
+    "Twilio.Notify.API.V1.Services.Reply.List.Meta",
+    "Twilio.Notify.API.V1.Services.Request.Create",
+    "Twilio.Notify.API.V1.Services.Request.CreateNotification",
+    "Twilio.Notify.API.V1.Services.Request.CreateNotification.Priority",
+    "Twilio.Notify.API.V1.Services.Request.ListQuery",
+    "Twilio.Notify.API.V1.Services.Request.Update",
+    "Twilio.Notify.Credential.TypeValue",
+    "Twilio.Notify.ServiceNotification.Priority"
+  ],
+  "operations": {
+    "DELETE /v1/Credentials/{Sid}": "v1.credentials.delete(sid:)",
+    "DELETE /v1/Services/{ServiceSid}": "v1.services.delete(serviceSid:)",
+    "DELETE /v1/Services/{ServiceSid}/Bindings/{Sid}": "v1.services.bindings.delete(serviceSid:sid:)",
+    "GET /v1/Credentials": "v1.credentials.list(_:)",
+    "GET /v1/Credentials/{Sid}": "v1.credentials.get(sid:)",
+    "GET /v1/Services": "v1.services.list(_:)",
+    "GET /v1/Services/{ServiceSid}": "v1.services.get(serviceSid:)",
+    "GET /v1/Services/{ServiceSid}/Bindings": "v1.services.bindings.list(serviceSid:_:)",
+    "GET /v1/Services/{ServiceSid}/Bindings/{Sid}": "v1.services.bindings.get(serviceSid:sid:)",
+    "POST /v1/Credentials": "v1.credentials.create(_:)",
+    "POST /v1/Credentials/{Sid}": "v1.credentials.update(sid:_:)",
+    "POST /v1/Services": "v1.services.create(_:)",
+    "POST /v1/Services/{ServiceSid}": "v1.services.update(serviceSid:_:)",
+    "POST /v1/Services/{ServiceSid}/Bindings": "v1.services.bindings.create(serviceSid:_:)",
+    "POST /v1/Services/{ServiceSid}/Notifications": "v1.services.createNotification(serviceSid:_:)"
+  },
+  "types": {
+    "notify.v1.credential": "Credential",
+    "notify.v1.service": "Service",
+    "notify.v1.service.binding": "ServiceBinding",
+    "notify.v1.service.notification": "ServiceNotification"
+  }
+}

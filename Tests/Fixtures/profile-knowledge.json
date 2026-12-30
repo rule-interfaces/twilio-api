@@ -1,0 +1,37 @@
+{
+  "namespace": "Twilio.Knowledge",
+  "outer": "Twilio",
+  "module": "Twilio API Knowledge",
+  "typesModule": "Twilio API Knowledge Types",
+  "also": [
+    "Tests/Fixtures/twilio_knowledge_v2.json"
+  ],
+  "prefixes": {
+    "knowledge.v1.": ""
+  },
+  "steps": {
+    "/v1/Knowledge/{id}": "knowledge",
+    "/v2/KnowledgeBases/{kbId}": "knowledgeBase",
+    "/v2/KnowledgeBases/{kbId}/Knowledge/{knowledgeId}": "knowledge",
+    "/v2/ControlPlane/KnowledgeBases/{kbId}": "knowledgeBase",
+    "/v2/ControlPlane/Operations/{operationId}": "operation"
+  },
+  "operations": {
+    "GET /v1/Knowledge": "list",
+    "POST /v1/Knowledge": "create",
+    "GET /v1/Knowledge/{id}": "get",
+    "PUT /v1/Knowledge/{id}": "update",
+    "GET /v1/Knowledge/{id}/Status": "get",
+    "GET /v1/Knowledge/{id}/Chunks": "list",
+    "GET /v2/KnowledgeBases/{kbId}/Knowledge": "list",
+    "POST /v2/KnowledgeBases/{kbId}/Knowledge": "create",
+    "GET /v2/KnowledgeBases/{kbId}/Knowledge/{knowledgeId}": "get",
+    "PATCH /v2/KnowledgeBases/{kbId}/Knowledge/{knowledgeId}": "update",
+    "GET /v2/KnowledgeBases/{kbId}/Knowledge/{knowledgeId}/Chunks": "list",
+    "GET /v2/ControlPlane/KnowledgeBases": "list",
+    "POST /v2/ControlPlane/KnowledgeBases": "create",
+    "GET /v2/ControlPlane/KnowledgeBases/{kbId}": "get",
+    "PATCH /v2/ControlPlane/KnowledgeBases/{kbId}": "update",
+    "GET /v2/ControlPlane/Operations/{operationId}": "get"
+  }
+}

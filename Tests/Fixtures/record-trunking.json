@@ -1,0 +1,196 @@
+{
+  "calls": {
+    "DELETE /v1/Trunks/{TrunkSid}": "v1.trunk(_:).delete",
+    "DELETE /v1/Trunks/{TrunkSid}/CredentialLists/{Sid}": "v1.trunk(_:).credentialList(_:).delete",
+    "DELETE /v1/Trunks/{TrunkSid}/IpAccessControlLists/{Sid}": "v1.trunk(_:).ipAccessControlList(_:).delete",
+    "DELETE /v1/Trunks/{TrunkSid}/OriginationUrls/{Sid}": "v1.trunk(_:).originationUrl(_:).delete",
+    "DELETE /v1/Trunks/{TrunkSid}/PhoneNumbers/{Sid}": "v1.trunk(_:).phoneNumber(_:).delete",
+    "GET /v1/Trunks": "v1.trunks.list",
+    "GET /v1/Trunks/{TrunkSid}": "v1.trunk(_:).get",
+    "GET /v1/Trunks/{TrunkSid}/CredentialLists": "v1.trunk(_:).credentialLists.list",
+    "GET /v1/Trunks/{TrunkSid}/CredentialLists/{Sid}": "v1.trunk(_:).credentialList(_:).get",
+    "GET /v1/Trunks/{TrunkSid}/IpAccessControlLists": "v1.trunk(_:).ipAccessControlLists.list",
+    "GET /v1/Trunks/{TrunkSid}/IpAccessControlLists/{Sid}": "v1.trunk(_:).ipAccessControlList(_:).get",
+    "GET /v1/Trunks/{TrunkSid}/OriginationUrls": "v1.trunk(_:).originationUrls.list",
+    "GET /v1/Trunks/{TrunkSid}/OriginationUrls/{Sid}": "v1.trunk(_:).originationUrl(_:).get",
+    "GET /v1/Trunks/{TrunkSid}/PhoneNumbers": "v1.trunk(_:).phoneNumbers.list",
+    "GET /v1/Trunks/{TrunkSid}/PhoneNumbers/{Sid}": "v1.trunk(_:).phoneNumber(_:).get",
+    "GET /v1/Trunks/{TrunkSid}/Recording": "v1.trunk(_:).recording.get",
+    "POST /v1/Trunks": "v1.trunks.create",
+    "POST /v1/Trunks/{TrunkSid}": "v1.trunk(_:).update",
+    "POST /v1/Trunks/{TrunkSid}/CredentialLists": "v1.trunk(_:).credentialLists.create",
+    "POST /v1/Trunks/{TrunkSid}/IpAccessControlLists": "v1.trunk(_:).ipAccessControlLists.create",
+    "POST /v1/Trunks/{TrunkSid}/OriginationUrls": "v1.trunk(_:).originationUrls.create",
+    "POST /v1/Trunks/{TrunkSid}/OriginationUrls/{Sid}": "v1.trunk(_:).originationUrl(_:).update",
+    "POST /v1/Trunks/{TrunkSid}/PhoneNumbers": "v1.trunk(_:).phoneNumbers.create",
+    "POST /v1/Trunks/{TrunkSid}/Recording": "v1.trunk(_:).recording.update"
+  },
+  "cases": {
+    "Twilio.Trunking.API.V1.Trunks.Recording.Request.Update.Mode": {
+      "do-not-record": "doNotRecord",
+      "record-from-answer": "recordFromAnswer",
+      "record-from-answer-dual": "recordFromAnswerDual",
+      "record-from-ringing": "recordFromRinging",
+      "record-from-ringing-dual": "recordFromRingingDual"
+    },
+    "Twilio.Trunking.API.V1.Trunks.Recording.Request.Update.Trim": {
+      "do-not-trim": "doNotTrim",
+      "trim-silence": "trimSilence"
+    },
+    "Twilio.Trunking.API.V1.Trunks.Request.Create.DisasterRecoveryMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Trunking.API.V1.Trunks.Request.Create.TransferCallerId": {
+      "from-transferee": "fromTransferee",
+      "from-transferor": "fromTransferor"
+    },
+    "Twilio.Trunking.API.V1.Trunks.Request.Create.TransferMode": {
+      "disable-all": "disableAll",
+      "enable-all": "enableAll",
+      "sip-only": "sipOnly"
+    },
+    "Twilio.Trunking.API.V1.Trunks.Request.Update.DisasterRecoveryMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Trunking.API.V1.Trunks.Request.Update.TransferCallerId": {
+      "from-transferee": "fromTransferee",
+      "from-transferor": "fromTransferor"
+    },
+    "Twilio.Trunking.API.V1.Trunks.Request.Update.TransferMode": {
+      "disable-all": "disableAll",
+      "enable-all": "enableAll",
+      "sip-only": "sipOnly"
+    },
+    "Twilio.Trunking.Trunk.DisasterRecoveryMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Trunking.Trunk.TransferCallerId": {
+      "from-transferee": "fromTransferee",
+      "from-transferor": "fromTransferor"
+    },
+    "Twilio.Trunking.Trunk.TransferMode": {
+      "disable-all": "disableAll",
+      "enable-all": "enableAll",
+      "sip-only": "sipOnly"
+    },
+    "Twilio.Trunking.TrunkPhoneNumber.AddressRequirements": {
+      "any": "any",
+      "foreign": "foreign",
+      "local": "local",
+      "none": "none"
+    },
+    "Twilio.Trunking.TrunkPhoneNumber.SmsFallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Trunking.TrunkPhoneNumber.SmsMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Trunking.TrunkPhoneNumber.StatusCallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Trunking.TrunkPhoneNumber.VoiceFallbackMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Trunking.TrunkPhoneNumber.VoiceMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Trunking.TrunkRecording.Mode": {
+      "do-not-record": "doNotRecord",
+      "record-from-answer": "recordFromAnswer",
+      "record-from-answer-dual": "recordFromAnswerDual",
+      "record-from-ringing": "recordFromRinging",
+      "record-from-ringing-dual": "recordFromRingingDual"
+    },
+    "Twilio.Trunking.TrunkRecording.Trim": {
+      "do-not-trim": "doNotTrim",
+      "trim-silence": "trimSilence"
+    }
+  },
+  "nested": [
+    "Twilio.Trunking.API.V1.Trunks.CredentialLists.Reply.List",
+    "Twilio.Trunking.API.V1.Trunks.CredentialLists.Reply.List.Meta",
+    "Twilio.Trunking.API.V1.Trunks.CredentialLists.Request.Create",
+    "Twilio.Trunking.API.V1.Trunks.CredentialLists.Request.ListQuery",
+    "Twilio.Trunking.API.V1.Trunks.IpAccessControlLists.Reply.List",
+    "Twilio.Trunking.API.V1.Trunks.IpAccessControlLists.Reply.List.Meta",
+    "Twilio.Trunking.API.V1.Trunks.IpAccessControlLists.Request.Create",
+    "Twilio.Trunking.API.V1.Trunks.IpAccessControlLists.Request.ListQuery",
+    "Twilio.Trunking.API.V1.Trunks.OriginationUrls.Reply.List",
+    "Twilio.Trunking.API.V1.Trunks.OriginationUrls.Reply.List.Meta",
+    "Twilio.Trunking.API.V1.Trunks.OriginationUrls.Request.Create",
+    "Twilio.Trunking.API.V1.Trunks.OriginationUrls.Request.ListQuery",
+    "Twilio.Trunking.API.V1.Trunks.OriginationUrls.Request.Update",
+    "Twilio.Trunking.API.V1.Trunks.PhoneNumbers.Reply.List",
+    "Twilio.Trunking.API.V1.Trunks.PhoneNumbers.Reply.List.Meta",
+    "Twilio.Trunking.API.V1.Trunks.PhoneNumbers.Request.Create",
+    "Twilio.Trunking.API.V1.Trunks.PhoneNumbers.Request.ListQuery",
+    "Twilio.Trunking.API.V1.Trunks.Recording.Request.Update",
+    "Twilio.Trunking.API.V1.Trunks.Recording.Request.Update.Mode",
+    "Twilio.Trunking.API.V1.Trunks.Recording.Request.Update.Trim",
+    "Twilio.Trunking.API.V1.Trunks.Reply.List",
+    "Twilio.Trunking.API.V1.Trunks.Reply.List.Meta",
+    "Twilio.Trunking.API.V1.Trunks.Request.Create",
+    "Twilio.Trunking.API.V1.Trunks.Request.Create.DisasterRecoveryMethod",
+    "Twilio.Trunking.API.V1.Trunks.Request.Create.TransferCallerId",
+    "Twilio.Trunking.API.V1.Trunks.Request.Create.TransferMode",
+    "Twilio.Trunking.API.V1.Trunks.Request.ListQuery",
+    "Twilio.Trunking.API.V1.Trunks.Request.Update",
+    "Twilio.Trunking.API.V1.Trunks.Request.Update.DisasterRecoveryMethod",
+    "Twilio.Trunking.API.V1.Trunks.Request.Update.TransferCallerId",
+    "Twilio.Trunking.API.V1.Trunks.Request.Update.TransferMode",
+    "Twilio.Trunking.Trunk.DisasterRecoveryMethod",
+    "Twilio.Trunking.Trunk.TransferCallerId",
+    "Twilio.Trunking.Trunk.TransferMode",
+    "Twilio.Trunking.TrunkPhoneNumber.AddressRequirements",
+    "Twilio.Trunking.TrunkPhoneNumber.Capabilities",
+    "Twilio.Trunking.TrunkPhoneNumber.SmsFallbackMethod",
+    "Twilio.Trunking.TrunkPhoneNumber.SmsMethod",
+    "Twilio.Trunking.TrunkPhoneNumber.StatusCallbackMethod",
+    "Twilio.Trunking.TrunkPhoneNumber.VoiceFallbackMethod",
+    "Twilio.Trunking.TrunkPhoneNumber.VoiceMethod",
+    "Twilio.Trunking.TrunkRecording.Mode",
+    "Twilio.Trunking.TrunkRecording.Trim"
+  ],
+  "operations": {
+    "DELETE /v1/Trunks/{TrunkSid}": "v1.trunks.delete(trunkSid:)",
+    "DELETE /v1/Trunks/{TrunkSid}/CredentialLists/{Sid}": "v1.trunks.credentialLists.delete(trunkSid:sid:)",
+    "DELETE /v1/Trunks/{TrunkSid}/IpAccessControlLists/{Sid}": "v1.trunks.ipAccessControlLists.delete(trunkSid:sid:)",
+    "DELETE /v1/Trunks/{TrunkSid}/OriginationUrls/{Sid}": "v1.trunks.originationUrls.delete(trunkSid:sid:)",
+    "DELETE /v1/Trunks/{TrunkSid}/PhoneNumbers/{Sid}": "v1.trunks.phoneNumbers.delete(trunkSid:sid:)",
+    "GET /v1/Trunks": "v1.trunks.list(_:)",
+    "GET /v1/Trunks/{TrunkSid}": "v1.trunks.get(trunkSid:)",
+    "GET /v1/Trunks/{TrunkSid}/CredentialLists": "v1.trunks.credentialLists.list(trunkSid:_:)",
+    "GET /v1/Trunks/{TrunkSid}/CredentialLists/{Sid}": "v1.trunks.credentialLists.get(trunkSid:sid:)",
+    "GET /v1/Trunks/{TrunkSid}/IpAccessControlLists": "v1.trunks.ipAccessControlLists.list(trunkSid:_:)",
+    "GET /v1/Trunks/{TrunkSid}/IpAccessControlLists/{Sid}": "v1.trunks.ipAccessControlLists.get(trunkSid:sid:)",
+    "GET /v1/Trunks/{TrunkSid}/OriginationUrls": "v1.trunks.originationUrls.list(trunkSid:_:)",
+    "GET /v1/Trunks/{TrunkSid}/OriginationUrls/{Sid}": "v1.trunks.originationUrls.get(trunkSid:sid:)",
+    "GET /v1/Trunks/{TrunkSid}/PhoneNumbers": "v1.trunks.phoneNumbers.list(trunkSid:_:)",
+    "GET /v1/Trunks/{TrunkSid}/PhoneNumbers/{Sid}": "v1.trunks.phoneNumbers.get(trunkSid:sid:)",
+    "GET /v1/Trunks/{TrunkSid}/Recording": "v1.trunks.recording.get(trunkSid:)",
+    "POST /v1/Trunks": "v1.trunks.create(_:)",
+    "POST /v1/Trunks/{TrunkSid}": "v1.trunks.update(trunkSid:_:)",
+    "POST /v1/Trunks/{TrunkSid}/CredentialLists": "v1.trunks.credentialLists.create(trunkSid:_:)",
+    "POST /v1/Trunks/{TrunkSid}/IpAccessControlLists": "v1.trunks.ipAccessControlLists.create(trunkSid:_:)",
+    "POST /v1/Trunks/{TrunkSid}/OriginationUrls": "v1.trunks.originationUrls.create(trunkSid:_:)",
+    "POST /v1/Trunks/{TrunkSid}/OriginationUrls/{Sid}": "v1.trunks.originationUrls.update(trunkSid:sid:_:)",
+    "POST /v1/Trunks/{TrunkSid}/PhoneNumbers": "v1.trunks.phoneNumbers.create(trunkSid:_:)",
+    "POST /v1/Trunks/{TrunkSid}/Recording": "v1.trunks.recording.update(trunkSid:_:)"
+  },
+  "types": {
+    "trunking.v1.trunk": "Trunk",
+    "trunking.v1.trunk.credential_list": "TrunkCredentialList",
+    "trunking.v1.trunk.ip_access_control_list": "TrunkIpAccessControlList",
+    "trunking.v1.trunk.origination_url": "TrunkOriginationUrl",
+    "trunking.v1.trunk.phone_number": "TrunkPhoneNumber",
+    "trunking.v1.trunk.recording": "TrunkRecording"
+  }
+}

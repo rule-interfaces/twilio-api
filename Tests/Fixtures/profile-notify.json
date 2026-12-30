@@ -1,0 +1,38 @@
+{
+  "namespace": "Twilio.Notify",
+  "outer": "Twilio",
+  "module": "Twilio API Notify",
+  "typesModule": "Twilio API Notify Types",
+  "paths": {
+    "/v1/Services/{Sid}": "/v1/Services/{ServiceSid}"
+  },
+  "prefixes": {
+    "notify.v1.": ""
+  },
+  "steps": {
+    "/v1/Services/{ServiceSid}": "service",
+    "/v1/Services/{ServiceSid}/Bindings/{Sid}": "binding",
+    "/v1/Credentials/{Sid}": "credential"
+  },
+  "operations": {
+    "GET /v1/Services/{ServiceSid}/Bindings/{Sid}": "get",
+    "POST /v1/Services/{ServiceSid}/Bindings": "create",
+    "GET /v1/Services/{ServiceSid}/Bindings": "list",
+    "GET /v1/Credentials": "list",
+    "POST /v1/Credentials": "create",
+    "GET /v1/Credentials/{Sid}": "get",
+    "POST /v1/Credentials/{Sid}": "update",
+    "POST /v1/Services/{ServiceSid}/Notifications": "createNotification",
+    "POST /v1/Services": "create",
+    "GET /v1/Services": "list",
+    "GET /v1/Services/{ServiceSid}": "get",
+    "POST /v1/Services/{ServiceSid}": "update"
+  },
+  "omitted": [
+    "Access-Control-Allow-Origin",
+    "Access-Control-Allow-Methods",
+    "Access-Control-Allow-Headers",
+    "Access-Control-Allow-Credentials",
+    "Access-Control-Expose-Headers"
+  ]
+}

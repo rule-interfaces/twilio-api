@@ -1,0 +1,82 @@
+{
+  "namespace": "Twilio.Sync",
+  "outer": "Twilio",
+  "module": "Twilio API Sync",
+  "typesModule": "Twilio API Sync Types",
+  "paths": {
+    "/v1/Services/{ServiceSid}/Documents/{Sid}": "/v1/Services/{ServiceSid}/Documents/{DocumentSid}",
+    "/v1/Services/{Sid}": "/v1/Services/{ServiceSid}",
+    "/v1/Services/{ServiceSid}/Lists/{Sid}": "/v1/Services/{ServiceSid}/Lists/{ListSid}",
+    "/v1/Services/{ServiceSid}/Maps/{Sid}": "/v1/Services/{ServiceSid}/Maps/{MapSid}",
+    "/v1/Services/{ServiceSid}/Streams/{Sid}": "/v1/Services/{ServiceSid}/Streams/{StreamSid}"
+  },
+  "prefixes": {
+    "sync.v1.": ""
+  },
+  "types": {
+    "sync.v1.service.document.document_permission": "ServiceDocumentPermission",
+    "sync.v1.service.sync_list.sync_list_item": "ServiceSyncListItem",
+    "sync.v1.service.sync_list.sync_list_permission": "ServiceSyncListPermission",
+    "sync.v1.service.sync_map.sync_map_item": "ServiceSyncMapItem",
+    "sync.v1.service.sync_map.sync_map_permission": "ServiceSyncMapPermission"
+  },
+  "steps": {
+    "/v1/Services/{ServiceSid}": "service",
+    "/v1/Services/{ServiceSid}/Documents/{DocumentSid}": "document",
+    "/v1/Services/{ServiceSid}/Documents/{DocumentSid}/Permissions/{Identity}": "permission",
+    "/v1/Services/{ServiceSid}/Streams/{StreamSid}": "stream",
+    "/v1/Services/{ServiceSid}/Lists/{ListSid}": "list",
+    "/v1/Services/{ServiceSid}/Lists/{ListSid}/Items/{Index}": "item",
+    "/v1/Services/{ServiceSid}/Lists/{ListSid}/Permissions/{Identity}": "permission",
+    "/v1/Services/{ServiceSid}/Maps/{MapSid}": "map",
+    "/v1/Services/{ServiceSid}/Maps/{MapSid}/Items/{Key}": "item",
+    "/v1/Services/{ServiceSid}/Maps/{MapSid}/Permissions/{Identity}": "permission"
+  },
+  "operations": {
+    "GET /v1/Services/{ServiceSid}/Documents/{DocumentSid}": "get",
+    "POST /v1/Services/{ServiceSid}/Documents/{DocumentSid}": "update",
+    "POST /v1/Services/{ServiceSid}/Documents": "create",
+    "GET /v1/Services/{ServiceSid}/Documents": "list",
+    "GET /v1/Services/{ServiceSid}/Documents/{DocumentSid}/Permissions/{Identity}": "get",
+    "POST /v1/Services/{ServiceSid}/Documents/{DocumentSid}/Permissions/{Identity}": "update",
+    "GET /v1/Services/{ServiceSid}/Documents/{DocumentSid}/Permissions": "list",
+    "GET /v1/Services/{ServiceSid}": "get",
+    "POST /v1/Services/{ServiceSid}": "update",
+    "POST /v1/Services": "create",
+    "GET /v1/Services": "list",
+    "POST /v1/Services/{ServiceSid}/Streams/{StreamSid}/Messages": "createMessage",
+    "GET /v1/Services/{ServiceSid}/Lists/{ListSid}": "get",
+    "POST /v1/Services/{ServiceSid}/Lists/{ListSid}": "update",
+    "POST /v1/Services/{ServiceSid}/Lists": "create",
+    "GET /v1/Services/{ServiceSid}/Lists": "list",
+    "GET /v1/Services/{ServiceSid}/Lists/{ListSid}/Items/{Index}": "get",
+    "POST /v1/Services/{ServiceSid}/Lists/{ListSid}/Items/{Index}": "update",
+    "POST /v1/Services/{ServiceSid}/Lists/{ListSid}/Items": "create",
+    "GET /v1/Services/{ServiceSid}/Lists/{ListSid}/Items": "list",
+    "GET /v1/Services/{ServiceSid}/Lists/{ListSid}/Permissions/{Identity}": "get",
+    "POST /v1/Services/{ServiceSid}/Lists/{ListSid}/Permissions/{Identity}": "update",
+    "GET /v1/Services/{ServiceSid}/Lists/{ListSid}/Permissions": "list",
+    "GET /v1/Services/{ServiceSid}/Maps/{MapSid}": "get",
+    "POST /v1/Services/{ServiceSid}/Maps/{MapSid}": "update",
+    "POST /v1/Services/{ServiceSid}/Maps": "create",
+    "GET /v1/Services/{ServiceSid}/Maps": "list",
+    "GET /v1/Services/{ServiceSid}/Maps/{MapSid}/Items/{Key}": "get",
+    "POST /v1/Services/{ServiceSid}/Maps/{MapSid}/Items/{Key}": "update",
+    "POST /v1/Services/{ServiceSid}/Maps/{MapSid}/Items": "create",
+    "GET /v1/Services/{ServiceSid}/Maps/{MapSid}/Items": "list",
+    "GET /v1/Services/{ServiceSid}/Maps/{MapSid}/Permissions/{Identity}": "get",
+    "POST /v1/Services/{ServiceSid}/Maps/{MapSid}/Permissions/{Identity}": "update",
+    "GET /v1/Services/{ServiceSid}/Maps/{MapSid}/Permissions": "list",
+    "GET /v1/Services/{ServiceSid}/Streams/{StreamSid}": "get",
+    "POST /v1/Services/{ServiceSid}/Streams/{StreamSid}": "update",
+    "POST /v1/Services/{ServiceSid}/Streams": "create",
+    "GET /v1/Services/{ServiceSid}/Streams": "list"
+  },
+  "omitted": [
+    "Access-Control-Allow-Origin",
+    "Access-Control-Allow-Methods",
+    "Access-Control-Allow-Headers",
+    "Access-Control-Allow-Credentials",
+    "Access-Control-Expose-Headers"
+  ]
+}

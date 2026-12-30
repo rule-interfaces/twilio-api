@@ -1,0 +1,106 @@
+{
+  "calls": {
+    "DELETE /v2/Alarms/{Sid}": "v2.alarm(_:).delete",
+    "GET /v1/Alerts": "v1.alerts.list",
+    "GET /v1/Alerts/{Sid}": "v1.alert(_:).get",
+    "GET /v1/Events": "v1.events.list",
+    "GET /v1/Events/{Sid}": "v1.event(_:).get",
+    "GET /v2/Alarms": "v2.alarms.list",
+    "GET /v2/Alarms/{Sid}": "v2.alarm(_:).get",
+    "POST /v2/Alarms": "v2.alarms.create",
+    "PUT /v2/Alarms/{Sid}": "v2.alarm(_:).update",
+    "PUT /v2/Alarms/{Sid}/status": "v2.alarm(_:).status.update"
+  },
+  "cases": {
+    "Twilio.Monitor.API.V2.Alarms.Request.Create.QueryType": {
+      "ALL": "all",
+      "ERROR_CODE": "errorCode",
+      "LOG_LEVEL": "logLevel"
+    },
+    "Twilio.Monitor.API.V2.Alarms.Request.Create.TimeWindow": {
+      "FIFTEEN_MINS": "fifteenMins",
+      "FIVE_MINS": "fiveMins",
+      "ONE_DAY": "oneDay",
+      "ONE_HOUR": "oneHour",
+      "TWELVE_HOURS": "twelveHours"
+    },
+    "Twilio.Monitor.API.V2.Alarms.Request.ListQuery.SortOrder": {
+      "asc": "asc",
+      "desc": "desc"
+    },
+    "Twilio.Monitor.API.V2.Alarms.Request.Update.QueryType": {
+      "ALL": "all",
+      "ERROR_CODE": "errorCode",
+      "LOG_LEVEL": "logLevel"
+    },
+    "Twilio.Monitor.API.V2.Alarms.Request.Update.TimeWindow": {
+      "FIFTEEN_MINS": "fifteenMins",
+      "FIVE_MINS": "fiveMins",
+      "ONE_DAY": "oneDay",
+      "ONE_HOUR": "oneHour",
+      "TWELVE_HOURS": "twelveHours"
+    },
+    "Twilio.Monitor.V1Alert.RequestMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Monitor.V1AlertInstance.RequestMethod": {
+      "GET": "get",
+      "POST": "post"
+    },
+    "Twilio.Monitor.V2AlarmBody.QueryType": {
+      "ALL": "all",
+      "ERROR_CODE": "errorCode",
+      "LOG_LEVEL": "logLevel"
+    },
+    "Twilio.Monitor.V2AlarmBody.TimeWindow": {
+      "FIFTEEN_MINS": "fifteenMins",
+      "FIVE_MINS": "fiveMins",
+      "ONE_DAY": "oneDay",
+      "ONE_HOUR": "oneHour",
+      "TWELVE_HOURS": "twelveHours"
+    }
+  },
+  "nested": [
+    "Twilio.Monitor.API.V1.Alerts.Reply.List",
+    "Twilio.Monitor.API.V1.Alerts.Reply.List.Meta",
+    "Twilio.Monitor.API.V1.Alerts.Request.ListQuery",
+    "Twilio.Monitor.API.V1.Events.Reply.List",
+    "Twilio.Monitor.API.V1.Events.Reply.List.Meta",
+    "Twilio.Monitor.API.V1.Events.Request.ListQuery",
+    "Twilio.Monitor.API.V2.Alarms.Reply.List",
+    "Twilio.Monitor.API.V2.Alarms.Reply.List.Meta",
+    "Twilio.Monitor.API.V2.Alarms.Request.Create",
+    "Twilio.Monitor.API.V2.Alarms.Request.Create.QueryType",
+    "Twilio.Monitor.API.V2.Alarms.Request.Create.TimeWindow",
+    "Twilio.Monitor.API.V2.Alarms.Request.ListQuery",
+    "Twilio.Monitor.API.V2.Alarms.Request.ListQuery.SortOrder",
+    "Twilio.Monitor.API.V2.Alarms.Request.Update",
+    "Twilio.Monitor.API.V2.Alarms.Request.Update.QueryType",
+    "Twilio.Monitor.API.V2.Alarms.Request.Update.TimeWindow",
+    "Twilio.Monitor.API.V2.Alarms.Status.Request.Update",
+    "Twilio.Monitor.V1Alert.RequestMethod",
+    "Twilio.Monitor.V1AlertInstance.RequestMethod",
+    "Twilio.Monitor.V2AlarmBody.QueryType",
+    "Twilio.Monitor.V2AlarmBody.TimeWindow"
+  ],
+  "operations": {
+    "DELETE /v2/Alarms/{Sid}": "v2.alarms.delete(sid:)",
+    "GET /v1/Alerts": "v1.alerts.list(_:)",
+    "GET /v1/Alerts/{Sid}": "v1.alerts.get(sid:)",
+    "GET /v1/Events": "v1.events.list(_:)",
+    "GET /v1/Events/{Sid}": "v1.events.get(sid:)",
+    "GET /v2/Alarms": "v2.alarms.list(_:)",
+    "GET /v2/Alarms/{Sid}": "v2.alarms.get(sid:)",
+    "POST /v2/Alarms": "v2.alarms.create(_:)",
+    "PUT /v2/Alarms/{Sid}": "v2.alarms.update(sid:_:)",
+    "PUT /v2/Alarms/{Sid}/status": "v2.alarms.status.update(sid:_:)"
+  },
+  "types": {
+    "monitor.v1.alert": "V1Alert",
+    "monitor.v1.alert-instance": "V1AlertInstance",
+    "monitor.v1.event": "V1Event",
+    "monitor.v2.alarm.sid_repsonse": "V2AlarmSidRepsonse",
+    "monitor.v2.alarm_body": "V2AlarmBody"
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "calls": {
+    "DELETE /v1/Content/{ContentSid}": "v1.content(_:).delete",
+    "GET /v1/Content": "v1.content.list",
+    "GET /v1/Content/{ContentSid}": "v1.content(_:).get",
+    "GET /v1/Content/{ContentSid}/ApprovalRequests": "v1.content(_:).approvalRequests.get",
+    "GET /v1/ContentAndApprovals": "v1.contentAndApprovals.list",
+    "GET /v1/LegacyContent": "v1.legacyContent.list",
+    "GET /v2/Content": "v2.content.list",
+    "GET /v2/ContentAndApprovals": "v2.contentAndApprovals.list",
+    "PATCH /v1/Content/{ContentSid}/ApprovalRequests/whatsapp": "v1.content(_:).approvalRequests.whatsapp.update",
+    "POST /v1/Content": "v1.content.create",
+    "POST /v1/Content/{ContentSid}/ApprovalRequests/whatsapp": "v1.content(_:).approvalRequests.whatsapp.create",
+    "PUT /v1/Content/{ContentSid}": "v1.content(_:).update"
+  },
+  "cases": {
+    "Twilio.Content.AuthenticationAction.TypeValue": {
+      "COPY_CODE": "copyCode"
+    },
+    "Twilio.Content.CallToActionAction.TypeValue": {
+      "COPY_CODE": "copyCode",
+      "PHONE_NUMBER": "phoneNumber",
+      "REQUEST_CONTACT_INFO": "requestContactInfo",
+      "URL": "url",
+      "VOICE_CALL": "voiceCall",
+      "VOICE_CALL_REQUEST": "voiceCallRequest"
+    },
+    "Twilio.Content.CardAction.TypeValue": {
+      "BOLETO": "boleto",
+      "CALENDAR_EVENT": "calendarEvent",
+      "COPY_CODE": "copyCode",
+      "PAYMENT_LINK": "paymentLink",
+      "PHONE_NUMBER": "phoneNumber",
+      "PIX": "pix",
+      "QUICK_REPLY": "quickReply",
+      "REQUEST_LOCATION": "requestLocation",
+      "URL": "url",
+      "VIEW_LOCATION": "viewLocation",
+      "VOICE_CALL": "voiceCall"
+    },
+    "Twilio.Content.CardAction.WebviewSize": {
+      "FULL": "full",
+      "HALF": "half",
+      "NONE": "none",
+      "TALL": "tall"
+    },
+    "Twilio.Content.CarouselAction.TypeValue": {
+      "PHONE_NUMBER": "phoneNumber",
+      "QUICK_REPLY": "quickReply",
+      "URL": "url"
+    },
+    "Twilio.Content.PayBoleto.TypeValue": {
+      "ORDER_DETAILS": "orderDetails",
+      "ORDER_STATUS": "orderStatus"
+    },
+    "Twilio.Content.PayPaymentLink.TypeValue": {
+      "ORDER_DETAILS": "orderDetails",
+      "ORDER_STATUS": "orderStatus"
+    },
+    "Twilio.Content.PayPaymentOffsiteCard.TypeValue": {
+      "OFFSITE_CARD_PAY": "offsiteCardPay"
+    },
+    "Twilio.Content.PayPix.TypeValue": {
+      "ORDER_DETAILS": "orderDetails",
+      "ORDER_STATUS": "orderStatus"
+    }
+  },
+  "nested": [
+    "Twilio.Content.API.V1.Content.ApprovalRequests.Whatsapp.Request.Create",
+    "Twilio.Content.API.V1.Content.ApprovalRequests.Whatsapp.Request.Update",
+    "Twilio.Content.API.V1.Content.Reply.List",
+    "Twilio.Content.API.V1.Content.Reply.List.Meta",
+    "Twilio.Content.API.V1.Content.Request.Create",
+    "Twilio.Content.API.V1.Content.Request.ListQuery",
+    "Twilio.Content.API.V1.Content.Request.Update",
+    "Twilio.Content.API.V1.ContentAndApprovals.Reply.List",
+    "Twilio.Content.API.V1.ContentAndApprovals.Reply.List.Meta",
+    "Twilio.Content.API.V1.ContentAndApprovals.Request.ListQuery",
+    "Twilio.Content.API.V1.LegacyContent.Reply.List",
+    "Twilio.Content.API.V1.LegacyContent.Reply.List.Meta",
+    "Twilio.Content.API.V1.LegacyContent.Request.ListQuery",
+    "Twilio.Content.API.V2.Content.Reply.List",
+    "Twilio.Content.API.V2.Content.Reply.List.Meta",
+    "Twilio.Content.API.V2.Content.Request.ListQuery",
+    "Twilio.Content.API.V2.ContentAndApprovals.Reply.List",
+    "Twilio.Content.API.V2.ContentAndApprovals.Reply.List.Meta",
+    "Twilio.Content.API.V2.ContentAndApprovals.Request.ListQuery",
+    "Twilio.Content.AuthenticationAction.TypeValue",
+    "Twilio.Content.CallToActionAction.TypeValue",
+    "Twilio.Content.CardAction.TypeValue",
+    "Twilio.Content.CardAction.WebviewSize",
+    "Twilio.Content.CarouselAction.TypeValue",
+    "Twilio.Content.PayBoleto.TypeValue",
+    "Twilio.Content.PayPaymentLink.TypeValue",
+    "Twilio.Content.PayPaymentOffsiteCard.TypeValue",
+    "Twilio.Content.PayPix.TypeValue"
+  ],
+  "operations": {
+    "DELETE /v1/Content/{ContentSid}": "v1.content.delete(contentSid:)",
+    "GET /v1/Content": "v1.content.list(_:)",
+    "GET /v1/Content/{ContentSid}": "v1.content.get(contentSid:)",
+    "GET /v1/Content/{ContentSid}/ApprovalRequests": "v1.content.approvalRequests.get(contentSid:)",
+    "GET /v1/ContentAndApprovals": "v1.contentAndApprovals.list(_:)",
+    "GET /v1/LegacyContent": "v1.legacyContent.list(_:)",
+    "GET /v2/Content": "v2.content.list(_:)",
+    "GET /v2/ContentAndApprovals": "v2.contentAndApprovals.list(_:)",
+    "PATCH /v1/Content/{ContentSid}/ApprovalRequests/whatsapp": "v1.content.approvalRequests.whatsapp.update(contentSid:_:)",
+    "POST /v1/Content": "v1.content.create(_:)",
+    "POST /v1/Content/{ContentSid}/ApprovalRequests/whatsapp": "v1.content.approvalRequests.whatsapp.create(contentSid:_:)",
+    "PUT /v1/Content/{ContentSid}": "v1.content.update(contentSid:_:)"
+  },
+  "types": {
+    "authenticationAction": "AuthenticationAction",
+    "callToActionAction": "CallToActionAction",
+    "cardAction": "CardAction",
+    "carouselAction": "CarouselAction",
+    "carouselCard": "CarouselCard",
+    "catalogItem": "CatalogItem",
+    "content.v1.content": "Content",
+    "content.v1.content.approval_create": "ContentApprovalCreate",
+    "content.v1.content.approval_fetch": "ContentApprovalFetch",
+    "content.v1.content_and_approvals": "ContentAndApprovals",
+    "content.v1.legacy_content": "LegacyContent",
+    "flowsPage": "FlowsPage",
+    "flowsPageComponent": "FlowsPageComponent",
+    "listItem": "ListItem",
+    "payBoleto": "PayBoleto",
+    "payOffsiteCardPay": "PayOffsiteCardPay",
+    "payPaymentLink": "PayPaymentLink",
+    "payPaymentOffsiteCard": "PayPaymentOffsiteCard",
+    "payPix": "PayPix",
+    "quickReplyAction": "QuickReplyAction",
+    "twilioCallToAction": "TwilioCallToAction",
+    "twilioCard": "TwilioCard",
+    "twilioCarousel": "TwilioCarousel",
+    "twilioCatalog": "TwilioCatalog",
+    "twilioFlows": "TwilioFlows",
+    "twilioListPicker": "TwilioListPicker",
+    "twilioLocation": "TwilioLocation",
+    "twilioMedia": "TwilioMedia",
+    "twilioPay": "TwilioPay",
+    "twilioQuickReply": "TwilioQuickReply",
+    "twilioSchedule": "TwilioSchedule",
+    "twilioText": "TwilioText",
+    "types": "Types",
+    "v2.content.v1.content": "V2ContentV1Content",
+    "v2.content.v1.content_and_approvals": "V2ContentV1ContentAndApprovals",
+    "whatsappAuthentication": "WhatsappAuthentication",
+    "whatsappCard": "WhatsappCard",
+    "whatsappFlows": "WhatsappFlows"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "namespace": "Twilio.Frontline",
+  "outer": "Twilio",
+  "module": "Twilio API Frontline",
+  "typesModule": "Twilio API Frontline Types",
+  "prefixes": {
+    "frontline.v1.": ""
+  },
+  "steps": {
+    "/v1/Users/{Sid}": "user"
+  },
+  "operations": {
+    "GET /v1/Users/{Sid}": "get",
+    "POST /v1/Users/{Sid}": "update"
+  },
+  "omitted": [
+    "Access-Control-Allow-Origin",
+    "Access-Control-Allow-Methods",
+    "Access-Control-Allow-Headers",
+    "Access-Control-Allow-Credentials",
+    "Access-Control-Expose-Headers"
+  ]
+}

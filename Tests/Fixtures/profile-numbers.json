@@ -1,0 +1,113 @@
+{
+  "namespace": "Twilio.Numbers",
+  "outer": "Twilio",
+  "module": "Twilio API Numbers",
+  "typesModule": "Twilio API Numbers Types",
+  "also": [
+    "Tests/Fixtures/twilio_numbers_v2.json"
+  ],
+  "paths": {
+    "/v2/HostedNumber/AuthorizationDocuments/{Sid}": "/v2/HostedNumber/AuthorizationDocuments/{SigningDocumentSid}",
+    "/v2/RegulatoryCompliance/Bundles/{Sid}": "/v2/RegulatoryCompliance/Bundles/{BundleSid}"
+  },
+  "renames": {
+    "Tests/Fixtures/twilio_numbers_v2.json": {
+      "authorization_document_enum_status": "v2.authorization_document_enum_status",
+      "hosted_number_order_enum_status": "v2.hosted_number_order_enum_status",
+      "hosted_number_order_enum_verification_type": "v2.hosted_number_order_enum_verification_type"
+    }
+  },
+  "prefixes": {
+    "numbers.v1.": "v1.",
+    "numbers.v2.": "v2."
+  },
+  "types": {
+    "numbers.v2.regulatory_compliance.bundle.bundle_copy": "V2RegulatoryComplianceBundleCopy"
+  },
+  "steps": {
+    "/v1/HostedNumber/Eligibility/Bulk/{RequestId}": "bulk",
+    "/v1/Porting/PortIn/{PortInRequestSid}": "portIn",
+    "/v1/Porting/PortIn/{PortInRequestSid}/PhoneNumber/{PhoneNumberSid}": "phoneNumber",
+    "/v1/Porting/Portability/PhoneNumber/{PhoneNumber}": "phoneNumber",
+    "/v1/Porting/Configuration/Webhook/{WebhookType}": "webhook",
+    "/v1/SenderIdRegistrations/{BundleSid}": "senderIdRegistration",
+    "/v2/HostedNumber/AuthorizationDocuments/{SigningDocumentSid}": "authorizationDocument",
+    "/v2/HostedNumber/Orders/Bulk/{BulkHostingSid}": "bulk",
+    "/v2/RegulatoryCompliance/Bundles/{BundleSid}": "bundle",
+    "/v2/RegulatoryCompliance/EndUsers/{Sid}": "endUser",
+    "/v2/RegulatoryCompliance/EndUserTypes/{Sid}": "endUserType",
+    "/v2/RegulatoryCompliance/Bundles/{BundleSid}/Evaluations/{Sid}": "evaluation",
+    "/v2/HostedNumber/Orders/{Sid}": "order",
+    "/v2/RegulatoryCompliance/Bundles/{BundleSid}/ItemAssignments/{Sid}": "itemAssignment",
+    "/v2/RegulatoryCompliance/Regulations/{Sid}": "regulation",
+    "/v2/RegulatoryCompliance/SupportingDocuments/{Sid}": "supportingDocument",
+    "/v2/RegulatoryCompliance/SupportingDocumentTypes/{Sid}": "supportingDocumentType",
+    "/v2/ShortCodes/Applications/{sid}": "application"
+  },
+  "operations": {
+    "POST /v1/HostedNumber/Eligibility/Bulk": "create",
+    "GET /v1/HostedNumber/Eligibility/Bulk/{RequestId}": "get",
+    "POST /v1/HostedNumber/Eligibility": "create",
+    "POST /v1/Porting/PortIn": "create",
+    "GET /v1/Porting/PortIn/{PortInRequestSid}": "get",
+    "GET /v1/Porting/PortIn/PortInRequests": "list",
+    "GET /v1/Porting/PortIn/{PortInRequestSid}/PhoneNumber/{PhoneNumberSid}": "get",
+    "GET /v1/Porting/Portability/PhoneNumber/{PhoneNumber}": "get",
+    "POST /v1/Porting/Configuration/Webhook": "create",
+    "GET /v1/Porting/Configuration/Webhook": "get",
+    "POST /v1/SigningRequest/Configuration": "create",
+    "GET /v1/SigningRequest/Configuration": "list",
+    "POST /v1/SenderIdRegistrations": "create",
+    "POST /v1/SenderIdRegistrations/{BundleSid}/EmbeddedSessions": "createEmbeddedSession",
+    "POST /v1/CallerIds/SmsVerifications": "create",
+    "POST /v1/CallerIds/SmsVerificationChecks": "create",
+    "POST /v1/CallerIds/VoiceVerifications": "create",
+    "GET /v2/HostedNumber/AuthorizationDocuments/{SigningDocumentSid}": "get",
+    "GET /v2/HostedNumber/AuthorizationDocuments": "list",
+    "POST /v2/HostedNumber/AuthorizationDocuments": "create",
+    "GET /v2/HostedNumber/Orders/Bulk/{BulkHostingSid}": "get",
+    "POST /v2/HostedNumber/Orders/Bulk": "create",
+    "POST /v2/RegulatoryCompliance/Bundles": "create",
+    "GET /v2/RegulatoryCompliance/Bundles": "list",
+    "GET /v2/RegulatoryCompliance/Bundles/{BundleSid}": "get",
+    "POST /v2/RegulatoryCompliance/Bundles/{BundleSid}": "update",
+    "POST /v2/RegulatoryCompliance/Bundles/{BundleSid}/Clones": "createClone",
+    "POST /v2/RegulatoryCompliance/Bundles/{BundleSid}/Copies": "create",
+    "GET /v2/RegulatoryCompliance/Bundles/{BundleSid}/Copies": "list",
+    "GET /v2/HostedNumber/AuthorizationDocuments/{SigningDocumentSid}/DependentHostedNumberOrders": "list",
+    "POST /v2/RegulatoryCompliance/EndUsers": "create",
+    "GET /v2/RegulatoryCompliance/EndUsers": "list",
+    "GET /v2/RegulatoryCompliance/EndUsers/{Sid}": "get",
+    "POST /v2/RegulatoryCompliance/EndUsers/{Sid}": "update",
+    "GET /v2/RegulatoryCompliance/EndUserTypes": "list",
+    "GET /v2/RegulatoryCompliance/EndUserTypes/{Sid}": "get",
+    "POST /v2/RegulatoryCompliance/Bundles/{BundleSid}/Evaluations": "create",
+    "GET /v2/RegulatoryCompliance/Bundles/{BundleSid}/Evaluations": "list",
+    "GET /v2/RegulatoryCompliance/Bundles/{BundleSid}/Evaluations/{Sid}": "get",
+    "GET /v2/HostedNumber/Orders/{Sid}": "get",
+    "POST /v2/HostedNumber/Orders/{Sid}": "update",
+    "GET /v2/HostedNumber/Orders": "list",
+    "POST /v2/HostedNumber/Orders": "create",
+    "POST /v2/RegulatoryCompliance/Bundles/{BundleSid}/ItemAssignments": "create",
+    "GET /v2/RegulatoryCompliance/Bundles/{BundleSid}/ItemAssignments": "list",
+    "GET /v2/RegulatoryCompliance/Bundles/{BundleSid}/ItemAssignments/{Sid}": "get",
+    "GET /v2/RegulatoryCompliance/Regulations": "list",
+    "GET /v2/RegulatoryCompliance/Regulations/{Sid}": "get",
+    "POST /v2/RegulatoryCompliance/SupportingDocuments": "create",
+    "GET /v2/RegulatoryCompliance/SupportingDocuments": "list",
+    "GET /v2/RegulatoryCompliance/SupportingDocuments/{Sid}": "get",
+    "POST /v2/RegulatoryCompliance/SupportingDocuments/{Sid}": "update",
+    "GET /v2/RegulatoryCompliance/SupportingDocumentTypes": "list",
+    "GET /v2/RegulatoryCompliance/SupportingDocumentTypes/{Sid}": "get",
+    "GET /v2/ShortCodes/Applications": "list",
+    "POST /v2/ShortCodes/Applications": "create",
+    "GET /v2/ShortCodes/Applications/{sid}": "get"
+  },
+  "omitted": [
+    "Access-Control-Allow-Origin",
+    "Access-Control-Allow-Methods",
+    "Access-Control-Allow-Headers",
+    "Access-Control-Allow-Credentials",
+    "Access-Control-Expose-Headers"
+  ]
+}

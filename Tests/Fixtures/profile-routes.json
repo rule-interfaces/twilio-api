@@ -1,0 +1,39 @@
+{
+  "namespace": "Twilio.Routes",
+  "outer": "Twilio",
+  "module": "Twilio API Routes",
+  "typesModule": "Twilio API Routes Types",
+  "also": [
+    "Tests/Fixtures/twilio_routes_v3.json"
+  ],
+  "prefixes": {
+    "routes.v2.": "v2.",
+    "routes.v3.": "v3."
+  },
+  "steps": {
+    "/v2/PhoneNumbers/{PhoneNumber}": "phoneNumber",
+    "/v2/SipDomains/{SipDomain}": "sipDomain",
+    "/v2/Trunks/{SipTrunkDomain}": "trunk",
+    "/v3/PhoneNumbers/{phoneNumber}": "phoneNumber",
+    "/v3/ShortCodes/{isoCountryCode}/{shortCode}": "shortCode"
+  },
+  "operations": {
+    "POST /v2/PhoneNumbers/{PhoneNumber}": "update",
+    "GET /v2/PhoneNumbers/{PhoneNumber}": "get",
+    "POST /v2/SipDomains/{SipDomain}": "update",
+    "GET /v2/SipDomains/{SipDomain}": "get",
+    "POST /v2/Trunks/{SipTrunkDomain}": "update",
+    "GET /v2/Trunks/{SipTrunkDomain}": "get",
+    "POST /v3/PhoneNumbers/{phoneNumber}": "update",
+    "GET /v3/PhoneNumbers/{phoneNumber}": "get",
+    "POST /v3/ShortCodes/{isoCountryCode}/{shortCode}": "update",
+    "GET /v3/ShortCodes/{isoCountryCode}/{shortCode}": "get"
+  },
+  "omitted": [
+    "Access-Control-Allow-Origin",
+    "Access-Control-Allow-Methods",
+    "Access-Control-Allow-Headers",
+    "Access-Control-Allow-Credentials",
+    "Access-Control-Expose-Headers"
+  ]
+}

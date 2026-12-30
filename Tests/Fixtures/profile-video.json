@@ -1,0 +1,78 @@
+{
+  "namespace": "Twilio.Video",
+  "outer": "Twilio",
+  "module": "Twilio API Video",
+  "typesModule": "Twilio API Video Types",
+  "paths": {
+    "/v1/Rooms/{Sid}": "/v1/Rooms/{RoomSid}",
+    "/v1/Rooms/{RoomSid}/Participants/{Sid}": "/v1/Rooms/{RoomSid}/Participants/{ParticipantSid}",
+    "/v1/Rooms/{RoomSid}/Participants/{Sid}/Anonymize": "/v1/Rooms/{RoomSid}/Participants/{ParticipantSid}/Anonymize"
+  },
+  "prefixes": {
+    "video.v1.": ""
+  },
+  "types": {
+    "video.v1.room.room_participant": "RoomParticipant",
+    "video.v1.room.room_participant.room_participant_anonymize": "RoomParticipantAnonymize",
+    "video.v1.room.room_participant.room_participant_published_track": "RoomParticipantPublishedTrack",
+    "video.v1.room.room_participant.room_participant_subscribe_rule": "RoomParticipantSubscribeRule",
+    "video.v1.room.room_participant.room_participant_subscribed_track": "RoomParticipantSubscribedTrack",
+    "video.v1.room.room_recording": "RoomRecording",
+    "video.v1.room.room_recording_rule": "RoomRecordingRule",
+    "video.v1.room.room_transcriptions": "RoomTranscriptions"
+  },
+  "steps": {
+    "/v1/Compositions/{Sid}": "composition",
+    "/v1/CompositionHooks/{Sid}": "compositionHook",
+    "/v1/Recordings/{Sid}": "recording",
+    "/v1/Rooms/{RoomSid}": "room",
+    "/v1/Rooms/{RoomSid}/Participants/{ParticipantSid}": "participant",
+    "/v1/Rooms/{RoomSid}/Participants/{ParticipantSid}/PublishedTracks/{Sid}": "publishedTrack",
+    "/v1/Rooms/{RoomSid}/Participants/{ParticipantSid}/SubscribedTracks/{Sid}": "subscribedTrack",
+    "/v1/Rooms/{RoomSid}/Recordings/{Sid}": "recording",
+    "/v1/Rooms/{RoomSid}/Transcriptions/{Ttid}": "transcription"
+  },
+  "operations": {
+    "GET /v1/Compositions/{Sid}": "get",
+    "GET /v1/Compositions": "list",
+    "POST /v1/Compositions": "create",
+    "GET /v1/CompositionHooks/{Sid}": "get",
+    "POST /v1/CompositionHooks/{Sid}": "update",
+    "GET /v1/CompositionHooks": "list",
+    "POST /v1/CompositionHooks": "create",
+    "GET /v1/CompositionSettings/Default": "get",
+    "POST /v1/CompositionSettings/Default": "create",
+    "GET /v1/Recordings/{Sid}": "get",
+    "GET /v1/Recordings": "list",
+    "GET /v1/RecordingSettings/Default": "get",
+    "POST /v1/RecordingSettings/Default": "create",
+    "GET /v1/Rooms/{RoomSid}": "get",
+    "POST /v1/Rooms/{RoomSid}": "update",
+    "POST /v1/Rooms": "create",
+    "GET /v1/Rooms": "list",
+    "GET /v1/Rooms/{RoomSid}/Participants/{ParticipantSid}": "get",
+    "POST /v1/Rooms/{RoomSid}/Participants/{ParticipantSid}": "update",
+    "GET /v1/Rooms/{RoomSid}/Participants": "list",
+    "GET /v1/Rooms/{RoomSid}/Participants/{ParticipantSid}/PublishedTracks/{Sid}": "get",
+    "GET /v1/Rooms/{RoomSid}/Participants/{ParticipantSid}/PublishedTracks": "list",
+    "GET /v1/Rooms/{RoomSid}/Participants/{ParticipantSid}/SubscribeRules": "get",
+    "POST /v1/Rooms/{RoomSid}/Participants/{ParticipantSid}/SubscribeRules": "update",
+    "GET /v1/Rooms/{RoomSid}/Participants/{ParticipantSid}/SubscribedTracks/{Sid}": "get",
+    "GET /v1/Rooms/{RoomSid}/Participants/{ParticipantSid}/SubscribedTracks": "list",
+    "GET /v1/Rooms/{RoomSid}/Recordings/{Sid}": "get",
+    "GET /v1/Rooms/{RoomSid}/Recordings": "list",
+    "GET /v1/Rooms/{RoomSid}/RecordingRules": "get",
+    "POST /v1/Rooms/{RoomSid}/RecordingRules": "update",
+    "GET /v1/Rooms/{RoomSid}/Transcriptions/{Ttid}": "get",
+    "POST /v1/Rooms/{RoomSid}/Transcriptions/{Ttid}": "update",
+    "GET /v1/Rooms/{RoomSid}/Transcriptions": "list",
+    "POST /v1/Rooms/{RoomSid}/Transcriptions": "create"
+  },
+  "omitted": [
+    "Access-Control-Allow-Origin",
+    "Access-Control-Allow-Methods",
+    "Access-Control-Allow-Headers",
+    "Access-Control-Allow-Credentials",
+    "Access-Control-Expose-Headers"
+  ]
+}

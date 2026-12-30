@@ -1,0 +1,47 @@
+{
+  "namespace": "Twilio.Trunking",
+  "outer": "Twilio",
+  "module": "Twilio API Trunking",
+  "typesModule": "Twilio API Trunking Types",
+  "paths": {
+    "/v1/Trunks/{Sid}": "/v1/Trunks/{TrunkSid}"
+  },
+  "prefixes": {
+    "trunking.v1.": ""
+  },
+  "steps": {
+    "/v1/Trunks/{TrunkSid}": "trunk",
+    "/v1/Trunks/{TrunkSid}/CredentialLists/{Sid}": "credentialList",
+    "/v1/Trunks/{TrunkSid}/IpAccessControlLists/{Sid}": "ipAccessControlList",
+    "/v1/Trunks/{TrunkSid}/OriginationUrls/{Sid}": "originationUrl",
+    "/v1/Trunks/{TrunkSid}/PhoneNumbers/{Sid}": "phoneNumber"
+  },
+  "operations": {
+    "GET /v1/Trunks/{TrunkSid}/CredentialLists/{Sid}": "get",
+    "POST /v1/Trunks/{TrunkSid}/CredentialLists": "create",
+    "GET /v1/Trunks/{TrunkSid}/CredentialLists": "list",
+    "GET /v1/Trunks/{TrunkSid}/IpAccessControlLists/{Sid}": "get",
+    "POST /v1/Trunks/{TrunkSid}/IpAccessControlLists": "create",
+    "GET /v1/Trunks/{TrunkSid}/IpAccessControlLists": "list",
+    "GET /v1/Trunks/{TrunkSid}/OriginationUrls/{Sid}": "get",
+    "POST /v1/Trunks/{TrunkSid}/OriginationUrls/{Sid}": "update",
+    "POST /v1/Trunks/{TrunkSid}/OriginationUrls": "create",
+    "GET /v1/Trunks/{TrunkSid}/OriginationUrls": "list",
+    "GET /v1/Trunks/{TrunkSid}/PhoneNumbers/{Sid}": "get",
+    "POST /v1/Trunks/{TrunkSid}/PhoneNumbers": "create",
+    "GET /v1/Trunks/{TrunkSid}/PhoneNumbers": "list",
+    "GET /v1/Trunks/{TrunkSid}/Recording": "get",
+    "POST /v1/Trunks/{TrunkSid}/Recording": "update",
+    "GET /v1/Trunks/{TrunkSid}": "get",
+    "POST /v1/Trunks/{TrunkSid}": "update",
+    "POST /v1/Trunks": "create",
+    "GET /v1/Trunks": "list"
+  },
+  "omitted": [
+    "Access-Control-Allow-Origin",
+    "Access-Control-Allow-Methods",
+    "Access-Control-Allow-Headers",
+    "Access-Control-Allow-Credentials",
+    "Access-Control-Expose-Headers"
+  ]
+}
