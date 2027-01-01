@@ -176,7 +176,7 @@ extension TwilioOrganizationsContracts.API.Organizations.Scim.Users.Request {
 }
 
 extension TwilioOrganizationsContracts.API.Organizations.Scim.Users.Request {
-    public struct UpdateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateHeaders: Hashable, HTTP.Header.Record {
         public var ifMatch: String?
 
         public init(ifMatch: String? = nil) {
@@ -232,7 +232,7 @@ extension TwilioOrganizationsContracts.API.Organizations.Scim.Users.Request {
 }
 
 extension TwilioOrganizationsContracts.API.Organizations.Scim.Users.Request {
-    public struct PatchHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct PatchHeaders: Hashable, HTTP.Header.Record {
         public var ifMatch: String?
 
         public init(ifMatch: String? = nil) {

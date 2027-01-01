@@ -152,7 +152,7 @@ extension TwilioWebhooksContracts.API.V1.Webhooks.Rules.Request {
 }
 
 extension TwilioWebhooksContracts.API.V1.Webhooks.Rules.Request {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var idempotencyKey: Coder::Coder.Text<IETF.RFC.`9562`.UUID>?
 
         public init(idempotencyKey: Coder::Coder.Text<IETF.RFC.`9562`.UUID>? = nil) {
@@ -162,7 +162,7 @@ extension TwilioWebhooksContracts.API.V1.Webhooks.Rules.Request {
 }
 
 extension TwilioWebhooksContracts.API.V1.Webhooks.Rules.Request {
-    public struct UpdateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateHeaders: Hashable, HTTP.Header.Record {
         public var idempotencyKey: Coder::Coder.Text<IETF.RFC.`9562`.UUID>?
 
         public init(idempotencyKey: Coder::Coder.Text<IETF.RFC.`9562`.UUID>? = nil) {
@@ -172,7 +172,7 @@ extension TwilioWebhooksContracts.API.V1.Webhooks.Rules.Request {
 }
 
 extension TwilioWebhooksContracts.API.V1.Webhooks.Rules.Request {
-    public struct DeleteHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct DeleteHeaders: Hashable, HTTP.Header.Record {
         public var idempotencyKey: Coder::Coder.Text<IETF.RFC.`9562`.UUID>?
 
         public init(idempotencyKey: Coder::Coder.Text<IETF.RFC.`9562`.UUID>? = nil) {
@@ -186,7 +186,7 @@ extension TwilioWebhooksContracts.API.V1.Webhooks.Rules {
 }
 
 extension TwilioWebhooksContracts.API.V1.Webhooks.Rules.Reply {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var operationId: String?
         public var location: Coder::Coder.Text<IETF.RFC.`3986`.URI>?
         public var retryAfter: Int64?
@@ -200,7 +200,7 @@ extension TwilioWebhooksContracts.API.V1.Webhooks.Rules.Reply {
 }
 
 extension TwilioWebhooksContracts.API.V1.Webhooks.Rules.Reply {
-    public struct UpdateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateHeaders: Hashable, HTTP.Header.Record {
         public var operationId: String?
         public var location: Coder::Coder.Text<IETF.RFC.`3986`.URI>?
         public var retryAfter: Int64?
@@ -214,7 +214,7 @@ extension TwilioWebhooksContracts.API.V1.Webhooks.Rules.Reply {
 }
 
 extension TwilioWebhooksContracts.API.V1.Webhooks.Rules.Reply {
-    public struct DeleteHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct DeleteHeaders: Hashable, HTTP.Header.Record {
         public var operationId: String?
         public var location: Coder::Coder.Text<IETF.RFC.`3986`.URI>?
         public var retryAfter: Int64?

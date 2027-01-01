@@ -221,7 +221,7 @@
           "type": "string",
           "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"
         },
-        "example": "01890a5d-aa0f-7c80-b8e6-0242ac140004"
+        "example": "example"
       }
     },
     "schemas": {
@@ -245,22 +245,22 @@
             "type": "string",
             "pattern": "^cap_capability_[0-9a-z]{26}$",
             "description": "Unique Capability identifier.",
-            "example": "cap_capability_01j2a1b2c3d4e5f6g7h8j9k0m1"
+            "example": "example"
           },
           "name": {
             "type": "string",
             "description": "Human-readable Capability name.",
-            "example": "Email Event Exhaust"
+            "example": "example"
           },
           "domainId": {
             "type": "string",
             "description": "Identifier of the domain that owns the Capability.",
-            "example": "Email"
+            "example": "example"
           },
           "description": {
             "type": "string",
             "description": "Human-readable description of the Capability.",
-            "example": "Relays inbound email events to subscribing domains"
+            "example": "example"
           },
           "status": {
             "type": "string",
@@ -283,12 +283,12 @@
           "policyRef": {
             "type": "string",
             "description": "Identifier for the Cedar policy that controls this Capability.",
-            "example": "cedar/email/policy.cedar"
+            "example": "example"
           },
           "schemaRef": {
             "type": "string",
             "description": "Identifier for the Cedar schema that defines this Capability.",
-            "example": "cedar/email/schema.cedarschema.json"
+            "example": "example"
           },
           "version": {
             "type": "integer",
@@ -341,18 +341,18 @@
             "type": "string",
             "minLength": 1,
             "description": "Human-readable Capability name.",
-            "example": "Email Event Exhaust"
+            "example": "example"
           },
           "domainId": {
             "type": "string",
             "minLength": 1,
             "description": "Identifier of the domain that owns the Capability.",
-            "example": "Email"
+            "example": "example"
           },
           "description": {
             "type": "string",
             "description": "Human-readable description of the Capability.",
-            "example": "Relays inbound email events to subscribing domains"
+            "example": "example"
           },
           "visibility": {
             "type": "string",
@@ -368,13 +368,13 @@
             "type": "string",
             "minLength": 1,
             "description": "Identifier for a pre-registered Cedar policy supported by the Capabilities API.",
-            "example": "cedar/email/policy.cedar"
+            "example": "example"
           },
           "schemaRef": {
             "type": "string",
             "minLength": 1,
             "description": "Identifier for a pre-registered Cedar schema supported by the Capabilities API.",
-            "example": "cedar/email/schema.cedarschema.json"
+            "example": "example"
           }
         }
       },
@@ -388,7 +388,7 @@
           "id": {
             "type": "string",
             "description": "Conversation ID.",
-            "example": "conv_conversation_00000000000000000000000001"
+            "example": "example"
           },
           "accountId": {
             "type": "string",
@@ -399,7 +399,7 @@
             "type": "string",
             "nullable": true,
             "description": "Configuration ID. Null when the Conversation was created with an inline configuration.",
-            "example": "conv_configuration_00000000000000000000000001"
+            "example": "example"
           },
           "status": {
             "$ref": "#/components/schemas/conversations.v2.conversation_status",
@@ -409,7 +409,7 @@
           "name": {
             "type": "string",
             "description": "Conversation name.",
-            "example": "Customer Support Chat",
+            "example": "example",
             "nullable": true
           },
           "createdAt": {
@@ -433,13 +433,13 @@
                 "description": "A human-readable name for the configuration. Limited to 32 characters.",
                 "maxLength": 32,
                 "pattern": "^[a-zA-Z0-9-_ ]+$",
-                "example": "My Support Config"
+                "example": "example"
               },
               "description": {
                 "type": "string",
                 "maxLength": 512,
                 "description": "Human-readable description for the Configuration.",
-                "example": "Customer Support Configuration for handling all inbound customer inquiries"
+                "example": "example"
               },
               "conversationGroupingType": {
                 "$ref": "#/components/schemas/conversations.v2.conversation_grouping_type"
@@ -447,7 +447,7 @@
               "memoryStoreId": {
                 "type": "string",
                 "description": "Memory Store ID for Profile resolution.",
-                "example": "mem_store_01k1etk2y5f1y9fpe2epfdtvv2"
+                "example": "example"
               },
               "channelSettings": {
                 "$ref": "#/components/schemas/conversations.v2.channel_settings",
@@ -469,8 +469,8 @@
                   "type": "string"
                 },
                 "example": [
-                  "agent1",
-                  "agent2"
+                  "example",
+                  "example"
                 ]
               },
               "traitExtractionStrategyIds": {
@@ -525,15 +525,15 @@
           }
         },
         "example": {
-          "id": "conv_conversation_00000000000000000000000001",
+          "id": "example",
           "accountId": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-          "configurationId": "conv_configuration_00000000000000000000000001",
+          "configurationId": "example",
           "status": "ACTIVE",
-          "name": "Customer Support - Multi-channel",
+          "name": "example",
           "createdAt": "2023-07-01T12:00:00Z",
           "updatedAt": "2023-07-01T12:30:00Z",
           "metadata": {
-            "zendesk_ticket_id": "TKT-456"
+            "zendesk_ticket_id": "example"
           }
         }
       },
@@ -548,12 +548,12 @@
           "id": {
             "type": "string",
             "description": "Participant ID.",
-            "example": "conv_participant_00000000000000000000000001"
+            "example": "example"
           },
           "conversationId": {
             "type": "string",
             "description": "Conversation ID.",
-            "example": "conv_conversation_00000000000000000000000001"
+            "example": "example"
           },
           "accountId": {
             "type": "string",
@@ -564,7 +564,7 @@
             "type": "string",
             "nullable": true,
             "description": "Participant display name.",
-            "example": "Dana S."
+            "example": "example"
           },
           "type": {
             "$ref": "#/components/schemas/conversations.v2.participant_type",
@@ -574,11 +574,11 @@
           "profileId": {
             "type": "string",
             "description": "Profile ID. Note: This field is only resolved for `CUSTOMER` participant types, not for `HUMAN_AGENT` or `AI_AGENT` participants.",
-            "example": "mem_profile_00000000000000000000000000"
+            "example": "example"
           },
           "addresses": {
             "type": "array",
-            "description": "Communication addresses for this Participant. Address format varies by channel:\n- SMS/VOICE: E.164 phone number (such as \"+18005550100\")\n- EMAIL: Email address (such as \"user@example.com\")\n- WHATSAPP: Phone number with whatsapp prefix (such as \"whatsapp:+18005550100\")\n- RCS: Sender ID or phone number with rcs prefix (such as \"rcs:brand_acme_agent\" or \"rcs:+18005550100\")\n",
+            "description": "Communication addresses for this Participant. Address format varies by channel:\n- SMS/VOICE: E.164 phone number (such as \"+14155550100\")\n- EMAIL: Email address (such as \"user@example.com\")\n- WHATSAPP: Phone number with whatsapp prefix (such as \"whatsapp:+14155550100\")\n- RCS: Sender ID or phone number with rcs prefix (such as \"rcs:brand_acme_agent\" or \"rcs:+14155550100\")\n",
             "items": {
               "$ref": "#/components/schemas/conversations.v2.address"
             }
@@ -597,24 +597,24 @@
           }
         },
         "example": {
-          "id": "conv_participant_00000000000000000000000001",
-          "conversationId": "conv_conversation_00000000000000000000000001",
+          "id": "example",
+          "conversationId": "example",
           "accountId": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-          "name": "Dana",
+          "name": "example",
           "type": "CUSTOMER",
-          "profileId": "mem_profile_00000000000000000000000000",
+          "profileId": "example",
           "addresses": [
             {
               "channel": "SMS",
-              "address": "+18005550100"
+              "address": "+14155550100"
             },
             {
               "channel": "WHATSAPP",
-              "address": "whatsapp:+18005550100"
+              "address": "example"
             },
             {
               "channel": "RCS",
-              "address": "rcs:+18005550100"
+              "address": "example"
             }
           ],
           "createdAt": "2023-07-01T12:00:00Z",
@@ -635,18 +635,18 @@
           },
           "address": {
             "type": "string",
-            "description": "The address value formatted according to channel type:\n- SMS/VOICE: E.164 phone number (such as \"+18005550100\")\n- WHATSAPP: Phone number with whatsapp prefix (such as \"whatsapp:+18005550100\")\n- RCS: Sender ID or phone number with rcs prefix (such as \"rcs:brand_acme_agent\" or \"rcs:+18005550100\")\n- CHAT: Customer-defined string identifier\n",
-            "example": "+18005550100"
+            "description": "The address value formatted according to channel type:\n- SMS/VOICE: E.164 phone number (such as \"+14155550100\")\n- WHATSAPP: Phone number with whatsapp prefix (such as \"whatsapp:+14155550100\")\n- RCS: Sender ID or phone number with rcs prefix (such as \"rcs:brand_acme_agent\" or \"rcs:+14155550100\")\n- CHAT: Customer-defined string identifier\n",
+            "example": "+14155550100"
           },
           "channelId": {
             "type": "string",
             "description": "Channel-specific ID for correlating Communications.",
-            "example": "SM12345678901234567890123456789012"
+            "example": "SMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
           }
         },
         "example": {
           "channel": "SMS",
-          "address": "+18005550100"
+          "address": "+14155550100"
         }
       },
       "conversations.v2.context": {
@@ -656,12 +656,12 @@
           "id": {
             "type": "string",
             "description": "Context ID.",
-            "example": "conv_context_01k1etx3jbfx88476ccja0889a"
+            "example": "example"
           },
           "conversationId": {
             "type": "string",
             "description": "Conversation ID.",
-            "example": "conv_conversation_01k1etx3jbfx88476ccja0889c"
+            "example": "example"
           },
           "accountId": {
             "type": "string",
@@ -679,13 +679,13 @@
             "additionalProperties": true,
             "description": "Any JSON object, with no schema enforcement. Limited to 32 KB serialized.\nClients interpret their own data.\n",
             "example": {
-              "operatorId": "LY00000000000000000000000000000000",
-              "operatorType": "SENTIMENT",
-              "trigger": "COMMUNICATION",
-              "firstCommunicationId": "conv_communication_01k1etx3jbfx88476ccja0889b",
-              "lastCommunicationId": "conv_communication_01k1etx3jbfx88476ccja0889d",
+              "operatorId": "LYaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "operatorType": "example",
+              "trigger": "example",
+              "firstCommunicationId": "example",
+              "lastCommunicationId": "example",
               "result": {
-                "label": "negative"
+                "label": "example"
               }
             }
           }
@@ -710,13 +710,13 @@
             "additionalProperties": true,
             "description": "Any JSON object, with no schema enforcement. Limited to 32 KB serialized.\nClients interpret their own data.\n",
             "example": {
-              "operatorId": "LY00000000000000000000000000000000",
-              "operatorType": "SENTIMENT",
-              "trigger": "COMMUNICATION",
-              "firstCommunicationId": "conv_communication_01k1etx3jbfx88476ccja0889b",
-              "lastCommunicationId": "conv_communication_01k1etx3jbfx88476ccja0889d",
+              "operatorId": "LYaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "operatorType": "example",
+              "trigger": "example",
+              "firstCommunicationId": "example",
+              "lastCommunicationId": "example",
               "result": {
-                "label": "negative"
+                "label": "example"
               }
             }
           }
@@ -736,12 +736,12 @@
           "id": {
             "type": "string",
             "description": "Communication ID.",
-            "example": "conv_communication_00000000000000000000000001"
+            "example": "example"
           },
           "conversationId": {
             "type": "string",
             "description": "Conversation ID.",
-            "example": "conv_conversation_00000000000000000000000001"
+            "example": "example"
           },
           "accountId": {
             "type": "string",
@@ -765,13 +765,13 @@
           "channelId": {
             "type": "string",
             "description": "Channel-specific reference ID.",
-            "example": "CA123456789"
+            "example": "example"
           },
           "resourceId": {
             "type": "string",
             "minLength": 1,
             "description": "External resource identifier for this Communication (e.g. MessageSid for SMS/RCS/WhatsApp, TranscriptionSid + MessageIndex for Voice). When set, used for Communication deduplication/uniqueness within a Conversation.",
-            "example": "SM12345678901234567890123456789012"
+            "example": "SMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
           },
           "recipients": {
             "type": "array",
@@ -813,24 +813,24 @@
           }
         },
         "example": {
-          "id": "conv_communication_00000000000000000000000001",
-          "conversationId": "conv_conversation_00000000000000000000000001",
+          "id": "example",
+          "conversationId": "example",
           "accountId": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
           "author": {
-            "address": "+18005550100",
+            "address": "+14155550100",
             "channel": "SMS",
-            "participantId": "conv_participant_00000000000000000000000001"
+            "participantId": "example"
           },
           "content": {
             "type": "TEXT",
-            "text": "Hello, I need help with my order"
+            "text": "example"
           },
-          "resourceId": "SM12345678901234567890123456789012",
+          "resourceId": "SMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
           "recipients": [
             {
-              "address": "+18005550102",
+              "address": "+14155550100",
               "channel": "SMS",
-              "participantId": "conv_participant_00000000000000000000000002",
+              "participantId": "example",
               "deliveryStatus": "DELIVERED"
             }
           ],
@@ -847,8 +847,8 @@
         "properties": {
           "address": {
             "type": "string",
-            "description": "The address value formatted according to channel type:\n- SMS/VOICE: E.164 phone number (such as \"+18005550100\")\n- WHATSAPP: Phone number with whatsapp prefix (such as \"whatsapp:+18005550100\")\n- RCS: Sender ID or phone number with rcs prefix (such as \"rcs:brand_acme_agent\" or \"rcs:+18005550100\")\n- CHAT: Customer-defined string identifier\n",
-            "example": "+18005550100"
+            "description": "The address value formatted according to channel type:\n- SMS/VOICE: E.164 phone number (such as \"+14155550100\")\n- WHATSAPP: Phone number with whatsapp prefix (such as \"whatsapp:+14155550100\")\n- RCS: Sender ID or phone number with rcs prefix (such as \"rcs:brand_acme_agent\" or \"rcs:+14155550100\")\n- CHAT: Customer-defined string identifier\n",
+            "example": "+14155550100"
           },
           "channel": {
             "$ref": "#/components/schemas/conversations.v2.channel",
@@ -858,13 +858,13 @@
           "participantId": {
             "type": "string",
             "description": "Participant ID associated with this address.",
-            "example": "conv_participant_00000000000000000000000001"
+            "example": "example"
           }
         },
         "example": {
-          "address": "+18005550100",
+          "address": "+14155550100",
           "channel": "SMS",
-          "participantId": "conv_participant_00000000000000000000000001"
+          "participantId": "example"
         }
       },
       "conversations.v2.send_address": {
@@ -876,8 +876,8 @@
         "properties": {
           "address": {
             "type": "string",
-            "description": "The address value formatted according to channel type:\n- SMS: E.164 phone number (such as \"+18005550100\")\n- WHATSAPP: Phone number with whatsapp prefix (such as \"whatsapp:+18005550100\")\n- RCS: Sender ID or phone number with rcs prefix (such as \"rcs:brand_acme_agent\" or \"rcs:+18005550100\")\n- CHAT: Customer-defined string identifier\n",
-            "example": "+18005550100"
+            "description": "The address value formatted according to channel type:\n- SMS: E.164 phone number (such as \"+14155550100\")\n- WHATSAPP: Phone number with whatsapp prefix (such as \"whatsapp:+14155550100\")\n- RCS: Sender ID or phone number with rcs prefix (such as \"rcs:brand_acme_agent\" or \"rcs:+14155550100\")\n- CHAT: Customer-defined string identifier\n",
+            "example": "+14155550100"
           },
           "channel": {
             "$ref": "#/components/schemas/conversations.v2.send_channel",
@@ -887,13 +887,13 @@
           "participantId": {
             "type": "string",
             "description": "Optional Participant ID. If omitted, the system will resolve or create the participant based on address and channel.",
-            "example": "conv_participant_00000000000000000000000001"
+            "example": "example"
           }
         },
         "example": {
-          "address": "+18005550100",
+          "address": "+14155550100",
           "channel": "SMS",
-          "participantId": "conv_participant_00000000000000000000000001"
+          "participantId": "example"
         }
       },
       "conversations.v2.content_text": {
@@ -915,12 +915,12 @@
           "text": {
             "type": "string",
             "description": "Message text content.",
-            "example": "Hello, how can I help you today?"
+            "example": "example"
           }
         },
         "example": {
           "type": "TEXT",
-          "text": "Hello, I need help with my order #12345"
+          "text": "example"
         }
       },
       "conversations.v2.content_transcription": {
@@ -942,7 +942,7 @@
           "text": {
             "type": "string",
             "description": "Transcribed text.",
-            "example": "Hello, how can I help you today?"
+            "example": "example"
           },
           "transcription": {
             "type": "object",
@@ -964,7 +964,7 @@
               "engine": {
                 "type": "string",
                 "description": "Transcription engine used.",
-                "example": "twilio"
+                "example": "example"
               },
               "words": {
                 "type": "array",
@@ -978,7 +978,7 @@
                     "text": {
                       "type": "string",
                       "description": "The transcribed word.",
-                      "example": "hello"
+                      "example": "example"
                     },
                     "startTime": {
                       "type": "string",
@@ -998,34 +998,34 @@
         },
         "example": {
           "type": "TRANSCRIPTION",
-          "text": "Hi I need to check on my order status please",
+          "text": "example",
           "transcription": {
             "channel": 0,
             "confidence": 0.95,
-            "engine": "twilio",
+            "engine": "example",
             "words": [
               {
-                "text": "Hi",
+                "text": "example",
                 "startTime": "2023-07-01T10:30:00.000Z",
                 "endTime": "2023-07-01T10:30:00.200Z"
               },
               {
-                "text": "I",
+                "text": "example",
                 "startTime": "2023-07-01T10:30:00.250Z",
                 "endTime": "2023-07-01T10:30:00.350Z"
               },
               {
-                "text": "need",
+                "text": "example",
                 "startTime": "2023-07-01T10:30:00.400Z",
                 "endTime": "2023-07-01T10:30:00.600Z"
               },
               {
-                "text": "to",
+                "text": "example",
                 "startTime": "2023-07-01T10:30:00.650Z",
                 "endTime": "2023-07-01T10:30:00.750Z"
               },
               {
-                "text": "check",
+                "text": "example",
                 "startTime": "2023-07-01T10:30:00.800Z",
                 "endTime": "2023-07-01T10:30:01.000Z"
               }
@@ -1040,12 +1040,12 @@
           "participantId": {
             "type": "string",
             "description": "Participant ID to resolve address from.",
-            "example": "conv_participant_00000000000000000000000000"
+            "example": "example"
           },
           "address": {
             "type": "string",
             "description": "Explicit address formatted according to channel type.",
-            "example": "+15551234567"
+            "example": "+14155550100"
           },
           "channel": {
             "$ref": "#/components/schemas/conversations.v2.channel",
@@ -1105,12 +1105,12 @@
           "text": {
             "type": "string",
             "description": "Plain text message body.",
-            "example": "Your order has shipped!"
+            "example": "example"
           },
           "contentId": {
             "type": "string",
             "description": "Content template ID (HX... format). When provided, the template is rendered\nwith the variables map and sent to the recipient.\n",
-            "example": "HX78e8e67abc123def456789012345678"
+            "example": "example"
           },
           "variables": {
             "type": "object",
@@ -1119,7 +1119,7 @@
               "type": "string"
             },
             "example": {
-              "name": "Alice",
+              "name": "example",
               "orderNumber": "12345"
             }
           },
@@ -1131,7 +1131,7 @@
               "format": "uri"
             },
             "example": [
-              "https://example.com/image.jpg"
+              "https://example.com"
             ]
           }
         }
@@ -1149,12 +1149,12 @@
           "id": {
             "type": "string",
             "description": "Unique identifier for this Action.",
-            "example": "conv_action_00000000000000000000000000"
+            "example": "example"
           },
           "type": {
             "type": "string",
             "description": "The type of action: action-send-message or action-start-flow.",
-            "example": "action-send-message"
+            "example": "example"
           },
           "status": {
             "$ref": "#/components/schemas/conversations.v2.action_status",
@@ -1164,7 +1164,7 @@
           "conversationId": {
             "type": "string",
             "description": "The conversation this action belongs to.",
-            "example": "conv_conversation_00000000000000000000000000"
+            "example": "example"
           },
           "related": {
             "type": "object",
@@ -1173,8 +1173,8 @@
             },
             "description": "Named identifiers from downstream. For SEND_MESSAGE:\n- messageSid: The downstream message SID (present when PENDING or COMPLETED)\n- communicationId: The Communication ID (present when COMPLETED)\nFor START_FLOW:\n- executionSid: The Studio Flow execution SID (present when COMPLETED)\n",
             "example": {
-              "messageSid": "SM1234567890abcdef1234567890abcdef",
-              "communicationId": "conv_communication_00000000000000000000000000"
+              "messageSid": "SMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "communicationId": "example"
             }
           },
           "createdAt": {
@@ -1199,17 +1199,17 @@
             "type": "string",
             "nullable": true,
             "description": "Human-readable failure reason. Null unless status is FAILED.",
-            "example": "Could not find flow FW00000000000000000000000000000000"
+            "example": "example"
           }
         },
         "example": {
-          "id": "conv_action_00000000000000000000000000",
-          "type": "action-send-message",
+          "id": "example",
+          "type": "example",
           "status": "COMPLETED",
-          "conversationId": "conv_conversation_00000000000000000000000000",
+          "conversationId": "example",
           "related": {
-            "messageSid": "SM1234567890abcdef1234567890abcdef",
-            "communicationId": "conv_communication_00000000000000000000000000"
+            "messageSid": "SMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "communicationId": "example"
           },
           "createdAt": "2026-03-30T10:30:00Z",
           "completedAt": "2026-03-30T10:30:02Z"
@@ -1225,7 +1225,7 @@
           "name": {
             "type": "string",
             "description": "Display name for this Participant, and the handle the action's `from` and `to` select it by. Must be unique within the request.",
-            "example": "Alice"
+            "example": "example"
           },
           "type": {
             "$ref": "#/components/schemas/conversations.v2.participant_type",
@@ -1235,7 +1235,7 @@
           "profileId": {
             "type": "string",
             "description": "Profile to associate with this Participant, instead of resolving one from the addresses.",
-            "example": "mem_profile_00000000000000000000000000"
+            "example": "example"
           },
           "addresses": {
             "type": "array",
@@ -1246,12 +1246,12 @@
           }
         },
         "example": {
-          "name": "Alice",
+          "name": "example",
           "type": "CUSTOMER",
           "addresses": [
             {
               "channel": "SMS",
-              "address": "+18005550199"
+              "address": "+14155550100"
             }
           ]
         }
@@ -1272,12 +1272,12 @@
           "address": {
             "type": "string",
             "description": "Address formatted for the channel: E.164 for SMS/VOICE, `whatsapp:` or `rcs:` prefixed for those channels, a customer-defined string for CHAT.",
-            "example": "+18005550100"
+            "example": "+14155550100"
           }
         },
         "example": {
           "channel": "SMS",
-          "address": "+18005550100"
+          "address": "+14155550100"
         }
       },
       "conversations.v2.conversation_workflow": {
@@ -1292,11 +1292,11 @@
             "type": "string",
             "description": "The Studio Flow to run.",
             "pattern": "^FW[0-9a-fA-F]{32}$",
-            "example": "FW00000000000000000000000000000000"
+            "example": "FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
           }
         },
         "example": {
-          "flowId": "FW00000000000000000000000000000000"
+          "flowId": "FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
         }
       },
       "conversations.v2.start_conversation_participant_selector": {
@@ -1309,11 +1309,11 @@
           "name": {
             "type": "string",
             "description": "The `name` of a Participant declared in `participants`.",
-            "example": "Alice"
+            "example": "example"
           }
         },
         "example": {
-          "name": "Alice"
+          "name": "example"
         }
       },
       "conversations.v2.start_conversation_configuration": {
@@ -1332,7 +1332,7 @@
         "example": {
           "statusCallbacks": [
             {
-              "url": "https://webhook.example.com/conversation/status",
+              "url": "https://example.com",
               "method": "POST"
             }
           ]
@@ -1370,7 +1370,7 @@
           "channel": "SMS",
           "payload": {
             "content": {
-              "text": "Your order has shipped!"
+              "text": "example"
             }
           }
         }
@@ -1404,7 +1404,7 @@
         },
         "example": {
           "content": {
-            "text": "Your order has shipped!"
+            "text": "example"
           }
         }
       },
@@ -1432,7 +1432,7 @@
         "example": {
           "type": "START_FLOW",
           "payload": {
-            "flowId": "FW00000000000000000000000000000000"
+            "flowId": "FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
           }
         }
       },
@@ -1447,7 +1447,7 @@
             "type": "string",
             "description": "Studio Flow to execute.",
             "pattern": "^FW[0-9a-fA-F]{32}$",
-            "example": "FW00000000000000000000000000000000"
+            "example": "FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
           },
           "from": {
             "$ref": "#/components/schemas/conversations.v2.start_conversation_participant_selector",
@@ -1467,7 +1467,7 @@
           }
         },
         "example": {
-          "flowId": "FW00000000000000000000000000000000",
+          "flowId": "FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
           "parameters": {
             "orderNumber": "12345"
           }
@@ -1499,7 +1499,7 @@
           "payload": {
             "handler": {
               "type": "AGENT_CONNECT",
-              "relayUrl": "wss://example.ngrok.io/agent_connect_connection_XXXX"
+              "relayUrl": "https://example.com"
             }
           }
         }
@@ -1528,7 +1528,7 @@
             "additionalProperties": true,
             "description": "Key/value pairs passed through to the handler that answers the call.",
             "example": {
-              "campaignId": "spring-2026"
+              "campaignId": "example"
             }
           },
           "callSettings": {
@@ -1538,9 +1538,9 @@
         "example": {
           "handler": {
             "type": "AGENT_CONNECT",
-            "relayUrl": "wss://example.ngrok.io/agent_connect_connection_XXXX",
+            "relayUrl": "https://example.com",
             "greeting": {
-              "text": "Hi, calling about your order."
+              "text": "example"
             }
           }
         }
@@ -1570,7 +1570,7 @@
             "description": "Relay endpoint the answered call connects to. This is what addresses the agent, so it is supplied whole.",
             "pattern": "^wss://.+",
             "maxLength": 2048,
-            "example": "wss://example.ngrok.io/agent_connect_connection_XXXX"
+            "example": "https://example.com"
           },
           "relay": {
             "$ref": "#/components/schemas/conversations.v2.relay_settings"
@@ -1578,9 +1578,9 @@
         },
         "example": {
           "type": "AGENT_CONNECT",
-          "relayUrl": "wss://example.ngrok.io/agent_connect_connection_XXXX",
+          "relayUrl": "https://example.com",
           "greeting": {
-            "text": "Hi, calling about your order."
+            "text": "example"
           }
         }
       },
@@ -1596,24 +1596,24 @@
           "ttsProvider": {
             "type": "string",
             "description": "Text-to-speech provider for the session.",
-            "example": "ElevenLabs"
+            "example": "example"
           },
           "voice": {
             "type": "string",
             "description": "Provider-specific voice identifier.",
-            "example": "UgBBYS2sOqTuMpoF3BR0"
+            "example": "example"
           },
           "interruptible": {
             "type": "string",
             "description": "Whether and how the caller may interrupt the agent.",
-            "example": "speech"
+            "example": "example"
           }
         },
         "example": {
           "language": "en-US",
-          "ttsProvider": "ElevenLabs",
-          "voice": "UgBBYS2sOqTuMpoF3BR0",
-          "interruptible": "speech"
+          "ttsProvider": "example",
+          "voice": "example",
+          "interruptible": "example"
         }
       },
       "conversations.v2.call_settings": {
@@ -1623,7 +1623,7 @@
           "machineDetection": {
             "type": "string",
             "description": "Answering-machine detection. `Enable` or `DetectMessageEnd`.",
-            "example": "DetectMessageEnd"
+            "example": "example"
           },
           "timeout": {
             "type": "integer",
@@ -1632,7 +1632,7 @@
           }
         },
         "example": {
-          "machineDetection": "DetectMessageEnd",
+          "machineDetection": "example",
           "timeout": 30
         }
       },
@@ -1656,7 +1656,7 @@
         "example": {
           "type": "START_FLOW",
           "payload": {
-            "flowId": "FW00000000000000000000000000000000",
+            "flowId": "FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
             "parameters": {
               "orderNumber": "12345"
             }
@@ -1689,7 +1689,7 @@
           "channel": "SMS",
           "payload": {
             "content": {
-              "text": "Your order has shipped!"
+              "text": "example"
             }
           }
         }
@@ -1706,12 +1706,12 @@
           "configurationId": {
             "type": "string",
             "description": "Configuration governing grouping, timeouts, and channel configuration.",
-            "example": "conv_configuration_00000000000000000000000000"
+            "example": "example"
           },
           "name": {
             "type": "string",
             "description": "Human-readable name for the Conversation.",
-            "example": "Order updates"
+            "example": "example"
           },
           "participants": {
             "type": "array",
@@ -1732,26 +1732,26 @@
           }
         },
         "example": {
-          "configurationId": "conv_configuration_00000000000000000000000000",
-          "name": "Order updates",
+          "configurationId": "example",
+          "name": "example",
           "participants": [
             {
-              "name": "Acme",
+              "name": "example",
               "type": "AGENT",
               "addresses": [
                 {
                   "channel": "SMS",
-                  "address": "+18005550100"
+                  "address": "+14155550100"
                 }
               ]
             },
             {
-              "name": "Alice",
+              "name": "example",
               "type": "CUSTOMER",
               "addresses": [
                 {
                   "channel": "SMS",
-                  "address": "+18005550199"
+                  "address": "+14155550100"
                 }
               ]
             }
@@ -1761,7 +1761,7 @@
             "channel": "SMS",
             "payload": {
               "content": {
-                "text": "Your order has shipped!"
+                "text": "example"
               }
             }
           }
@@ -1779,7 +1779,7 @@
           "id": {
             "type": "string",
             "description": "Unique identifier for this Action.",
-            "example": "conv_action_00000000000000000000000000"
+            "example": "example"
           },
           "status": {
             "$ref": "#/components/schemas/conversations.v2.action_status",
@@ -1793,8 +1793,8 @@
             },
             "description": "Named identifiers, populated as the asynchronous work completes and varying by action type:\n- conversationId: The created Conversation\n- channelId: The downstream channel identifier, for SEND_MESSAGE\n- executionSid: The Studio Flow execution started for the Conversation, for START_FLOW\n- callId: The Call SID of the outbound call, for CALL\n\nAbsent from the 202 response (returned as an empty map).\n",
             "example": {
-              "conversationId": "conv_conversation_00000000000000000000000000",
-              "channelId": "SM1234567890abcdef1234567890abcdef"
+              "conversationId": "example",
+              "channelId": "SMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
             }
           },
           "createdAt": {
@@ -1820,11 +1820,11 @@
             "type": "string",
             "nullable": true,
             "description": "Human-readable failure reason. Null unless status is FAILED.",
-            "example": "Permission to send an SMS has not been enabled for the region indicated by the 'To' number"
+            "example": "example"
           }
         },
         "example": {
-          "id": "conv_action_00000000000000000000000000",
+          "id": "example",
           "status": "PENDING",
           "related": {},
           "createdAt": "2026-03-30T10:30:00Z",
@@ -1838,12 +1838,12 @@
           "participantId": {
             "type": "string",
             "description": "Participant ID to resolve address from. When provided, Conversations looks up\nthe participant's registered addresses and selects based on channel.\n",
-            "example": "conv_participant_00000000000000000000000000"
+            "example": "example"
           },
           "address": {
             "type": "string",
-            "description": "Explicit address formatted according to channel type:\n- SMS/VOICE: E.164 phone number (such as \"+18005550100\")\n- WHATSAPP: Phone number with whatsapp prefix (such as \"whatsapp:+18005550100\")\n- RCS: Sender ID or phone number with rcs prefix (such as \"rcs:brand_acme_agent\" or \"rcs:+18005550100\")\n- CHAT: Customer-defined string identifier\n",
-            "example": "+18005550100"
+            "description": "Explicit address formatted according to channel type:\n- SMS/VOICE: E.164 phone number (such as \"+14155550100\")\n- WHATSAPP: Phone number with whatsapp prefix (such as \"whatsapp:+14155550100\")\n- RCS: Sender ID or phone number with rcs prefix (such as \"rcs:brand_acme_agent\" or \"rcs:+14155550100\")\n- CHAT: Customer-defined string identifier\n",
+            "example": "+14155550100"
           },
           "channel": {
             "$ref": "#/components/schemas/conversations.v2.send_channel",
@@ -1852,7 +1852,7 @@
           }
         },
         "example": {
-          "participantId": "conv_participant_00000000000000000000000000",
+          "participantId": "example",
           "channel": "SMS"
         }
       },
@@ -1864,12 +1864,12 @@
           "text": {
             "type": "string",
             "description": "Plain text message body.",
-            "example": "Your order has shipped!"
+            "example": "example"
           },
           "contentId": {
             "type": "string",
             "description": "Content template ID (HX... format). When provided, the template is rendered\nwith the variables map and sent to the recipient.\n",
-            "example": "HX78e8e67abc123def456789012345678"
+            "example": "example"
           },
           "variables": {
             "type": "object",
@@ -1878,7 +1878,7 @@
               "type": "string"
             },
             "example": {
-              "name": "Alice",
+              "name": "example",
               "orderNumber": "12345"
             }
           },
@@ -1890,12 +1890,12 @@
               "format": "uri"
             },
             "example": [
-              "https://example.com/image.jpg"
+              "https://example.com"
             ]
           }
         },
         "example": {
-          "text": "Your order has shipped!"
+          "text": "example"
         }
       },
       "conversations.v2.channel_settings": {
@@ -1903,8 +1903,8 @@
         "description": "Channel-specific parameters forwarded as-is to the downstream sending service.\nAllows passing backend-specific fields without requiring API changes.\n",
         "additionalProperties": true,
         "example": {
-          "messagingServiceSid": "MG1234567890abcdef1234567890abcdef",
-          "statusCallback": "https://example.com/status"
+          "messagingServiceSid": "MGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "statusCallback": "https://example.com"
         }
       },
       "conversations.v2.configuration": {
@@ -1921,20 +1921,20 @@
           "id": {
             "type": "string",
             "description": "Configuration ID.",
-            "example": "conv_configuration_00000000000000000000000001"
+            "example": "example"
           },
           "displayName": {
             "type": "string",
             "description": "A human-readable name for the configuration. Limited to 32 characters.",
             "maxLength": 32,
             "pattern": "^[a-zA-Z0-9-_ ]+$",
-            "example": "My Support Config"
+            "example": "example"
           },
           "description": {
             "type": "string",
             "maxLength": 512,
             "description": "Human-readable description for the Configuration. Allows spaces and special characters, typically limited to a paragraph of text. This serves as a descriptive field rather than just a name.",
-            "example": "Customer Support Configuration for handling all inbound customer inquiries"
+            "example": "example"
           },
           "conversationGroupingType": {
             "$ref": "#/components/schemas/conversations.v2.conversation_grouping_type"
@@ -1942,7 +1942,7 @@
           "memoryStoreId": {
             "type": "string",
             "description": "Memory Store ID for Profile resolution.",
-            "example": "mem_store_01k1etk2y5f1y9fpe2epfdtvv2"
+            "example": "example"
           },
           "channelSettings": {
             "$ref": "#/components/schemas/conversations.v2.configuration_channel_settings",
@@ -1964,8 +1964,8 @@
               "type": "string"
             },
             "example": [
-              "agent1",
-              "agent2"
+              "example",
+              "example"
             ]
           },
           "memoryExtractionEnabled": {
@@ -2004,11 +2004,11 @@
           }
         },
         "example": {
-          "id": "conv_configuration_00000000000000000000000001",
-          "displayName": "Multi Channel Config",
-          "description": "Configuration supporting SMS, WhatsApp, and RCS channels",
+          "id": "example",
+          "displayName": "example",
+          "description": "example",
           "conversationGroupingType": "GROUP_BY_PROFILE",
-          "memoryStoreId": "mem_store_01k1etk2y5f1y9fpe2epfdtvv2",
+          "memoryStoreId": "example",
           "channelSettings": {
             "SMS": {
               "statusTimeouts": {
@@ -2017,8 +2017,8 @@
               },
               "captureRules": [
                 {
-                  "from": "+18005550100",
-                  "to": "*",
+                  "from": "+14155550100",
+                  "to": "example",
                   "metadata": {}
                 }
               ]
@@ -2030,8 +2030,8 @@
               },
               "captureRules": [
                 {
-                  "from": "whatsapp:+18005550100",
-                  "to": "*",
+                  "from": "example",
+                  "to": "example",
                   "metadata": {}
                 }
               ]
@@ -2043,8 +2043,8 @@
               },
               "captureRules": [
                 {
-                  "from": "rcs:brand_acme_agent",
-                  "to": "*",
+                  "from": "example",
+                  "to": "example",
                   "metadata": {}
                 }
               ]
@@ -2052,14 +2052,14 @@
           },
           "statusCallbacks": [
             {
-              "url": "https://webhook.example.com/conversation/status",
+              "url": "https://example.com",
               "method": "POST"
             }
           ],
           "intelligenceConfigurationIds": [],
           "memoryExtractionEnabled": false,
           "conversationsV1Bridge": {
-            "serviceId": "IS00000000000000000000000000000000"
+            "serviceId": "ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
           },
           "createdAt": "2023-10-14T10:30:00Z",
           "updatedAt": "2023-10-14T15:45:30Z",
@@ -2080,18 +2080,18 @@
             },
             "captureRules": [
               {
-                "from": "+18005550100",
-                "to": "+18005550101",
+                "from": "+14155550100",
+                "to": "+14155550100",
                 "metadata": {}
               },
               {
-                "from": "+18005550103",
-                "to": "*",
+                "from": "+14155550100",
+                "to": "example",
                 "metadata": {}
               },
               {
-                "from": "*",
-                "to": "+18005550103",
+                "from": "example",
+                "to": "+14155550100",
                 "metadata": {}
               }
             ]
@@ -2103,20 +2103,20 @@
             },
             "captureRules": [
               {
-                "from": "+18005550104",
-                "to": "+18005550105",
+                "from": "+14155550100",
+                "to": "+14155550100",
                 "metadata": {
-                  "callType": "PSTN"
+                  "callType": "example"
                 }
               },
               {
-                "from": "+18005550106",
-                "to": "*",
+                "from": "+14155550100",
+                "to": "example",
                 "metadata": {}
               },
               {
-                "from": "*",
-                "to": "+18005550106",
+                "from": "example",
+                "to": "+14155550100",
                 "metadata": {}
               }
             ]
@@ -2128,13 +2128,13 @@
             },
             "captureRules": [
               {
-                "from": "whatsapp:+18005550100",
-                "to": "*",
+                "from": "example",
+                "to": "example",
                 "metadata": {}
               },
               {
-                "from": "*",
-                "to": "whatsapp:+18005550100",
+                "from": "example",
+                "to": "example",
                 "metadata": {}
               }
             ]
@@ -2146,18 +2146,18 @@
             },
             "captureRules": [
               {
-                "from": "rcs:brand_acme_agent",
-                "to": "*",
+                "from": "example",
+                "to": "example",
                 "metadata": {}
               },
               {
-                "from": "*",
-                "to": "rcs:brand_acme_agent",
+                "from": "example",
+                "to": "example",
                 "metadata": {}
               },
               {
-                "from": "rcs:+18005550107",
-                "to": "*",
+                "from": "example",
+                "to": "example",
                 "metadata": {}
               }
             ]
@@ -2169,10 +2169,10 @@
             },
             "captureRules": [
               {
-                "from": "*",
-                "to": "*",
+                "from": "example",
+                "to": "example",
                 "metadata": {
-                  "chatService": "IS00000000000000000000000000000000"
+                  "chatService": "ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                 }
               }
             ]
@@ -2219,12 +2219,12 @@
           "from": {
             "type": "string",
             "description": "The from address. Use `*` for wildcard to match any from address.",
-            "example": "+18005550100"
+            "example": "+14155550100"
           },
           "to": {
             "type": "string",
             "description": "The to address. Use `*` for wildcard to match any to address.",
-            "example": "*"
+            "example": "example"
           },
           "metadata": {
             "type": "object",
@@ -2233,7 +2233,7 @@
             },
             "description": "Additional matching criteria for the capture rule. For voice calls, can include `callType` (`PSTN`, `SIP`, and similar).",
             "example": {
-              "callType": "PSTN"
+              "callType": "example"
             }
           }
         },
@@ -2243,8 +2243,8 @@
         ],
         "description": "Defines a capture rule with from and to addresses. Supports wildcard `*` for omnidirectional matching.",
         "example": {
-          "from": "+18005550100",
-          "to": "*",
+          "from": "+14155550100",
+          "to": "example",
           "metadata": {}
         }
       },
@@ -2295,14 +2295,14 @@
           "maxLength": 512
         },
         "example": {
-          "zendesk_ticket_id": "TKT-456"
+          "zendesk_ticket_id": "example"
         }
       },
       "conversations.v2.redaction_configuration_id": {
         "type": "string",
         "pattern": "^redaction_configuration_[a-zA-Z0-9]{26}$",
         "description": "The ID of the redaction configuration applied to communications in this configuration's conversations.",
-        "example": "redaction_configuration_01m3xn201sezxr5494942ehek8"
+        "example": "example"
       },
       "conversations.v2.conversations_v1_bridge": {
         "type": "object",
@@ -2315,11 +2315,11 @@
             "type": "string",
             "description": "The Conversations V1 Service SID (IS prefix). One configuration per V1 Service SID.",
             "pattern": "^IS[0-9a-f]{32}$",
-            "example": "IS00000000000000000000000000000000"
+            "example": "ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
           }
         },
         "example": {
-          "serviceId": "IS00000000000000000000000000000000"
+          "serviceId": "ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
         }
       },
       "conversations.v2.operation_status": {
@@ -2335,7 +2335,7 @@
           "operationId": {
             "type": "string",
             "description": "Unique identifier for the long-running operation.",
-            "example": "proc_job_01h9d8r0vte3hz8tykdj329t7r"
+            "example": "example"
           },
           "status": {
             "$ref": "#/components/schemas/conversations.v2.operation_status_value",
@@ -2359,7 +2359,7 @@
             "type": "string",
             "format": "uri",
             "description": "URL to poll for operation status.",
-            "example": "https://conversations.twilio.com/v2/ControlPlane/Operations/proc_job_01h9d8r0vte3hz8tykdj329t7r"
+            "example": "https://example.com"
           },
           "error": {
             "type": "object",
@@ -2370,12 +2370,12 @@
                 "type": "string",
                 "format": "uri",
                 "description": "A URI reference that identifies the problem type.",
-                "example": "https://www.twilio.com/docs/errors/20001"
+                "example": "https://example.com"
               },
               "title": {
                 "type": "string",
                 "description": "A short, human-readable summary of the problem type.",
-                "example": "Bad request"
+                "example": "example"
               },
               "status": {
                 "type": "integer",
@@ -2385,7 +2385,7 @@
               "detail": {
                 "type": "string",
                 "description": "A human-readable explanation specific to this occurrence.",
-                "example": "The request was invalid."
+                "example": "example"
               },
               "instance": {
                 "type": "string",
@@ -2402,18 +2402,18 @@
             "nullable": true,
             "description": "Named resource identifiers associated with this operation. Keys depend on the operation type:\n- config-create, config-update, config-delete: configurationId\n- conversation-delete: conversationId\n",
             "example": {
-              "configurationId": "cfg_configuration_01h9d8r0vte3hz8tykdj329t7r"
+              "configurationId": "example"
             }
           }
         },
         "example": {
-          "operationId": "proc_job_01h9d8r0vte3hz8tykdj329t7r",
+          "operationId": "example",
           "status": "COMPLETED",
           "createdAt": "2025-01-15T10:30:00Z",
           "completedAt": "2025-01-15T10:30:05Z",
-          "statusUrl": "https://conversations.twilio.com/v2/ControlPlane/Operations/proc_job_01h9d8r0vte3hz8tykdj329t7r",
+          "statusUrl": "https://example.com",
           "related": {
-            "configurationId": "cfg_configuration_01h9d8r0vte3hz8tykdj329t7r"
+            "configurationId": "example"
           }
         }
       },
@@ -2429,7 +2429,7 @@
             "type": "string",
             "format": "uri",
             "description": "URL to poll for operation status.",
-            "example": "https://conversations.twilio.com/v2/ControlPlane/Operations/proc_job_01h9d8r0vte3hz8tykdj329t7r"
+            "example": "https://example.com"
           },
           "related": {
             "type": "object",
@@ -2439,14 +2439,14 @@
             "nullable": true,
             "description": "Named resource identifiers associated with this operation. Keys depend on the operation type:\n- config-create, config-update, config-delete: configurationId\n- conversation-delete: conversationId\n",
             "example": {
-              "configurationId": "cfg_configuration_01h9d8r0vte3hz8tykdj329t7r"
+              "configurationId": "example"
             }
           }
         },
         "example": {
-          "statusUrl": "https://conversations.twilio.com/v2/ControlPlane/Operations/proc_job_01h9d8r0vte3hz8tykdj329t7r",
+          "statusUrl": "https://example.com",
           "related": {
-            "configurationId": "cfg_configuration_01h9d8r0vte3hz8tykdj329t7r"
+            "configurationId": "example"
           }
         }
       },
@@ -2466,7 +2466,7 @@
           "GROUP_BY_PARTICIPANT_ADDRESSES",
           "GROUP_BY_PARTICIPANT_ADDRESSES_AND_CHANNEL_TYPE"
         ],
-        "description": "Type of Conversation grouping strategy:\n- `GROUP_BY_PROFILE`: Groups Communications by resolved Profile from the Memory Store.\n  A Profile is looked up or created for `CUSTOMER` Participant types. All Communications from the same Profile are in the same Conversation, regardless of address or channel.\n- `GROUP_BY_PARTICIPANT_ADDRESSES`: Groups Communications by Participant addresses across all channels.\n  A customer using +18005550100 will be in the same Conversation whether they contact by SMS, WhatsApp, or RCS.\n- `GROUP_BY_PARTICIPANT_ADDRESSES_AND_CHANNEL_TYPE`: Groups Communications by both Participant addresses AND channel.\n  A customer using +18005550100 by SMS will be in a different Conversation than the same customer by Voice.\n",
+        "description": "Type of Conversation grouping strategy:\n- `GROUP_BY_PROFILE`: Groups Communications by resolved Profile from the Memory Store.\n  A Profile is looked up or created for `CUSTOMER` Participant types. All Communications from the same Profile are in the same Conversation, regardless of address or channel.\n- `GROUP_BY_PARTICIPANT_ADDRESSES`: Groups Communications by Participant addresses across all channels.\n  A customer using +14155550100 will be in the same Conversation whether they contact by SMS, WhatsApp, or RCS.\n- `GROUP_BY_PARTICIPANT_ADDRESSES_AND_CHANNEL_TYPE`: Groups Communications by both Participant addresses AND channel.\n  A customer using +14155550100 by SMS will be in a different Conversation than the same customer by Voice.\n",
         "example": "GROUP_BY_PROFILE"
       },
       "conversations.v2.participant_type": {
@@ -2643,7 +2643,7 @@
         "properties": {
           "id": {
             "type": "string",
-            "example": "conv_import_01k1etx3jbfx88476ccja0889f"
+            "example": "example"
           },
           "status": {
             "$ref": "#/components/schemas/conversations.v2.import_status"
@@ -2695,7 +2695,7 @@
             "properties": {
               "key": {
                 "type": "string",
-                "example": "imports"
+                "example": "example"
               },
               "pageSize": {
                 "type": "integer",
@@ -2750,7 +2750,7 @@
           "resourceId": {
             "type": "string",
             "description": "The recording SID or Classic conversation SID.",
-            "example": "RE0123456789abcdef0123456789abcdef"
+            "example": "REaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
           },
           "status": {
             "$ref": "#/components/schemas/conversations.v2.import_outcome_status"
@@ -2800,7 +2800,7 @@
             "properties": {
               "key": {
                 "type": "string",
-                "example": "outcomes"
+                "example": "example"
               },
               "pageSize": {
                 "type": "integer",
@@ -2839,7 +2839,7 @@
     },
     {
       "name": "ConversationsV2Communication",
-      "description": "A communication is the smallest unit of interaction within a conversation. Each communication represents a single event\u2014such as an SMS message or a voice utterance."
+      "description": "A communication is the smallest unit of interaction within a conversation. Each communication represents a single event—such as an SMS message or a voice utterance."
     },
     {
       "name": "ConversationsV2Context",
@@ -2899,7 +2899,7 @@
             "required": false,
             "schema": {
               "type": "string",
-              "example": "eyJwYWdlIjoyLCJxdWVyeSI6ImJvb2tzIn0="
+              "example": "example"
             }
           },
           {
@@ -2910,7 +2910,7 @@
             "schema": {
               "type": "string",
               "pattern": "^mem_(store|service)_[0-7][0-9a-z]{25}$",
-              "example": "mem_store_01k1etk2y5f1y9fpe2epfdtvv2"
+              "example": "example"
             }
           }
         ],
@@ -2949,20 +2949,20 @@
                           "id": {
                             "type": "string",
                             "description": "Configuration ID.",
-                            "example": "conv_configuration_00000000000000000000000001"
+                            "example": "example"
                           },
                           "displayName": {
                             "type": "string",
                             "description": "A human-readable name for the configuration. Limited to 32 characters.",
                             "maxLength": 32,
                             "pattern": "^[a-zA-Z0-9-_ ]+$",
-                            "example": "My Support Config"
+                            "example": "example"
                           },
                           "description": {
                             "type": "string",
                             "maxLength": 512,
                             "description": "Human-readable description for the Configuration. Allows spaces and special characters, typically limited to a paragraph of text. This serves as a descriptive field rather than just a name.",
-                            "example": "Customer Support Configuration for handling all inbound customer inquiries"
+                            "example": "example"
                           },
                           "conversationGroupingType": {
                             "$ref": "#/components/schemas/conversations.v2.conversation_grouping_type"
@@ -2970,7 +2970,7 @@
                           "memoryStoreId": {
                             "type": "string",
                             "description": "Memory Store ID for Profile resolution.",
-                            "example": "mem_store_01k1etk2y5f1y9fpe2epfdtvv2"
+                            "example": "example"
                           },
                           "channelSettings": {
                             "$ref": "#/components/schemas/conversations.v2.configuration_channel_settings",
@@ -2992,8 +2992,8 @@
                               "type": "string"
                             },
                             "example": [
-                              "agent1",
-                              "agent2"
+                              "example",
+                              "example"
                             ]
                           },
                           "traitExtractionStrategyIds": {
@@ -3056,11 +3056,11 @@
                           }
                         },
                         "example": {
-                          "id": "conv_configuration_00000000000000000000000001",
-                          "displayName": "Multi Channel Config",
-                          "description": "Configuration supporting SMS, WhatsApp, and RCS channels",
+                          "id": "example",
+                          "displayName": "example",
+                          "description": "example",
                           "conversationGroupingType": "GROUP_BY_PROFILE",
-                          "memoryStoreId": "mem_store_01k1etk2y5f1y9fpe2epfdtvv2",
+                          "memoryStoreId": "example",
                           "channelSettings": {
                             "SMS": {
                               "statusTimeouts": {
@@ -3069,8 +3069,8 @@
                               },
                               "captureRules": [
                                 {
-                                  "from": "+18005550100",
-                                  "to": "*",
+                                  "from": "+14155550100",
+                                  "to": "example",
                                   "metadata": {}
                                 }
                               ]
@@ -3082,8 +3082,8 @@
                               },
                               "captureRules": [
                                 {
-                                  "from": "whatsapp:+18005550100",
-                                  "to": "*",
+                                  "from": "example",
+                                  "to": "example",
                                   "metadata": {}
                                 }
                               ]
@@ -3095,8 +3095,8 @@
                               },
                               "captureRules": [
                                 {
-                                  "from": "rcs:brand_acme_agent",
-                                  "to": "*",
+                                  "from": "example",
+                                  "to": "example",
                                   "metadata": {}
                                 }
                               ]
@@ -3104,14 +3104,14 @@
                           },
                           "statusCallbacks": [
                             {
-                              "url": "https://webhook.example.com/conversation/status",
+                              "url": "https://example.com",
                               "method": "POST"
                             }
                           ],
                           "intelligenceConfigurationIds": [],
                           "memoryExtractionEnabled": false,
                           "conversationsV1Bridge": {
-                            "serviceId": "IS00000000000000000000000000000000"
+                            "serviceId": "ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                           },
                           "createdAt": "2023-10-14T10:30:00Z",
                           "updatedAt": "2023-10-14T15:45:30Z",
@@ -3129,7 +3129,7 @@
                         "key": {
                           "type": "string",
                           "description": "The key of the list property contains the actual data items",
-                          "example": "configurations"
+                          "example": "example"
                         },
                         "pageSize": {
                           "type": "integer",
@@ -3139,12 +3139,12 @@
                         "previousToken": {
                           "type": "string",
                           "description": "Token to fetch the previous page of results",
-                          "example": "eyJwYWdlIjowLCJxdWVyeSI6ImJvb2tzIn0="
+                          "example": "example"
                         },
                         "nextToken": {
                           "type": "string",
                           "description": "Token to fetch the next page of results",
-                          "example": "eyJwYWdlIjoyLCJxdWVyeSI6ImJvb2tzIn0="
+                          "example": "example"
                         }
                       }
                     }
@@ -3205,13 +3205,13 @@
                     "description": "A human-readable name for the configuration. Limited to 32 characters.",
                     "maxLength": 32,
                     "pattern": "^[a-zA-Z0-9-_ ]+$",
-                    "example": "My Support Config"
+                    "example": "example"
                   },
                   "description": {
                     "type": "string",
                     "maxLength": 512,
                     "description": "Human-readable description for the configuration.",
-                    "example": "Customer Support Configuration for handling all inbound customer inquiries"
+                    "example": "example"
                   },
                   "conversationGroupingType": {
                     "type": "string",
@@ -3220,13 +3220,13 @@
                       "GROUP_BY_PARTICIPANT_ADDRESSES",
                       "GROUP_BY_PARTICIPANT_ADDRESSES_AND_CHANNEL_TYPE"
                     ],
-                    "description": "Type of Conversation grouping strategy:\n- `GROUP_BY_PROFILE`: Groups Communications by resolved Profile from the Memory Store.\n  A Profile is looked up or created for `CUSTOMER` Participant types. All Communications from the same Profile are in the same Conversation, regardless of address or channel.\n- `GROUP_BY_PARTICIPANT_ADDRESSES`: Groups Communications by Participant addresses across all channels.\n  A customer using +18005550100 will be in the same Conversation whether they contact by SMS, WhatsApp, or RCS.\n- `GROUP_BY_PARTICIPANT_ADDRESSES_AND_CHANNEL_TYPE`: Groups Communications by both Participant addresses AND channel.\n  A customer using +18005550100 by SMS will be in a different Conversation than the same customer by Voice.\n",
+                    "description": "Type of Conversation grouping strategy:\n- `GROUP_BY_PROFILE`: Groups Communications by resolved Profile from the Memory Store.\n  A Profile is looked up or created for `CUSTOMER` Participant types. All Communications from the same Profile are in the same Conversation, regardless of address or channel.\n- `GROUP_BY_PARTICIPANT_ADDRESSES`: Groups Communications by Participant addresses across all channels.\n  A customer using +14155550100 will be in the same Conversation whether they contact by SMS, WhatsApp, or RCS.\n- `GROUP_BY_PARTICIPANT_ADDRESSES_AND_CHANNEL_TYPE`: Groups Communications by both Participant addresses AND channel.\n  A customer using +14155550100 by SMS will be in a different Conversation than the same customer by Voice.\n",
                     "example": "GROUP_BY_PROFILE"
                   },
                   "memoryStoreId": {
                     "type": "string",
                     "description": "The memory store ID that Conversation Orchestrator uses for profile resolution.",
-                    "example": "memora_service_123"
+                    "example": "example"
                   },
                   "channelSettings": {
                     "type": "object",
@@ -3262,12 +3262,12 @@
                               "from": {
                                 "type": "string",
                                 "description": "The from address. Use '*' for wildcard.",
-                                "example": "+18005550100"
+                                "example": "+14155550100"
                               },
                               "to": {
                                 "type": "string",
                                 "description": "The to address. Use '*' for wildcard.",
-                                "example": "+18005550101"
+                                "example": "+14155550100"
                               },
                               "metadata": {
                                 "type": "object",
@@ -3316,8 +3316,8 @@
                       "type": "string"
                     },
                     "example": [
-                      "agent1",
-                      "agent2"
+                      "example",
+                      "example"
                     ]
                   },
                   "memoryExtractionEnabled": {
@@ -3330,7 +3330,7 @@
                     "type": "string",
                     "pattern": "^redaction_configuration_[a-zA-Z0-9]{26}$",
                     "description": "The ID of the redaction configuration applied to communications in this configuration's conversations.",
-                    "example": "redaction_configuration_01m3xn201sezxr5494942ehek8"
+                    "example": "example"
                   },
                   "conversationsV1Bridge": {
                     "description": "Configuration for Conversations V1 bridge. When set, messaging channels route through Conversations V1. Use this to integrate with existing Conversations V1 applications.",
@@ -3343,11 +3343,11 @@
                         "type": "string",
                         "description": "The Conversations V1 Service SID (IS prefix). One configuration per V1 Service SID.",
                         "pattern": "^IS[0-9a-f]{32}$",
-                        "example": "IS00000000000000000000000000000000"
+                        "example": "ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                       }
                     },
                     "example": {
-                      "serviceId": "IS00000000000000000000000000000000"
+                      "serviceId": "ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                     }
                   }
                 }
@@ -3394,7 +3394,7 @@
                       "type": "string",
                       "format": "uri",
                       "description": "URL to poll for operation status.",
-                      "example": "https://conversations.twilio.com/v2/ControlPlane/Operations/proc_job_01h9d8r0vte3hz8tykdj329t7r"
+                      "example": "https://example.com"
                     },
                     "related": {
                       "type": "object",
@@ -3404,14 +3404,14 @@
                       "nullable": true,
                       "description": "Named resource identifiers associated with this operation. Keys depend on the operation type:\n- config-create, config-update, config-delete: configurationId\n- conversation-delete: conversationId\n",
                       "example": {
-                        "configurationId": "cfg_configuration_01h9d8r0vte3hz8tykdj329t7r"
+                        "configurationId": "example"
                       }
                     }
                   },
                   "example": {
-                    "statusUrl": "https://conversations.twilio.com/v2/ControlPlane/Operations/proc_job_01h9d8r0vte3hz8tykdj329t7r",
+                    "statusUrl": "https://example.com",
                     "related": {
-                      "configurationId": "cfg_configuration_01h9d8r0vte3hz8tykdj329t7r"
+                      "configurationId": "example"
                     }
                   }
                 }
@@ -3490,20 +3490,20 @@
                     "id": {
                       "type": "string",
                       "description": "Configuration ID.",
-                      "example": "conv_configuration_00000000000000000000000001"
+                      "example": "example"
                     },
                     "displayName": {
                       "type": "string",
                       "description": "A human-readable name for the configuration. Limited to 32 characters.",
                       "maxLength": 32,
                       "pattern": "^[a-zA-Z0-9-_ ]+$",
-                      "example": "My Support Config"
+                      "example": "example"
                     },
                     "description": {
                       "type": "string",
                       "maxLength": 512,
                       "description": "Human-readable description for the Configuration. Allows spaces and special characters, typically limited to a paragraph of text. This serves as a descriptive field rather than just a name.",
-                      "example": "Customer Support Configuration for handling all inbound customer inquiries"
+                      "example": "example"
                     },
                     "conversationGroupingType": {
                       "$ref": "#/components/schemas/conversations.v2.conversation_grouping_type"
@@ -3511,7 +3511,7 @@
                     "memoryStoreId": {
                       "type": "string",
                       "description": "Memory Store ID for Profile resolution.",
-                      "example": "mem_store_01k1etk2y5f1y9fpe2epfdtvv2"
+                      "example": "example"
                     },
                     "channelSettings": {
                       "$ref": "#/components/schemas/conversations.v2.configuration_channel_settings",
@@ -3533,8 +3533,8 @@
                         "type": "string"
                       },
                       "example": [
-                        "agent1",
-                        "agent2"
+                        "example",
+                        "example"
                       ]
                     },
                     "traitExtractionStrategyIds": {
@@ -3597,11 +3597,11 @@
                     }
                   },
                   "example": {
-                    "id": "conv_configuration_00000000000000000000000001",
-                    "displayName": "Multi Channel Config",
-                    "description": "Configuration supporting SMS, WhatsApp, and RCS channels",
+                    "id": "example",
+                    "displayName": "example",
+                    "description": "example",
                     "conversationGroupingType": "GROUP_BY_PROFILE",
-                    "memoryStoreId": "mem_store_01k1etk2y5f1y9fpe2epfdtvv2",
+                    "memoryStoreId": "example",
                     "channelSettings": {
                       "SMS": {
                         "statusTimeouts": {
@@ -3610,8 +3610,8 @@
                         },
                         "captureRules": [
                           {
-                            "from": "+18005550100",
-                            "to": "*",
+                            "from": "+14155550100",
+                            "to": "example",
                             "metadata": {}
                           }
                         ]
@@ -3623,8 +3623,8 @@
                         },
                         "captureRules": [
                           {
-                            "from": "whatsapp:+18005550100",
-                            "to": "*",
+                            "from": "example",
+                            "to": "example",
                             "metadata": {}
                           }
                         ]
@@ -3636,8 +3636,8 @@
                         },
                         "captureRules": [
                           {
-                            "from": "rcs:brand_acme_agent",
-                            "to": "*",
+                            "from": "example",
+                            "to": "example",
                             "metadata": {}
                           }
                         ]
@@ -3645,14 +3645,14 @@
                     },
                     "statusCallbacks": [
                       {
-                        "url": "https://webhook.example.com/conversation/status",
+                        "url": "https://example.com",
                         "method": "POST"
                       }
                     ],
                     "intelligenceConfigurationIds": [],
                     "memoryExtractionEnabled": false,
                     "conversationsV1Bridge": {
-                      "serviceId": "IS00000000000000000000000000000000"
+                      "serviceId": "ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                     },
                     "createdAt": "2023-10-14T10:30:00Z",
                     "updatedAt": "2023-10-14T15:45:30Z",
@@ -3711,13 +3711,13 @@
                     "description": "A human-readable name for the configuration. Limited to 32 characters.",
                     "maxLength": 32,
                     "pattern": "^[a-zA-Z0-9-_ ]+$",
-                    "example": "My Support Config"
+                    "example": "example"
                   },
                   "description": {
                     "type": "string",
                     "maxLength": 512,
                     "description": "Human-readable description for the configuration.",
-                    "example": "Updated Customer Support Configuration"
+                    "example": "example"
                   },
                   "conversationGroupingType": {
                     "type": "string",
@@ -3726,13 +3726,13 @@
                       "GROUP_BY_PARTICIPANT_ADDRESSES",
                       "GROUP_BY_PARTICIPANT_ADDRESSES_AND_CHANNEL_TYPE"
                     ],
-                    "description": "Type of Conversation grouping strategy:\n- `GROUP_BY_PROFILE`: Groups Communications by resolved Profile from the Memory Store.\n  A Profile is looked up or created for `CUSTOMER` Participant types. All Communications from the same Profile are in the same Conversation, regardless of address or channel.\n- `GROUP_BY_PARTICIPANT_ADDRESSES`: Groups Communications by Participant addresses across all channels.\n  A customer using +18005550100 will be in the same Conversation whether they contact by SMS, WhatsApp, or RCS.\n- `GROUP_BY_PARTICIPANT_ADDRESSES_AND_CHANNEL_TYPE`: Groups Communications by both Participant addresses AND channel.\n  A customer using +18005550100 by SMS will be in a different Conversation than the same customer by Voice.\n",
+                    "description": "Type of Conversation grouping strategy:\n- `GROUP_BY_PROFILE`: Groups Communications by resolved Profile from the Memory Store.\n  A Profile is looked up or created for `CUSTOMER` Participant types. All Communications from the same Profile are in the same Conversation, regardless of address or channel.\n- `GROUP_BY_PARTICIPANT_ADDRESSES`: Groups Communications by Participant addresses across all channels.\n  A customer using +14155550100 will be in the same Conversation whether they contact by SMS, WhatsApp, or RCS.\n- `GROUP_BY_PARTICIPANT_ADDRESSES_AND_CHANNEL_TYPE`: Groups Communications by both Participant addresses AND channel.\n  A customer using +14155550100 by SMS will be in a different Conversation than the same customer by Voice.\n",
                     "example": "GROUP_BY_PROFILE"
                   },
                   "memoryStoreId": {
                     "type": "string",
                     "description": "The Memory Store ID for profile resolution.",
-                    "example": "memora_service_123"
+                    "example": "example"
                   },
                   "channelSettings": {
                     "type": "object",
@@ -3765,11 +3765,11 @@
                             "properties": {
                               "from": {
                                 "type": "string",
-                                "example": "+18005550100"
+                                "example": "+14155550100"
                               },
                               "to": {
                                 "type": "string",
-                                "example": "+18005550101"
+                                "example": "+14155550100"
                               },
                               "metadata": {
                                 "type": "object",
@@ -3815,8 +3815,8 @@
                       "type": "string"
                     },
                     "example": [
-                      "agent1",
-                      "agent2"
+                      "example",
+                      "example"
                     ]
                   },
                   "memoryExtractionEnabled": {
@@ -3829,7 +3829,7 @@
                     "type": "string",
                     "pattern": "^redaction_configuration_[a-zA-Z0-9]{26}$",
                     "description": "The ID of the redaction configuration applied to communications in this configuration's conversations.",
-                    "example": "redaction_configuration_01m3xn201sezxr5494942ehek8"
+                    "example": "example"
                   },
                   "conversationsV1Bridge": {
                     "description": "Configuration for Conversations V1 bridge. When set, messaging channels route through Conversations V1. Use this to integrate with existing Conversations V1 applications.",
@@ -3842,11 +3842,11 @@
                         "type": "string",
                         "description": "The Conversations V1 Service SID (IS prefix). One configuration per V1 Service SID.",
                         "pattern": "^IS[0-9a-f]{32}$",
-                        "example": "IS00000000000000000000000000000000"
+                        "example": "ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                       }
                     },
                     "example": {
-                      "serviceId": "IS00000000000000000000000000000000"
+                      "serviceId": "ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                     }
                   }
                 }
@@ -3893,7 +3893,7 @@
                       "type": "string",
                       "format": "uri",
                       "description": "URL to poll for operation status.",
-                      "example": "https://conversations.twilio.com/v2/ControlPlane/Operations/proc_job_01h9d8r0vte3hz8tykdj329t7r"
+                      "example": "https://example.com"
                     },
                     "related": {
                       "type": "object",
@@ -3903,14 +3903,14 @@
                       "nullable": true,
                       "description": "Named resource identifiers associated with this operation. Keys depend on the operation type:\n- config-create, config-update, config-delete: configurationId\n- conversation-delete: conversationId\n",
                       "example": {
-                        "configurationId": "cfg_configuration_01h9d8r0vte3hz8tykdj329t7r"
+                        "configurationId": "example"
                       }
                     }
                   },
                   "example": {
-                    "statusUrl": "https://conversations.twilio.com/v2/ControlPlane/Operations/proc_job_01h9d8r0vte3hz8tykdj329t7r",
+                    "statusUrl": "https://example.com",
                     "related": {
-                      "configurationId": "cfg_configuration_01h9d8r0vte3hz8tykdj329t7r"
+                      "configurationId": "example"
                     }
                   }
                 }
@@ -3967,14 +3967,14 @@
                     "description": "A human-readable name for the configuration. Limited to 32 characters.",
                     "maxLength": 32,
                     "pattern": "^[a-zA-Z0-9-_ ]+$",
-                    "example": "My Support Config"
+                    "example": "example"
                   },
                   "description": {
                     "type": "string",
                     "nullable": true,
                     "maxLength": 512,
                     "description": "Human-readable description for the configuration.",
-                    "example": "Updated Customer Support Configuration"
+                    "example": "example"
                   },
                   "conversationGroupingType": {
                     "type": "string",
@@ -3983,14 +3983,14 @@
                       "GROUP_BY_PARTICIPANT_ADDRESSES",
                       "GROUP_BY_PARTICIPANT_ADDRESSES_AND_CHANNEL_TYPE"
                     ],
-                    "description": "Type of Conversation grouping strategy:\n- `GROUP_BY_PROFILE`: Groups Communications by resolved Profile from the Memory Store.\n  A Profile is looked up or created for `CUSTOMER` Participant types. All Communications from the same Profile are in the same Conversation, regardless of address or channel.\n- `GROUP_BY_PARTICIPANT_ADDRESSES`: Groups Communications by Participant addresses across all channels.\n  A customer using +18005550100 will be in the same Conversation whether they contact by SMS, WhatsApp, or RCS.\n- `GROUP_BY_PARTICIPANT_ADDRESSES_AND_CHANNEL_TYPE`: Groups Communications by both Participant addresses AND channel.\n  A customer using +18005550100 by SMS will be in a different Conversation than the same customer by Voice.\n",
+                    "description": "Type of Conversation grouping strategy:\n- `GROUP_BY_PROFILE`: Groups Communications by resolved Profile from the Memory Store.\n  A Profile is looked up or created for `CUSTOMER` Participant types. All Communications from the same Profile are in the same Conversation, regardless of address or channel.\n- `GROUP_BY_PARTICIPANT_ADDRESSES`: Groups Communications by Participant addresses across all channels.\n  A customer using +14155550100 will be in the same Conversation whether they contact by SMS, WhatsApp, or RCS.\n- `GROUP_BY_PARTICIPANT_ADDRESSES_AND_CHANNEL_TYPE`: Groups Communications by both Participant addresses AND channel.\n  A customer using +14155550100 by SMS will be in a different Conversation than the same customer by Voice.\n",
                     "example": "GROUP_BY_PROFILE"
                   },
                   "memoryStoreId": {
                     "type": "string",
                     "nullable": true,
                     "description": "The Memory Store ID for profile resolution.",
-                    "example": "memora_service_123"
+                    "example": "example"
                   },
                   "channelSettings": {
                     "type": "object",
@@ -4024,11 +4024,11 @@
                             "properties": {
                               "from": {
                                 "type": "string",
-                                "example": "+18005550100"
+                                "example": "+14155550100"
                               },
                               "to": {
                                 "type": "string",
-                                "example": "+18005550101"
+                                "example": "+14155550100"
                               },
                               "metadata": {
                                 "type": "object",
@@ -4077,8 +4077,8 @@
                       "type": "string"
                     },
                     "example": [
-                      "agent1",
-                      "agent2"
+                      "example",
+                      "example"
                     ]
                   },
                   "memoryExtractionEnabled": {
@@ -4092,7 +4092,7 @@
                     "type": "string",
                     "pattern": "^redaction_configuration_[a-zA-Z0-9]{26}$",
                     "description": "The ID of the redaction configuration applied to communications in this configuration's conversations.",
-                    "example": "redaction_configuration_01m3xn201sezxr5494942ehek8"
+                    "example": "example"
                   },
                   "conversationsV1Bridge": {
                     "nullable": true,
@@ -4106,11 +4106,11 @@
                         "type": "string",
                         "description": "The Conversations V1 Service SID (IS prefix). One configuration per V1 Service SID.",
                         "pattern": "^IS[0-9a-f]{32}$",
-                        "example": "IS00000000000000000000000000000000"
+                        "example": "ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                       }
                     },
                     "example": {
-                      "serviceId": "IS00000000000000000000000000000000"
+                      "serviceId": "ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                     }
                   }
                 }
@@ -4157,7 +4157,7 @@
                       "type": "string",
                       "format": "uri",
                       "description": "URL to poll for operation status.",
-                      "example": "https://conversations.twilio.com/v2/ControlPlane/Operations/proc_job_01h9d8r0vte3hz8tykdj329t7r"
+                      "example": "https://example.com"
                     },
                     "related": {
                       "type": "object",
@@ -4167,14 +4167,14 @@
                       "nullable": true,
                       "description": "Named resource identifiers associated with this operation. Keys depend on the operation type:\n- config-create, config-update, config-delete: configurationId\n- conversation-delete: conversationId\n",
                       "example": {
-                        "configurationId": "cfg_configuration_01h9d8r0vte3hz8tykdj329t7r"
+                        "configurationId": "example"
                       }
                     }
                   },
                   "example": {
-                    "statusUrl": "https://conversations.twilio.com/v2/ControlPlane/Operations/proc_job_01h9d8r0vte3hz8tykdj329t7r",
+                    "statusUrl": "https://example.com",
                     "related": {
-                      "configurationId": "cfg_configuration_01h9d8r0vte3hz8tykdj329t7r"
+                      "configurationId": "example"
                     }
                   }
                 }
@@ -4257,7 +4257,7 @@
                       "type": "string",
                       "format": "uri",
                       "description": "URL to poll for operation status.",
-                      "example": "https://conversations.twilio.com/v2/ControlPlane/Operations/proc_job_01h9d8r0vte3hz8tykdj329t7r"
+                      "example": "https://example.com"
                     },
                     "related": {
                       "type": "object",
@@ -4267,14 +4267,14 @@
                       "nullable": true,
                       "description": "Named resource identifiers associated with this operation. Keys depend on the operation type:\n- config-create, config-update, config-delete: configurationId\n- conversation-delete: conversationId\n",
                       "example": {
-                        "configurationId": "cfg_configuration_01h9d8r0vte3hz8tykdj329t7r"
+                        "configurationId": "example"
                       }
                     }
                   },
                   "example": {
-                    "statusUrl": "https://conversations.twilio.com/v2/ControlPlane/Operations/proc_job_01h9d8r0vte3hz8tykdj329t7r",
+                    "statusUrl": "https://example.com",
                     "related": {
-                      "configurationId": "cfg_configuration_01h9d8r0vte3hz8tykdj329t7r"
+                      "configurationId": "example"
                     }
                   }
                 }
@@ -4362,7 +4362,7 @@
             "required": false,
             "schema": {
               "type": "string",
-              "example": "eyJwYWdlIjoyLCJxdWVyeSI6ImJvb2tzIn0="
+              "example": "example"
             }
           }
         ],
@@ -4397,7 +4397,7 @@
                           "id": {
                             "type": "string",
                             "description": "Conversation ID.",
-                            "example": "conv_conversation_00000000000000000000000001"
+                            "example": "example"
                           },
                           "accountId": {
                             "type": "string",
@@ -4408,7 +4408,7 @@
                             "type": "string",
                             "nullable": true,
                             "description": "Configuration ID. Null when the Conversation was created with an inline configuration.",
-                            "example": "conv_configuration_00000000000000000000000001"
+                            "example": "example"
                           },
                           "status": {
                             "$ref": "#/components/schemas/conversations.v2.conversation_status",
@@ -4418,7 +4418,7 @@
                           "name": {
                             "type": "string",
                             "description": "Conversation name.",
-                            "example": "Customer Support Chat",
+                            "example": "example",
                             "nullable": true
                           },
                           "createdAt": {
@@ -4442,13 +4442,13 @@
                                 "description": "A human-readable name for the configuration. Limited to 32 characters.",
                                 "maxLength": 32,
                                 "pattern": "^[a-zA-Z0-9-_ ]+$",
-                                "example": "My Support Config"
+                                "example": "example"
                               },
                               "description": {
                                 "type": "string",
                                 "maxLength": 512,
                                 "description": "Human-readable description for the Configuration.",
-                                "example": "Customer Support Configuration for handling all inbound customer inquiries"
+                                "example": "example"
                               },
                               "conversationGroupingType": {
                                 "$ref": "#/components/schemas/conversations.v2.conversation_grouping_type"
@@ -4456,7 +4456,7 @@
                               "memoryStoreId": {
                                 "type": "string",
                                 "description": "Memory Store ID for Profile resolution.",
-                                "example": "mem_store_01k1etk2y5f1y9fpe2epfdtvv2"
+                                "example": "example"
                               },
                               "channelSettings": {
                                 "$ref": "#/components/schemas/conversations.v2.channel_settings",
@@ -4478,8 +4478,8 @@
                                   "type": "string"
                                 },
                                 "example": [
-                                  "agent1",
-                                  "agent2"
+                                  "example",
+                                  "example"
                                 ]
                               },
                               "traitExtractionStrategyIds": {
@@ -4535,7 +4535,7 @@
                           "actionId": {
                             "type": "string",
                             "description": "The Action created for the request's `action`, present only on the create response that\ndispatched one. Poll `GET /v2/Conversations/{ConversationId}/Actions/{ActionId}` for its status.\n",
-                            "example": "conv_action_00000000000000000000000001",
+                            "example": "example",
                             "x-twilio": {
                               "betaFeature": "api.conversation.orchestrator.actions",
                               "libraryVisibility": "private"
@@ -4543,15 +4543,15 @@
                           }
                         },
                         "example": {
-                          "id": "conv_conversation_00000000000000000000000001",
+                          "id": "example",
                           "accountId": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "configurationId": "conv_configuration_00000000000000000000000001",
+                          "configurationId": "example",
                           "status": "ACTIVE",
-                          "name": "Customer Support - Multi-channel",
+                          "name": "example",
                           "createdAt": "2023-07-01T12:00:00Z",
                           "updatedAt": "2023-07-01T12:30:00Z",
                           "metadata": {
-                            "zendesk_ticket_id": "TKT-456"
+                            "zendesk_ticket_id": "example"
                           }
                         }
                       }
@@ -4566,7 +4566,7 @@
                         "key": {
                           "type": "string",
                           "description": "The key of the list property contains the actual data items",
-                          "example": "conversations"
+                          "example": "example"
                         },
                         "pageSize": {
                           "type": "integer",
@@ -4626,12 +4626,12 @@
                   "configurationId": {
                     "type": "string",
                     "description": "The ID of an existing configuration. Omit it to define the configuration inline in `configuration`.",
-                    "example": "conv_configuration_00000000000000000000000002"
+                    "example": "example"
                   },
                   "name": {
                     "type": "string",
                     "description": "The name of the conversation.",
-                    "example": "Support Chat"
+                    "example": "example"
                   },
                   "configuration": {
                     "type": "object",
@@ -4644,14 +4644,14 @@
                           "GROUP_BY_PARTICIPANT_ADDRESSES",
                           "GROUP_BY_PARTICIPANT_ADDRESSES_AND_CHANNEL_TYPE"
                         ],
-                        "description": "Type of Conversation grouping strategy:\n- `GROUP_BY_PROFILE`: Groups Communications by resolved Profile from the Memory Store.\n  A Profile is looked up or created for `CUSTOMER` Participant types. All Communications from the same Profile are in the same Conversation, regardless of address or channel.\n- `GROUP_BY_PARTICIPANT_ADDRESSES`: Groups Communications by Participant addresses across all channels.\n  A customer using +18005550100 will be in the same Conversation whether they contact by SMS, WhatsApp, or RCS.\n- `GROUP_BY_PARTICIPANT_ADDRESSES_AND_CHANNEL_TYPE`: Groups Communications by both Participant addresses AND channel.\n  A customer using +18005550100 by SMS will be in a different Conversation than the same customer by Voice.\n",
+                        "description": "Type of Conversation grouping strategy:\n- `GROUP_BY_PROFILE`: Groups Communications by resolved Profile from the Memory Store.\n  A Profile is looked up or created for `CUSTOMER` Participant types. All Communications from the same Profile are in the same Conversation, regardless of address or channel.\n- `GROUP_BY_PARTICIPANT_ADDRESSES`: Groups Communications by Participant addresses across all channels.\n  A customer using +14155550100 will be in the same Conversation whether they contact by SMS, WhatsApp, or RCS.\n- `GROUP_BY_PARTICIPANT_ADDRESSES_AND_CHANNEL_TYPE`: Groups Communications by both Participant addresses AND channel.\n  A customer using +14155550100 by SMS will be in a different Conversation than the same customer by Voice.\n",
                         "example": "GROUP_BY_PROFILE"
                       },
                       "memoryStoreId": {
                         "type": "string",
                         "description": "The memory store ID that Conversation Orchestrator uses for profile resolution.",
                         "pattern": "^mem_(store|service)_[0-7][0-9a-z]{25}$",
-                        "example": "mem_store_01k1etk2y5f1y9fpe2epfdtvv2"
+                        "example": "example"
                       },
                       "channelSettings": {
                         "type": "object",
@@ -4763,11 +4763,11 @@
                               "type": "string",
                               "description": "The Studio Flow to run.",
                               "pattern": "^FW[0-9a-fA-F]{32}$",
-                              "example": "FW00000000000000000000000000000000"
+                              "example": "FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                             }
                           },
                           "example": {
-                            "flowId": "FW00000000000000000000000000000000"
+                            "flowId": "FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                           }
                         },
                         "description": "The Workflows to associate with this Conversation. Overrides the Configuration's own.",
@@ -4848,7 +4848,7 @@
                       "maxLength": 512
                     },
                     "example": {
-                      "zendesk_ticket_id": "TKT-456"
+                      "zendesk_ticket_id": "example"
                     }
                   }
                 }
@@ -4871,7 +4871,7 @@
                     "id": {
                       "type": "string",
                       "description": "Conversation ID.",
-                      "example": "conv_conversation_00000000000000000000000001"
+                      "example": "example"
                     },
                     "accountId": {
                       "type": "string",
@@ -4882,7 +4882,7 @@
                       "type": "string",
                       "nullable": true,
                       "description": "Configuration ID. Null when the Conversation was created with an inline configuration.",
-                      "example": "conv_configuration_00000000000000000000000001"
+                      "example": "example"
                     },
                     "status": {
                       "$ref": "#/components/schemas/conversations.v2.conversation_status",
@@ -4892,7 +4892,7 @@
                     "name": {
                       "type": "string",
                       "description": "Conversation name.",
-                      "example": "Customer Support Chat",
+                      "example": "example",
                       "nullable": true
                     },
                     "createdAt": {
@@ -4916,13 +4916,13 @@
                           "description": "A human-readable name for the configuration. Limited to 32 characters.",
                           "maxLength": 32,
                           "pattern": "^[a-zA-Z0-9-_ ]+$",
-                          "example": "My Support Config"
+                          "example": "example"
                         },
                         "description": {
                           "type": "string",
                           "maxLength": 512,
                           "description": "Human-readable description for the Configuration.",
-                          "example": "Customer Support Configuration for handling all inbound customer inquiries"
+                          "example": "example"
                         },
                         "conversationGroupingType": {
                           "$ref": "#/components/schemas/conversations.v2.conversation_grouping_type"
@@ -4930,7 +4930,7 @@
                         "memoryStoreId": {
                           "type": "string",
                           "description": "Memory Store ID for Profile resolution.",
-                          "example": "mem_store_01k1etk2y5f1y9fpe2epfdtvv2"
+                          "example": "example"
                         },
                         "channelSettings": {
                           "$ref": "#/components/schemas/conversations.v2.channel_settings",
@@ -4952,8 +4952,8 @@
                             "type": "string"
                           },
                           "example": [
-                            "agent1",
-                            "agent2"
+                            "example",
+                            "example"
                           ]
                         },
                         "traitExtractionStrategyIds": {
@@ -5009,7 +5009,7 @@
                     "actionId": {
                       "type": "string",
                       "description": "The Action created for the request's `action`, present only on the create response that\ndispatched one. Poll `GET /v2/Conversations/{ConversationId}/Actions/{ActionId}` for its status.\n",
-                      "example": "conv_action_00000000000000000000000001",
+                      "example": "example",
                       "x-twilio": {
                         "betaFeature": "api.conversation.orchestrator.actions",
                         "libraryVisibility": "private"
@@ -5017,15 +5017,15 @@
                     }
                   },
                   "example": {
-                    "id": "conv_conversation_00000000000000000000000001",
+                    "id": "example",
                     "accountId": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                    "configurationId": "conv_configuration_00000000000000000000000001",
+                    "configurationId": "example",
                     "status": "ACTIVE",
-                    "name": "Customer Support - Multi-channel",
+                    "name": "example",
                     "createdAt": "2023-07-01T12:00:00Z",
                     "updatedAt": "2023-07-01T12:30:00Z",
                     "metadata": {
-                      "zendesk_ticket_id": "TKT-456"
+                      "zendesk_ticket_id": "example"
                     }
                   }
                 }
@@ -5103,7 +5103,7 @@
                     "id": {
                       "type": "string",
                       "description": "Conversation ID.",
-                      "example": "conv_conversation_00000000000000000000000001"
+                      "example": "example"
                     },
                     "accountId": {
                       "type": "string",
@@ -5114,7 +5114,7 @@
                       "type": "string",
                       "nullable": true,
                       "description": "Configuration ID. Null when the Conversation was created with an inline configuration.",
-                      "example": "conv_configuration_00000000000000000000000001"
+                      "example": "example"
                     },
                     "status": {
                       "$ref": "#/components/schemas/conversations.v2.conversation_status",
@@ -5124,7 +5124,7 @@
                     "name": {
                       "type": "string",
                       "description": "Conversation name.",
-                      "example": "Customer Support Chat",
+                      "example": "example",
                       "nullable": true
                     },
                     "createdAt": {
@@ -5148,13 +5148,13 @@
                           "description": "A human-readable name for the configuration. Limited to 32 characters.",
                           "maxLength": 32,
                           "pattern": "^[a-zA-Z0-9-_ ]+$",
-                          "example": "My Support Config"
+                          "example": "example"
                         },
                         "description": {
                           "type": "string",
                           "maxLength": 512,
                           "description": "Human-readable description for the Configuration.",
-                          "example": "Customer Support Configuration for handling all inbound customer inquiries"
+                          "example": "example"
                         },
                         "conversationGroupingType": {
                           "$ref": "#/components/schemas/conversations.v2.conversation_grouping_type"
@@ -5162,7 +5162,7 @@
                         "memoryStoreId": {
                           "type": "string",
                           "description": "Memory Store ID for Profile resolution.",
-                          "example": "mem_store_01k1etk2y5f1y9fpe2epfdtvv2"
+                          "example": "example"
                         },
                         "channelSettings": {
                           "$ref": "#/components/schemas/conversations.v2.channel_settings",
@@ -5184,8 +5184,8 @@
                             "type": "string"
                           },
                           "example": [
-                            "agent1",
-                            "agent2"
+                            "example",
+                            "example"
                           ]
                         },
                         "traitExtractionStrategyIds": {
@@ -5241,7 +5241,7 @@
                     "actionId": {
                       "type": "string",
                       "description": "The Action created for the request's `action`, present only on the create response that\ndispatched one. Poll `GET /v2/Conversations/{ConversationId}/Actions/{ActionId}` for its status.\n",
-                      "example": "conv_action_00000000000000000000000001",
+                      "example": "example",
                       "x-twilio": {
                         "betaFeature": "api.conversation.orchestrator.actions",
                         "libraryVisibility": "private"
@@ -5249,15 +5249,15 @@
                     }
                   },
                   "example": {
-                    "id": "conv_conversation_00000000000000000000000001",
+                    "id": "example",
                     "accountId": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                    "configurationId": "conv_configuration_00000000000000000000000001",
+                    "configurationId": "example",
                     "status": "ACTIVE",
-                    "name": "Customer Support - Multi-channel",
+                    "name": "example",
                     "createdAt": "2023-07-01T12:00:00Z",
                     "updatedAt": "2023-07-01T12:30:00Z",
                     "metadata": {
-                      "zendesk_ticket_id": "TKT-456"
+                      "zendesk_ticket_id": "example"
                     }
                   }
                 }
@@ -5306,7 +5306,7 @@
                   "name": {
                     "type": "string",
                     "description": "The name of the Conversation.",
-                    "example": "Support Chat"
+                    "example": "example"
                   },
                   "status": {
                     "description": "Lifecycle status of a Conversation.",
@@ -5326,7 +5326,7 @@
                       "maxLength": 512
                     },
                     "example": {
-                      "zendesk_ticket_id": "TKT-456"
+                      "zendesk_ticket_id": "example"
                     }
                   }
                 }
@@ -5349,7 +5349,7 @@
                     "id": {
                       "type": "string",
                       "description": "Conversation ID.",
-                      "example": "conv_conversation_00000000000000000000000001"
+                      "example": "example"
                     },
                     "accountId": {
                       "type": "string",
@@ -5360,7 +5360,7 @@
                       "type": "string",
                       "nullable": true,
                       "description": "Configuration ID. Null when the Conversation was created with an inline configuration.",
-                      "example": "conv_configuration_00000000000000000000000001"
+                      "example": "example"
                     },
                     "status": {
                       "$ref": "#/components/schemas/conversations.v2.conversation_status",
@@ -5370,7 +5370,7 @@
                     "name": {
                       "type": "string",
                       "description": "Conversation name.",
-                      "example": "Customer Support Chat",
+                      "example": "example",
                       "nullable": true
                     },
                     "createdAt": {
@@ -5394,13 +5394,13 @@
                           "description": "A human-readable name for the configuration. Limited to 32 characters.",
                           "maxLength": 32,
                           "pattern": "^[a-zA-Z0-9-_ ]+$",
-                          "example": "My Support Config"
+                          "example": "example"
                         },
                         "description": {
                           "type": "string",
                           "maxLength": 512,
                           "description": "Human-readable description for the Configuration.",
-                          "example": "Customer Support Configuration for handling all inbound customer inquiries"
+                          "example": "example"
                         },
                         "conversationGroupingType": {
                           "$ref": "#/components/schemas/conversations.v2.conversation_grouping_type"
@@ -5408,7 +5408,7 @@
                         "memoryStoreId": {
                           "type": "string",
                           "description": "Memory Store ID for Profile resolution.",
-                          "example": "mem_store_01k1etk2y5f1y9fpe2epfdtvv2"
+                          "example": "example"
                         },
                         "channelSettings": {
                           "$ref": "#/components/schemas/conversations.v2.channel_settings",
@@ -5430,8 +5430,8 @@
                             "type": "string"
                           },
                           "example": [
-                            "agent1",
-                            "agent2"
+                            "example",
+                            "example"
                           ]
                         },
                         "traitExtractionStrategyIds": {
@@ -5487,7 +5487,7 @@
                     "actionId": {
                       "type": "string",
                       "description": "The Action created for the request's `action`, present only on the create response that\ndispatched one. Poll `GET /v2/Conversations/{ConversationId}/Actions/{ActionId}` for its status.\n",
-                      "example": "conv_action_00000000000000000000000001",
+                      "example": "example",
                       "x-twilio": {
                         "betaFeature": "api.conversation.orchestrator.actions",
                         "libraryVisibility": "private"
@@ -5495,15 +5495,15 @@
                     }
                   },
                   "example": {
-                    "id": "conv_conversation_00000000000000000000000001",
+                    "id": "example",
                     "accountId": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                    "configurationId": "conv_configuration_00000000000000000000000001",
+                    "configurationId": "example",
                     "status": "ACTIVE",
-                    "name": "Customer Support - Multi-channel",
+                    "name": "example",
                     "createdAt": "2023-07-01T12:00:00Z",
                     "updatedAt": "2023-07-01T12:30:00Z",
                     "metadata": {
-                      "zendesk_ticket_id": "TKT-456"
+                      "zendesk_ticket_id": "example"
                     }
                   }
                 }
@@ -5583,7 +5583,7 @@
                       "type": "string",
                       "format": "uri",
                       "description": "URL to poll for operation status.",
-                      "example": "https://conversations.twilio.com/v2/ControlPlane/Operations/proc_job_01h9d8r0vte3hz8tykdj329t7r"
+                      "example": "https://example.com"
                     },
                     "related": {
                       "type": "object",
@@ -5593,14 +5593,14 @@
                       "nullable": true,
                       "description": "Named resource identifiers associated with this operation. Keys depend on the operation type:\n- config-create, config-update, config-delete: configurationId\n- conversation-delete: conversationId\n",
                       "example": {
-                        "configurationId": "cfg_configuration_01h9d8r0vte3hz8tykdj329t7r"
+                        "configurationId": "example"
                       }
                     }
                   },
                   "example": {
-                    "statusUrl": "https://conversations.twilio.com/v2/ControlPlane/Operations/proc_job_01h9d8r0vte3hz8tykdj329t7r",
+                    "statusUrl": "https://example.com",
                     "related": {
-                      "configurationId": "cfg_configuration_01h9d8r0vte3hz8tykdj329t7r"
+                      "configurationId": "example"
                     }
                   }
                 }
@@ -5650,7 +5650,7 @@
                     "type": "string",
                     "nullable": true,
                     "description": "The name of the Conversation.",
-                    "example": "Support Chat"
+                    "example": "example"
                   },
                   "status": {
                     "description": "Lifecycle status of a Conversation.",
@@ -5706,7 +5706,7 @@
                     "id": {
                       "type": "string",
                       "description": "Conversation ID.",
-                      "example": "conv_conversation_00000000000000000000000001"
+                      "example": "example"
                     },
                     "accountId": {
                       "type": "string",
@@ -5717,7 +5717,7 @@
                       "type": "string",
                       "nullable": true,
                       "description": "Configuration ID. Null when the Conversation was created with an inline configuration.",
-                      "example": "conv_configuration_00000000000000000000000001"
+                      "example": "example"
                     },
                     "status": {
                       "$ref": "#/components/schemas/conversations.v2.conversation_status",
@@ -5727,7 +5727,7 @@
                     "name": {
                       "type": "string",
                       "description": "Conversation name.",
-                      "example": "Customer Support Chat",
+                      "example": "example",
                       "nullable": true
                     },
                     "createdAt": {
@@ -5751,13 +5751,13 @@
                           "description": "A human-readable name for the configuration. Limited to 32 characters.",
                           "maxLength": 32,
                           "pattern": "^[a-zA-Z0-9-_ ]+$",
-                          "example": "My Support Config"
+                          "example": "example"
                         },
                         "description": {
                           "type": "string",
                           "maxLength": 512,
                           "description": "Human-readable description for the Configuration.",
-                          "example": "Customer Support Configuration for handling all inbound customer inquiries"
+                          "example": "example"
                         },
                         "conversationGroupingType": {
                           "$ref": "#/components/schemas/conversations.v2.conversation_grouping_type"
@@ -5765,7 +5765,7 @@
                         "memoryStoreId": {
                           "type": "string",
                           "description": "Memory Store ID for Profile resolution.",
-                          "example": "mem_store_01k1etk2y5f1y9fpe2epfdtvv2"
+                          "example": "example"
                         },
                         "channelSettings": {
                           "$ref": "#/components/schemas/conversations.v2.channel_settings",
@@ -5787,8 +5787,8 @@
                             "type": "string"
                           },
                           "example": [
-                            "agent1",
-                            "agent2"
+                            "example",
+                            "example"
                           ]
                         },
                         "traitExtractionStrategyIds": {
@@ -5844,7 +5844,7 @@
                     "actionId": {
                       "type": "string",
                       "description": "The Action created for the request's `action`, present only on the create response that\ndispatched one. Poll `GET /v2/Conversations/{ConversationId}/Actions/{ActionId}` for its status.\n",
-                      "example": "conv_action_00000000000000000000000001",
+                      "example": "example",
                       "x-twilio": {
                         "betaFeature": "api.conversation.orchestrator.actions",
                         "libraryVisibility": "private"
@@ -5852,15 +5852,15 @@
                     }
                   },
                   "example": {
-                    "id": "conv_conversation_00000000000000000000000001",
+                    "id": "example",
                     "accountId": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                    "configurationId": "conv_configuration_00000000000000000000000001",
+                    "configurationId": "example",
                     "status": "ACTIVE",
-                    "name": "Customer Support - Multi-channel",
+                    "name": "example",
                     "createdAt": "2023-07-01T12:00:00Z",
                     "updatedAt": "2023-07-01T12:30:00Z",
                     "metadata": {
-                      "zendesk_ticket_id": "TKT-456"
+                      "zendesk_ticket_id": "example"
                     }
                   }
                 }
@@ -5951,22 +5951,22 @@
               },
               "examples": {
                 "sendMessage": {
-                  "summary": "Send a message",
+                  "summary": "example",
                   "value": {
                     "type": "SEND_MESSAGE",
                     "payload": {
                       "from": {
-                        "address": "+18005550100",
+                        "address": "+14155550100",
                         "channel": "SMS"
                       },
                       "to": [
                         {
-                          "address": "+18005550199",
+                          "address": "+14155550100",
                           "channel": "SMS"
                         }
                       ],
                       "content": {
-                        "text": "Hello from the Actions API!"
+                        "text": "example"
                       }
                     }
                   }
@@ -5993,12 +5993,12 @@
                     "id": {
                       "type": "string",
                       "description": "Unique identifier for this Action.",
-                      "example": "conv_action_00000000000000000000000000"
+                      "example": "example"
                     },
                     "type": {
                       "type": "string",
                       "description": "The type of action: action-send-message or action-start-flow.",
-                      "example": "action-send-message"
+                      "example": "example"
                     },
                     "status": {
                       "$ref": "#/components/schemas/conversations.v2.action_status",
@@ -6008,7 +6008,7 @@
                     "conversationId": {
                       "type": "string",
                       "description": "The conversation this action belongs to.",
-                      "example": "conv_conversation_00000000000000000000000000"
+                      "example": "example"
                     },
                     "related": {
                       "type": "object",
@@ -6017,8 +6017,8 @@
                       },
                       "description": "Named identifiers from downstream. For SEND_MESSAGE:\n- messageSid: The downstream message SID (present when PENDING or COMPLETED)\n- communicationId: The Communication ID (present when COMPLETED)\nFor START_FLOW:\n- executionSid: The Studio Flow execution SID (present when COMPLETED)\n",
                       "example": {
-                        "messageSid": "SM1234567890abcdef1234567890abcdef",
-                        "communicationId": "conv_communication_00000000000000000000000000"
+                        "messageSid": "SMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                        "communicationId": "example"
                       }
                     },
                     "createdAt": {
@@ -6043,29 +6043,29 @@
                       "type": "string",
                       "nullable": true,
                       "description": "Human-readable failure reason. Null unless status is FAILED.",
-                      "example": "Could not find flow FW00000000000000000000000000000000"
+                      "example": "example"
                     }
                   },
                   "example": {
-                    "id": "conv_action_00000000000000000000000000",
-                    "type": "action-send-message",
+                    "id": "example",
+                    "type": "example",
                     "status": "COMPLETED",
-                    "conversationId": "conv_conversation_00000000000000000000000000",
+                    "conversationId": "example",
                     "related": {
-                      "messageSid": "SM1234567890abcdef1234567890abcdef",
-                      "communicationId": "conv_communication_00000000000000000000000000"
+                      "messageSid": "SMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "communicationId": "example"
                     },
                     "createdAt": "2026-03-30T10:30:00Z",
                     "completedAt": "2026-03-30T10:30:02Z"
                   }
                 },
                 "example": {
-                  "id": "conv_action_00000000000000000000000000",
+                  "id": "example",
                   "type": "SEND_MESSAGE",
                   "status": "PENDING",
-                  "conversationId": "conv_conversation_00000000000000000000000000",
+                  "conversationId": "example",
                   "related": {
-                    "messageSid": "SM1234567890abcdef1234567890abcdef"
+                    "messageSid": "SMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                   },
                   "createdAt": "2026-03-30T10:30:00Z"
                 }
@@ -6155,12 +6155,12 @@
                     "id": {
                       "type": "string",
                       "description": "Unique identifier for this Action.",
-                      "example": "conv_action_00000000000000000000000000"
+                      "example": "example"
                     },
                     "type": {
                       "type": "string",
                       "description": "The type of action: action-send-message or action-start-flow.",
-                      "example": "action-send-message"
+                      "example": "example"
                     },
                     "status": {
                       "$ref": "#/components/schemas/conversations.v2.action_status",
@@ -6170,7 +6170,7 @@
                     "conversationId": {
                       "type": "string",
                       "description": "The conversation this action belongs to.",
-                      "example": "conv_conversation_00000000000000000000000000"
+                      "example": "example"
                     },
                     "related": {
                       "type": "object",
@@ -6179,8 +6179,8 @@
                       },
                       "description": "Named identifiers from downstream. For SEND_MESSAGE:\n- messageSid: The downstream message SID (present when PENDING or COMPLETED)\n- communicationId: The Communication ID (present when COMPLETED)\nFor START_FLOW:\n- executionSid: The Studio Flow execution SID (present when COMPLETED)\n",
                       "example": {
-                        "messageSid": "SM1234567890abcdef1234567890abcdef",
-                        "communicationId": "conv_communication_00000000000000000000000000"
+                        "messageSid": "SMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                        "communicationId": "example"
                       }
                     },
                     "createdAt": {
@@ -6205,30 +6205,30 @@
                       "type": "string",
                       "nullable": true,
                       "description": "Human-readable failure reason. Null unless status is FAILED.",
-                      "example": "Could not find flow FW00000000000000000000000000000000"
+                      "example": "example"
                     }
                   },
                   "example": {
-                    "id": "conv_action_00000000000000000000000000",
-                    "type": "action-send-message",
+                    "id": "example",
+                    "type": "example",
                     "status": "COMPLETED",
-                    "conversationId": "conv_conversation_00000000000000000000000000",
+                    "conversationId": "example",
                     "related": {
-                      "messageSid": "SM1234567890abcdef1234567890abcdef",
-                      "communicationId": "conv_communication_00000000000000000000000000"
+                      "messageSid": "SMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "communicationId": "example"
                     },
                     "createdAt": "2026-03-30T10:30:00Z",
                     "completedAt": "2026-03-30T10:30:02Z"
                   }
                 },
                 "example": {
-                  "id": "conv_action_00000000000000000000000000",
+                  "id": "example",
                   "type": "SEND_MESSAGE",
                   "status": "COMPLETED",
-                  "conversationId": "conv_conversation_00000000000000000000000000",
+                  "conversationId": "example",
                   "related": {
-                    "messageSid": "SM1234567890abcdef1234567890abcdef",
-                    "communicationId": "conv_communication_00000000000000000000000000"
+                    "messageSid": "SMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                    "communicationId": "example"
                   },
                   "createdAt": "2026-03-30T10:30:00Z",
                   "completedAt": "2026-03-30T10:30:02Z"
@@ -6338,12 +6338,12 @@
                           "id": {
                             "type": "string",
                             "description": "Participant ID.",
-                            "example": "conv_participant_00000000000000000000000001"
+                            "example": "example"
                           },
                           "conversationId": {
                             "type": "string",
                             "description": "Conversation ID.",
-                            "example": "conv_conversation_00000000000000000000000001"
+                            "example": "example"
                           },
                           "accountId": {
                             "type": "string",
@@ -6354,7 +6354,7 @@
                             "type": "string",
                             "nullable": true,
                             "description": "Participant display name.",
-                            "example": "Dana S."
+                            "example": "example"
                           },
                           "type": {
                             "$ref": "#/components/schemas/conversations.v2.participant_type",
@@ -6364,11 +6364,11 @@
                           "profileId": {
                             "type": "string",
                             "description": "Profile ID. Note: This field is only resolved for `CUSTOMER` participant types, not for `HUMAN_AGENT` or `AI_AGENT` participants.",
-                            "example": "mem_profile_00000000000000000000000000"
+                            "example": "example"
                           },
                           "addresses": {
                             "type": "array",
-                            "description": "Communication addresses for this Participant. Address format varies by channel:\n- SMS/VOICE: E.164 phone number (such as \"+18005550100\")\n- EMAIL: Email address (such as \"user@example.com\")\n- WHATSAPP: Phone number with whatsapp prefix (such as \"whatsapp:+18005550100\")\n- RCS: Sender ID or phone number with rcs prefix (such as \"rcs:brand_acme_agent\" or \"rcs:+18005550100\")\n",
+                            "description": "Communication addresses for this Participant. Address format varies by channel:\n- SMS/VOICE: E.164 phone number (such as \"+14155550100\")\n- EMAIL: Email address (such as \"user@example.com\")\n- WHATSAPP: Phone number with whatsapp prefix (such as \"whatsapp:+14155550100\")\n- RCS: Sender ID or phone number with rcs prefix (such as \"rcs:brand_acme_agent\" or \"rcs:+14155550100\")\n",
                             "items": {
                               "$ref": "#/components/schemas/conversations.v2.address"
                             }
@@ -6387,24 +6387,24 @@
                           }
                         },
                         "example": {
-                          "id": "conv_participant_00000000000000000000000001",
-                          "conversationId": "conv_conversation_00000000000000000000000001",
+                          "id": "example",
+                          "conversationId": "example",
                           "accountId": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "name": "Dana",
+                          "name": "example",
                           "type": "CUSTOMER",
-                          "profileId": "mem_profile_00000000000000000000000000",
+                          "profileId": "example",
                           "addresses": [
                             {
                               "channel": "SMS",
-                              "address": "+18005550100"
+                              "address": "+14155550100"
                             },
                             {
                               "channel": "WHATSAPP",
-                              "address": "whatsapp:+18005550100"
+                              "address": "example"
                             },
                             {
                               "channel": "RCS",
-                              "address": "rcs:+18005550100"
+                              "address": "example"
                             }
                           ],
                           "createdAt": "2023-07-01T12:00:00Z",
@@ -6417,7 +6417,7 @@
                       "properties": {
                         "key": {
                           "type": "string",
-                          "example": "participants"
+                          "example": "example"
                         },
                         "pageSize": {
                           "type": "integer"
@@ -6475,7 +6475,7 @@
                 "properties": {
                   "name": {
                     "type": "string",
-                    "example": "Dana"
+                    "example": "example"
                   },
                   "type": {
                     "type": "string",
@@ -6543,12 +6543,12 @@
                     "id": {
                       "type": "string",
                       "description": "Participant ID.",
-                      "example": "conv_participant_00000000000000000000000001"
+                      "example": "example"
                     },
                     "conversationId": {
                       "type": "string",
                       "description": "Conversation ID.",
-                      "example": "conv_conversation_00000000000000000000000001"
+                      "example": "example"
                     },
                     "accountId": {
                       "type": "string",
@@ -6559,7 +6559,7 @@
                       "type": "string",
                       "nullable": true,
                       "description": "Participant display name.",
-                      "example": "Dana S."
+                      "example": "example"
                     },
                     "type": {
                       "$ref": "#/components/schemas/conversations.v2.participant_type",
@@ -6569,11 +6569,11 @@
                     "profileId": {
                       "type": "string",
                       "description": "Profile ID. Note: This field is only resolved for `CUSTOMER` participant types, not for `HUMAN_AGENT` or `AI_AGENT` participants.",
-                      "example": "mem_profile_00000000000000000000000000"
+                      "example": "example"
                     },
                     "addresses": {
                       "type": "array",
-                      "description": "Communication addresses for this Participant. Address format varies by channel:\n- SMS/VOICE: E.164 phone number (such as \"+18005550100\")\n- EMAIL: Email address (such as \"user@example.com\")\n- WHATSAPP: Phone number with whatsapp prefix (such as \"whatsapp:+18005550100\")\n- RCS: Sender ID or phone number with rcs prefix (such as \"rcs:brand_acme_agent\" or \"rcs:+18005550100\")\n",
+                      "description": "Communication addresses for this Participant. Address format varies by channel:\n- SMS/VOICE: E.164 phone number (such as \"+14155550100\")\n- EMAIL: Email address (such as \"user@example.com\")\n- WHATSAPP: Phone number with whatsapp prefix (such as \"whatsapp:+14155550100\")\n- RCS: Sender ID or phone number with rcs prefix (such as \"rcs:brand_acme_agent\" or \"rcs:+14155550100\")\n",
                       "items": {
                         "$ref": "#/components/schemas/conversations.v2.address"
                       }
@@ -6592,24 +6592,24 @@
                     }
                   },
                   "example": {
-                    "id": "conv_participant_00000000000000000000000001",
-                    "conversationId": "conv_conversation_00000000000000000000000001",
+                    "id": "example",
+                    "conversationId": "example",
                     "accountId": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                    "name": "Dana",
+                    "name": "example",
                     "type": "CUSTOMER",
-                    "profileId": "mem_profile_00000000000000000000000000",
+                    "profileId": "example",
                     "addresses": [
                       {
                         "channel": "SMS",
-                        "address": "+18005550100"
+                        "address": "+14155550100"
                       },
                       {
                         "channel": "WHATSAPP",
-                        "address": "whatsapp:+18005550100"
+                        "address": "example"
                       },
                       {
                         "channel": "RCS",
-                        "address": "rcs:+18005550100"
+                        "address": "example"
                       }
                     ],
                     "createdAt": "2023-07-01T12:00:00Z",
@@ -6703,12 +6703,12 @@
                     "id": {
                       "type": "string",
                       "description": "Participant ID.",
-                      "example": "conv_participant_00000000000000000000000001"
+                      "example": "example"
                     },
                     "conversationId": {
                       "type": "string",
                       "description": "Conversation ID.",
-                      "example": "conv_conversation_00000000000000000000000001"
+                      "example": "example"
                     },
                     "accountId": {
                       "type": "string",
@@ -6719,7 +6719,7 @@
                       "type": "string",
                       "nullable": true,
                       "description": "Participant display name.",
-                      "example": "Dana S."
+                      "example": "example"
                     },
                     "type": {
                       "$ref": "#/components/schemas/conversations.v2.participant_type",
@@ -6729,11 +6729,11 @@
                     "profileId": {
                       "type": "string",
                       "description": "Profile ID. Note: This field is only resolved for `CUSTOMER` participant types, not for `HUMAN_AGENT` or `AI_AGENT` participants.",
-                      "example": "mem_profile_00000000000000000000000000"
+                      "example": "example"
                     },
                     "addresses": {
                       "type": "array",
-                      "description": "Communication addresses for this Participant. Address format varies by channel:\n- SMS/VOICE: E.164 phone number (such as \"+18005550100\")\n- EMAIL: Email address (such as \"user@example.com\")\n- WHATSAPP: Phone number with whatsapp prefix (such as \"whatsapp:+18005550100\")\n- RCS: Sender ID or phone number with rcs prefix (such as \"rcs:brand_acme_agent\" or \"rcs:+18005550100\")\n",
+                      "description": "Communication addresses for this Participant. Address format varies by channel:\n- SMS/VOICE: E.164 phone number (such as \"+14155550100\")\n- EMAIL: Email address (such as \"user@example.com\")\n- WHATSAPP: Phone number with whatsapp prefix (such as \"whatsapp:+14155550100\")\n- RCS: Sender ID or phone number with rcs prefix (such as \"rcs:brand_acme_agent\" or \"rcs:+14155550100\")\n",
                       "items": {
                         "$ref": "#/components/schemas/conversations.v2.address"
                       }
@@ -6752,24 +6752,24 @@
                     }
                   },
                   "example": {
-                    "id": "conv_participant_00000000000000000000000001",
-                    "conversationId": "conv_conversation_00000000000000000000000001",
+                    "id": "example",
+                    "conversationId": "example",
                     "accountId": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                    "name": "Dana",
+                    "name": "example",
                     "type": "CUSTOMER",
-                    "profileId": "mem_profile_00000000000000000000000000",
+                    "profileId": "example",
                     "addresses": [
                       {
                         "channel": "SMS",
-                        "address": "+18005550100"
+                        "address": "+14155550100"
                       },
                       {
                         "channel": "WHATSAPP",
-                        "address": "whatsapp:+18005550100"
+                        "address": "example"
                       },
                       {
                         "channel": "RCS",
-                        "address": "rcs:+18005550100"
+                        "address": "example"
                       }
                     ],
                     "createdAt": "2023-07-01T12:00:00Z",
@@ -6816,7 +6816,7 @@
                 "properties": {
                   "name": {
                     "type": "string",
-                    "example": "Dana"
+                    "example": "example"
                   },
                   "type": {
                     "type": "string",
@@ -6884,12 +6884,12 @@
                     "id": {
                       "type": "string",
                       "description": "Participant ID.",
-                      "example": "conv_participant_00000000000000000000000001"
+                      "example": "example"
                     },
                     "conversationId": {
                       "type": "string",
                       "description": "Conversation ID.",
-                      "example": "conv_conversation_00000000000000000000000001"
+                      "example": "example"
                     },
                     "accountId": {
                       "type": "string",
@@ -6900,7 +6900,7 @@
                       "type": "string",
                       "nullable": true,
                       "description": "Participant display name.",
-                      "example": "Dana S."
+                      "example": "example"
                     },
                     "type": {
                       "$ref": "#/components/schemas/conversations.v2.participant_type",
@@ -6910,11 +6910,11 @@
                     "profileId": {
                       "type": "string",
                       "description": "Profile ID. Note: This field is only resolved for `CUSTOMER` participant types, not for `HUMAN_AGENT` or `AI_AGENT` participants.",
-                      "example": "mem_profile_00000000000000000000000000"
+                      "example": "example"
                     },
                     "addresses": {
                       "type": "array",
-                      "description": "Communication addresses for this Participant. Address format varies by channel:\n- SMS/VOICE: E.164 phone number (such as \"+18005550100\")\n- EMAIL: Email address (such as \"user@example.com\")\n- WHATSAPP: Phone number with whatsapp prefix (such as \"whatsapp:+18005550100\")\n- RCS: Sender ID or phone number with rcs prefix (such as \"rcs:brand_acme_agent\" or \"rcs:+18005550100\")\n",
+                      "description": "Communication addresses for this Participant. Address format varies by channel:\n- SMS/VOICE: E.164 phone number (such as \"+14155550100\")\n- EMAIL: Email address (such as \"user@example.com\")\n- WHATSAPP: Phone number with whatsapp prefix (such as \"whatsapp:+14155550100\")\n- RCS: Sender ID or phone number with rcs prefix (such as \"rcs:brand_acme_agent\" or \"rcs:+14155550100\")\n",
                       "items": {
                         "$ref": "#/components/schemas/conversations.v2.address"
                       }
@@ -6933,24 +6933,24 @@
                     }
                   },
                   "example": {
-                    "id": "conv_participant_00000000000000000000000001",
-                    "conversationId": "conv_conversation_00000000000000000000000001",
+                    "id": "example",
+                    "conversationId": "example",
                     "accountId": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                    "name": "Dana",
+                    "name": "example",
                     "type": "CUSTOMER",
-                    "profileId": "mem_profile_00000000000000000000000000",
+                    "profileId": "example",
                     "addresses": [
                       {
                         "channel": "SMS",
-                        "address": "+18005550100"
+                        "address": "+14155550100"
                       },
                       {
                         "channel": "WHATSAPP",
-                        "address": "whatsapp:+18005550100"
+                        "address": "example"
                       },
                       {
                         "channel": "RCS",
-                        "address": "rcs:+18005550100"
+                        "address": "example"
                       }
                     ],
                     "createdAt": "2023-07-01T12:00:00Z",
@@ -7074,12 +7074,12 @@
                           "id": {
                             "type": "string",
                             "description": "Communication ID.",
-                            "example": "conv_communication_00000000000000000000000001"
+                            "example": "example"
                           },
                           "conversationId": {
                             "type": "string",
                             "description": "Conversation ID.",
-                            "example": "conv_conversation_00000000000000000000000001"
+                            "example": "example"
                           },
                           "accountId": {
                             "type": "string",
@@ -7103,13 +7103,13 @@
                           "channelId": {
                             "type": "string",
                             "description": "Channel-specific reference ID.",
-                            "example": "CA123456789"
+                            "example": "example"
                           },
                           "resourceId": {
                             "type": "string",
                             "minLength": 1,
                             "description": "External resource identifier for this Communication (e.g. MessageSid for SMS/RCS/WhatsApp, TranscriptionSid + MessageIndex for Voice). When set, used for Communication deduplication/uniqueness within a Conversation.",
-                            "example": "SM12345678901234567890123456789012"
+                            "example": "SMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                           },
                           "recipients": {
                             "type": "array",
@@ -7151,24 +7151,24 @@
                           }
                         },
                         "example": {
-                          "id": "conv_communication_00000000000000000000000001",
-                          "conversationId": "conv_conversation_00000000000000000000000001",
+                          "id": "example",
+                          "conversationId": "example",
                           "accountId": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "author": {
-                            "address": "+18005550100",
+                            "address": "+14155550100",
                             "channel": "SMS",
-                            "participantId": "conv_participant_00000000000000000000000001"
+                            "participantId": "example"
                           },
                           "content": {
                             "type": "TEXT",
-                            "text": "Hello, I need help with my order"
+                            "text": "example"
                           },
-                          "resourceId": "SM12345678901234567890123456789012",
+                          "resourceId": "SMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "recipients": [
                             {
-                              "address": "+18005550102",
+                              "address": "+14155550100",
                               "channel": "SMS",
-                              "participantId": "conv_participant_00000000000000000000000002",
+                              "participantId": "example",
                               "deliveryStatus": "DELIVERED"
                             }
                           ],
@@ -7182,7 +7182,7 @@
                       "properties": {
                         "key": {
                           "type": "string",
-                          "example": "communications"
+                          "example": "example"
                         },
                         "pageSize": {
                           "type": "integer"
@@ -7333,7 +7333,7 @@
                     "type": "string",
                     "minLength": 1,
                     "description": "External resource identifier for this Communication (e.g. MessageSid for SMS/RCS/WhatsApp, TranscriptionSid + MessageIndex for Voice). If a Communication with the same resourceId already exists in the Conversation, it is updated instead of a new one being created.",
-                    "example": "SM12345678901234567890123456789012"
+                    "example": "SMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                   },
                   "recipients": {
                     "type": "array",
@@ -7397,12 +7397,12 @@
                     "id": {
                       "type": "string",
                       "description": "Communication ID.",
-                      "example": "conv_communication_00000000000000000000000001"
+                      "example": "example"
                     },
                     "conversationId": {
                       "type": "string",
                       "description": "Conversation ID.",
-                      "example": "conv_conversation_00000000000000000000000001"
+                      "example": "example"
                     },
                     "accountId": {
                       "type": "string",
@@ -7426,13 +7426,13 @@
                     "channelId": {
                       "type": "string",
                       "description": "Channel-specific reference ID.",
-                      "example": "CA123456789"
+                      "example": "example"
                     },
                     "resourceId": {
                       "type": "string",
                       "minLength": 1,
                       "description": "External resource identifier for this Communication (e.g. MessageSid for SMS/RCS/WhatsApp, TranscriptionSid + MessageIndex for Voice). When set, used for Communication deduplication/uniqueness within a Conversation.",
-                      "example": "SM12345678901234567890123456789012"
+                      "example": "SMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                     },
                     "recipients": {
                       "type": "array",
@@ -7474,24 +7474,24 @@
                     }
                   },
                   "example": {
-                    "id": "conv_communication_00000000000000000000000001",
-                    "conversationId": "conv_conversation_00000000000000000000000001",
+                    "id": "example",
+                    "conversationId": "example",
                     "accountId": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                     "author": {
-                      "address": "+18005550100",
+                      "address": "+14155550100",
                       "channel": "SMS",
-                      "participantId": "conv_participant_00000000000000000000000001"
+                      "participantId": "example"
                     },
                     "content": {
                       "type": "TEXT",
-                      "text": "Hello, I need help with my order"
+                      "text": "example"
                     },
-                    "resourceId": "SM12345678901234567890123456789012",
+                    "resourceId": "SMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                     "recipients": [
                       {
-                        "address": "+18005550102",
+                        "address": "+14155550100",
                         "channel": "SMS",
-                        "participantId": "conv_participant_00000000000000000000000002",
+                        "participantId": "example",
                         "deliveryStatus": "DELIVERED"
                       }
                     ],
@@ -7586,12 +7586,12 @@
                     "id": {
                       "type": "string",
                       "description": "Communication ID.",
-                      "example": "conv_communication_00000000000000000000000001"
+                      "example": "example"
                     },
                     "conversationId": {
                       "type": "string",
                       "description": "Conversation ID.",
-                      "example": "conv_conversation_00000000000000000000000001"
+                      "example": "example"
                     },
                     "accountId": {
                       "type": "string",
@@ -7615,13 +7615,13 @@
                     "channelId": {
                       "type": "string",
                       "description": "Channel-specific reference ID.",
-                      "example": "CA123456789"
+                      "example": "example"
                     },
                     "resourceId": {
                       "type": "string",
                       "minLength": 1,
                       "description": "External resource identifier for this Communication (e.g. MessageSid for SMS/RCS/WhatsApp, TranscriptionSid + MessageIndex for Voice). When set, used for Communication deduplication/uniqueness within a Conversation.",
-                      "example": "SM12345678901234567890123456789012"
+                      "example": "SMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                     },
                     "recipients": {
                       "type": "array",
@@ -7663,24 +7663,24 @@
                     }
                   },
                   "example": {
-                    "id": "conv_communication_00000000000000000000000001",
-                    "conversationId": "conv_conversation_00000000000000000000000001",
+                    "id": "example",
+                    "conversationId": "example",
                     "accountId": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                     "author": {
-                      "address": "+18005550100",
+                      "address": "+14155550100",
                       "channel": "SMS",
-                      "participantId": "conv_participant_00000000000000000000000001"
+                      "participantId": "example"
                     },
                     "content": {
                       "type": "TEXT",
-                      "text": "Hello, I need help with my order"
+                      "text": "example"
                     },
-                    "resourceId": "SM12345678901234567890123456789012",
+                    "resourceId": "SMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                     "recipients": [
                       {
-                        "address": "+18005550102",
+                        "address": "+14155550100",
                         "channel": "SMS",
-                        "participantId": "conv_participant_00000000000000000000000002",
+                        "participantId": "example",
                         "deliveryStatus": "DELIVERED"
                       }
                     ],
@@ -7812,12 +7812,12 @@
                               "id": {
                                 "type": "string",
                                 "description": "Context ID.",
-                                "example": "conv_context_01k1etx3jbfx88476ccja0889a"
+                                "example": "example"
                               },
                               "conversationId": {
                                 "type": "string",
                                 "description": "Conversation ID.",
-                                "example": "conv_conversation_01k1etx3jbfx88476ccja0889c"
+                                "example": "example"
                               },
                               "accountId": {
                                 "type": "string",
@@ -7843,7 +7843,7 @@
                       "properties": {
                         "key": {
                           "type": "string",
-                          "example": "contexts"
+                          "example": "example"
                         },
                         "pageSize": {
                           "type": "integer"
@@ -7910,13 +7910,13 @@
                     "additionalProperties": true,
                     "description": "Any JSON object, with no schema enforcement. Limited to 32 KB serialized.\nClients interpret their own data.\n",
                     "example": {
-                      "operatorId": "LY00000000000000000000000000000000",
-                      "operatorType": "SENTIMENT",
-                      "trigger": "COMMUNICATION",
-                      "firstCommunicationId": "conv_communication_01k1etx3jbfx88476ccja0889b",
-                      "lastCommunicationId": "conv_communication_01k1etx3jbfx88476ccja0889d",
+                      "operatorId": "LYaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "operatorType": "example",
+                      "trigger": "example",
+                      "firstCommunicationId": "example",
+                      "lastCommunicationId": "example",
                       "result": {
-                        "label": "negative"
+                        "label": "example"
                       }
                     }
                   }
@@ -7924,13 +7924,13 @@
               },
               "example": {
                 "data": {
-                  "operatorId": "LY00000000000000000000000000000000",
-                  "operatorType": "SENTIMENT",
-                  "trigger": "COMMUNICATION",
-                  "firstCommunicationId": "conv_communication_01k1etx3jbfx88476ccja0889b",
-                  "lastCommunicationId": "conv_communication_01k1etx3jbfx88476ccja0889d",
+                  "operatorId": "LYaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                  "operatorType": "example",
+                  "trigger": "example",
+                  "firstCommunicationId": "example",
+                  "lastCommunicationId": "example",
                   "result": {
-                    "label": "negative"
+                    "label": "example"
                   }
                 }
               }
@@ -7949,12 +7949,12 @@
                     "id": {
                       "type": "string",
                       "description": "Context ID.",
-                      "example": "conv_context_01k1etx3jbfx88476ccja0889a"
+                      "example": "example"
                     },
                     "conversationId": {
                       "type": "string",
                       "description": "Conversation ID.",
-                      "example": "conv_conversation_01k1etx3jbfx88476ccja0889c"
+                      "example": "example"
                     },
                     "accountId": {
                       "type": "string",
@@ -7972,13 +7972,13 @@
                       "additionalProperties": true,
                       "description": "Any JSON object, with no schema enforcement. Limited to 32 KB serialized.\nClients interpret their own data.\n",
                       "example": {
-                        "operatorId": "LY00000000000000000000000000000000",
-                        "operatorType": "SENTIMENT",
-                        "trigger": "COMMUNICATION",
-                        "firstCommunicationId": "conv_communication_01k1etx3jbfx88476ccja0889b",
-                        "lastCommunicationId": "conv_communication_01k1etx3jbfx88476ccja0889d",
+                        "operatorId": "LYaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                        "operatorType": "example",
+                        "trigger": "example",
+                        "firstCommunicationId": "example",
+                        "lastCommunicationId": "example",
                         "result": {
-                          "label": "negative"
+                          "label": "example"
                         }
                       }
                     }
@@ -8074,12 +8074,12 @@
                     "id": {
                       "type": "string",
                       "description": "Context ID.",
-                      "example": "conv_context_01k1etx3jbfx88476ccja0889a"
+                      "example": "example"
                     },
                     "conversationId": {
                       "type": "string",
                       "description": "Conversation ID.",
-                      "example": "conv_conversation_01k1etx3jbfx88476ccja0889c"
+                      "example": "example"
                     },
                     "accountId": {
                       "type": "string",
@@ -8097,13 +8097,13 @@
                       "additionalProperties": true,
                       "description": "Any JSON object, with no schema enforcement. Limited to 32 KB serialized.\nClients interpret their own data.\n",
                       "example": {
-                        "operatorId": "LY00000000000000000000000000000000",
-                        "operatorType": "SENTIMENT",
-                        "trigger": "COMMUNICATION",
-                        "firstCommunicationId": "conv_communication_01k1etx3jbfx88476ccja0889b",
-                        "lastCommunicationId": "conv_communication_01k1etx3jbfx88476ccja0889d",
+                        "operatorId": "LYaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                        "operatorType": "example",
+                        "trigger": "example",
+                        "firstCommunicationId": "example",
+                        "lastCommunicationId": "example",
                         "result": {
-                          "label": "negative"
+                          "label": "example"
                         }
                       }
                     }
@@ -8223,7 +8223,7 @@
                     "operationId": {
                       "type": "string",
                       "description": "Unique identifier for the long-running operation.",
-                      "example": "proc_job_01h9d8r0vte3hz8tykdj329t7r"
+                      "example": "example"
                     },
                     "status": {
                       "$ref": "#/components/schemas/conversations.v2.operation_status_value",
@@ -8247,7 +8247,7 @@
                       "type": "string",
                       "format": "uri",
                       "description": "URL to poll for operation status.",
-                      "example": "https://conversations.twilio.com/v2/ControlPlane/Operations/proc_job_01h9d8r0vte3hz8tykdj329t7r"
+                      "example": "https://example.com"
                     },
                     "error": {
                       "type": "object",
@@ -8258,12 +8258,12 @@
                           "type": "string",
                           "format": "uri",
                           "description": "A URI reference that identifies the problem type.",
-                          "example": "https://www.twilio.com/docs/errors/20001"
+                          "example": "https://example.com"
                         },
                         "title": {
                           "type": "string",
                           "description": "A short, human-readable summary of the problem type.",
-                          "example": "Bad request"
+                          "example": "example"
                         },
                         "status": {
                           "type": "integer",
@@ -8273,7 +8273,7 @@
                         "detail": {
                           "type": "string",
                           "description": "A human-readable explanation specific to this occurrence.",
-                          "example": "The request was invalid."
+                          "example": "example"
                         },
                         "instance": {
                           "type": "string",
@@ -8290,18 +8290,18 @@
                       "nullable": true,
                       "description": "Named resource identifiers associated with this operation. Keys depend on the operation type:\n- config-create, config-update, config-delete: configurationId\n- conversation-delete: conversationId\n",
                       "example": {
-                        "configurationId": "cfg_configuration_01h9d8r0vte3hz8tykdj329t7r"
+                        "configurationId": "example"
                       }
                     }
                   },
                   "example": {
-                    "operationId": "proc_job_01h9d8r0vte3hz8tykdj329t7r",
+                    "operationId": "example",
                     "status": "COMPLETED",
                     "createdAt": "2025-01-15T10:30:00Z",
                     "completedAt": "2025-01-15T10:30:05Z",
-                    "statusUrl": "https://conversations.twilio.com/v2/ControlPlane/Operations/proc_job_01h9d8r0vte3hz8tykdj329t7r",
+                    "statusUrl": "https://example.com",
                     "related": {
-                      "configurationId": "cfg_configuration_01h9d8r0vte3hz8tykdj329t7r"
+                      "configurationId": "example"
                     }
                   }
                 }

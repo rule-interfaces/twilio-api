@@ -85,7 +85,7 @@
                 "value": "call_forwarding"
               },
               "fetchSimSwapAndCallForwarding": {
-                "value": "sim_swap,call_forwarding"
+                "value": "example"
               },
               "fetchLineStatusActive": {
                 "value": "line_status"
@@ -112,10 +112,10 @@
                 "value": "reassigned_number"
               },
               "fetchPhoneNumberQualityScore": {
-                "value": "phone_number_quality_score"
+                "value": "example"
               },
               "fetchPreFill": {
-                "value": "pre_fill"
+                "value": "example"
               },
               "fetchSmsPumpingRiskWithPartnerSubId": {
                 "value": "sms_pumping_risk"
@@ -139,7 +139,7 @@
           {
             "name": "FirstName",
             "in": "query",
-            "description": "User\u2019s first name. This query parameter is only used (optionally) for identity_match package requests.",
+            "description": "User’s first name. This query parameter is only used (optionally) for identity_match package requests.",
             "schema": {
               "type": "string"
             },
@@ -151,14 +151,14 @@
             },
             "examples": {
               "fetchIdentityMatch": {
-                "value": "John"
+                "value": "example"
               }
             }
           },
           {
             "name": "LastName",
             "in": "query",
-            "description": "User\u2019s last name. This query parameter is only used (optionally) for identity_match package requests.",
+            "description": "User’s last name. This query parameter is only used (optionally) for identity_match package requests.",
             "schema": {
               "type": "string"
             },
@@ -170,14 +170,14 @@
             },
             "examples": {
               "fetchIdentityMatch": {
-                "value": "Doe"
+                "value": "example"
               }
             }
           },
           {
             "name": "AddressLine1",
             "in": "query",
-            "description": "User\u2019s first address line. This query parameter is only used (optionally) for identity_match package requests.",
+            "description": "User’s first address line. This query parameter is only used (optionally) for identity_match package requests.",
             "schema": {
               "type": "string"
             },
@@ -189,14 +189,14 @@
             },
             "examples": {
               "fetchIdentityMatch": {
-                "value": "321 Main Street"
+                "value": "example"
               }
             }
           },
           {
             "name": "AddressLine2",
             "in": "query",
-            "description": "User\u2019s second address line. This query parameter is only used (optionally) for identity_match package requests.",
+            "description": "User’s second address line. This query parameter is only used (optionally) for identity_match package requests.",
             "schema": {
               "type": "string"
             },
@@ -208,14 +208,14 @@
             },
             "examples": {
               "fetchIdentityMatch": {
-                "value": "Suite 2"
+                "value": "example"
               }
             }
           },
           {
             "name": "City",
             "in": "query",
-            "description": "User\u2019s city. This query parameter is only used (optionally) for identity_match package requests.",
+            "description": "User’s city. This query parameter is only used (optionally) for identity_match package requests.",
             "schema": {
               "type": "string"
             },
@@ -227,14 +227,14 @@
             },
             "examples": {
               "fetchIdentityMatch": {
-                "value": "New York"
+                "value": "example"
               }
             }
           },
           {
             "name": "State",
             "in": "query",
-            "description": "User\u2019s country subdivision, such as state, province, or locality. This query parameter is only used (optionally) for identity_match package requests.",
+            "description": "User’s country subdivision, such as state, province, or locality. This query parameter is only used (optionally) for identity_match package requests.",
             "schema": {
               "type": "string"
             },
@@ -253,7 +253,7 @@
           {
             "name": "PostalCode",
             "in": "query",
-            "description": "User\u2019s postal zip code. This query parameter is only used (optionally) for identity_match package requests.",
+            "description": "User’s postal zip code. This query parameter is only used (optionally) for identity_match package requests.",
             "schema": {
               "type": "string"
             },
@@ -272,7 +272,7 @@
           {
             "name": "AddressCountryCode",
             "in": "query",
-            "description": "User\u2019s country, up to two characters. This query parameter is only used (optionally) for identity_match package requests.",
+            "description": "User’s country, up to two characters. This query parameter is only used (optionally) for identity_match package requests.",
             "schema": {
               "type": "string",
               "format": "iso-country-code"
@@ -292,7 +292,7 @@
           {
             "name": "NationalId",
             "in": "query",
-            "description": "User\u2019s national ID, such as SSN or Passport ID. This query parameter is only used (optionally) for identity_match package requests.",
+            "description": "User’s national ID, such as SSN or Passport ID. This query parameter is only used (optionally) for identity_match package requests.",
             "schema": {
               "type": "string"
             },
@@ -304,14 +304,14 @@
             },
             "examples": {
               "fetchIdentityMatch": {
-                "value": "YZ3456883"
+                "value": "example"
               }
             }
           },
           {
             "name": "DateOfBirth",
             "in": "query",
-            "description": "User\u2019s date of birth, in YYYYMMDD format. This query parameter is only used (optionally) for identity_match package requests.",
+            "description": "User’s date of birth, in YYYYMMDD format. This query parameter is only used (optionally) for identity_match package requests.",
             "schema": {
               "type": "string"
             },
@@ -323,7 +323,7 @@
             },
             "examples": {
               "fetchIdentityMatch": {
-                "value": "19901214"
+                "value": "(415) 555-0100"
               }
             }
           },
@@ -336,13 +336,13 @@
             },
             "examples": {
               "fetchReassignedNumberWithNumberReassigned": {
-                "value": "20201227"
+                "value": "(415) 555-0100"
               },
               "fetchReassignedNumberWithNumberNoReassigned": {
-                "value": "20190924"
+                "value": "(415) 555-0100"
               },
               "fetchReassignedNumberWithNoDataAvailable": {
-                "value": "20211224"
+                "value": "(415) 555-0100"
               }
             }
           },
@@ -355,7 +355,7 @@
             },
             "examples": {
               "fetchPreFill": {
-                "value": "VEb0ffb48bee328cf2d3c4020072cdfxxx"
+                "value": "example"
               }
             }
           },
@@ -368,7 +368,7 @@
             },
             "examples": {
               "fetchSmsPumpingRiskWithPartnerSubId": {
-                "value": "partner_sub_id_string"
+                "value": "example"
               }
             }
           }
@@ -399,14 +399,14 @@
                       "sms_pumping_risk": null,
                       "phone_number_quality_score": null,
                       "pre_fill": null,
-                      "url": "https://lookups.twilio.com/v2/PhoneNumbers/+14155550100"
+                      "url": "https://example.com"
                     }
                   },
                   "fetchInvalid": {
                     "value": {
                       "calling_country_code": null,
                       "country_code": null,
-                      "phone_number": "+14155550131",
+                      "phone_number": "+14155550100",
                       "national_format": null,
                       "valid": false,
                       "validation_errors": [
@@ -422,7 +422,7 @@
                       "sms_pumping_risk": null,
                       "phone_number_quality_score": null,
                       "pre_fill": null,
-                      "url": "https://lookups.twilio.com/v2/PhoneNumbers/+14155550131"
+                      "url": "https://example.com"
                     }
                   },
                   "fetchCallerName": {
@@ -434,8 +434,8 @@
                       "valid": true,
                       "validation_errors": null,
                       "caller_name": {
-                        "caller_name": "John Doe",
-                        "caller_type": "CONSUMER",
+                        "caller_name": "example",
+                        "caller_type": "example",
                         "error_code": null
                       },
                       "sim_swap": null,
@@ -447,25 +447,25 @@
                       "sms_pumping_risk": null,
                       "phone_number_quality_score": null,
                       "pre_fill": null,
-                      "url": "https://lookups.twilio.com/v2/PhoneNumbers/+14155550100"
+                      "url": "https://example.com"
                     }
                   },
                   "fetchSimSwap": {
                     "value": {
                       "calling_country_code": "44",
                       "country_code": "GB",
-                      "phone_number": "+447772000001",
-                      "national_format": "07772 000001",
+                      "phone_number": "+14155550100",
+                      "national_format": "(415) 555-0100",
                       "valid": true,
                       "validation_errors": null,
                       "caller_name": null,
                       "sim_swap": {
                         "last_sim_swap": {
                           "last_sim_swap_date": "2020-04-27T10:18:50Z",
-                          "swapped_period": "PT48H",
+                          "swapped_period": "example",
                           "swapped_in_period": true
                         },
-                        "carrier_name": "Vodafone UK",
+                        "carrier_name": "example",
                         "mobile_country_code": "276",
                         "mobile_network_code": "02",
                         "error_code": null
@@ -478,25 +478,25 @@
                       "sms_pumping_risk": null,
                       "phone_number_quality_score": null,
                       "pre_fill": null,
-                      "url": "https://lookups.twilio.com/v2/PhoneNumbers/+447772000001"
+                      "url": "https://example.com"
                     }
                   },
                   "fetchSimSwapWithoutLastSimSwapDate": {
                     "value": {
                       "calling_country_code": "44",
                       "country_code": "GB",
-                      "phone_number": "+447772000001",
-                      "national_format": "07772 000001",
+                      "phone_number": "+14155550100",
+                      "national_format": "(415) 555-0100",
                       "valid": true,
                       "validation_errors": null,
                       "caller_name": null,
                       "sim_swap": {
                         "last_sim_swap": {
                           "last_sim_swap_date": null,
-                          "swapped_period": "PT24H",
+                          "swapped_period": "example",
                           "swapped_in_period": true
                         },
-                        "carrier_name": "Vodafone UK",
+                        "carrier_name": "example",
                         "mobile_country_code": "276",
                         "mobile_network_code": "02",
                         "error_code": null
@@ -509,25 +509,25 @@
                       "sms_pumping_risk": null,
                       "phone_number_quality_score": null,
                       "pre_fill": null,
-                      "url": "https://lookups.twilio.com/v2/PhoneNumbers/+447772000001"
+                      "url": "https://example.com"
                     }
                   },
                   "fetchSimSwapWithFalseSwapped": {
                     "value": {
                       "calling_country_code": "44",
                       "country_code": "GB",
-                      "phone_number": "+447772000001",
-                      "national_format": "07772 000001",
+                      "phone_number": "+14155550100",
+                      "national_format": "(415) 555-0100",
                       "valid": true,
                       "validation_errors": null,
                       "caller_name": null,
                       "sim_swap": {
                         "last_sim_swap": {
                           "last_sim_swap_date": null,
-                          "swapped_period": "PT24H",
+                          "swapped_period": "example",
                           "swapped_in_period": false
                         },
-                        "carrier_name": "Vodafone UK",
+                        "carrier_name": "example",
                         "mobile_country_code": "276",
                         "mobile_network_code": "02",
                         "error_code": null
@@ -540,15 +540,15 @@
                       "sms_pumping_risk": null,
                       "phone_number_quality_score": null,
                       "pre_fill": null,
-                      "url": "https://lookups.twilio.com/v2/PhoneNumbers/+447772000001"
+                      "url": "https://example.com"
                     }
                   },
                   "fetchSimSwapWithError": {
                     "value": {
                       "calling_country_code": "1",
                       "country_code": "CA",
-                      "phone_number": "+14155550122",
-                      "national_format": "(415) 555-0122",
+                      "phone_number": "+14155550100",
+                      "national_format": "(415) 555-0100",
                       "valid": true,
                       "validation_errors": null,
                       "caller_name": null,
@@ -567,15 +567,15 @@
                       "sms_pumping_risk": null,
                       "phone_number_quality_score": null,
                       "pre_fill": null,
-                      "url": "https://lookups.twilio.com/v2/PhoneNumbers/+14155550122"
+                      "url": "https://example.com"
                     }
                   },
                   "fetchCallForwarding": {
                     "value": {
                       "calling_country_code": "44",
                       "country_code": "GB",
-                      "phone_number": "+447772000001",
-                      "national_format": "07772 000001",
+                      "phone_number": "+14155550100",
+                      "national_format": "(415) 555-0100",
                       "valid": true,
                       "validation_errors": null,
                       "caller_name": null,
@@ -591,25 +591,25 @@
                       "sms_pumping_risk": null,
                       "phone_number_quality_score": null,
                       "pre_fill": null,
-                      "url": "https://lookups.twilio.com/v2/PhoneNumbers/+447772000001"
+                      "url": "https://example.com"
                     }
                   },
                   "fetchSimSwapAndCallForwarding": {
                     "value": {
                       "calling_country_code": "44",
                       "country_code": "GB",
-                      "phone_number": "+447772000001",
-                      "national_format": "07772 000001",
+                      "phone_number": "+14155550100",
+                      "national_format": "(415) 555-0100",
                       "valid": true,
                       "validation_errors": null,
                       "caller_name": null,
                       "sim_swap": {
                         "last_sim_swap": {
                           "last_sim_swap_date": "2020-11-05T20:52:09Z",
-                          "swapped_period": "PT24H",
+                          "swapped_period": "example",
                           "swapped_in_period": true
                         },
-                        "carrier_name": "Vodafone UK",
+                        "carrier_name": "example",
                         "mobile_country_code": "276",
                         "mobile_network_code": "02",
                         "error_code": null
@@ -625,22 +625,22 @@
                       "sms_pumping_risk": null,
                       "phone_number_quality_score": null,
                       "pre_fill": null,
-                      "url": "https://lookups.twilio.com/v2/PhoneNumbers/+447772000001"
+                      "url": "https://example.com"
                     }
                   },
                   "fetchLineStatusActive": {
                     "value": {
                       "calling_country_code": "44",
                       "country_code": "GB",
-                      "phone_number": "+447772000001",
-                      "national_format": "07772 000001",
+                      "phone_number": "+14155550100",
+                      "national_format": "(415) 555-0100",
                       "valid": true,
                       "validation_errors": null,
                       "caller_name": null,
                       "sim_swap": null,
                       "call_forwarding": null,
                       "line_status": {
-                        "status": "active",
+                        "status": "example",
                         "error_code": null
                       },
                       "line_type_intelligence": null,
@@ -649,22 +649,22 @@
                       "sms_pumping_risk": null,
                       "phone_number_quality_score": null,
                       "pre_fill": null,
-                      "url": "https://lookups.twilio.com/v2/PhoneNumbers/+447772000001"
+                      "url": "https://example.com"
                     }
                   },
                   "fetchLineStatusInactive": {
                     "value": {
                       "calling_country_code": "44",
                       "country_code": "GB",
-                      "phone_number": "+447772000001",
-                      "national_format": "07772 000001",
+                      "phone_number": "+14155550100",
+                      "national_format": "(415) 555-0100",
                       "valid": true,
                       "validation_errors": null,
                       "caller_name": null,
                       "sim_swap": null,
                       "call_forwarding": null,
                       "line_status": {
-                        "status": "inactive",
+                        "status": "example",
                         "error_code": null
                       },
                       "line_type_intelligence": null,
@@ -673,7 +673,7 @@
                       "sms_pumping_risk": null,
                       "phone_number_quality_score": null,
                       "pre_fill": null,
-                      "url": "https://lookups.twilio.com/v2/PhoneNumbers/+447772000001"
+                      "url": "https://example.com"
                     }
                   },
                   "fetchLineTypeIntelligence": {
@@ -692,7 +692,7 @@
                         "error_code": null,
                         "mobile_country_code": "240",
                         "mobile_network_code": "38",
-                        "carrier_name": "Twilio - SMS/MMS-SVR",
+                        "carrier_name": "example",
                         "type": "nonFixedVoip"
                       },
                       "identity_match": null,
@@ -700,7 +700,7 @@
                       "sms_pumping_risk": null,
                       "phone_number_quality_score": null,
                       "pre_fill": null,
-                      "url": "https://lookups.twilio.com/v2/PhoneNumbers/+14155550100"
+                      "url": "https://example.com"
                     }
                   },
                   "fetchIdentityMatch": {
@@ -717,15 +717,15 @@
                       "line_status": null,
                       "line_type_intelligence": null,
                       "identity_match": {
-                        "first_name_match": "exact_match",
-                        "last_name_match": "high_partial_match",
-                        "address_lines_match": "no_match",
-                        "city_match": "no_match",
-                        "state_match": "high_partial_match",
-                        "postal_code_match": "no_data_available",
-                        "address_country_match": "exact_match",
-                        "national_id_match": "exact_match",
-                        "date_of_birth_match": "exact_match",
+                        "first_name_match": "example",
+                        "last_name_match": "example",
+                        "address_lines_match": "example",
+                        "city_match": "example",
+                        "state_match": "example",
+                        "postal_code_match": "example",
+                        "address_country_match": "example",
+                        "national_id_match": "example",
+                        "date_of_birth_match": "example",
                         "summary_score": 90,
                         "error_code": null,
                         "error_message": null
@@ -734,7 +734,7 @@
                       "sms_pumping_risk": null,
                       "phone_number_quality_score": null,
                       "pre_fill": null,
-                      "url": "https://lookups.twilio.com/v2/PhoneNumbers/+14155550100"
+                      "url": "https://example.com"
                     }
                   },
                   "fetchSmsPumpingRisk": {
@@ -753,7 +753,7 @@
                       "identity_match": null,
                       "reassigned_number": null,
                       "sms_pumping_risk": {
-                        "carrier_risk_category": "moderate",
+                        "carrier_risk_category": "example",
                         "number_blocked": false,
                         "number_blocked_date": null,
                         "number_blocked_last_3_months": null,
@@ -762,7 +762,7 @@
                       },
                       "phone_number_quality_score": null,
                       "pre_fill": null,
-                      "url": "https://lookups.twilio.com/v2/PhoneNumbers/+14155550100"
+                      "url": "https://example.com"
                     }
                   },
                   "fetchReassignedNumberWithNumberReassigned": {
@@ -780,14 +780,14 @@
                       "line_type_intelligence": null,
                       "reassigned_number": {
                         "last_verified_date": "2020-12-27",
-                        "is_number_reassigned": "yes",
+                        "is_number_reassigned": "example",
                         "error_code": null
                       },
                       "identity_match": null,
                       "sms_pumping_risk": null,
                       "phone_number_quality_score": null,
                       "pre_fill": null,
-                      "url": "https://lookups.twilio.com/v2/PhoneNumbers/+14155550100"
+                      "url": "https://example.com"
                     }
                   },
                   "fetchReassignedNumberWithNumberNoReassigned": {
@@ -806,13 +806,13 @@
                       "identity_match": null,
                       "reassigned_number": {
                         "last_verified_date": "2019-09-24",
-                        "is_number_reassigned": "no",
+                        "is_number_reassigned": "example",
                         "error_code": null
                       },
                       "sms_pumping_risk": null,
                       "phone_number_quality_score": null,
                       "pre_fill": null,
-                      "url": "https://lookups.twilio.com/v2/PhoneNumbers/+14155550100"
+                      "url": "https://example.com"
                     }
                   },
                   "fetchReassignedNumberWithNoDataAvailable": {
@@ -831,13 +831,13 @@
                       "identity_match": null,
                       "reassigned_number": {
                         "last_verified_date": "2021-12-24",
-                        "is_number_reassigned": "no_data_available",
+                        "is_number_reassigned": "example",
                         "error_code": null
                       },
                       "sms_pumping_risk": null,
                       "phone_number_quality_score": null,
                       "pre_fill": null,
-                      "url": "https://lookups.twilio.com/v2/PhoneNumbers/+14155550100"
+                      "url": "https://example.com"
                     }
                   },
                   "fetchPhoneNumberQualityScore": {
@@ -858,17 +858,17 @@
                       "sms_pumping_risk": null,
                       "phone_number_quality_score": {
                         "carrier_risk_score": 17,
-                        "carrier_risk_category": "low",
+                        "carrier_risk_category": "example",
                         "disposable_phone_risk_score": 13,
-                        "disposable_phone_risk_category": "low",
+                        "disposable_phone_risk_category": "example",
                         "quality_score": 0,
-                        "quality_category": "low",
+                        "quality_category": "example",
                         "velocity_risk_score": 0,
-                        "velocity_risk_category": "low",
+                        "velocity_risk_category": "example",
                         "error_code": null
                       },
                       "pre_fill": null,
-                      "url": "https://lookups.twilio.com/v2/PhoneNumbers/+14155550100"
+                      "url": "https://example.com"
                     }
                   },
                   "fetchPreFill": {
@@ -889,15 +889,15 @@
                       "sms_pumping_risk": null,
                       "phone_number_quality_score": null,
                       "pre_fill": {
-                        "first_name": "John",
-                        "last_name": "Doe",
-                        "address_line": "321 Main Street",
+                        "first_name": "example",
+                        "last_name": "example",
+                        "address_line": "example",
                         "country_code": "US",
                         "state": "WA",
                         "postal_code": "98117",
                         "error_code": null
                       },
-                      "url": "https://lookups.twilio.com/v2/PhoneNumbers/+14155550100"
+                      "url": "https://example.com"
                     }
                   },
                   "fetchSmsPumpingRiskWithPartnerSubId": {
@@ -916,7 +916,7 @@
                       "identity_match": null,
                       "reassigned_number": null,
                       "sms_pumping_risk": {
-                        "carrier_risk_category": "moderate",
+                        "carrier_risk_category": "example",
                         "number_blocked": false,
                         "number_blocked_date": null,
                         "number_blocked_last_3_months": null,
@@ -925,7 +925,7 @@
                       },
                       "phone_number_quality_score": null,
                       "pre_fill": null,
-                      "url": "https://lookups.twilio.com/v2/PhoneNumbers/+14155550100"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -937,21 +937,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -963,7 +963,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1007,21 +1007,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1033,7 +1033,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             }
@@ -1086,21 +1086,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1112,7 +1112,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             }
@@ -1152,21 +1152,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1178,7 +1178,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             }
@@ -1218,21 +1218,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1244,7 +1244,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             }
@@ -1328,21 +1328,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1354,7 +1354,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             }
@@ -1394,21 +1394,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1420,7 +1420,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             }
@@ -1464,21 +1464,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1490,7 +1490,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             }
@@ -1530,21 +1530,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1556,7 +1556,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             }
@@ -1596,21 +1596,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1622,7 +1622,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             }
@@ -1670,21 +1670,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1696,7 +1696,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             }
@@ -1736,21 +1736,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1762,7 +1762,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             }
@@ -1802,21 +1802,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1828,7 +1828,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             }
@@ -1868,21 +1868,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1894,7 +1894,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             }
@@ -1948,21 +1948,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1974,7 +1974,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             }
@@ -2014,21 +2014,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2040,7 +2040,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             }
@@ -2095,21 +2095,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2121,7 +2121,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             }
@@ -2161,21 +2161,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2187,7 +2187,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             }
@@ -2227,21 +2227,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2253,7 +2253,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             }
@@ -2298,21 +2298,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2324,7 +2324,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             }
@@ -2364,21 +2364,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2390,7 +2390,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             }
@@ -2442,21 +2442,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2468,7 +2468,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             }
@@ -2508,21 +2508,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2534,7 +2534,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             }
@@ -2595,7 +2595,7 @@
                     "value": {
                       "original_line_type": "fixedVoip",
                       "overridden_line_type": "nonFixedVoip",
-                      "override_reason": "Customer has provided evidence that this is a non-fixed VoIP number.",
+                      "override_reason": "example",
                       "override_timestamp": "2025-05-29T20:11:43Z",
                       "phone_number": "+14155550100"
                     }
@@ -2609,21 +2609,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2635,7 +2635,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             }
@@ -2675,21 +2675,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2701,7 +2701,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             }
@@ -2741,21 +2741,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2767,7 +2767,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             }
@@ -2817,7 +2817,7 @@
                     "value": {
                       "original_line_type": "fixedVoip",
                       "overridden_line_type": "nonFixedVoip",
-                      "override_reason": "Customer has provided evidence that this is a non-fixed VoIP number.",
+                      "override_reason": "example",
                       "override_timestamp": "2025-05-29T20:11:43Z",
                       "phone_number": "+14155550100"
                     }
@@ -2831,21 +2831,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2857,7 +2857,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             }
@@ -2897,21 +2897,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2923,7 +2923,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             }
@@ -2980,7 +2980,7 @@
                     "value": {
                       "original_line_type": "fixedVoip",
                       "overridden_line_type": "mobile",
-                      "override_reason": "Customer has provided evidence that this is a mobile number.",
+                      "override_reason": "example",
                       "override_timestamp": "2025-07-04T20:30:00Z",
                       "phone_number": "+14155550100"
                     }
@@ -2994,21 +2994,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3020,7 +3020,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             }
@@ -3060,21 +3060,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3086,7 +3086,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             }
@@ -3126,21 +3126,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3152,7 +3152,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             }
@@ -3203,21 +3203,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3229,7 +3229,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             }
@@ -3269,21 +3269,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3295,7 +3295,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             }
@@ -4243,7 +4243,7 @@
           "override_reason": {
             "type": "string",
             "description": "The reason for the override",
-            "example": "Customer has shown proof this is a mobile number"
+            "example": "example"
           },
           "override_timestamp": {
             "type": "string",

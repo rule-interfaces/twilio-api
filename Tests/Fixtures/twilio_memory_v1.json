@@ -66,7 +66,7 @@
     },
     {
       "name": "Observations",
-      "description": "Observations are small contextual text snippets automatically extracted from conversations that run through Conversation Orchestrator. They capture useful details like customer preferences, stated needs, and plans/intentions discussed in the conversation, then write that context back to the customer\u2019s profile. Observations evolve with each new conversation, updating and enhancing existing details.\n\nObservation generation is triggered when a conversation reaches the `Closed` or `Inactive` state. To adjust when conversations reach those states, update the lifecycle rules in the Conversation Orchestrator configuration.\n"
+      "description": "Observations are small contextual text snippets automatically extracted from conversations that run through Conversation Orchestrator. They capture useful details like customer preferences, stated needs, and plans/intentions discussed in the conversation, then write that context back to the customer’s profile. Observations evolve with each new conversation, updating and enhancing existing details.\n\nObservation generation is triggered when a conversation reaches the `Closed` or `Inactive` state. To adjust when conversations reach those states, update the lifecycle rules in the Conversation Orchestrator configuration.\n"
     },
     {
       "name": "ConversationSummaries",
@@ -98,7 +98,7 @@
       "delete": {
         "operationId": "DeleteProfile",
         "summary": "Delete Profile",
-        "description": "Asynchronously delete the profile permanently and all associated identifiers and traits. This operation is irreversible. Downstream caches or analytical stores may take time to reflect the deletion. Use cautiously and consider a soft\u2011delete strategy if regulatory or recovery requirements apply.",
+        "description": "Asynchronously delete the profile permanently and all associated identifiers and traits. This operation is irreversible. Downstream caches or analytical stores may take time to reflect the deletion. Use cautiously and consider a soft‑delete strategy if regulatory or recovery requirements apply.",
         "tags": [
           "Profile"
         ],
@@ -116,14 +116,14 @@
                     "message": {
                       "type": "string",
                       "maxLength": 512,
-                      "example": "Profile accepted for deletion."
+                      "example": "example"
                     }
                   }
                 },
                 "examples": {
                   "Accepted": {
                     "value": {
-                      "message": "Profile accepted for deletion."
+                      "message": "example"
                     }
                   }
                 }
@@ -247,7 +247,7 @@
                   "properties": {
                     "message": {
                       "type": "string",
-                      "example": "Trait modifications accepted for processing.",
+                      "example": "example",
                       "maxLength": 255
                     }
                   },
@@ -256,7 +256,7 @@
                 "examples": {
                   "Accepted": {
                     "value": {
-                      "message": "Trait modifications accepted for processing."
+                      "message": "example"
                     }
                   }
                 }
@@ -320,7 +320,7 @@
               },
               "example": {
                 "idType": "phone",
-                "value": "1-317-555-6789"
+                "value": "(415) 555-0100"
               }
             }
           }
@@ -337,7 +337,7 @@
                       "type": "string",
                       "maxLength": 255,
                       "description": "Identifier value after normalization that was used for the lookup.",
-                      "example": "+13175556789"
+                      "example": "+14155550100"
                     },
                     "profiles": {
                       "type": "array",
@@ -464,7 +464,7 @@
               },
               "example": {
                 "idType": "phone",
-                "value": "+13175556789"
+                "value": "+14155550100"
               }
             }
           }
@@ -483,14 +483,14 @@
                     "message": {
                       "type": "string",
                       "maxLength": 512,
-                      "example": "Identifier accepted for processing."
+                      "example": "example"
                     }
                   }
                 },
                 "examples": {
                   "Accepted": {
                     "value": {
-                      "message": "Identifier accepted for processing."
+                      "message": "example"
                     }
                   }
                 }
@@ -604,8 +604,8 @@
               },
               "example": {
                 "idType": "phone",
-                "oldValue": "+13175556789",
-                "newValue": "+13175556798"
+                "oldValue": "+14155550100",
+                "newValue": "+14155550100"
               }
             }
           }
@@ -624,14 +624,14 @@
                     "message": {
                       "type": "string",
                       "maxLength": 512,
-                      "example": "Identifier update accepted."
+                      "example": "example"
                     }
                   }
                 },
                 "examples": {
                   "Accepted": {
                     "value": {
-                      "message": "Identifier update accepted."
+                      "message": "example"
                     }
                   }
                 }
@@ -700,14 +700,14 @@
                     "message": {
                       "type": "string",
                       "maxLength": 512,
-                      "example": "Identifier removal accepted."
+                      "example": "example"
                     }
                   }
                 },
                 "examples": {
                   "Accepted": {
                     "value": {
-                      "message": "Identifier removal accepted."
+                      "message": "example"
                     }
                   }
                 }
@@ -783,8 +783,8 @@
               "examples": {
                 "Basic Query": {
                   "value": {
-                    "query": "customer satisfaction feedback",
-                    "conversationId": "conv_conversation_00000000000000000000000000",
+                    "query": "example",
+                    "conversationId": "example",
                     "communicationsLimit": 10,
                     "observationsLimit": 20,
                     "summariesLimit": 5
@@ -792,7 +792,7 @@
                 },
                 "Retrieval without Query field": {
                   "value": {
-                    "conversationId": "conv_conversation_00000000000000000000000000",
+                    "conversationId": "example",
                     "beginDate": "2025-01-15T00:00:00Z",
                     "communicationsLimit": 15,
                     "observationsLimit": 25,
@@ -824,9 +824,9 @@
                     "value": {
                       "observations": [
                         {
-                          "id": "mem_observation_00000000000000000000000001",
-                          "content": "Customer expressed satisfaction with recent product update during support call.",
-                          "source": "customer_service",
+                          "id": "example",
+                          "content": "example",
+                          "source": "example",
                           "occurredAt": "2025-01-15T10:15:30Z",
                           "createdAt": "2025-01-15T10:30:45Z",
                           "updatedAt": "2025-01-15T10:30:45Z"
@@ -844,10 +844,10 @@
                       "observations": [],
                       "summaries": [
                         {
-                          "id": "mem_summary_00000000000000000000000002",
-                          "conversationId": "conv_conversation_00000000000000000000000000",
-                          "content": "Recent conversation indicates continued billing visibility concerns; reassurance provided.",
-                          "source": "summary_operator",
+                          "id": "example",
+                          "conversationId": "example",
+                          "content": "example",
+                          "source": "example",
                           "occurredAt": "2025-01-15T16:00:00Z",
                           "createdAt": "2025-01-15T16:00:10Z",
                           "updatedAt": "2025-01-15T16:00:10Z"
@@ -855,45 +855,45 @@
                       ],
                       "communications": [
                         {
-                          "id": "conv_communication_00000000000000000000000000",
+                          "id": "example",
                           "author": {
-                            "id": "conv_participant_00000000000000000000000000",
-                            "name": "Customer",
-                            "address": "+12025551234",
+                            "id": "example",
+                            "name": "example",
+                            "address": "+14155550100",
                             "channel": "SMS"
                           },
-                          "channelId": "SM00000000000000000000000000000000",
+                          "channelId": "SMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "content": {
-                            "text": "Hey, I still can't see the new charges on my account."
+                            "text": "example"
                           },
                           "createdAt": "2025-01-15T15:58:10Z",
                           "recipients": [
                             {
-                              "id": "conv_participant_00000000000000000000000001",
-                              "name": "Agent",
-                              "address": "+12025555678",
+                              "id": "example",
+                              "name": "example",
+                              "address": "+14155550100",
                               "channel": "SMS"
                             }
                           ]
                         },
                         {
-                          "id": "conv_communication_00000000000000000000000001",
+                          "id": "example",
                           "author": {
-                            "id": "conv_participant_00000000000000000000000001",
-                            "name": "Agent",
-                            "address": "+12025555678",
+                            "id": "example",
+                            "name": "example",
+                            "address": "+14155550100",
                             "channel": "SMS"
                           },
-                          "channelId": "SM00000000000000000000000000000000",
+                          "channelId": "SMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "content": {
-                            "text": "Thanks for checking in. The billing refresh is in progress and should finish shortly."
+                            "text": "example"
                           },
                           "createdAt": "2025-01-15T15:59:05Z",
                           "recipients": [
                             {
-                              "id": "conv_participant_00000000000000000000000000",
-                              "name": "Customer",
-                              "address": "+12025551234",
+                              "id": "example",
+                              "name": "example",
+                              "address": "+14155550100",
                               "channel": "SMS"
                             }
                           ]
@@ -1019,20 +1019,20 @@
                 "example": {
                   "observations": [
                     {
-                      "id": "mem_observation_00000000000000000000000001",
-                      "content": "Customer expressed frustration with billing process during call on 2025-01-15. Mentioned difficulty understanding charges.",
-                      "source": "customer_service",
+                      "id": "example",
+                      "content": "example",
+                      "source": "example",
                       "occurredAt": "2025-01-15T14:30:00Z",
                       "createdAt": "2025-01-15T10:30:45Z",
                       "updatedAt": "2025-01-15T10:30:45Z"
                     },
                     {
-                      "id": "mem_observation_00000000000000000000000002",
+                      "id": "example",
                       "conversationIds": [
-                        "conv_conversation_00000000000000000000000000"
+                        "example"
                       ],
-                      "content": "Customer: 'I love the new feature you added.' Agent: 'Thank you for the feedback, we're glad you're enjoying it.'",
-                      "source": "chat_transcript",
+                      "content": "example",
+                      "source": "example",
                       "occurredAt": "2025-01-15T14:30:00Z",
                       "createdAt": "2025-01-15T11:15:30Z",
                       "updatedAt": "2025-01-15T11:15:30Z"
@@ -1040,7 +1040,7 @@
                   ],
                   "meta": {
                     "pageSize": 2,
-                    "nextToken": "eyJlYXN0ZXIiOiJlZ2cifQ"
+                    "nextToken": "example"
                   }
                 }
               }
@@ -1099,8 +1099,8 @@
                   "value": {
                     "observations": [
                       {
-                        "content": "Customer expressed frustration with billing process during call on 2025-01-15. Mentioned difficulty understanding charges.",
-                        "source": "customer_service",
+                        "content": "example",
+                        "source": "example",
                         "occurredAt": "2025-01-15T14:30:00Z"
                       }
                     ]
@@ -1110,16 +1110,16 @@
                   "value": {
                     "observations": [
                       {
-                        "content": "Customer expressed frustration with billing process during call on 2025-01-15. Mentioned difficulty understanding charges.",
-                        "source": "customer_service",
+                        "content": "example",
+                        "source": "example",
                         "occurredAt": "2025-01-15T14:30:00Z"
                       },
                       {
-                        "content": "Customer: 'I love the new feature you added.' Agent: 'Thank you for the feedback, we're glad you're enjoying it.'",
-                        "source": "chat_transcript",
+                        "content": "example",
+                        "source": "example",
                         "occurredAt": "2025-01-15T15:30:00Z",
                         "conversationIds": [
-                          "conv_conversation_00000000000000000000000000"
+                          "example"
                         ]
                       }
                     ]
@@ -1215,12 +1215,12 @@
                 "examples": {
                   "Conversation Observation": {
                     "value": {
-                      "id": "mem_observation_00000000000000000000000001",
-                      "content": "Customer expressed frustration with billing process during call on 2025-01-15. Mentioned difficulty understanding charges.",
-                      "source": "customer_service",
+                      "id": "example",
+                      "content": "example",
+                      "source": "example",
                       "occurredAt": "2025-01-15T14:30:00Z",
                       "conversationIds": [
-                        "conv_conversation_00000000000000000000000000"
+                        "example"
                       ],
                       "createdAt": "2025-01-15T10:30:45Z",
                       "updatedAt": "2025-01-15T10:30:45Z"
@@ -1270,22 +1270,22 @@
               "examples": {
                 "Update Content Only": {
                   "value": {
-                    "content": "Updated: Customer expressed satisfaction with recent product update during support call. Follow-up scheduled.",
-                    "source": "customer_service",
+                    "content": "example",
+                    "source": "example",
                     "occurredAt": "2025-01-15T16:00:00Z"
                   }
                 },
                 "Update Source": {
                   "value": {
-                    "content": "Customer preferences noted during interaction.",
-                    "source": "customer_service_followup",
+                    "content": "example",
+                    "source": "example",
                     "occurredAt": "2025-01-15T16:30:00Z"
                   }
                 },
                 "Update Intelligent Operator Fields": {
                   "value": {
-                    "content": "Analysis updated with improved confidence assessment.",
-                    "source": "ai_analysis",
+                    "content": "example",
+                    "source": "example",
                     "occurredAt": "2025-01-15T17:00:00Z"
                   }
                 }
@@ -1304,7 +1304,7 @@
                     "message": {
                       "type": "string",
                       "maxLength": 512,
-                      "example": "Observation update accepted"
+                      "example": "example"
                     }
                   },
                   "required": [
@@ -1358,7 +1358,7 @@
                     "message": {
                       "type": "string",
                       "maxLength": 255,
-                      "example": "Observation deletion accepted"
+                      "example": "example"
                     }
                   },
                   "required": [
@@ -1470,17 +1470,17 @@
                     "value": {
                       "revisions": [
                         {
-                          "id": "mem_observation_00000000000000000000000001",
-                          "content": "Updated: Customer expressed satisfaction with recent product update during support call. Follow-up scheduled.",
-                          "source": "customer_service",
+                          "id": "example",
+                          "content": "example",
+                          "source": "example",
                           "occurredAt": "2025-01-15T14:30:00Z",
                           "createdAt": "2025-01-15T10:30:45Z",
                           "updatedAt": "2025-01-15T14:20:15Z"
                         },
                         {
-                          "id": "mem_observation_00000000000000000000000001",
-                          "content": "Customer expressed frustration with billing process during call on 2025-01-15. Mentioned difficulty understanding charges.",
-                          "source": "customer_service",
+                          "id": "example",
+                          "content": "example",
+                          "source": "example",
                           "occurredAt": "2025-01-15T14:30:00Z",
                           "createdAt": "2025-01-15T10:30:45Z",
                           "updatedAt": "2025-01-15T10:30:45Z"
@@ -1488,7 +1488,7 @@
                       ],
                       "meta": {
                         "pageSize": 2,
-                        "nextToken": "eyJlYXN0ZXIiOiJlZ2cifQ"
+                        "nextToken": "example"
                       }
                     }
                   }
@@ -1592,19 +1592,19 @@
                 "example": {
                   "summaries": [
                     {
-                      "id": "mem_summary_00000000000000000000000001",
-                      "conversationId": "conv_conversation_00000000000000000000000000",
-                      "content": "Customer discussed billing concerns and was satisfied with the resolution provided during this conversation.",
-                      "source": "conversational_intelligence",
+                      "id": "example",
+                      "conversationId": "example",
+                      "content": "example",
+                      "source": "example",
                       "occurredAt": "2025-01-15T10:30:00Z",
                       "createdAt": "2025-01-15T10:30:45Z",
                       "updatedAt": "2025-01-15T10:30:45Z"
                     },
                     {
-                      "id": "mem_summary_00000000000000000000000002",
-                      "conversationId": "conv_conversation_00000000000000000000000000",
-                      "content": "Customer: 'I love the new feature you added.' Agent: 'Thank you for the feedback, we're glad you're enjoying it.'",
-                      "source": "summary_operator",
+                      "id": "example",
+                      "conversationId": "example",
+                      "content": "example",
+                      "source": "example",
                       "occurredAt": "2025-01-15T11:15:00Z",
                       "createdAt": "2025-01-15T11:15:30Z",
                       "updatedAt": "2025-01-15T11:15:30Z"
@@ -1612,7 +1612,7 @@
                   ],
                   "meta": {
                     "pageSize": 2,
-                    "nextToken": "eyJlYXN0ZXIiOiJlZ2cifQ"
+                    "nextToken": "example"
                   }
                 }
               }
@@ -1671,9 +1671,9 @@
                   "value": {
                     "summaries": [
                       {
-                        "conversationId": "conv_conversation_00000000000000000000000000",
-                        "content": "Customer discussed billing concerns and was satisfied with the resolution provided during this conversation.",
-                        "source": "conversational_intelligence",
+                        "conversationId": "example",
+                        "content": "example",
+                        "source": "example",
                         "occurredAt": "2025-01-15T15:00:00Z"
                       }
                     ]
@@ -1776,16 +1776,16 @@
                         "$ref": "#/components/schemas/IdentityProfileID"
                       },
                       "example": [
-                        "mem_profile_00000000000000000000000000",
-                        "mem_profile_00000000000000000000000001",
-                        "mem_profile_00000000000000000000000002",
-                        "mem_profile_00000000000000000000000003",
-                        "mem_profile_00000000000000000000000004",
-                        "mem_profile_00000000000000000000000005",
-                        "mem_profile_00000000000000000000000006",
-                        "mem_profile_00000000000000000000000007",
-                        "mem_profile_00000000000000000000000008",
-                        "mem_profile_00000000000000000000000009"
+                        "example",
+                        "example",
+                        "example",
+                        "example",
+                        "example",
+                        "example",
+                        "example",
+                        "example",
+                        "example",
+                        "example"
                       ]
                     },
                     "meta": {
@@ -1839,12 +1839,12 @@
                   "value": {
                     "traits": {
                       "Contact": {
-                        "email": "Alyssa.Mock@example.com",
-                        "phone": "+13175551234",
-                        "lastName": "Mock",
-                        "firstName": "Alyssa",
-                        "street": "123 Main St",
-                        "city": "San Francisco",
+                        "email": "user@example.com",
+                        "phone": "+14155550100",
+                        "lastName": "example",
+                        "firstName": "example",
+                        "street": "example",
+                        "city": "example",
                         "state": "CA",
                         "postalCode": "94107",
                         "country": "US"
@@ -1856,16 +1856,16 @@
                   "value": {
                     "traits": {
                       "Contact": {
-                        "phone": "+13175551234",
-                        "preferredLanguage": "en"
+                        "phone": "+14155550100",
+                        "preferredLanguage": "example"
                       },
                       "IVR": {
                         "datetime": "2023-10-05T15:39:25Z",
-                        "ivrPath": "main_menu>technical_support>password_reset",
-                        "languageSelected": "en"
+                        "ivrPath": "example",
+                        "languageSelected": "example"
                       },
                       "Support": {
-                        "disposition": "resolved"
+                        "disposition": "example"
                       }
                     }
                   }
@@ -1874,21 +1874,21 @@
                   "value": {
                     "traits": {
                       "Contact": {
-                        "phone": "+13175551234",
-                        "lastName": "Mock",
-                        "firstName": "Alyssa",
-                        "preferredLanguage": "en"
+                        "phone": "+14155550100",
+                        "lastName": "example",
+                        "firstName": "example",
+                        "preferredLanguage": "example"
                       },
                       "Account": {
                         "accountNumber": "123456"
                       },
                       "IVR": {
                         "datetime": "2023-10-05T15:39:25Z",
-                        "ivrPath": "main_menu>technical_support>password_reset>xfer_to_agent",
-                        "languageSelected": "en"
+                        "ivrPath": "example",
+                        "languageSelected": "example"
                       },
                       "Support": {
-                        "disposition": "resolved"
+                        "disposition": "example"
                       }
                     }
                   }
@@ -1911,11 +1911,11 @@
                   "properties": {
                     "id": {
                       "$ref": "#/components/schemas/ProfileID",
-                      "example": "mem_profile_00000000000000000000000000"
+                      "example": "example"
                     },
                     "message": {
                       "type": "string",
-                      "example": "Profile resolved and accepted for processing.",
+                      "example": "example",
                       "maxLength": 255
                     }
                   },
@@ -1924,8 +1924,8 @@
                 "examples": {
                   "Accepted": {
                     "value": {
-                      "message": "Profile resolved and accepted for processing.",
-                      "id": "mem_profile_00000000000000000000000000"
+                      "message": "example",
+                      "id": "example"
                     }
                   }
                 }
@@ -2003,20 +2003,20 @@
                   {
                     "traits": {
                       "Contact": {
-                        "phone": "+13175551234",
-                        "email": "Alyssa.Mock@example.com",
-                        "lastName": "Mock",
-                        "firstName": "Alyssa"
+                        "phone": "+14155550100",
+                        "email": "user@example.com",
+                        "lastName": "example",
+                        "firstName": "example"
                       }
                     }
                   },
                   {
                     "traits": {
                       "Contact": {
-                        "phone": "+13175556789",
-                        "email": "John.Doe@example.com",
-                        "lastName": "Doe",
-                        "firstName": "John"
+                        "phone": "+14155550100",
+                        "email": "user@example.com",
+                        "lastName": "example",
+                        "firstName": "example"
                       }
                     }
                   }
@@ -2047,10 +2047,10 @@
                 "examples": {
                   "Accepted": {
                     "value": {
-                      "message": "Events accepted for processing.",
-                      "operationId": "mem_profilesbulkop_00000000000000000000000000",
+                      "message": "example",
+                      "operationId": "example",
                       "createdAt": "2023-08-15T14:25:00Z",
-                      "statusUrl": "/v1/ProfileOperations/mem_profilesbulkop_00000000000000000000000000"
+                      "statusUrl": "example"
                     }
                   }
                 }
@@ -2145,7 +2145,7 @@
                       ],
                       "properties": {
                         "key": {
-                          "example": "traits"
+                          "example": "example"
                         }
                       }
                     }
@@ -2154,31 +2154,31 @@
                 },
                 "examples": {
                   "All Traits": {
-                    "summary": "All traits for a profile",
+                    "summary": "example",
                     "value": {
                       "traits": [
                         {
-                          "name": "firstName",
-                          "value": "Alyssa",
-                          "traitGroup": "Contact",
+                          "name": "example",
+                          "value": "example",
+                          "traitGroup": "example",
                           "timestamp": "2025-01-01T12:00:00Z"
                         },
                         {
-                          "name": "lastName",
-                          "value": "Mock",
-                          "traitGroup": "Contact",
+                          "name": "example",
+                          "value": "example",
+                          "traitGroup": "example",
                           "timestamp": "2025-01-01T12:00:00Z"
                         },
                         {
-                          "name": "tier",
-                          "value": "gold",
-                          "traitGroup": "Loyalty",
+                          "name": "example",
+                          "value": "example",
+                          "traitGroup": "example",
                           "timestamp": "2025-01-01T12:30:00Z"
                         },
                         {
-                          "name": "points",
+                          "name": "example",
                           "value": "1250",
-                          "traitGroup": "Loyalty",
+                          "traitGroup": "example",
                           "timestamp": "2025-01-01T12:30:00Z"
                         }
                       ],
@@ -2188,25 +2188,25 @@
                     }
                   },
                   "Filtered by TraitGroup": {
-                    "summary": "Traits filtered by traitGroups=Contact",
+                    "summary": "example",
                     "value": {
                       "traits": [
                         {
-                          "name": "firstName",
-                          "value": "Alyssa",
-                          "traitGroup": "Contact",
+                          "name": "example",
+                          "value": "example",
+                          "traitGroup": "example",
                           "timestamp": "2025-01-01T12:00:00Z"
                         },
                         {
-                          "name": "lastName",
-                          "value": "Mock",
-                          "traitGroup": "Contact",
+                          "name": "example",
+                          "value": "example",
+                          "traitGroup": "example",
                           "timestamp": "2025-01-01T12:00:00Z"
                         },
                         {
                           "name": "email",
-                          "value": "alyssa.mock@example.com",
-                          "traitGroup": "Contact",
+                          "value": "user@example.com",
+                          "traitGroup": "example",
                           "timestamp": "2025-01-01T12:00:00Z"
                         }
                       ],
@@ -2346,7 +2346,7 @@
                     "message": {
                       "type": "string",
                       "maxLength": 512,
-                      "example": "Memory Store creation accepted for processing."
+                      "example": "example"
                     },
                     "statusUrl": {
                       "type": "string",
@@ -2460,14 +2460,14 @@
                     "description": "Provides a unique and addressable name to be assigned to this Store. This name is assigned by the developer and can be used in addition to the ID. It is intended to be human-readable and unique within the account.",
                     "pattern": "^[a-zA-Z0-9-]+$",
                     "maxLength": 64,
-                    "example": "sandbox-updated"
+                    "example": "example"
                   },
                   "description": {
                     "type": "string",
                     "description": "A human readable description of this resource, up to 128 characters.",
                     "minLength": 1,
                     "maxLength": 128,
-                    "example": "Updated service for development and testing"
+                    "example": "example"
                   }
                 }
               }
@@ -2496,7 +2496,7 @@
                     "message": {
                       "type": "string",
                       "maxLength": 512,
-                      "example": "Memory Store update request accepted for processing."
+                      "example": "example"
                     },
                     "statusUrl": {
                       "type": "string",
@@ -2558,7 +2558,7 @@
                     "message": {
                       "type": "string",
                       "maxLength": 512,
-                      "example": "Memory Store deletion request accepted for processing."
+                      "example": "example"
                     },
                     "statusUrl": {
                       "type": "string",
@@ -2635,7 +2635,7 @@
                       "enforceUnique": true
                     },
                     {
-                      "idType": "whatsapp",
+                      "idType": "example",
                       "matchingAlgo": "exact",
                       "normalization": "trim",
                       "enforceUnique": true
@@ -2649,7 +2649,7 @@
                   ],
                   "matchingRules": [
                     "email",
-                    "whatsapp",
+                    "example",
                     "phone"
                   ],
                   "version": 3
@@ -2704,7 +2704,7 @@
                         "enforceUnique": true
                       },
                       {
-                        "idType": "whatsapp",
+                        "idType": "example",
                         "matchingAlgo": "exact",
                         "normalization": "trim",
                         "enforceUnique": true
@@ -2718,7 +2718,7 @@
                     ],
                     "matchingRules": [
                       "email",
-                      "whatsapp",
+                      "example",
                       "phone"
                     ]
                   }
@@ -2750,7 +2750,7 @@
                     "message": {
                       "type": "string",
                       "maxLength": 512,
-                      "example": "Identity Resolution Settings accepted for processing."
+                      "example": "example"
                     },
                     "statusUrl": {
                       "type": "string",
@@ -2851,23 +2851,23 @@
                 "example": {
                   "traitGroups": [
                     {
-                      "displayName": "Contact",
-                      "description": "Traits related to contact information.",
+                      "displayName": "example",
+                      "description": "example",
                       "traits": {
                         "email": {
                           "dataType": "STRING",
-                          "description": "User's email address"
+                          "description": "example"
                         },
                         "dob": {
                           "dataType": "STRING",
-                          "description": "User's date of birth"
+                          "description": "example"
                         }
                       },
                       "version": 1
                     }
                   ],
                   "meta": {
-                    "key": "traitGroups",
+                    "key": "example",
                     "pageSize": 1
                   }
                 }
@@ -2907,38 +2907,38 @@
               "examples": {
                 "Basic Traits": {
                   "value": {
-                    "displayName": "Contact",
-                    "description": "Traits related to contact information.",
+                    "displayName": "example",
+                    "description": "example",
                     "traits": {
                       "email": {
                         "dataType": "STRING",
-                        "description": "User's email address"
+                        "description": "example"
                       },
                       "dob": {
                         "dataType": "STRING",
-                        "description": "User's date of birth"
+                        "description": "example"
                       }
                     }
                   }
                 },
                 "All Trait Types": {
                   "value": {
-                    "displayName": "mixedTraits",
-                    "description": "Demonstrates string, number, boolean, and array traits.",
+                    "displayName": "example",
+                    "description": "example",
                     "traits": {
                       "email": {
                         "dataType": "STRING",
-                        "description": "User's email address",
+                        "description": "example",
                         "validationRule": {
                           "ruleType": "STRING",
-                          "pattern": "^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$",
+                          "pattern": "user@example.com",
                           "minLength": 5,
                           "maxLength": 254
                         }
                       },
                       "age": {
                         "dataType": "NUMBER",
-                        "description": "User's age in years",
+                        "description": "example",
                         "validationRule": {
                           "ruleType": "NUMBER",
                           "min": 0,
@@ -2947,14 +2947,14 @@
                       },
                       "isSubscribed": {
                         "dataType": "BOOLEAN",
-                        "description": "Whether user is subscribed to newsletter",
+                        "description": "example",
                         "validationRule": {
                           "ruleType": "BOOLEAN"
                         }
                       },
                       "favoriteColors": {
                         "dataType": "ARRAY",
-                        "description": "List of user's favorite colors",
+                        "description": "example",
                         "validationRule": {
                           "ruleType": "ARRAY",
                           "minItems": 1,
@@ -2966,22 +2966,22 @@
                 },
                 "With Validation Rules": {
                   "value": {
-                    "displayName": "validatedTraits",
-                    "description": "Demonstrates traits that include validation metadata.",
+                    "displayName": "example",
+                    "description": "example",
                     "traits": {
                       "email": {
                         "dataType": "STRING",
-                        "description": "User's email address",
+                        "description": "example",
                         "validationRule": {
                           "ruleType": "STRING",
-                          "pattern": "^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$",
+                          "pattern": "user@example.com",
                           "minLength": 5,
                           "maxLength": 254
                         }
                       },
                       "age": {
                         "dataType": "NUMBER",
-                        "description": "User's age in years",
+                        "description": "example",
                         "validationRule": {
                           "ruleType": "NUMBER",
                           "min": 0,
@@ -2990,14 +2990,14 @@
                       },
                       "isSubscribed": {
                         "dataType": "BOOLEAN",
-                        "description": "Whether user is subscribed to newsletter",
+                        "description": "example",
                         "validationRule": {
                           "ruleType": "BOOLEAN"
                         }
                       },
                       "favoriteColors": {
                         "dataType": "ARRAY",
-                        "description": "List of user's favorite colors",
+                        "description": "example",
                         "validationRule": {
                           "ruleType": "ARRAY",
                           "minItems": 1,
@@ -3034,7 +3034,7 @@
                     "message": {
                       "type": "string",
                       "maxLength": 512,
-                      "example": "TraitGroup creation request accepted."
+                      "example": "example"
                     },
                     "statusUrl": {
                       "type": "string",
@@ -3179,7 +3179,7 @@
                     "type": "string",
                     "maxLength": 1024,
                     "description": "Updated description of the Trait Group",
-                    "example": "Updated Trait Group contains traits related to contact information."
+                    "example": "example"
                   },
                   "traits": {
                     "type": "object",
@@ -3194,26 +3194,26 @@
               "examples": {
                 "Update Traits": {
                   "value": {
-                    "description": "Update loyalty-related traits.",
+                    "description": "example",
                     "traits": {
                       "phone": {
                         "dataType": "STRING",
-                        "description": "User's phone number"
+                        "description": "example"
                       },
                       "loyaltyPoints": {
                         "dataType": "NUMBER",
-                        "description": "User's accumulated loyalty points"
+                        "description": "example"
                       }
                     }
                   }
                 },
                 "Add and Delete Traits": {
                   "value": {
-                    "description": "Demonstrates adding and removing traits in one request.",
+                    "description": "example",
                     "traits": {
                       "addThisTrait": {
                         "dataType": "STRING",
-                        "description": "Example of trait definition being added"
+                        "description": "example"
                       },
                       "removeThisTrait": {
                         "dataType": ""
@@ -3223,21 +3223,21 @@
                 },
                 "With Validation Rules": {
                   "value": {
-                    "description": "Updates traits while enforcing validation rules.",
+                    "description": "example",
                     "traits": {
                       "phone": {
                         "dataType": "STRING",
-                        "description": "User's phone number",
+                        "description": "example",
                         "validationRule": {
                           "ruleType": "STRING",
-                          "pattern": "^\\+?[1-9]\\d{1,16}$",
+                          "pattern": "example",
                           "minLength": 10,
                           "maxLength": 17
                         }
                       },
                       "loyaltyPoints": {
                         "dataType": "NUMBER",
-                        "description": "User's accumulated loyalty points",
+                        "description": "example",
                         "validationRule": {
                           "ruleType": "NUMBER",
                           "min": 0,
@@ -3246,7 +3246,7 @@
                       },
                       "tags": {
                         "dataType": "ARRAY",
-                        "description": "User tags for segmentation",
+                        "description": "example",
                         "validationRule": {
                           "ruleType": "ARRAY",
                           "minItems": 0,
@@ -3283,7 +3283,7 @@
                     "message": {
                       "type": "string",
                       "maxLength": 512,
-                      "example": "TraitGroup update request accepted."
+                      "example": "example"
                     },
                     "statusUrl": {
                       "type": "string",
@@ -3342,7 +3342,7 @@
                     "message": {
                       "type": "string",
                       "maxLength": 512,
-                      "example": "TraitGroup deletion request accepted."
+                      "example": "example"
                     },
                     "statusUrl": {
                       "type": "string",
@@ -3427,31 +3427,31 @@
                 "example": {
                   "dataMappings": [
                     {
-                      "id": "mem_datamapping_00000000000000000000000000",
+                      "id": "example",
                       "createdAt": "2024-01-01T00:00:00Z",
                       "updatedAt": "2024-01-01T00:00:00Z",
                       "version": 1,
-                      "displayName": "crm-contacts",
-                      "description": "Syncs customer data from CRM dataset to profile traits",
+                      "displayName": "example",
+                      "description": "example",
                       "isEnabled": true,
                       "mappingTo": {
                         "type": "TRAITS",
                         "mappings": [
                           {
-                            "expression": "primary_email",
-                            "traitGroup": "Contact",
+                            "expression": "example",
+                            "traitGroup": "example",
                             "traitName": "email"
                           }
                         ]
                       },
                       "mappingFrom": {
                         "type": "DATASET_CLOUDAPP",
-                        "datasetId": "tdi_dataset_00000000000000000000000000"
+                        "datasetId": "example"
                       }
                     }
                   ],
                   "meta": {
-                    "key": "dataMappings",
+                    "key": "example",
                     "pageSize": 1
                   }
                 }
@@ -3515,7 +3515,7 @@
                     "message": {
                       "type": "string",
                       "maxLength": 512,
-                      "example": "Data mapping creation request accepted for processing."
+                      "example": "example"
                     },
                     "statusUrl": {
                       "type": "string",
@@ -3655,7 +3655,7 @@
                     "message": {
                       "type": "string",
                       "maxLength": 512,
-                      "example": "Data mapping update request accepted for processing."
+                      "example": "example"
                     },
                     "statusUrl": {
                       "type": "string",
@@ -3714,7 +3714,7 @@
                     "message": {
                       "type": "string",
                       "maxLength": 512,
-                      "example": "Data mapping deletion request accepted for processing."
+                      "example": "example"
                     },
                     "statusUrl": {
                       "type": "string",
@@ -3787,10 +3787,10 @@
                 "examples": {
                   "Summary Type": {
                     "value": {
-                      "id": "mem_summary_00000000000000000000000001",
-                      "conversationId": "conv_conversation_00000000000000000000000000",
-                      "content": "Customer discussed billing concerns and was satisfied with the resolution provided during this conversation.",
-                      "source": "conversational_intelligence",
+                      "id": "example",
+                      "conversationId": "example",
+                      "content": "example",
+                      "source": "example",
                       "occurredAt": "2025-01-15T14:30:00Z",
                       "createdAt": "2025-01-15T10:30:45Z",
                       "updatedAt": "2025-01-15T10:30:45Z"
@@ -3840,12 +3840,12 @@
               "examples": {
                 "Update content only": {
                   "value": {
-                    "content": "Updated: Customer discussed billing concerns and expressed complete satisfaction with the comprehensive resolution provided during this conversation."
+                    "content": "example"
                   }
                 },
                 "Update source and occurredAt": {
                   "value": {
-                    "source": "summary_followup",
+                    "source": "example",
                     "occurredAt": "2025-01-15T16:30:00Z"
                   }
                 }
@@ -3864,7 +3864,7 @@
                     "message": {
                       "type": "string",
                       "maxLength": 255,
-                      "example": "Conversation summary update accepted"
+                      "example": "example"
                     }
                   },
                   "required": [
@@ -3918,7 +3918,7 @@
                     "message": {
                       "type": "string",
                       "maxLength": 255,
-                      "example": "Conversation summary deletion accepted"
+                      "example": "example"
                     }
                   },
                   "required": [
@@ -4002,7 +4002,7 @@
                       ],
                       "properties": {
                         "key": {
-                          "example": "imports"
+                          "example": "example"
                         }
                       }
                     }
@@ -4011,16 +4011,16 @@
                 },
                 "examples": {
                   "All Imports": {
-                    "summary": "A page of import IDs for a store",
+                    "summary": "example",
                     "value": {
                       "imports": [
-                        "mem_import_00000000000000000000000000",
-                        "mem_import_11234567890123456789012345"
+                        "example",
+                        "example"
                       ],
                       "meta": {
-                        "key": "imports",
+                        "key": "example",
                         "pageSize": 2,
-                        "nextToken": "eyJlYXN0ZXIiOiJlZ2cifQ"
+                        "nextToken": "example"
                       }
                     }
                   }
@@ -4105,22 +4105,22 @@
                 "maxProperties": 3
               },
               "example": {
-                "filename": "profiles_import.csv",
+                "filename": "example",
                 "fileSize": 204800,
                 "columnMappings": [
                   {
-                    "columnName": "first_name",
-                    "traitGroup": "Contact",
-                    "traitName": "firstName"
+                    "columnName": "example",
+                    "traitGroup": "example",
+                    "traitName": "example"
                   },
                   {
-                    "columnName": "last_name",
-                    "traitGroup": "Contact",
-                    "traitName": "lastName"
+                    "columnName": "example",
+                    "traitGroup": "example",
+                    "traitName": "example"
                   },
                   {
-                    "columnName": "email_address",
-                    "traitGroup": "Contact",
+                    "columnName": "example",
+                    "traitGroup": "example",
                     "traitName": "email"
                   }
                 ]
@@ -4149,13 +4149,13 @@
                 },
                 "examples": {
                   "Created": {
-                    "summary": "Example created import",
+                    "summary": "example",
                     "value": {
-                      "importId": "mem_import_00000000000000000000000000",
-                      "url": "https://cell-1.us-east-1.profiles-import.s3.us-east-1.amazonaws.com/AC0001/store_0001/import_0001/profiles.csv?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA...&X-Amz-Date=20260101T000000Z&X-Amz-Expires=1800&X-Amz-SignedHeaders=host&X-Amz-Signature=abcd1234...",
-                      "operationId": "mem_csvimportop_00000000000000000000000000",
+                      "importId": "example",
+                      "url": "https://example.com",
+                      "operationId": "example",
                       "createdAt": "2023-08-15T14:25:00Z",
-                      "statusUrl": "/v1/ProfileOperations/mem_csvimportop_00000000000000000000000000"
+                      "statusUrl": "example"
                     }
                   }
                 }
@@ -4242,7 +4242,7 @@
                       "type": "string",
                       "description": "Original filename of the uploaded CSV",
                       "maxLength": 255,
-                      "example": "profiles_import.csv"
+                      "example": "example"
                     },
                     "createdAt": {
                       "type": "string",
@@ -4433,15 +4433,15 @@
         },
         "example": {
           "code": 21614,
-          "message": "The address specified in the request is not a valid phone number.",
-          "more_info": "https://www.twilio.com/docs/api/errors/21614",
+          "message": "example",
+          "more_info": "https://example.com",
           "status": 400
         }
       },
       "IdentityProfileID": {
         "type": "string",
         "pattern": "^mem_profile_[0-7][0-9a-z]{25}$",
-        "example": "mem_profile_00000000000000000000000000",
+        "example": "example",
         "description": "The canonical profile ID."
       },
       "IdentityProfilesMeta": {
@@ -4453,7 +4453,7 @@
             "nullable": false,
             "maxLength": 64,
             "description": "The key of the list property contains the actual data items.\nThis enables programmatic iteration over paginated results.\n",
-            "example": "profiles"
+            "example": "example"
           },
           "pageSize": {
             "type": "integer",
@@ -4461,12 +4461,12 @@
           },
           "nextToken": {
             "type": "string",
-            "example": "eyJlYXN0ZXIiOiJlZ2cifQ",
+            "example": "example",
             "maxLength": 4096
           },
           "previousToken": {
             "type": "string",
-            "example": "eyJlYXN0ZXIiOiJlZ2cifQ",
+            "example": "example",
             "maxLength": 4096
           }
         }
@@ -4491,7 +4491,7 @@
             "type": "string",
             "description": "Raw value captured for the identifier. The service may normalize this value according to the `normalization` rule defined in the identifier settings before storage or matching (for example E.164 formatting for phone numbers).",
             "maxLength": 255,
-            "example": "+13175556789"
+            "example": "+14155550100"
           }
         }
       },
@@ -4520,8 +4520,8 @@
               "maxLength": 255
             },
             "example": [
-              "primary@example.com",
-              "backup@example.com"
+              "user@example.com",
+              "user@example.com"
             ]
           }
         }
@@ -4546,13 +4546,13 @@
             "type": "string",
             "description": "Existing stored value to replace.",
             "maxLength": 255,
-            "example": "+13175556789"
+            "example": "+14155550100"
           },
           "newValue": {
             "type": "string",
             "description": "New value to store for the identifier. Normalization rules from the corresponding identifier settings apply.",
             "maxLength": 255,
-            "example": "+13175556798"
+            "example": "+14155550100"
           }
         }
       },
@@ -4560,19 +4560,19 @@
         "type": "string",
         "description": "A unique identifier for the observation using Twilio Type ID (TTID) format.",
         "pattern": "^mem_observation_[0-7][0-9a-z]{25}$",
-        "example": "mem_observation_00000000000000000000000000"
+        "example": "example"
       },
       "SummaryID": {
         "type": "string",
         "description": "A unique identifier for the summary using Twilio Type ID (TTID) format.",
         "pattern": "^mem_summary_[0-7][0-9a-z]{25}$",
-        "example": "mem_summary_00000000000000000000000000"
+        "example": "example"
       },
       "ConversationID": {
         "type": "string",
         "description": "A unique identifier for the conversation using Twilio Type ID (TTID) format.",
         "pattern": "^conv_conversation_[0-7][0-9a-z]{25}$",
-        "example": "conv_conversation_00000000000000000000000000"
+        "example": "example"
       },
       "ObservationCore": {
         "type": "object",
@@ -4583,7 +4583,7 @@
             "description": "The main content of the observation.",
             "minLength": 1,
             "maxLength": 4096,
-            "example": "Customer expressed satisfaction with recent product update during support call."
+            "example": "example"
           },
           "occurredAt": {
             "type": "string",
@@ -4597,7 +4597,7 @@
             "minLength": 1,
             "maxLength": 100,
             "pattern": "^[a-zA-Z0-9 _./-]+$",
-            "example": "conversational-intelligence"
+            "example": "example"
           },
           "conversationIds": {
             "type": "array",
@@ -4623,7 +4623,7 @@
             "description": "The main content of the observation.",
             "minLength": 1,
             "maxLength": 4096,
-            "example": "Customer expressed satisfaction with recent product update during support call."
+            "example": "example"
           },
           "occurredAt": {
             "type": "string",
@@ -4637,7 +4637,7 @@
             "minLength": 1,
             "maxLength": 100,
             "pattern": "^[a-zA-Z0-9 _./-]+$",
-            "example": "conversational-intelligence"
+            "example": "example"
           },
           "conversationIds": {
             "type": "array",
@@ -4678,14 +4678,14 @@
             "description": "The source system that generated the summary. Allows letters, numbers, spaces, periods, underscores, hyphens, and forward slashes.",
             "maxLength": 100,
             "pattern": "^[a-zA-Z0-9 _./-]+$",
-            "example": "conversations"
+            "example": "example"
           },
           "content": {
             "type": "string",
             "description": "The main content of the summary.",
             "minLength": 1,
             "maxLength": 4096,
-            "example": "Customer discussed billing concerns and was satisfied with the resolution provided during this conversation."
+            "example": "example"
           },
           "occurredAt": {
             "type": "string",
@@ -4712,14 +4712,14 @@
             "description": "The source system that generated the summary. Allows letters, numbers, spaces, periods, underscores, hyphens, and forward slashes.",
             "maxLength": 100,
             "pattern": "^[a-zA-Z0-9 _./-]+$",
-            "example": "conversations"
+            "example": "example"
           },
           "content": {
             "type": "string",
             "description": "The main content of the summary.",
             "minLength": 1,
             "maxLength": 4096,
-            "example": "Customer discussed billing concerns and was satisfied with the resolution provided during this conversation."
+            "example": "example"
           },
           "occurredAt": {
             "type": "string",
@@ -4768,7 +4768,7 @@
             "type": "string",
             "description": "Participant identifier.",
             "pattern": "^conv_participant_[0-7][0-9a-z]{25}$",
-            "example": "conv_participant_00000000000000000000000000"
+            "example": "example"
           },
           "name": {
             "type": "string",
@@ -4782,13 +4782,13 @@
           "profileId": {
             "type": "string",
             "pattern": "^mem_profile_[0-7][0-9a-z]{25}$",
-            "example": "mem_profile_00000000000000000000000000",
+            "example": "example",
             "description": "The canonical profile ID."
           },
           "address": {
             "type": "string",
             "description": "Address of the Participant (e.g., phone number, email address)",
-            "example": "+12025551234",
+            "example": "+14155550100",
             "maxLength": 254
           },
           "channel": {
@@ -4826,7 +4826,7 @@
             "type": "string",
             "description": "Primary text content (optional).",
             "maxLength": 8388608,
-            "example": "Hello, I need help with my account"
+            "example": "example"
           }
         }
       },
@@ -4838,13 +4838,13 @@
             "type": "string",
             "description": "Unique communication identifier.",
             "pattern": "^conv_communication_[0-7][0-9a-z]{25}$",
-            "example": "conv_communication_00000000000000000000000000"
+            "example": "example"
           },
           "channelId": {
             "type": "string",
             "maxLength": 256,
             "description": "Channel-specific ID (optional).",
-            "example": "SM00000000000000000000000000000000"
+            "example": "SMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
           },
           "content": {
             "$ref": "#/components/schemas/CommunicationContent"
@@ -4875,7 +4875,7 @@
                   "type": "string",
                   "description": "Participant identifier.",
                   "pattern": "^conv_participant_[0-7][0-9a-z]{25}$",
-                  "example": "conv_participant_00000000000000000000000000"
+                  "example": "example"
                 },
                 "name": {
                   "type": "string",
@@ -4889,13 +4889,13 @@
                 "profileId": {
                   "type": "string",
                   "pattern": "^mem_profile_[0-7][0-9a-z]{25}$",
-                  "example": "mem_profile_00000000000000000000000000",
+                  "example": "example",
                   "description": "The canonical profile ID."
                 },
                 "address": {
                   "type": "string",
                   "description": "Address of the Participant (e.g., phone number, email address)",
-                  "example": "+12025551234",
+                  "example": "+14155550100",
                   "maxLength": 254
                 },
                 "channel": {
@@ -4953,7 +4953,7 @@
             "description": "Hybrid search query for finding relevant memories. Omit to use query expansion to generate query from previous 10 communications in conversation.",
             "minLength": 0,
             "maxLength": 1024,
-            "example": "customer satisfaction feedback"
+            "example": "example"
           },
           "beginDate": {
             "type": "string",
@@ -5063,7 +5063,7 @@
             "nullable": false,
             "maxLength": 64,
             "description": "The key of the list property contains the actual data items.\nThis enables programmatic iteration over paginated results.\n",
-            "example": "observations"
+            "example": "example"
           },
           "pageSize": {
             "type": "integer",
@@ -5075,13 +5075,13 @@
             "type": "string",
             "minLength": 1,
             "maxLength": 4096,
-            "example": "eyJlYXN0ZXIiOiJlZ2cifQ"
+            "example": "example"
           },
           "previousToken": {
             "type": "string",
             "minLength": 1,
             "maxLength": 4096,
-            "example": "eyJlYXN0ZXIiOiJlZ2cifQ"
+            "example": "example"
           }
         }
       },
@@ -5113,7 +5113,7 @@
             "description": "Confirmation message for the operation.",
             "minLength": 1,
             "maxLength": 255,
-            "example": "Observations creation accepted"
+            "example": "example"
           }
         },
         "required": [
@@ -5148,7 +5148,7 @@
             "description": "Confirmation message for the operation.",
             "minLength": 1,
             "maxLength": 255,
-            "example": "Summaries creation accepted"
+            "example": "example"
           }
         },
         "required": [
@@ -5164,7 +5164,7 @@
             "nullable": false,
             "maxLength": 64,
             "description": "The key of the list property contains the actual data items.\nThis enables programmatic iteration over paginated results.\n",
-            "example": "profiles"
+            "example": "example"
           },
           "pageSize": {
             "type": "integer",
@@ -5172,12 +5172,12 @@
           },
           "nextToken": {
             "type": "string",
-            "example": "eyJlYXN0ZXIiOiJlZ2cifQ",
+            "example": "example",
             "maxLength": 4096
           },
           "previousToken": {
             "type": "string",
-            "example": "eyJlYXN0ZXIiOiJlZ2cifQ",
+            "example": "example",
             "maxLength": 4096
           }
         }
@@ -5185,7 +5185,7 @@
       "ProfileID": {
         "type": "string",
         "pattern": "^mem_profile_[0-7][0-9a-z]{25}$",
-        "example": "mem_profile_00000000000000000000000000",
+        "example": "example",
         "description": "The canonical profile ID."
       },
       "TraitValue": {
@@ -5205,7 +5205,7 @@
           "name": {
             "type": "string",
             "description": "The name of the trait.",
-            "example": "firstName",
+            "example": "example",
             "maxLength": 64
           },
           "value": {
@@ -5214,7 +5214,7 @@
           "traitGroup": {
             "type": "string",
             "description": "The trait group name to which this trait belongs.",
-            "example": "Contact",
+            "example": "example",
             "maxLength": 64
           },
           "timestamp": {
@@ -5228,7 +5228,7 @@
             "description": "Caller-set, descriptive, untrusted provenance metadata. Must follow the {company}/{product}/{version}/* convention. \"twilio\" is a reserved company name, only usable by authenticated internal callers.",
             "maxLength": 128,
             "pattern": "^[a-z0-9-]+/[a-z0-9-]+/v[0-9]{1,2}(/[a-z0-9-_]+)*$",
-            "example": "twilio/inferred-traits/v0"
+            "example": "example"
           }
         }
       },
@@ -5238,12 +5238,12 @@
         "maxProperties": 50,
         "example": {
           "Contact": {
-            "email": "Alyssa.Mock@example.com",
-            "phone": "+13175551234",
-            "lastName": "Mock",
-            "firstName": "Alyssa",
-            "street": "123 Main St",
-            "city": "San Francisco",
+            "email": "user@example.com",
+            "phone": "+14155550100",
+            "lastName": "example",
+            "firstName": "example",
+            "street": "example",
+            "city": "example",
             "state": "CA",
             "postalCode": "94107",
             "country": "US"
@@ -5299,7 +5299,7 @@
       "ImportID": {
         "type": "string",
         "pattern": "^mem_import_[0-7][0-9a-z]{25}$",
-        "example": "mem_import_00000000000000000000000000",
+        "example": "example",
         "description": "The import operation ID."
       },
       "ColumnMappingItem": {
@@ -5315,19 +5315,19 @@
           "columnName": {
             "type": "string",
             "description": "The name of the column in the CSV header",
-            "example": "first_name",
+            "example": "example",
             "maxLength": 64
           },
           "traitGroup": {
             "type": "string",
             "description": "The trait group to which this trait belongs",
-            "example": "Contact",
+            "example": "example",
             "maxLength": 64
           },
           "traitName": {
             "type": "string",
             "description": "The name of the trait in the trait group",
-            "example": "firstName",
+            "example": "example",
             "maxLength": 64
           }
         },
@@ -5341,14 +5341,14 @@
             "description": "Provides a unique and addressable name to be assigned to this Store. This name is assigned by the developer and can be used in addition to the ID. It is intended to be human-readable and unique within the account.",
             "pattern": "^[a-zA-Z0-9-]+$",
             "maxLength": 64,
-            "example": "sandbox"
+            "example": "example"
           },
           "description": {
             "type": "string",
             "description": "A human readable description of this resource, up to 128 characters.",
             "minLength": 1,
             "maxLength": 128,
-            "example": "A testing ground for development, training, and experimentation without affecting live user data"
+            "example": "example"
           }
         },
         "required": [
@@ -5363,14 +5363,14 @@
             "description": "Provides a unique and addressable name to be assigned to this Store. This name is assigned by the developer and can be used in addition to the ID. It is intended to be human-readable and unique within the account.",
             "pattern": "^[a-zA-Z0-9-]+$",
             "maxLength": 64,
-            "example": "sandbox"
+            "example": "example"
           },
           "description": {
             "type": "string",
             "description": "A human readable description of this resource, up to 128 characters.",
             "minLength": 1,
             "maxLength": 128,
-            "example": "A testing ground for development, training, and experimentation without affecting live user data"
+            "example": "example"
           }
         },
         "required": [
@@ -5385,20 +5385,20 @@
             "description": "Provides a unique and addressable name to be assigned to this Store. This name is assigned by the developer and can be used in addition to the ID. It is intended to be human-readable and unique within the account.",
             "pattern": "^[a-zA-Z0-9-]+$",
             "maxLength": 64,
-            "example": "sandbox"
+            "example": "example"
           },
           "description": {
             "type": "string",
             "description": "A human readable description of this resource, up to 128 characters.",
             "minLength": 1,
             "maxLength": 128,
-            "example": "A testing ground for development, training, and experimentation without affecting live user data"
+            "example": "example"
           },
           "id": {
             "type": "string",
             "description": "The unique identifier for the Memory Store",
             "pattern": "^mem_(store|service)_[0-7][0-9a-z]{25}$",
-            "example": "mem_store_00000000000000000000000000"
+            "example": "example"
           },
           "status": {
             "type": "string",
@@ -5453,10 +5453,10 @@
             },
             "description": "List of Memory Store IDs associated with the Twilio account.",
             "example": [
-              "mem_store_0123456789abcdefghijklmnop",
-              "mem_store_1123456789abcdefghijklmnop",
-              "mem_store_2123456789abcdefghijklmnop",
-              "mem_store_3123456789abcdefghijklmnop"
+              "example",
+              "example",
+              "example",
+              "example"
             ]
           },
           "meta": {
@@ -5487,7 +5487,7 @@
             "maxItems": 15,
             "example": [
               "email",
-              "whatsapp",
+              "example",
               "phone"
             ],
             "description": "Priority list of identifiers to locate profiles to apply new data to, or for determining if two existing profiles should merge. \n\nIndividual rules are evaluated with `OR` logic between them, meaning that satisfying any single rule will trigger a match. Each rule is a single identifier type; compound rules are not supported.\n\nRules are evaluated in order.\n- If no rule matches against existing profiles, a new profile will be created. \n- If a rule matches to a single existing profile, the profile will be updated. \n- If a rule matches to multiple existing profiles, those existing profiles will be merged.",
@@ -5517,7 +5517,7 @@
             "maxItems": 15,
             "example": [
               "email",
-              "whatsapp",
+              "example",
               "phone"
             ],
             "description": "Priority list of identifiers to locate profiles to apply new data to, or for determining if two existing profiles should merge. \n\nIndividual rules are evaluated with `OR` logic between them, meaning that satisfying any single rule will trigger a match. Each rule is a single identifier type; compound rules are not supported.\n\nRules are evaluated in order.\n- If no rule matches against existing profiles, a new profile will be created. \n- If a rule matches to a single existing profile, the profile will be updated. \n- If a rule matches to multiple existing profiles, those existing profiles will be merged.",
@@ -5617,13 +5617,13 @@
             "minLength": 1,
             "maxLength": 64,
             "pattern": "^[a-zA-Z0-9_\\-\\.]+$",
-            "example": "Contact"
+            "example": "example"
           },
           "description": {
             "type": "string",
             "maxLength": 1024,
             "description": "description of the Trait Group",
-            "example": "This Trait Group contains traits related to contact information."
+            "example": "example"
           },
           "traits": {
             "type": "object",
@@ -5650,7 +5650,7 @@
                   "type": "string",
                   "maxLength": 1024,
                   "description": "Description of the Trait, providing additional context or information.",
-                  "example": "The user's primary email address"
+                  "example": "example"
                 },
                 "validationRule": {
                   "$ref": "#/components/schemas/ValidationRule"
@@ -5670,11 +5670,11 @@
             "example": {
               "email": {
                 "dataType": "STRING",
-                "description": "User's email address"
+                "description": "example"
               },
               "dob": {
                 "dataType": "STRING",
-                "description": "User's date of birth"
+                "description": "example"
               }
             }
           }
@@ -5692,13 +5692,13 @@
             "minLength": 1,
             "maxLength": 64,
             "pattern": "^[a-zA-Z0-9_\\-\\.]+$",
-            "example": "Contact"
+            "example": "example"
           },
           "description": {
             "type": "string",
             "maxLength": 1024,
             "description": "description of the Trait Group",
-            "example": "This Trait Group contains traits related to contact information."
+            "example": "example"
           },
           "traits": {
             "type": "object",
@@ -5725,7 +5725,7 @@
                   "type": "string",
                   "maxLength": 1024,
                   "description": "Description of the Trait, providing additional context or information.",
-                  "example": "The user's primary email address"
+                  "example": "example"
                 },
                 "validationRule": {
                   "$ref": "#/components/schemas/ValidationRule"
@@ -5745,11 +5745,11 @@
             "example": {
               "email": {
                 "dataType": "STRING",
-                "description": "User's email address"
+                "description": "example"
               },
               "dob": {
                 "dataType": "STRING",
-                "description": "User's date of birth"
+                "description": "example"
               }
             }
           },
@@ -5776,13 +5776,13 @@
             "minLength": 1,
             "maxLength": 64,
             "pattern": "^[a-zA-Z0-9_\\-\\.]+$",
-            "example": "Contact"
+            "example": "example"
           },
           "description": {
             "type": "string",
             "maxLength": 1024,
             "description": "description of the Trait Group",
-            "example": "This Trait Group contains traits related to contact information."
+            "example": "example"
           },
           "traits": {
             "type": "object",
@@ -5809,7 +5809,7 @@
                   "type": "string",
                   "maxLength": 1024,
                   "description": "Description of the Trait, providing additional context or information.",
-                  "example": "The user's primary email address"
+                  "example": "example"
                 },
                 "validationRule": {
                   "$ref": "#/components/schemas/ValidationRule"
@@ -5829,11 +5829,11 @@
             "example": {
               "email": {
                 "dataType": "STRING",
-                "description": "User's email address"
+                "description": "example"
               },
               "dob": {
                 "dataType": "STRING",
-                "description": "User's date of birth"
+                "description": "example"
               }
             }
           }
@@ -5863,7 +5863,7 @@
             "type": "string",
             "maxLength": 1024,
             "description": "Description of the Trait, providing additional context or information.",
-            "example": "The user's primary email address"
+            "example": "example"
           },
           "validationRule": {
             "$ref": "#/components/schemas/ValidationRule"
@@ -6022,12 +6022,12 @@
           "nextToken": {
             "type": "string",
             "maxLength": 4096,
-            "example": "eyJlYXN0ZXIiOiJlZ2cifQ"
+            "example": "example"
           },
           "previousToken": {
             "type": "string",
             "maxLength": 4096,
-            "example": "eyJlYXN0ZXIiOiJlZ2cifQ"
+            "example": "example"
           }
         }
       },
@@ -6065,7 +6065,7 @@
         },
         "example": {
           "type": "DATASET_WAREHOUSE",
-          "datasetId": "tdi_dataset_00000000000000000000000000"
+          "datasetId": "example"
         }
       },
       "DataMappingToTypes": {
@@ -6086,8 +6086,8 @@
           "type": "TRAITS",
           "mappings": [
             {
-              "expression": "primary_email",
-              "traitGroup": "Contact",
+              "expression": "example",
+              "traitGroup": "example",
               "traitName": "email"
             }
           ]
@@ -6132,7 +6132,7 @@
             "description": "The expression identifying the field/column in the source.",
             "minLength": 1,
             "maxLength": 256,
-            "example": "primary_email"
+            "example": "example"
           },
           "traitGroup": {
             "type": "string",
@@ -6140,7 +6140,7 @@
             "minLength": 1,
             "maxLength": 64,
             "pattern": "^[a-zA-Z0-9_\\-\\.]+$",
-            "example": "Contact"
+            "example": "example"
           },
           "traitName": {
             "type": "string",
@@ -6163,7 +6163,7 @@
         "pattern": "^[a-zA-Z][a-zA-Z0-9-.]*$",
         "minLength": 1,
         "maxLength": 64,
-        "example": "crm-contacts"
+        "example": "example"
       },
       "DataMappingCore": {
         "type": "object",
@@ -6177,7 +6177,7 @@
             "description": "A human readable description of this resource, up to 512 characters.",
             "minLength": 1,
             "maxLength": 512,
-            "example": "Syncs customer data from CRM dataset to profile traits"
+            "example": "example"
           },
           "isEnabled": {
             "type": "boolean",
@@ -6202,7 +6202,7 @@
             "description": "A human readable description of this resource, up to 512 characters.",
             "minLength": 1,
             "maxLength": 512,
-            "example": "Syncs customer data from CRM dataset to profile traits"
+            "example": "example"
           },
           "isEnabled": {
             "type": "boolean",
@@ -6234,7 +6234,7 @@
             "description": "A human readable description of this resource, up to 512 characters.",
             "minLength": 1,
             "maxLength": 512,
-            "example": "Syncs customer data from CRM dataset to profile traits"
+            "example": "example"
           },
           "isEnabled": {
             "type": "boolean",
@@ -6252,7 +6252,7 @@
             "type": "string",
             "description": "The unique identifier for the data mapping.",
             "pattern": "^mem_datamapping_[0-7][0-9a-z]{25}$",
-            "example": "mem_datamapping_00000000000000000000000000"
+            "example": "example"
           },
           "createdAt": {
             "type": "string",
@@ -6309,7 +6309,7 @@
             "description": "The main content of the observation.",
             "minLength": 1,
             "maxLength": 4096,
-            "example": "Customer expressed satisfaction with recent product update during support call."
+            "example": "example"
           },
           "occurredAt": {
             "type": "string",
@@ -6323,7 +6323,7 @@
             "minLength": 1,
             "maxLength": 100,
             "pattern": "^[a-zA-Z0-9 _./-]+$",
-            "example": "conversational-intelligence"
+            "example": "example"
           },
           "conversationIds": {
             "type": "array",
@@ -6375,14 +6375,14 @@
             "description": "The source system that generated the summary. Allows letters, numbers, spaces, periods, underscores, hyphens, and forward slashes.",
             "maxLength": 100,
             "pattern": "^[a-zA-Z0-9 _./-]+$",
-            "example": "conversations"
+            "example": "example"
           },
           "content": {
             "type": "string",
             "description": "The main content of the summary.",
             "minLength": 1,
             "maxLength": 4096,
-            "example": "Customer discussed billing concerns and was satisfied with the resolution provided during this conversation."
+            "example": "example"
           },
           "occurredAt": {
             "type": "string",
@@ -6435,14 +6435,14 @@
             "description": "The source system that generated the summary. Allows letters, numbers, spaces, periods, underscores, hyphens, and forward slashes.",
             "maxLength": 100,
             "pattern": "^[a-zA-Z0-9 _./-]+$",
-            "example": "conversations"
+            "example": "example"
           },
           "content": {
             "type": "string",
             "description": "The main content of the summary.",
             "minLength": 1,
             "maxLength": 4096,
-            "example": "Customer discussed billing concerns and was satisfied with the resolution provided during this conversation."
+            "example": "example"
           },
           "occurredAt": {
             "type": "string",
@@ -6574,7 +6574,7 @@
             "description": "The main content of the observation.",
             "minLength": 1,
             "maxLength": 4096,
-            "example": "Customer expressed satisfaction with recent product update during support call."
+            "example": "example"
           },
           "occurredAt": {
             "type": "string",
@@ -6588,7 +6588,7 @@
             "minLength": 1,
             "maxLength": 100,
             "pattern": "^[a-zA-Z0-9 _./-]+$",
-            "example": "conversational-intelligence"
+            "example": "example"
           },
           "conversationIds": {
             "type": "array",
@@ -6608,7 +6608,7 @@
             "description": "The main content of the observation.",
             "minLength": 1,
             "maxLength": 4096,
-            "example": "Customer expressed satisfaction with recent product update during support call."
+            "example": "example"
           },
           "occurredAt": {
             "type": "string",
@@ -6622,7 +6622,7 @@
             "minLength": 1,
             "maxLength": 100,
             "pattern": "^[a-zA-Z0-9 _./-]+$",
-            "example": "conversational-intelligence"
+            "example": "example"
           },
           "conversationIds": {
             "type": "array",
@@ -6712,12 +6712,12 @@
           "mappings": [
             {
               "mapping": {
-                "expression": "primary_email",
-                "traitGroup": "Contact",
+                "expression": "example",
+                "traitGroup": "example",
                 "traitName": "email"
               },
               "confidence": 1,
-              "rationale": "Column 'primary_email' is a direct match for the email trait."
+              "rationale": "example"
             }
           ]
         }
@@ -6771,7 +6771,7 @@
             "description": "A concise explanation of why the source field was matched to this trait.",
             "minLength": 1,
             "maxLength": 512,
-            "example": "Column 'primary_email' is a direct match for the email trait."
+            "example": "example"
           }
         },
         "required": [
@@ -6789,7 +6789,7 @@
             "type": "string",
             "description": "The unique identifier for this suggestion.",
             "pattern": "^mem_mapsuggestion_[0-7][0-9a-z]{25}$",
-            "example": "mem_mapsuggestion_00000000000000000000000000"
+            "example": "example"
           },
           "mappingFrom": {
             "$ref": "#/components/schemas/DataMappingFromTypes"
@@ -6859,10 +6859,10 @@
               "maxLength": 256
             },
             "example": [
-              "first_name",
-              "last_name",
+              "example",
+              "example",
               "email",
-              "favorite_color"
+              "example"
             ]
           }
         },
@@ -6888,7 +6888,7 @@
             "type": "string",
             "description": "The unique identifier of the TDI dataset to connect.",
             "pattern": "^tdi_dataset_[0-7][0-9a-z]{25}$",
-            "example": "tdi_dataset_00000000000000000000000000"
+            "example": "example"
           }
         },
         "required": [
@@ -6913,7 +6913,7 @@
             "type": "string",
             "description": "The unique identifier of the TDI dataset to connect.",
             "pattern": "^tdi_dataset_[0-7][0-9a-z]{25}$",
-            "example": "tdi_dataset_00000000000000000000000000"
+            "example": "example"
           }
         },
         "required": [
@@ -6932,7 +6932,7 @@
             "minLength": 1,
             "maxLength": 64,
             "pattern": "^[a-zA-Z0-9_\\-\\.]+$",
-            "example": "Contact"
+            "example": "example"
           },
           "traitName": {
             "type": "string",
@@ -6947,7 +6947,7 @@
             "description": "Free-text guidance telling the extractor how to infer this trait.",
             "minLength": 1,
             "maxLength": 1024,
-            "example": "Only set this when the customer states the value explicitly."
+            "example": "example"
           }
         },
         "required": [
@@ -6961,7 +6961,7 @@
         "minLength": 1,
         "maxLength": 64,
         "pattern": "^[a-zA-Z][a-zA-Z0-9\\-.]*$",
-        "example": "retail-support-traits"
+        "example": "example"
       },
       "TraitExtractionStrategyCore": {
         "type": "object",
@@ -6971,7 +6971,7 @@
             "type": "string",
             "description": "A human readable description of this strategy. May be empty.",
             "maxLength": 1024,
-            "example": "Traits inferred from retail support conversations."
+            "example": "example"
           },
           "isEnabled": {
             "type": "boolean",
@@ -6997,7 +6997,7 @@
             "type": "string",
             "description": "A human readable description of this strategy. May be empty.",
             "maxLength": 1024,
-            "example": "Traits inferred from retail support conversations."
+            "example": "example"
           },
           "isEnabled": {
             "type": "boolean",
@@ -7020,7 +7020,7 @@
             "type": "string",
             "description": "The Memory Store whose Trait Registry every definition in this strategy resolves against.\nThe store is a property of the strategy, not of an individual definition, and is\nimmutable after creation.",
             "pattern": "^mem_store_[0-7][0-9a-z]{25}$",
-            "example": "mem_store_00000000000000000000000000"
+            "example": "example"
           }
         },
         "required": [
@@ -7036,7 +7036,7 @@
             "type": "string",
             "description": "A human readable description of this strategy. May be empty.",
             "maxLength": 1024,
-            "example": "Traits inferred from retail support conversations."
+            "example": "example"
           },
           "isEnabled": {
             "type": "boolean",
@@ -7059,13 +7059,13 @@
             "type": "string",
             "description": "The Memory Store whose Trait Registry every definition in this strategy resolves against.\nThe store is a property of the strategy, not of an individual definition, and is\nimmutable after creation.",
             "pattern": "^mem_store_[0-7][0-9a-z]{25}$",
-            "example": "mem_store_00000000000000000000000000"
+            "example": "example"
           },
           "id": {
             "type": "string",
             "description": "The unique identifier for the Trait Extraction Strategy.",
             "pattern": "^mem_traitextraction_[0-7][0-9a-z]{25}$",
-            "example": "mem_traitextraction_00000000000000000000000000"
+            "example": "example"
           },
           "createdAt": {
             "type": "string",
@@ -7123,14 +7123,14 @@
             "description": "Short human-readable name for the category.",
             "minLength": 1,
             "maxLength": 64,
-            "example": "Product interests"
+            "example": "example"
           },
           "description": {
             "type": "string",
             "description": "One sentence stating what the category captures (or, for a prohibited category, excludes).",
             "minLength": 1,
             "maxLength": 256,
-            "example": "Products, plans, or features the customer expresses interest in."
+            "example": "example"
           },
           "examples": {
             "type": "array",
@@ -7142,8 +7142,8 @@
               "maxLength": 256
             },
             "example": [
-              "Asked about the Pro plan",
-              "Wants the analytics add-on"
+              "example",
+              "example"
             ]
           }
         },
@@ -7159,7 +7159,7 @@
         "minLength": 1,
         "maxLength": 64,
         "pattern": "^[a-zA-Z][a-zA-Z0-9\\-.]*$",
-        "example": "retail-support-observations"
+        "example": "example"
       },
       "ObservationExtractionStrategyCore": {
         "type": "object",
@@ -7169,7 +7169,7 @@
             "type": "string",
             "description": "A human readable description of this strategy. May be empty.",
             "maxLength": 1024,
-            "example": "Observation categories tuned for retail support conversations."
+            "example": "example"
           },
           "isEnabled": {
             "type": "boolean",
@@ -7186,11 +7186,11 @@
             },
             "example": [
               {
-                "headline": "Product interests",
-                "description": "Products, plans, or features the customer expresses interest in.",
+                "headline": "example",
+                "description": "example",
                 "examples": [
-                  "Asked about the Pro plan",
-                  "Wants the analytics add-on"
+                  "example",
+                  "example"
                 ]
               }
             ]
@@ -7204,11 +7204,11 @@
             },
             "example": [
               {
-                "headline": "Health information",
-                "description": "Any mention of the customer's medical conditions, diagnoses, or treatments.",
+                "headline": "example",
+                "description": "example",
                 "examples": [
-                  "Mentioned a recent surgery",
-                  "Described a chronic condition"
+                  "example",
+                  "example"
                 ]
               }
             ]
@@ -7223,7 +7223,7 @@
             "type": "string",
             "description": "A human readable description of this strategy. May be empty.",
             "maxLength": 1024,
-            "example": "Observation categories tuned for retail support conversations."
+            "example": "example"
           },
           "isEnabled": {
             "type": "boolean",
@@ -7240,11 +7240,11 @@
             },
             "example": [
               {
-                "headline": "Product interests",
-                "description": "Products, plans, or features the customer expresses interest in.",
+                "headline": "example",
+                "description": "example",
                 "examples": [
-                  "Asked about the Pro plan",
-                  "Wants the analytics add-on"
+                  "example",
+                  "example"
                 ]
               }
             ]
@@ -7258,11 +7258,11 @@
             },
             "example": [
               {
-                "headline": "Health information",
-                "description": "Any mention of the customer's medical conditions, diagnoses, or treatments.",
+                "headline": "example",
+                "description": "example",
                 "examples": [
-                  "Mentioned a recent surgery",
-                  "Described a chronic condition"
+                  "example",
+                  "example"
                 ]
               }
             ]
@@ -7283,7 +7283,7 @@
             "type": "string",
             "description": "A human readable description of this strategy. May be empty.",
             "maxLength": 1024,
-            "example": "Observation categories tuned for retail support conversations."
+            "example": "example"
           },
           "isEnabled": {
             "type": "boolean",
@@ -7300,11 +7300,11 @@
             },
             "example": [
               {
-                "headline": "Product interests",
-                "description": "Products, plans, or features the customer expresses interest in.",
+                "headline": "example",
+                "description": "example",
                 "examples": [
-                  "Asked about the Pro plan",
-                  "Wants the analytics add-on"
+                  "example",
+                  "example"
                 ]
               }
             ]
@@ -7318,11 +7318,11 @@
             },
             "example": [
               {
-                "headline": "Health information",
-                "description": "Any mention of the customer's medical conditions, diagnoses, or treatments.",
+                "headline": "example",
+                "description": "example",
                 "examples": [
-                  "Mentioned a recent surgery",
-                  "Described a chronic condition"
+                  "example",
+                  "example"
                 ]
               }
             ]
@@ -7334,7 +7334,7 @@
             "type": "string",
             "description": "The unique identifier for the Observation Extraction Strategy.",
             "pattern": "^mem_obsextraction_[0-7][0-9a-z]{25}$",
-            "example": "mem_obsextraction_00000000000000000000000000"
+            "example": "example"
           },
           "createdAt": {
             "type": "string",
@@ -7393,7 +7393,7 @@
             "type": "string",
             "description": "Confirmation message for the operation.",
             "maxLength": 255,
-            "example": "Events accepted for processing."
+            "example": "example"
           },
           "operationId": {
             "allOf": [
@@ -7412,14 +7412,14 @@
             "type": "string",
             "description": "URL to query the operation status.",
             "maxLength": 512,
-            "example": "/v1/ProfileOperations/mem_profilesbulkop_00000000000000000000000000"
+            "example": "example"
           }
         }
       },
       "ProfileOperationID": {
         "type": "string",
         "pattern": "^mem_[a-z]{3,46}_[0-7][0-9a-z]{25}$",
-        "example": "mem_profileop_00000000000000000000000000",
+        "example": "example",
         "description": "The ID of an asynchronous profile domain operation."
       },
       "ProfileOperationStatusResponse": {
@@ -7471,13 +7471,13 @@
                 "format": "uri",
                 "description": "A URI reference identifying the problem type.",
                 "maxLength": 256,
-                "example": "https://www.twilio.com/docs/api/errors/20504"
+                "example": "https://example.com"
               },
               "title": {
                 "type": "string",
                 "description": "A short, human-readable summary of the problem type.",
                 "maxLength": 128,
-                "example": "Operation Timeout"
+                "example": "example"
               },
               "code": {
                 "type": "integer",
@@ -7488,7 +7488,7 @@
                 "type": "string",
                 "description": "A human-readable explanation specific to this occurrence of the problem.",
                 "maxLength": 1024,
-                "example": "Operation did not complete within the configured timeout window of 3 hours."
+                "example": "example"
               }
             }
           },
@@ -7511,13 +7511,13 @@
           "name": {
             "type": "string",
             "description": "The name of the trait.",
-            "example": "firstName",
+            "example": "example",
             "maxLength": 64
           },
           "traitGroup": {
             "type": "string",
             "description": "The trait group name to which this trait belongs.",
-            "example": "Contact",
+            "example": "example",
             "maxLength": 64
           },
           "value": {
@@ -7528,7 +7528,7 @@
             "description": "Caller-set, descriptive, untrusted provenance metadata. Must follow the {company}/{product}/{version}/* convention. \"twilio\" is a reserved company name, only usable by authenticated internal callers.",
             "maxLength": 128,
             "pattern": "^[a-z0-9-]+/[a-z0-9-]+/v[0-9]{1,2}(/[a-z0-9-_]+)*$",
-            "example": "twilio/inferred-traits/v0"
+            "example": "example"
           },
           "occurredAt": {
             "type": "string",
@@ -7568,7 +7568,7 @@
             "type": "string",
             "description": "Confirmation message for the operation.",
             "maxLength": 255,
-            "example": "Operation accepted for processing."
+            "example": "example"
           }
         }
       },
@@ -7698,13 +7698,13 @@
           "importId": {
             "type": "string",
             "description": "ID of the import task.",
-            "example": "mem_import_00000000000000000000000000",
+            "example": "example",
             "maxLength": 39
           },
           "url": {
             "type": "string",
             "description": "Pre-signed URL to upload the CSV via a single PUT request.",
-            "example": "https://cell-1.us-east-1.profiles-import.s3.us-east-1.amazonaws.com/AC0001/store_0001/import_0001/profiles.csv?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA...&X-Amz-Date=20260101T000000Z&X-Amz-Expires=1800&X-Amz-SignedHeaders=host&X-Amz-Signature=abcd1234...",
+            "example": "https://example.com",
             "maxLength": 2048
           },
           "operationId": {
@@ -7724,7 +7724,7 @@
             "type": "string",
             "description": "URL to query the operation status.",
             "maxLength": 512,
-            "example": "/v1/ProfileOperations/mem_csvimportop_00000000000000000000000000"
+            "example": "example"
           }
         }
       },
@@ -7760,13 +7760,13 @@
           "message": {
             "type": "string",
             "maxLength": 1024,
-            "example": "Entities accepted for processing."
+            "example": "example"
           },
           "operationId": {
             "type": "string",
             "description": "Identifies the operation that tracks the request until it is applied.",
             "pattern": "^mem_entityop_[0-7][0-9a-z]{25}$",
-            "example": "mem_entityop_00000000000000000000000000"
+            "example": "example"
           },
           "entityIds": {
             "type": "array",
@@ -7775,7 +7775,7 @@
             "items": {
               "type": "string",
               "pattern": "^mem_entity_[0-7][0-9a-z]{25}$",
-              "example": "mem_entity_00000000000000000000000000"
+              "example": "example"
             }
           }
         }
@@ -7791,7 +7791,7 @@
             "nullable": false,
             "maxLength": 64,
             "description": "The key of the list property that contains the actual data items.\nThis enables programmatic iteration over paginated results.\n",
-            "example": "entities"
+            "example": "example"
           },
           "pageSize": {
             "type": "integer",
@@ -7804,13 +7804,13 @@
           "nextToken": {
             "type": "string",
             "maxLength": 4096,
-            "example": "eyJlYXN0ZXIiOiJlZ2cifQ",
+            "example": "example",
             "description": "The token for the next page of results, absent on the last page."
           },
           "previousToken": {
             "type": "string",
             "maxLength": 4096,
-            "example": "eyJlYXN0ZXIiOiJlZ2cifQ",
+            "example": "example",
             "description": "The token for the previous page of results, absent on the first page."
           }
         }
@@ -7834,7 +7834,7 @@
             "type": "string",
             "pattern": "^mem_entity_[0-7][0-9a-z]{25}$",
             "description": "The unique identifier for this entity, which does not change when its values do.",
-            "example": "mem_entity_00000000000000000000000000"
+            "example": "example"
           },
           "entityType": {
             "$ref": "#/components/schemas/EntityTypeName"
@@ -7846,7 +7846,7 @@
               }
             ],
             "description": "The profile or other entity this entity is held under.",
-            "example": "mem_profile_00000000000000000000000000"
+            "example": "example"
           },
           "source": {
             "$ref": "#/components/schemas/EntitySource"
@@ -7909,7 +7909,7 @@
               }
             ],
             "description": "The profile or other entity this entity is held under, which has to be one of the\nentity type's subject types. It decides where the entity is stored and cannot be\nchanged once written.",
-            "example": "mem_profile_00000000000000000000000000"
+            "example": "example"
           },
           "source": {
             "$ref": "#/components/schemas/EntitySource"
@@ -7924,7 +7924,7 @@
             "type": "string",
             "pattern": "^mem_entity_[0-7][0-9a-z]{25}$",
             "description": "An optional caller-supplied identifier, so that an entity later in the same request\ncan reference this one. It is kept for the entity's lifetime. For a keyed type, the\nfirst write of a key fixes the entity's identifier, later writes of that key keep it,\nand a write naming a different one is rejected. Omit it to have one assigned.",
-            "example": "mem_entity_00000000000000000000000000"
+            "example": "example"
           },
           "properties": {
             "allOf": [
@@ -7950,14 +7950,14 @@
         "maxProperties": 4,
         "additionalProperties": {
           "title": "EntityPropertyValue",
-          "description": "The value of one entity key or property. A string, number, boolean, or array property carries\nits literal value. Numbers, including those inside an array, must be between\n-9007199254740992 and 9007199254740992 (\u00b12^53). A reference property carries the\nreferenced entity's identifier, which states the kind of thing it names on its own. When the read set `expand`, it instead\ncarries an object holding that identifier, the referenced entity's type, and\nits values."
+          "description": "The value of one entity key or property. A string, number, boolean, or array property carries\nits literal value. Numbers, including those inside an array, must be between\n-9007199254740992 and 9007199254740992 (±2^53). A reference property carries the\nreferenced entity's identifier, which states the kind of thing it names on its own. When the read set `expand`, it instead\ncarries an object holding that identifier, the referenced entity's type, and\nits values."
         },
         "description": "Key values, as a map of key name to value. On an entity these are the values that\nidentify it; in a query they narrow the results, and any key you leave out is\nunconstrained. Entity types that declare no keys have none. A reference key carries the\nreferenced identifier, or the resolved reference when the read set `expand`.",
         "example": {
           "channelType": "EMAIL",
-          "channelAddress": "alex@example.com",
-          "sender": "news@acme.com",
-          "scope": "marketing"
+          "channelAddress": "user@example.com",
+          "sender": "user@example.com",
+          "scope": "example"
         }
       },
       "EntityList": {
@@ -8015,10 +8015,10 @@
         "description": "An entity's values, as a map of property name to value. Every property is declared by the\nentity's type.",
         "additionalProperties": {
           "title": "EntityPropertyValue",
-          "description": "The value of one entity key or property. A string, number, boolean, or array property carries\nits literal value. Numbers, including those inside an array, must be between\n-9007199254740992 and 9007199254740992 (\u00b12^53). A reference property carries the\nreferenced entity's identifier, which states the kind of thing it names on its own. When the read set `expand`, it instead\ncarries an object holding that identifier, the referenced entity's type, and\nits values."
+          "description": "The value of one entity key or property. A string, number, boolean, or array property carries\nits literal value. Numbers, including those inside an array, must be between\n-9007199254740992 and 9007199254740992 (±2^53). A reference property carries the\nreferenced entity's identifier, which states the kind of thing it names on its own. When the read set `expand`, it instead\ncarries an object holding that identifier, the referenced entity's type, and\nits values."
         },
         "example": {
-          "status": "OPT_IN"
+          "status": "example"
         }
       },
       "EntityPropertyName": {
@@ -8027,7 +8027,7 @@
         "pattern": "^[a-z][a-zA-Z0-9]{0,63}$",
         "minLength": 1,
         "maxLength": 64,
-        "example": "channelAddress"
+        "example": "example"
       },
       "EntityQuery": {
         "type": "object",
@@ -8049,7 +8049,7 @@
               }
             ],
             "description": "The identifier of the subject to read under, such as the profile a consent is held\nfor.",
-            "example": "mem_profile_00000000000000000000000000"
+            "example": "example"
           },
           "keys": {
             "$ref": "#/components/schemas/EntityKeys"
@@ -8078,7 +8078,7 @@
             "type": "string",
             "maxLength": 4096,
             "description": "The token for the page of results to retrieve.",
-            "example": "eyJlYXN0ZXIiOiJlZ2cifQ"
+            "example": "example"
           },
           "orderBy": {
             "type": "string",
@@ -8097,14 +8097,14 @@
         "maxLength": 64,
         "pattern": "^[a-z][a-z0-9]*_[a-z0-9]+_[0-7][0-9a-z]{25}$",
         "description": "The identifier of a referenced entity, profile, or conversation. It is the value a\nreference property carries, and the form an entity's subject takes. The identifier states which kind of thing it names, so the\ntype is not repeated alongside it. A reference to a built-in type that names something\nthe platform already holds, such as a profile or a conversation, carries that\nresource's own identifier.",
-        "example": "mem_profile_00000000000000000000000000"
+        "example": "example"
       },
       "EntitySource": {
         "type": "string",
         "maxLength": 128,
         "pattern": "^[a-z0-9-]+/[a-z0-9-]+/v[0-9]{1,2}(/[a-z0-9-_]+)*$",
         "description": "Where this entity came from, as `{company}/{product}/{version}`, optionally followed by\nfurther path segments. The `twilio` company namespace is reserved for entities written by\nTwilio itself.",
-        "example": "acme/crm/v1"
+        "example": "example"
       },
       "EntityTypeName": {
         "type": "string",
@@ -8112,7 +8112,7 @@
         "pattern": "^[a-z][a-z0-9-]*$",
         "minLength": 3,
         "maxLength": 64,
-        "example": "twilio-consent"
+        "example": "example"
       },
       "EntityValidationRule": {
         "type": "object",
@@ -8189,7 +8189,7 @@
             "type": "string",
             "maxLength": 1024,
             "description": "A human-readable description of what this property holds.",
-            "example": "Whether the customer opted in or out."
+            "example": "example"
           },
           "required": {
             "type": "boolean",
@@ -8212,7 +8212,7 @@
               "$ref": "#/components/schemas/EntityTypeName"
             },
             "example": [
-              "twilio-profile"
+              "example"
             ]
           }
         },
@@ -8243,7 +8243,7 @@
             "type": "string",
             "maxLength": 1024,
             "description": "A human-readable description of what this key holds.",
-            "example": "The channel the consent applies to, such as SMS or EMAIL."
+            "example": "example"
           },
           "required": {
             "type": "boolean",
@@ -8266,7 +8266,7 @@
               "$ref": "#/components/schemas/EntityTypeName"
             },
             "example": [
-              "twilio-profile"
+              "example"
             ]
           }
         },
@@ -8284,7 +8284,7 @@
             "description": "A human-readable description of this Entity Type, up to 512 characters.",
             "minLength": 1,
             "maxLength": 512,
-            "example": "Consent status for each channel address and scope."
+            "example": "example"
           },
           "maxEntitiesPerSubject": {
             "type": "integer",
@@ -8304,11 +8304,11 @@
             "example": {
               "status": {
                 "dataType": "STRING",
-                "description": "Whether the customer opted in or out.",
+                "description": "example",
                 "required": true,
                 "validationRule": {
                   "ruleType": "STRING",
-                  "pattern": "^(OPT_IN|OPT_OUT)$"
+                  "pattern": "example"
                 }
               }
             }
@@ -8324,7 +8324,7 @@
             "description": "A human-readable description of this Entity Type, up to 512 characters.",
             "minLength": 1,
             "maxLength": 512,
-            "example": "Consent status for each channel address and scope."
+            "example": "example"
           },
           "maxEntitiesPerSubject": {
             "type": "integer",
@@ -8353,7 +8353,7 @@
               "$ref": "#/components/schemas/EntityTypeName"
             },
             "example": [
-              "twilio-profile"
+              "example"
             ]
           },
           "keys": {
@@ -8365,33 +8365,33 @@
             },
             "example": [
               {
-                "name": "channelType",
+                "name": "example",
                 "dataType": "STRING",
-                "description": "The channel the consent applies to, such as SMS or EMAIL.",
+                "description": "example",
                 "required": true
               },
               {
-                "name": "channelAddress",
+                "name": "example",
                 "dataType": "STRING",
-                "description": "The phone number, email address, or other address the consent applies to.",
+                "description": "example",
                 "validationRule": {
                   "ruleType": "STRING",
                   "maxLength": 256
                 }
               },
               {
-                "name": "sender",
+                "name": "example",
                 "dataType": "STRING",
-                "description": "The address or number the customer sends from.",
+                "description": "example",
                 "validationRule": {
                   "ruleType": "STRING",
                   "maxLength": 256
                 }
               },
               {
-                "name": "scope",
+                "name": "example",
                 "dataType": "STRING",
-                "description": "What the consent covers, such as marketing or newsletter."
+                "description": "example"
               }
             ]
           }
@@ -8412,7 +8412,7 @@
             "description": "A human-readable description of this Entity Type, up to 512 characters.",
             "minLength": 1,
             "maxLength": 512,
-            "example": "Consent status for each channel address and scope."
+            "example": "example"
           },
           "maxEntitiesPerSubject": {
             "type": "integer",
@@ -8441,7 +8441,7 @@
               "$ref": "#/components/schemas/EntityTypeName"
             },
             "example": [
-              "twilio-profile"
+              "example"
             ]
           },
           "keys": {
@@ -8453,33 +8453,33 @@
             },
             "example": [
               {
-                "name": "channelType",
+                "name": "example",
                 "dataType": "STRING",
-                "description": "The channel the consent applies to, such as SMS or EMAIL.",
+                "description": "example",
                 "required": true
               },
               {
-                "name": "channelAddress",
+                "name": "example",
                 "dataType": "STRING",
-                "description": "The phone number, email address, or other address the consent applies to.",
+                "description": "example",
                 "validationRule": {
                   "ruleType": "STRING",
                   "maxLength": 256
                 }
               },
               {
-                "name": "sender",
+                "name": "example",
                 "dataType": "STRING",
-                "description": "The address or number the customer sends from.",
+                "description": "example",
                 "validationRule": {
                   "ruleType": "STRING",
                   "maxLength": 256
                 }
               },
               {
-                "name": "scope",
+                "name": "example",
                 "dataType": "STRING",
-                "description": "What the consent covers, such as marketing or newsletter."
+                "description": "example"
               }
             ]
           },
@@ -8487,7 +8487,7 @@
             "type": "string",
             "description": "The unique identifier for the Entity Type.",
             "pattern": "^mem_entitytype_[0-7][0-9a-z]{25}$",
-            "example": "mem_entitytype_00000000000000000000000000"
+            "example": "example"
           },
           "createdAt": {
             "type": "string",
@@ -8584,11 +8584,11 @@
           }
         },
         "example": {
-          "type": "https://www.twilio.com/docs/api/errors/20422",
-          "title": "Invalid Parameter",
+          "type": "https://example.com",
+          "title": "example",
           "status": 400,
-          "detail": "Field 'entities' cannot be empty",
-          "instance": "/v1/Stores/mem_store_01jbs1xvpbe1yb8ywr0dd6ze10/Entities",
+          "detail": "example",
+          "instance": "example",
           "code": 20422
         }
       }
@@ -8634,7 +8634,7 @@
         "schema": {
           "type": "string",
           "pattern": "^mem_(store|service)_[0-7][0-9a-z]{25}$",
-          "example": "mem_store_00000000000000000000000000"
+          "example": "example"
         }
       },
       "ProfileId": {
@@ -8645,7 +8645,7 @@
         "schema": {
           "type": "string",
           "pattern": "^mem_profile_[0-7][0-9a-z]{25}$",
-          "example": "mem_profile_00000000000000000000000000"
+          "example": "example"
         }
       },
       "IdentifierType": {
@@ -8669,7 +8669,7 @@
           "type": "string",
           "maxLength": 200,
           "pattern": "^[a-zA-Z0-9, .-]*$",
-          "example": "gzip, deflate, br"
+          "example": "example"
         }
       },
       "ContentEncoding": {
@@ -8716,7 +8716,7 @@
           "minLength": 1,
           "maxLength": 100,
           "pattern": "^[a-zA-Z0-9 _./-]+$",
-          "example": "customer service platform"
+          "example": "example"
         }
       },
       "CreatedAfter": {
@@ -8764,7 +8764,7 @@
           "type": "string",
           "minLength": 1,
           "maxLength": 256,
-          "example": "Contact"
+          "example": "example"
         }
       },
       "ControlPlanePageSize": {
@@ -8786,7 +8786,7 @@
         "schema": {
           "type": "string",
           "maxLength": 100,
-          "example": "\"eyJpZCI6ImFuX2lkIiwidiI6MX0\""
+          "example": "example"
         }
       },
       "traitGroupName": {
@@ -8798,7 +8798,7 @@
           "type": "string",
           "minLength": 1,
           "maxLength": 64,
-          "example": "Contact"
+          "example": "example"
         }
       },
       "DataMappingId": {
@@ -8809,7 +8809,7 @@
         "schema": {
           "type": "string",
           "pattern": "^mem_datamapping_[0-7][0-9a-z]{25}$",
-          "example": "mem_datamapping_00000000000000000000000000"
+          "example": "example"
         }
       },
       "ConversationId": {
@@ -8829,7 +8829,7 @@
         "schema": {
           "type": "string",
           "pattern": "^mem_mapsuggestion_[0-7][0-9a-z]{25}$",
-          "example": "mem_mapsuggestion_00000000000000000000000000"
+          "example": "example"
         }
       },
       "TraitStrategyId": {
@@ -8840,7 +8840,7 @@
         "schema": {
           "type": "string",
           "pattern": "^mem_traitextraction_[0-7][0-9a-z]{25}$",
-          "example": "mem_traitextraction_00000000000000000000000000"
+          "example": "example"
         }
       },
       "IdempotencyKey": {
@@ -8861,7 +8861,7 @@
         "schema": {
           "type": "string",
           "pattern": "^mem_obsextraction_[0-7][0-9a-z]{25}$",
-          "example": "mem_obsextraction_00000000000000000000000000"
+          "example": "example"
         }
       },
       "EntityTypeNamePath": {
@@ -8874,7 +8874,7 @@
           "minLength": 3,
           "maxLength": 64,
           "pattern": "^[a-z][a-z0-9-]*$",
-          "example": "twilio-consent"
+          "example": "example"
         }
       },
       "EntityId": {
@@ -8885,7 +8885,7 @@
         "schema": {
           "type": "string",
           "pattern": "^mem_entity_[0-7][0-9a-z]{25}$",
-          "example": "mem_entity_00000000000000000000000000"
+          "example": "example"
         }
       },
       "Expand": {
@@ -8909,8 +8909,8 @@
             },
             "example": {
               "code": 400,
-              "message": "Failed to complete request due to a bad request",
-              "more_info": "https://www.twilio.com/docs/api/errors/400",
+              "message": "example",
+              "more_info": "https://example.com",
               "status": 400
             }
           }
@@ -8925,8 +8925,8 @@
             },
             "example": {
               "code": 20404,
-              "message": "Not Found",
-              "more_info": "https://www.twilio.com/docs/api/errors/20404",
+              "message": "example",
+              "more_info": "https://example.com",
               "status": 404
             }
           }
@@ -8941,8 +8941,8 @@
             },
             "example": {
               "code": 20429,
-              "message": "Too many requests. Please retry according to the Retry-After response header.",
-              "more_info": "https://www.twilio.com/docs/api/errors/20429",
+              "message": "example",
+              "more_info": "https://example.com",
               "status": 429
             }
           }
@@ -8966,8 +8966,8 @@
             },
             "example": {
               "code": 20500,
-              "message": "Internal Server Error",
-              "more_info": "https://www.twilio.com/docs/api/errors/20500",
+              "message": "example",
+              "more_info": "https://example.com",
               "status": 500
             }
           }
@@ -8982,8 +8982,8 @@
             },
             "example": {
               "code": 20503,
-              "message": "Service Unavailable",
-              "more_info": "https://www.twilio.com/docs/api/errors/20503",
+              "message": "example",
+              "more_info": "https://example.com",
               "status": 503
             }
           }
@@ -8998,8 +8998,8 @@
             },
             "example": {
               "code": 20003,
-              "message": "Failed to complete request due to lack of authentication credentials",
-              "more_info": "https://www.twilio.com/docs/api/errors/20003",
+              "message": "example",
+              "more_info": "https://example.com",
               "status": 401
             }
           }
@@ -9014,8 +9014,8 @@
             },
             "example": {
               "code": 403,
-              "message": "Permission to access resource denied",
-              "more_info": "https://www.twilio.com/docs/api/errors/403",
+              "message": "example",
+              "more_info": "https://example.com",
               "status": 403
             }
           }
@@ -9030,8 +9030,8 @@
             },
             "example": {
               "code": 20422,
-              "message": "Unprocessable Content",
-              "more_info": "https://www.twilio.com/docs/api/errors/20422",
+              "message": "example",
+              "more_info": "https://example.com",
               "status": 422
             }
           }
@@ -9056,8 +9056,8 @@
             },
             "example": {
               "code": 20409,
-              "message": "Conflict",
-              "more_info": "https://www.twilio.com/docs/api/errors/20409",
+              "message": "example",
+              "more_info": "https://example.com",
               "status": 409
             }
           }
@@ -9077,12 +9077,12 @@
                 "message": {
                   "type": "string",
                   "default": "This resource has moved.",
-                  "example": "This resource has moved.",
+                  "example": "example",
                   "maxLength": 255
                 },
                 "uri": {
                   "type": "string",
-                  "example": "https://memory.twilio.com/v1/Stores/mem_store_00000000000000000000000000/Profiles/mem_profile_00000000000000000000000000",
+                  "example": "https://example.com",
                   "maxLength": 2048
                 }
               },
@@ -9113,12 +9113,12 @@
                 "message": {
                   "type": "string",
                   "default": "This resource has moved.",
-                  "example": "This resource has moved.",
+                  "example": "example",
                   "maxLength": 255
                 },
                 "uri": {
                   "type": "string",
-                  "example": "https://memory.twilio.com/v1/Stores/mem_store_00000000000000000000000000/Profiles/mem_profile_00000000000000000000000000",
+                  "example": "https://example.com",
                   "maxLength": 2048
                 }
               },
@@ -9144,8 +9144,8 @@
             },
             "example": {
               "code": 20412,
-              "message": "Precondition Failed",
-              "more_info": "https://www.twilio.com/docs/api/errors/20412",
+              "message": "example",
+              "more_info": "https://example.com",
               "status": 412
             }
           }
@@ -9159,11 +9159,11 @@
               "$ref": "#/components/schemas/TwilioServiceErrorResponse"
             },
             "example": {
-              "type": "https://www.twilio.com/docs/api/errors/20422",
-              "title": "Invalid Parameter",
+              "type": "https://example.com",
+              "title": "example",
               "status": 400,
-              "detail": "Field 'entities' cannot be empty",
-              "instance": "/v1/Stores/mem_store_01jbs1xvpbe1yb8ywr0dd6ze10/Entities",
+              "detail": "example",
+              "instance": "example",
               "code": 20422
             }
           }
@@ -9177,11 +9177,11 @@
               "$ref": "#/components/schemas/TwilioServiceErrorResponse"
             },
             "example": {
-              "type": "https://www.twilio.com/docs/api/errors/20409",
-              "title": "Conflict",
+              "type": "https://example.com",
+              "title": "example",
               "status": 409,
-              "detail": "conflict: entity mem_entity_01jbs1xvpbe1yb8ywr0dd6ze11 is still referenced by other entities; delete those first",
-              "instance": "/v1/Stores/mem_store_01jbs1xvpbe1yb8ywr0dd6ze10/Entities/mem_entity_01jbs1xvpbe1yb8ywr0dd6ze11",
+              "detail": "example",
+              "instance": "example",
               "code": 20409
             }
           }
@@ -9195,11 +9195,11 @@
               "$ref": "#/components/schemas/TwilioServiceErrorResponse"
             },
             "example": {
-              "type": "https://www.twilio.com/docs/api/errors/20500",
-              "title": "Internal Server Error",
+              "type": "https://example.com",
+              "title": "example",
               "status": 500,
-              "detail": "Failed to read the entity",
-              "instance": "/v1/Stores/mem_store_01jbs1xvpbe1yb8ywr0dd6ze10/Entities/mem_entity_01jbs1xvpbe1yb8ywr0dd6ze11",
+              "detail": "example",
+              "instance": "example",
               "code": 20500
             }
           }
@@ -9213,11 +9213,11 @@
               "$ref": "#/components/schemas/TwilioServiceErrorResponse"
             },
             "example": {
-              "type": "https://www.twilio.com/docs/api/errors/20404",
-              "title": "Not Found",
+              "type": "https://example.com",
+              "title": "example",
               "status": 404,
-              "detail": "Entity not found",
-              "instance": "/v1/Stores/mem_store_01jbs1xvpbe1yb8ywr0dd6ze10/Entities/mem_entity_01jbs1xvpbe1yb8ywr0dd6ze11",
+              "detail": "example",
+              "instance": "example",
               "code": 20404
             }
           }
@@ -9231,11 +9231,11 @@
               "$ref": "#/components/schemas/TwilioServiceErrorResponse"
             },
             "example": {
-              "type": "https://www.twilio.com/docs/api/errors/20503",
-              "title": "Service Unavailable",
+              "type": "https://example.com",
+              "title": "example",
               "status": 503,
-              "detail": "Failed to write the entities; retry the request",
-              "instance": "/v1/Stores/mem_store_01jbs1xvpbe1yb8ywr0dd6ze10/Entities",
+              "detail": "example",
+              "instance": "example",
               "code": 20503
             }
           }
@@ -9258,10 +9258,10 @@
               "$ref": "#/components/schemas/TwilioServiceErrorResponse"
             },
             "example": {
-              "type": "https://www.twilio.com/docs/api/errors/20429",
-              "title": "Too Many Requests",
+              "type": "https://example.com",
+              "title": "example",
               "status": 429,
-              "detail": "Too many requests. Retry according to the Retry-After response header.",
+              "detail": "example",
               "code": 20429
             }
           }
@@ -9288,7 +9288,7 @@
           "type": "string",
           "maxLength": 512
         },
-        "example": "eyJpZCI6ImFuX2lkIiwidiI6MX0"
+        "example": "example"
       },
       "OperationId": {
         "description": "The operation identifier.",
@@ -9324,7 +9324,7 @@
         "schema": {
           "type": "string",
           "pattern": "^mem_profile_[0-7][0-9a-z]{25}$",
-          "example": "mem_profile_00000000000000000000000000",
+          "example": "example",
           "description": "The canonical profile ID."
         }
       },
@@ -9333,7 +9333,7 @@
         "schema": {
           "type": "string",
           "format": "uri",
-          "example": "https:///memory.twilio.com/v1/Stores/mem_store_00000000000000000000000000/Profiles/mem_profile_00000000000000000000000000",
+          "example": "https://example.com",
           "description": "The URL of the new location for the resource."
         }
       },
@@ -9351,7 +9351,7 @@
         "schema": {
           "type": "string",
           "pattern": "^mem_[a-z]{3,44}op_[0-7][0-9a-z]{25}$",
-          "example": "mem_entityop_00000000000000000000000000",
+          "example": "example",
           "description": "The operation identifier."
         }
       }

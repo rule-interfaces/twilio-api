@@ -26,19 +26,19 @@
   "components": {
     "examples": {
       "IntelligenceConfigurationExample": {
-        "summary": "Intelligence Configuration Response",
+        "summary": "example",
         "value": {
-          "accountId": "AC00000000000000000000000000000000",
-          "id": "intelligence_configuration_01kermhm82e5mr98nbeh1hpmbn",
-          "displayName": "real-time-intelligence-config",
-          "description": "Intelligence configuration to trigger real-time script adherence operator",
+          "accountId": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "id": "example",
+          "displayName": "example",
+          "description": "example",
           "version": 1,
           "rules": [
             {
-              "id": "intelligence_configurationrule_01kermhm81fwfvy7j0f7h7v5mr",
+              "id": "example",
               "operators": [
                 {
-                  "id": "intelligence_operator_01kcgy1ew0e9x8re6jq542zt8b",
+                  "id": "example",
                   "version": 4,
                   "parameters": {
                     "scale": 2
@@ -57,7 +57,7 @@
                 {
                   "type": "WEBHOOK",
                   "method": "POST",
-                  "url": "https://my-webhook-endpoint.com/rule-action"
+                  "url": "https://example.com"
                 }
               ],
               "context": {
@@ -66,7 +66,7 @@
                 },
                 "knowledge": {
                   "bases": [
-                    "knowledge_base_id"
+                    "example"
                   ]
                 }
               }
@@ -77,15 +77,15 @@
         }
       },
       "CreateConfigurationRequestExample": {
-        "summary": "Create Intelligence Configuration Request",
+        "summary": "example",
         "value": {
-          "displayName": "real-time-intelligence-config",
-          "description": "Intelligence configuration to trigger real-time script adherence operator",
+          "displayName": "example",
+          "description": "example",
           "rules": [
             {
               "operators": [
                 {
-                  "id": "intelligence_operator_01kcgy1ew0e9x8re6jq542zt8b",
+                  "id": "example",
                   "version": 4,
                   "parameters": {
                     "scale": 2
@@ -104,7 +104,7 @@
                 {
                   "type": "WEBHOOK",
                   "method": "POST",
-                  "url": "https://my-webhook-endpoint.com/rule-action"
+                  "url": "https://example.com"
                 }
               ],
               "context": {
@@ -113,7 +113,7 @@
                 },
                 "knowledge": {
                   "bases": [
-                    "knowledge_base_id"
+                    "example"
                   ]
                 }
               }
@@ -122,16 +122,16 @@
         }
       },
       "UpdateConfigurationRequestExample": {
-        "summary": "Update Intelligence Configuration Request",
+        "summary": "example",
         "value": {
-          "displayName": "real-time-intelligence-config",
-          "description": "Intelligence configuration to trigger real-time script adherence operator",
+          "displayName": "example",
+          "description": "example",
           "rules": [
             {
-              "id": "intelligence_configurationrule_01kermhm81fwfvy7j0f7h7v5mr",
+              "id": "example",
               "operators": [
                 {
-                  "id": "intelligence_operator_01kcgy1ew0e9x8re6jq542zt8b",
+                  "id": "example",
                   "version": 4,
                   "parameters": {
                     "scale": 2
@@ -150,7 +150,7 @@
                 {
                   "type": "WEBHOOK",
                   "method": "POST",
-                  "url": "https://my-webhook-endpoint.com/rule-action"
+                  "url": "https://example.com"
                 }
               ],
               "context": {
@@ -159,7 +159,7 @@
                 },
                 "knowledge": {
                   "bases": [
-                    "knowledge_base_id"
+                    "example"
                   ]
                 }
               }
@@ -168,21 +168,21 @@
         }
       },
       "PaginatedConfigurationResponseExample": {
-        "summary": "Paginated Configuration Response",
+        "summary": "example",
         "value": {
           "items": [
             {
-              "accountId": "AC00000000000000000000000000000000",
-              "id": "intelligence_configuration_01kermhm82e5mr98nbeh1hpmbn",
-              "displayName": "real-time-intelligence-config",
-              "description": "Intelligence configuration to trigger real-time script adherence operator",
+              "accountId": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "id": "example",
+              "displayName": "example",
+              "description": "example",
               "version": 1,
               "rules": [
                 {
-                  "id": "intelligence_configurationrule_01kermhm81fwfvy7j0f7h7v5mr",
+                  "id": "example",
                   "operators": [
                     {
-                      "id": "intelligence_operator_01kcgy1ew0e9x8re6jq542zt8b",
+                      "id": "example",
                       "version": 4,
                       "parameters": {
                         "scale": 2
@@ -201,7 +201,7 @@
                     {
                       "type": "WEBHOOK",
                       "method": "POST",
-                      "url": "https://my-webhook-endpoint.com/rule-action"
+                      "url": "https://example.com"
                     }
                   ],
                   "context": {
@@ -210,7 +210,7 @@
                     },
                     "knowledge": {
                       "bases": [
-                        "knowledge_base_id"
+                        "example"
                       ]
                     }
                   }
@@ -220,17 +220,17 @@
               "dateUpdated": "2026-01-12T08:18:17Z"
             },
             {
-              "accountId": "AC00000000000000000000000000000000",
-              "id": "intelligence_configuration_01kermhm92e5mr98nbeh1hpmbz",
-              "displayName": "post-call-analytics-config",
-              "description": "Intelligence configuration for post-call analytics",
+              "accountId": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "id": "example",
+              "displayName": "example",
+              "description": "example",
               "version": 2,
               "rules": [
                 {
-                  "id": "intelligence_configurationrule_01kermhm91fwfvy7j0f7h7v5ms",
+                  "id": "example",
                   "operators": [
                     {
-                      "id": "intelligence_operator_01kcgy1ew0e9x8re6jq542zt9c"
+                      "id": "example"
                     }
                   ],
                   "triggers": [
@@ -242,7 +242,7 @@
                     {
                       "type": "WEBHOOK",
                       "method": "POST",
-                      "url": "https://my-webhook-endpoint.com/analytics"
+                      "url": "https://example.com"
                     }
                   ],
                   "context": {
@@ -257,14 +257,14 @@
             }
           ],
           "meta": {
-            "key": "items",
+            "key": "example",
             "pageSize": 2,
-            "nextToken": "next_page_token_example"
+            "nextToken": "example"
           }
         }
       },
       "ListOperatorVersionsResponseExample": {
-        "summary": "List Operator Versions Response",
+        "summary": "example",
         "value": {
           "items": [
             {
@@ -293,19 +293,19 @@
             }
           ],
           "meta": {
-            "key": "items",
+            "key": "example",
             "pageSize": 4
           }
         }
       },
       "LanguageOperatorVersionExample": {
-        "summary": "Language Operator Version Response",
+        "summary": "example",
         "value": {
-          "id": "intelligence_operator_01aaaaaaaaaaaaaaaaaaaaaaaa",
+          "id": "example",
           "version": "4",
           "status": "ACTIVE",
-          "displayName": "Sentiment Analysis",
-          "description": "Analyzes conversation sentiment",
+          "displayName": "example",
+          "description": "example",
           "author": "TWILIO",
           "outputFormat": "JSON",
           "outputSchema": {},
@@ -316,37 +316,37 @@
         }
       },
       "ListOperatorsResponseExample": {
-        "summary": "List Operators Response",
+        "summary": "example",
         "value": {
           "items": [
             {
-              "id": "intelligence_operator_01kcgy1ew0e9x8re6jq542zt8b",
-              "displayName": "Script Adherence",
-              "description": "Measuring whether the agent stuck to the script",
+              "id": "example",
+              "displayName": "example",
+              "description": "example",
               "version": 1,
               "author": "SELF",
-              "prompt": "Your job is to determine if a contact center agent sticks to the script. Fetch the script from Knowledge using the Knowledge tool. Rate the interaction from 0-{{parameters.scale}}.",
+              "prompt": "example",
               "outputFormat": "JSON",
               "outputSchema": {
-                "type": "object",
+                "type": "example",
                 "properties": {
                   "score": {
-                    "type": "integer"
+                    "type": "example"
                   },
                   "explanation": {
-                    "type": "string"
+                    "type": "example"
                   }
                 },
                 "required": [
-                  "score",
-                  "explanation"
+                  "example",
+                  "example"
                 ],
                 "additionalProperties": false
               },
               "trainingExamples": [
                 {
-                  "input": "This is an example sentence which qualifies the lead as HOT.",
-                  "output": "{\"score\": 5, \"explanation\": \"The agent followed the script closely and addressed all key points effectively.\"}"
+                  "input": "example",
+                  "output": "example"
                 }
               ],
               "context": {
@@ -362,14 +362,14 @@
                   "type": "INTEGER",
                   "default": 5,
                   "required": true,
-                  "description": "Maximum score for evaluating script adherence."
+                  "description": "example"
                 }
               }
             },
             {
-              "id": "intelligence_operator_01kcgy1ew0e9x8re6jq542zt9c",
-              "displayName": "Sentiment Analysis",
-              "description": "Analyze customer sentiment throughout the conversation",
+              "id": "example",
+              "displayName": "example",
+              "description": "example",
               "version": 2,
               "author": "TWILIO",
               "outputFormat": "CLASSIFICATION",
@@ -385,39 +385,39 @@
             }
           ],
           "meta": {
-            "key": "items",
+            "key": "example",
             "pageSize": 2,
-            "nextToken": "next_page_token_example"
+            "nextToken": "example"
           }
         }
       },
       "CreateOrUpdateOperatorRequestExample": {
-        "summary": "Create or Update Operator Request",
+        "summary": "example",
         "value": {
-          "displayName": "Script Adherence",
-          "description": "Measuring whether the agent stuck to the script",
-          "prompt": "Your job is to determine if a contact center agent sticks to the script. Fetch the script from Knowledge using the Knowledge tool. Rate the interaction from 0-{{parameters.scale}}.",
+          "displayName": "example",
+          "description": "example",
+          "prompt": "example",
           "outputFormat": "JSON",
           "outputSchema": {
-            "type": "object",
+            "type": "example",
             "properties": {
               "score": {
-                "type": "integer"
+                "type": "example"
               },
               "explanation": {
-                "type": "string"
+                "type": "example"
               }
             },
             "required": [
-              "score",
-              "explanation"
+              "example",
+              "example"
             ],
             "additionalProperties": false
           },
           "trainingExamples": [
             {
-              "input": "This is an example sentence which qualifies the lead as HOT.",
-              "output": "{\"score\": 5, \"explanation\": \"The agent followed the script closely and addressed all key points effectively.\"}"
+              "input": "example",
+              "output": "example"
             }
           ],
           "context": {
@@ -433,41 +433,41 @@
               "type": "INTEGER",
               "default": 5,
               "required": true,
-              "description": "Maximum score for evaluating script adherence."
+              "description": "example"
             }
           }
         }
       },
       "LanguageOperatorExample": {
-        "summary": "Language Operator Response",
+        "summary": "example",
         "value": {
-          "id": "intelligence_operator_01kcgy1ew0e9x8re6jq542zt8b",
-          "displayName": "Script Adherence",
-          "description": "Measuring whether the agent stuck to the script",
+          "id": "example",
+          "displayName": "example",
+          "description": "example",
           "version": 1,
           "author": "SELF",
-          "prompt": "Your job is to determine if a contact center agent sticks to the script. Fetch the script from Knowledge using the Knowledge tool. Rate the interaction from 0-{{parameters.scale}}.",
+          "prompt": "example",
           "outputFormat": "JSON",
           "outputSchema": {
-            "type": "object",
+            "type": "example",
             "properties": {
               "score": {
-                "type": "integer"
+                "type": "example"
               },
               "explanation": {
-                "type": "string"
+                "type": "example"
               }
             },
             "required": [
-              "score",
-              "explanation"
+              "example",
+              "example"
             ],
             "additionalProperties": false
           },
           "trainingExamples": [
             {
-              "input": "This is an example sentence which qualifies the lead as HOT.",
-              "output": "{\"score\": 5, \"explanation\": \"The agent followed the script closely and addressed all key points effectively.\"}"
+              "input": "example",
+              "output": "example"
             }
           ],
           "context": {
@@ -483,184 +483,184 @@
               "type": "INTEGER",
               "default": 5,
               "required": true,
-              "description": "Maximum score for evaluating script adherence."
+              "description": "example"
             }
           }
         }
       },
       "ConversationExample": {
-        "summary": "Single Conversation Response",
+        "summary": "example",
         "value": {
-          "id": "conv_conversation_01k1etk2y5f1y9fpe2epfdtvv2",
-          "accountId": "AC00000000000000000000000000000000",
-          "name": "Customer Support Call - Order #12345",
+          "id": "example",
+          "accountId": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "name": "example",
           "status": "CLOSED",
           "createdAt": "2026-01-15T10:30:00Z",
           "updatedAt": "2026-01-15T10:45:30Z",
           "intelligenceConfigurationIds": [
-            "intelligence_configuration_01kermhm82e5mr98nbeh1hpmbn"
+            "example"
           ],
-          "conversationConfigurationId": "conv_configuration_00000000000000000000000000",
+          "conversationConfigurationId": "example",
           "channels": [
             "VOICE"
           ],
           "channelIds": [
-            "CA1234567890abcdef1234567890abcdef"
+            "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
           ],
           "participants": [
             {
-              "id": "conv_participant_01k1etx3jbfx88476ccja0889c",
-              "name": "John Customer",
-              "type": "CUSTOMER",
+              "id": "example",
+              "name": "example",
+              "type": "example",
               "addressValues": [
-                "+15551234567"
+                "+14155550100"
               ]
             },
             {
-              "id": "conv_participant_01k1etx3jbfx88476ccja0889d",
-              "name": "Sarah Agent",
-              "type": "HUMAN_AGENT",
+              "id": "example",
+              "name": "example",
+              "type": "example",
               "addressValues": [
-                "agent-sarah@example.com"
+                "user@example.com"
               ]
             }
           ],
           "communications": [
             {
-              "id": "conv_communication_01k1etk2y5f1y9fpe2epfdtvv2",
-              "participantId": "conv_participant_01k1etx3jbfx88476ccja0889d",
+              "id": "example",
+              "participantId": "example",
               "content": {
-                "text": "Thank you for calling customer support. How can I help you today?"
+                "text": "example"
               },
               "createdAt": "2026-01-15T10:30:15Z"
             },
             {
-              "id": "conv_communication_01k1etk2y5f1y9fpe2epfdtvv3",
-              "participantId": "conv_participant_01k1etx3jbfx88476ccja0889c",
+              "id": "example",
+              "participantId": "example",
               "content": {
-                "text": "Hi, I need help tracking my order #12345."
+                "text": "example"
               },
               "createdAt": "2026-01-15T10:30:30Z"
             },
             {
-              "id": "conv_communication_01k1etk2y5f1y9fpe2epfdtvv9",
-              "participantId": "conv_participant_01k1etx3jbfx88476ccja0889d",
+              "id": "example",
+              "participantId": "example",
               "content": {
-                "text": "I'd be happy to help you with that. Let me look up your order."
+                "text": "example"
               },
               "createdAt": "2026-01-15T10:30:45Z"
             }
           ],
           "operatorResultIds": [
-            "intelligence_operatorresult_01k6fc25s7epm9qtk8rszbv3q5",
-            "intelligence_operatorresult_01k6fc25s7epm9qtk8rszbv3q6"
+            "example",
+            "example"
           ]
         }
       },
       "ConversationListExample": {
-        "summary": "List of Conversations Response",
+        "summary": "example",
         "value": {
           "items": [
             {
-              "id": "conv_conversation_01k1etk2y5f1y9fpe2epfdtvv2",
-              "accountId": "AC00000000000000000000000000000000",
-              "name": "Customer Support Call - Order #12345",
+              "id": "example",
+              "accountId": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "name": "example",
               "status": "CLOSED",
               "createdAt": "2026-01-15T10:30:00Z",
               "updatedAt": "2026-01-15T10:45:30Z",
               "intelligenceConfigurationIds": [
-                "intelligence_configuration_01kermhm82e5mr98nbeh1hpmbn"
+                "example"
               ],
-              "conversationConfigurationId": "conv_configuration_00000000000000000000000000",
+              "conversationConfigurationId": "example",
               "channels": [
                 "VOICE"
               ],
               "channelIds": [
-                "CA1234567890abcdef1234567890abcdef"
+                "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
               ],
               "participants": [
                 {
-                  "id": "conv_participant_01k1etx3jbfx88476ccja0889c",
-                  "name": "John Customer",
-                  "type": "CUSTOMER",
+                  "id": "example",
+                  "name": "example",
+                  "type": "example",
                   "addressValues": [
-                    "+15551234567"
+                    "+14155550100"
                   ]
                 },
                 {
-                  "id": "conv_participant_01k1etx3jbfx88476ccja0889d",
-                  "name": "Sarah Agent",
-                  "type": "HUMAN_AGENT",
+                  "id": "example",
+                  "name": "example",
+                  "type": "example",
                   "addressValues": [
-                    "agent-sarah@example.com"
+                    "user@example.com"
                   ]
                 }
               ],
               "operatorResultIds": [
-                "intelligence_operatorresult_01k6fc25s7epm9qtk8rszbv3q5"
+                "example"
               ]
             },
             {
-              "id": "conv_conversation_01k1etk2y5f1y9fpe2epfdtvv3",
-              "accountId": "AC00000000000000000000000000000000",
-              "name": "Sales Inquiry - WhatsApp",
+              "id": "example",
+              "accountId": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "name": "example",
               "status": "ACTIVE",
               "createdAt": "2026-01-15T14:20:00Z",
               "updatedAt": "2026-01-15T14:22:00Z",
               "intelligenceConfigurationIds": [
-                "intelligence_configuration_01kermhm82e5mr98nbeh1hpmbn"
+                "example"
               ],
-              "conversationConfigurationId": "conv_configuration_00000000000000000000000000",
+              "conversationConfigurationId": "example",
               "channels": [
                 "WHATSAPP"
               ],
               "channelIds": [
-                "SM9876543210fedcba9876543210fedcba"
+                "SMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
               ],
               "participants": [
                 {
-                  "id": "conv_participant_01k1etx3jbfx88476ccja0889e",
-                  "name": "Maria Customer",
-                  "type": "CUSTOMER",
+                  "id": "example",
+                  "name": "example",
+                  "type": "example",
                   "addressValues": [
-                    "whatsapp:+15559876543"
+                    "example"
                   ]
                 },
                 {
-                  "id": "conv_participant_01k1etx3jbfx88476ccja0889f",
-                  "name": "AI Sales Assistant",
-                  "type": "AI_AGENT",
+                  "id": "example",
+                  "name": "example",
+                  "type": "example",
                   "addressValues": [
-                    "bot-sales@example.com"
+                    "user@example.com"
                   ]
                 }
               ],
               "operatorResultIds": [
-                "intelligence_operatorresult_01k6fc25s7epm9qtk8rszbv3q7"
+                "example"
               ]
             }
           ],
           "meta": {
-            "key": "items",
+            "key": "example",
             "pageSize": 2,
-            "nextToken": "next_page_token_example"
+            "nextToken": "example"
           }
         }
       },
       "OperatorResultExample": {
-        "summary": "Single Operator Result Response",
+        "summary": "example",
         "value": {
-          "id": "intelligence_operatorresult_01k6fc25s7epm9qtk8rszbv3q5",
-          "accountId": "AC00000000000000000000000000000000",
+          "id": "example",
+          "accountId": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
           "outputFormat": "JSON",
           "intelligenceConfiguration": {
-            "id": "intelligence_configuration_01kermhm82e5mr98nbeh1hpmbn",
-            "ruleId": "intelligence_configurationrule_01kermhm81fwfvy7j0f7h7v5mr",
+            "id": "example",
+            "ruleId": "example",
             "version": 1
           },
-          "conversationId": "conv_conversation_01k1etk2y5f1y9fpe2epfdtvv2",
+          "conversationId": "example",
           "operator": {
-            "id": "intelligence_operator_01kcgy1ew0e9x8re6jq542zt8b",
+            "id": "example",
             "version": 1,
             "parameters": {
               "scale": 5
@@ -668,8 +668,8 @@
           },
           "dateCreated": "2026-01-15T10:45:30Z",
           "referenceIds": [
-            "conv_communication_01k1etk2y5f1y9fpe2epfdtvv2",
-            "conv_participant_01k1etx3jbfx88476ccja0889c"
+            "example",
+            "example"
           ],
           "executionDetails": {
             "trigger": {
@@ -677,33 +677,33 @@
               "timestamp": "2026-01-15T10:45:25Z"
             },
             "communications": {
-              "first": "conv_communication_01k1etk2y5f1y9fpe2epfdtvv2",
-              "last": "conv_communication_01k1etk2y5f1y9fpe2epfdtvv9"
+              "first": "example",
+              "last": "example"
             },
             "channels": [
               "VOICE"
             ],
             "participants": [
               {
-                "id": "conv_participant_01k1etx3jbfx88476ccja0889c",
-                "profileId": "mem_profile_01k6fbz0v4f4e9qtk8p8z7y3w1",
-                "type": "CUSTOMER"
+                "id": "example",
+                "profileId": "example",
+                "type": "example"
               },
               {
-                "id": "conv_participant_01k1etx3jbfx88476ccja0889d",
-                "type": "HUMAN_AGENT"
+                "id": "example",
+                "type": "example"
               }
             ],
             "resolvedContext": {
               "memory": {
-                "profileId": "mem_profile_00000000000000000000000000",
-                "memoryStoreId": "mem_store_00000000000000000000000000"
+                "profileId": "example",
+                "memoryStoreId": "example"
               },
               "knowledge": {
                 "sources": [
                   {
-                    "baseId": "know_knowledgebase_00000000000000000000000000",
-                    "sourceId": "know_knowledge_00000000000000000000000000"
+                    "baseId": "example",
+                    "sourceId": "example"
                   }
                 ]
               }
@@ -711,26 +711,26 @@
           },
           "result": {
             "score": 5,
-            "explanation": "The agent followed the script closely and addressed all key points effectively."
+            "explanation": "example"
           }
         }
       },
       "OperatorResultListExample": {
-        "summary": "List of Operator Results Response",
+        "summary": "example",
         "value": {
           "items": [
             {
-              "id": "intelligence_operatorresult_01k6fc25s7epm9qtk8rszbv3q5",
-              "accountId": "AC00000000000000000000000000000000",
+              "id": "example",
+              "accountId": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
               "outputFormat": "JSON",
               "intelligenceConfiguration": {
-                "id": "intelligence_configuration_01kermhm82e5mr98nbeh1hpmbn",
-                "ruleId": "intelligence_configurationrule_01kermhm81fwfvy7j0f7h7v5mr",
+                "id": "example",
+                "ruleId": "example",
                 "version": 1
               },
-              "conversationId": "conv_conversation_01k1etk2y5f1y9fpe2epfdtvv2",
+              "conversationId": "example",
               "operator": {
-                "id": "intelligence_operator_01kcgy1ew0e9x8re6jq542zt8b",
+                "id": "example",
                 "version": 1,
                 "parameters": {
                   "scale": 5
@@ -738,7 +738,7 @@
               },
               "dateCreated": "2026-01-15T10:45:30Z",
               "referenceIds": [
-                "conv_communication_01k1etk2y5f1y9fpe2epfdtvv2"
+                "example"
               ],
               "executionDetails": {
                 "trigger": {
@@ -746,33 +746,33 @@
                   "timestamp": "2026-01-15T10:45:25Z"
                 },
                 "communications": {
-                  "first": "conv_communication_01k1etk2y5f1y9fpe2epfdtvv2",
-                  "last": "conv_communication_01k1etk2y5f1y9fpe2epfdtvv9"
+                  "first": "example",
+                  "last": "example"
                 },
                 "channels": [
                   "VOICE"
                 ],
                 "participants": [
                   {
-                    "id": "conv_participant_01k1etx3jbfx88476ccja0889c",
-                    "profileId": "mem_profile_01k6fbz0v4f4e9qtk8p8z7y3w1",
-                    "type": "CUSTOMER"
+                    "id": "example",
+                    "profileId": "example",
+                    "type": "example"
                   },
                   {
-                    "id": "conv_participant_01k1etx3jbfx88476ccja0889d",
-                    "type": "HUMAN_AGENT"
+                    "id": "example",
+                    "type": "example"
                   }
                 ],
                 "resolvedContext": {
                   "memory": {
-                    "profileId": "mem_profile_00000000000000000000000000",
-                    "memoryStoreId": "mem_store_00000000000000000000000000"
+                    "profileId": "example",
+                    "memoryStoreId": "example"
                   },
                   "knowledge": {
                     "sources": [
                       {
-                        "baseId": "know_knowledgebase_00000000000000000000000000",
-                        "sourceId": "know_knowledge_00000000000000000000000000"
+                        "baseId": "example",
+                        "sourceId": "example"
                       }
                     ]
                   }
@@ -780,27 +780,27 @@
               },
               "result": {
                 "score": 5,
-                "explanation": "The agent followed the script closely and addressed all key points effectively."
+                "explanation": "example"
               }
             },
             {
-              "id": "intelligence_operatorresult_01k6fc25s7epm9qtk8rszbv3q6",
-              "accountId": "AC00000000000000000000000000000000",
+              "id": "example",
+              "accountId": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
               "outputFormat": "CLASSIFICATION",
               "intelligenceConfiguration": {
-                "id": "intelligence_configuration_01kermhm82e5mr98nbeh1hpmbn",
-                "ruleId": "intelligence_configurationrule_01kermhm81fwfvy7j0f7h7v5mr",
+                "id": "example",
+                "ruleId": "example",
                 "version": 1
               },
-              "conversationId": "conv_conversation_01k1etk2y5f1y9fpe2epfdtvv2",
+              "conversationId": "example",
               "operator": {
-                "id": "intelligence_operator_01kcgy1ew0e9x8re6jq542zt9c",
+                "id": "example",
                 "version": 2,
                 "parameters": {}
               },
               "dateCreated": "2026-01-15T10:45:35Z",
               "referenceIds": [
-                "conv_communication_01k1etk2y5f1y9fpe2epfdtvv2"
+                "example"
               ],
               "executionDetails": {
                 "trigger": {
@@ -808,32 +808,32 @@
                   "timestamp": "2026-01-15T10:45:25Z"
                 },
                 "communications": {
-                  "first": "conv_communication_01k1etk2y5f1y9fpe2epfdtvv2",
-                  "last": "conv_communication_01k1etk2y5f1y9fpe2epfdtvv9"
+                  "first": "example",
+                  "last": "example"
                 },
                 "channels": [
                   "VOICE"
                 ],
                 "participants": [
                   {
-                    "id": "conv_participant_01k1etx3jbfx88476ccja0889c",
-                    "type": "CUSTOMER"
+                    "id": "example",
+                    "type": "example"
                   },
                   {
-                    "id": "conv_participant_01k1etx3jbfx88476ccja0889d",
-                    "type": "HUMAN_AGENT"
+                    "id": "example",
+                    "type": "example"
                   }
                 ]
               },
               "result": {
-                "label": "POSITIVE"
+                "label": "example"
               }
             }
           ],
           "meta": {
-            "key": "items",
+            "key": "example",
             "pageSize": 2,
-            "nextToken": "next_page_token_example"
+            "nextToken": "example"
           }
         }
       }
@@ -896,7 +896,7 @@
             "nullable": false,
             "pattern": "^intelligence_operatorresult_[0-7][0-9a-z]{25}$",
             "description": "A unique identifier for the Operator Result. Assigned by Twilio (TTID).",
-            "example": "intelligence_operatorresult_01k6fc25s7epm9qtk8rszbv3q5"
+            "example": "example"
           },
           "accountId": {
             "type": "string",
@@ -911,7 +911,7 @@
             "nullable": false,
             "pattern": "^conv_conversation_[0-7][0-9a-z]{25}$",
             "description": "The `id` of the Conversation attached to the Operator Result.",
-            "example": "conv_conversation_01k1etk2y5f1y9fpe2epfdtvv2"
+            "example": "example"
           },
           "operator": {
             "$ref": "#/components/schemas/OperatorReference"
@@ -926,7 +926,7 @@
             "description": "The `id`s of objects related to this Operator Result.",
             "items": {
               "type": "string",
-              "example": "CA0fd5fb62ac7e24ce24f071041847aa92",
+              "example": "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
               "maxLength": 97
             }
           },
@@ -970,7 +970,7 @@
             "nullable": false,
             "pattern": "^intelligence_operatorresult_[0-7][0-9a-z]{25}$",
             "description": "A unique identifier for the Operator Result. Assigned by Twilio (TTID).",
-            "example": "intelligence_operatorresult_01k6fc25s7epm9qtk8rszbv3q5"
+            "example": "example"
           },
           "accountId": {
             "type": "string",
@@ -985,7 +985,7 @@
             "nullable": false,
             "pattern": "^conv_conversation_[0-7][0-9a-z]{25}$",
             "description": "The `id` of the Conversation attached to the Operator Result.",
-            "example": "conv_conversation_01k1etk2y5f1y9fpe2epfdtvv2"
+            "example": "example"
           },
           "operator": {
             "$ref": "#/components/schemas/OperatorReference"
@@ -1000,7 +1000,7 @@
             "description": "The `id`s of objects related to this Operator Result.",
             "items": {
               "type": "string",
-              "example": "CA0fd5fb62ac7e24ce24f071041847aa92",
+              "example": "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
               "maxLength": 97
             }
           },
@@ -1058,7 +1058,7 @@
             "nullable": false,
             "pattern": "^intelligence_operatorresult_[0-7][0-9a-z]{25}$",
             "description": "A unique identifier for the Operator Result. Assigned by Twilio (TTID).",
-            "example": "intelligence_operatorresult_01k6fc25s7epm9qtk8rszbv3q5"
+            "example": "example"
           },
           "accountId": {
             "type": "string",
@@ -1073,7 +1073,7 @@
             "nullable": false,
             "pattern": "^conv_conversation_[0-7][0-9a-z]{25}$",
             "description": "The `id` of the Conversation attached to the Operator Result.",
-            "example": "conv_conversation_01k1etk2y5f1y9fpe2epfdtvv2"
+            "example": "example"
           },
           "operator": {
             "$ref": "#/components/schemas/OperatorReference"
@@ -1088,7 +1088,7 @@
             "description": "The `id`s of objects related to this Operator Result.",
             "items": {
               "type": "string",
-              "example": "CA0fd5fb62ac7e24ce24f071041847aa92",
+              "example": "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
               "maxLength": 97
             }
           },
@@ -1138,7 +1138,7 @@
             "nullable": false,
             "pattern": "^intelligence_operatorresult_[0-7][0-9a-z]{25}$",
             "description": "A unique identifier for the Operator Result. Assigned by Twilio (TTID).",
-            "example": "intelligence_operatorresult_01k6fc25s7epm9qtk8rszbv3q5"
+            "example": "example"
           },
           "accountId": {
             "type": "string",
@@ -1153,7 +1153,7 @@
             "nullable": false,
             "pattern": "^conv_conversation_[0-7][0-9a-z]{25}$",
             "description": "The `id` of the Conversation attached to the Operator Result.",
-            "example": "conv_conversation_01k1etk2y5f1y9fpe2epfdtvv2"
+            "example": "example"
           },
           "operator": {
             "$ref": "#/components/schemas/OperatorReference"
@@ -1168,7 +1168,7 @@
             "description": "The `id`s of objects related to this Operator Result.",
             "items": {
               "type": "string",
-              "example": "CA0fd5fb62ac7e24ce24f071041847aa92",
+              "example": "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
               "maxLength": 97
             }
           },
@@ -1226,7 +1226,7 @@
             "nullable": false,
             "pattern": "^intelligence_operatorresult_[0-7][0-9a-z]{25}$",
             "description": "A unique identifier for the Operator Result. Assigned by Twilio (TTID).",
-            "example": "intelligence_operatorresult_01k6fc25s7epm9qtk8rszbv3q5"
+            "example": "example"
           },
           "accountId": {
             "type": "string",
@@ -1241,7 +1241,7 @@
             "nullable": false,
             "pattern": "^conv_conversation_[0-7][0-9a-z]{25}$",
             "description": "The `id` of the Conversation attached to the Operator Result.",
-            "example": "conv_conversation_01k1etk2y5f1y9fpe2epfdtvv2"
+            "example": "example"
           },
           "operator": {
             "$ref": "#/components/schemas/OperatorReference"
@@ -1256,7 +1256,7 @@
             "description": "The `id`s of objects related to this Operator Result.",
             "items": {
               "type": "string",
-              "example": "CA0fd5fb62ac7e24ce24f071041847aa92",
+              "example": "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
               "maxLength": 97
             }
           },
@@ -1335,13 +1335,13 @@
                 "type": "string",
                 "pattern": "^mem_profile_[0-7][0-9a-z]{25}$",
                 "description": "Customer Memory Profile identifier",
-                "example": "mem_profile_00000000000000000000000000"
+                "example": "example"
               },
               "memoryStoreId": {
                 "type": "string",
                 "description": "Customer Memory store identifier",
                 "pattern": "^mem_(store|service)_[0-7][0-9a-z]{25}$",
-                "example": "mem_store_00000000000000000000000000"
+                "example": "example"
               }
             }
           },
@@ -1366,13 +1366,13 @@
                       "type": "string",
                       "description": "Knowledge base identifier",
                       "pattern": "^know_knowledgebase_[0-7][0-9a-z]{25}$",
-                      "example": "know_knowledgebase_00000000000000000000000000"
+                      "example": "example"
                     },
                     "sourceId": {
                       "type": "string",
                       "description": "Knowledge source identifier",
                       "pattern": "^know_knowledge_[0-7][0-9a-z]{25}$",
-                      "example": "know_knowledge_00000000000000000000000000"
+                      "example": "example"
                     }
                   }
                 }
@@ -1393,7 +1393,7 @@
           "resolvedModel": {
             "type": "string",
             "description": "The underlying LLM model used for this execution.",
-            "example": "gpt-4.1-nano-2025-04-14"
+            "example": "example"
           },
           "latencyMs": {
             "type": "integer",
@@ -1427,14 +1427,14 @@
             "nullable": false,
             "pattern": "^intelligence_configuration_[0-7][0-9a-z]{25}$",
             "description": "Unique identifier for a Intelligence Configuration that generated the Operator Result. Assigned by Twilio (TTID).",
-            "example": "intelligence_configuration_01k6fc25s7epm9qtk8rszbv3q5"
+            "example": "example"
           },
           "ruleId": {
             "type": "string",
             "nullable": false,
             "pattern": "^intelligence_configurationrule_[0-7][0-9a-z]{25}$",
             "description": "Unique identifier of the rule of the Intelligence Configuration that triggered the result. Assigned by Twilio (TTID).",
-            "example": "intelligence_configurationrule_01k6fc25s7epm9qtk8rszbv3q6"
+            "example": "example"
           },
           "version": {
             "type": "integer",
@@ -1504,7 +1504,7 @@
                     "nullable": false,
                     "pattern": "^conv_communication_[0-7][0-9a-z]{25}$",
                     "description": "Communication `id` from the attached Conversation.",
-                    "example": "conv_communication_01k1etk2y5f1y9fpe2epfdtvv2"
+                    "example": "example"
                   },
                   {
                     "description": "Starting communication `id` from the attached Conversation."
@@ -1518,7 +1518,7 @@
                     "nullable": false,
                     "pattern": "^conv_communication_[0-7][0-9a-z]{25}$",
                     "description": "Communication `id` from the attached Conversation.",
-                    "example": "conv_communication_01k1etk2y5f1y9fpe2epfdtvv2"
+                    "example": "example"
                   },
                   {
                     "description": "Ending communication `id` from the attached Conversation."
@@ -1548,13 +1548,13 @@
                   "nullable": false,
                   "pattern": "^conv_participant_[0-7][0-9a-z]{25}$",
                   "description": "The `id` of the Participant in the Conversation.",
-                  "example": "conv_participant_01k1etx3jbfx88476ccja0889c"
+                  "example": "example"
                 },
                 "profileId": {
                   "type": "string",
                   "pattern": "^mem_profile_[0-7][0-9a-z]{25}$",
                   "description": "Customer Memory Profile identifier",
-                  "example": "mem_profile_00000000000000000000000000"
+                  "example": "example"
                 },
                 "type": {
                   "type": "string",
@@ -1593,12 +1593,12 @@
           "profileId": {
             "type": "string",
             "description": "The customer profile `id` made available to the Language Operator for use during execution.",
-            "example": "mem_profile_01k6fbz0v4f4e9qtk8p8z7y3w1"
+            "example": "example"
           },
           "memoryStoreId": {
             "type": "string",
             "description": "The memory store `id` associated with the customer profile resolved.",
-            "example": "mem_store_01k6fbz0v4f4e9qtk8p8z7y3w2"
+            "example": "example"
           }
         },
         "required": [
@@ -1616,7 +1616,7 @@
             "items": {
               "type": "string",
               "description": "The `id` of a Knowledge Base.",
-              "example": "know_knowledgebase_00000000000000000000000000"
+              "example": "example"
             }
           }
         },
@@ -1808,7 +1808,7 @@
         "properties": {
           "memory": {
             "type": "object",
-            "description": "Configuration for passing Memory as context to Operators in this Rule (available only for Memory\u2013enabled accounts).",
+            "description": "Configuration for passing Memory as context to Operators in this Rule (available only for Memory–enabled accounts).",
             "properties": {
               "enabled": {
                 "type": "boolean",
@@ -1818,7 +1818,7 @@
           },
           "knowledge": {
             "type": "object",
-            "description": "Configuration for passing Enterprise Knowledge as context to Operators in this Rule (available only for Enterprise Knowledge\u2013enabled accounts).",
+            "description": "Configuration for passing Enterprise Knowledge as context to Operators in this Rule (available only for Enterprise Knowledge–enabled accounts).",
             "properties": {
               "bases": {
                 "type": "array",
@@ -2169,7 +2169,7 @@
           },
           "trainingExamples": {
             "type": "array",
-            "description": "An array of example input/output pairs used to illustrate the intended behavior of the Language Operator. These examples help guide the model's understanding of expected input\u2013output relationships and improve consistency during evaluation and testing.\n\n**Note**: Training examples will only be exposed for Custom Operators (`author` = `SELF`). Twilio-authored Operators (`author` = `TWILIO`) will have their training examples omitted from the API.",
+            "description": "An array of example input/output pairs used to illustrate the intended behavior of the Language Operator. These examples help guide the model's understanding of expected input–output relationships and improve consistency during evaluation and testing.\n\n**Note**: Training examples will only be exposed for Custom Operators (`author` = `SELF`). Twilio-authored Operators (`author` = `TWILIO`) will have their training examples omitted from the API.",
             "items": {
               "$ref": "#/components/schemas/OperatorTrainingExample"
             }
@@ -2230,7 +2230,7 @@
           },
           "trainingExamples": {
             "type": "array",
-            "description": "An array of example input/output pairs used to illustrate the intended behavior of the Language Operator. These examples help guide the model's understanding of expected input\u2013output relationships and improve consistency during evaluation and testing.\n\n**Note**: Training examples will only be exposed for Custom Operators (`author` = `SELF`). Twilio-authored Operators (`author` = `TWILIO`) will have their training examples omitted from the API.",
+            "description": "An array of example input/output pairs used to illustrate the intended behavior of the Language Operator. These examples help guide the model's understanding of expected input–output relationships and improve consistency during evaluation and testing.\n\n**Note**: Training examples will only be exposed for Custom Operators (`author` = `SELF`). Twilio-authored Operators (`author` = `TWILIO`) will have their training examples omitted from the API.",
             "items": {
               "$ref": "#/components/schemas/OperatorTrainingExample"
             }
@@ -2285,7 +2285,7 @@
           },
           "trainingExamples": {
             "type": "array",
-            "description": "An array of example input/output pairs used to illustrate the intended behavior of the Language Operator. These examples help guide the model's understanding of expected input\u2013output relationships and improve consistency during evaluation and testing.\n\n**Note**: Training examples will only be exposed for Custom Operators (`author` = `SELF`). Twilio-authored Operators (`author` = `TWILIO`) will have their training examples omitted from the API.",
+            "description": "An array of example input/output pairs used to illustrate the intended behavior of the Language Operator. These examples help guide the model's understanding of expected input–output relationships and improve consistency during evaluation and testing.\n\n**Note**: Training examples will only be exposed for Custom Operators (`author` = `SELF`). Twilio-authored Operators (`author` = `TWILIO`) will have their training examples omitted from the API.",
             "items": {
               "$ref": "#/components/schemas/OperatorTrainingExample"
             }
@@ -2339,7 +2339,7 @@
       },
       "OperatorContext": {
         "type": "object",
-        "description": "Optionally specifies which contextual data sources (Memory, Knowledge) the operator can access during execution. Context objects will be passed in by the Intelligence Configuration Rule at runtime.\n\n**Note**: this simply gives the LLM access to these context objects \u2013 ultimately the LLM will determine whether to actually call for context at runtime.",
+        "description": "Optionally specifies which contextual data sources (Memory, Knowledge) the operator can access during execution. Context objects will be passed in by the Intelligence Configuration Rule at runtime.\n\n**Note**: this simply gives the LLM access to these context objects – ultimately the LLM will determine whether to actually call for context at runtime.",
         "properties": {
           "memory": {
             "type": "object",
@@ -2406,79 +2406,79 @@
         "readOnly": true,
         "pattern": "^intelligence_operator_[0-7][0-9a-z]{25}$",
         "description": "The unique identifier for the Language Operator. Assigned by Twilio (TTID).",
-        "example": "intelligence_operator_01k6fc25s7epm9qtk8rszbv3q5"
+        "example": "example"
       },
       "OperatorResultTtid": {
         "type": "string",
         "nullable": false,
         "pattern": "^intelligence_operatorresult_[0-7][0-9a-z]{25}$",
         "description": "A unique identifier for the Operator Result. Assigned by Twilio (TTID).",
-        "example": "intelligence_operatorresult_01k6fc25s7epm9qtk8rszbv3q5"
+        "example": "example"
       },
       "ConversationTtid": {
         "type": "string",
         "nullable": false,
         "pattern": "^conv_conversation_[0-7][0-9a-z]{25}$",
         "description": "The `id` of the Conversation attached to the Operator Result.",
-        "example": "conv_conversation_01k1etk2y5f1y9fpe2epfdtvv2"
+        "example": "example"
       },
       "ParticipantTtid": {
         "type": "string",
         "nullable": false,
         "pattern": "^conv_participant_[0-7][0-9a-z]{25}$",
         "description": "The `id` of the Participant in the Conversation.",
-        "example": "conv_participant_01k1etx3jbfx88476ccja0889c"
+        "example": "example"
       },
       "MemoryProfileTtid": {
         "type": "string",
         "pattern": "^mem_profile_[0-7][0-9a-z]{25}$",
         "description": "Customer Memory Profile identifier",
-        "example": "mem_profile_00000000000000000000000000"
+        "example": "example"
       },
       "MemoryStoreTtid": {
         "type": "string",
         "description": "Customer Memory store identifier",
         "pattern": "^mem_(store|service)_[0-7][0-9a-z]{25}$",
-        "example": "mem_store_00000000000000000000000000"
+        "example": "example"
       },
       "KnowledgeBaseTtid": {
         "type": "string",
         "description": "Knowledge base identifier",
         "pattern": "^know_knowledgebase_[0-7][0-9a-z]{25}$",
-        "example": "know_knowledgebase_00000000000000000000000000"
+        "example": "example"
       },
       "KnowledgeSourceTtid": {
         "type": "string",
         "description": "Knowledge source identifier",
         "pattern": "^know_knowledge_[0-7][0-9a-z]{25}$",
-        "example": "know_knowledge_00000000000000000000000000"
+        "example": "example"
       },
       "CommunicationTtid": {
         "type": "string",
         "nullable": false,
         "pattern": "^conv_communication_[0-7][0-9a-z]{25}$",
         "description": "Communication `id` from the attached Conversation.",
-        "example": "conv_communication_01k1etk2y5f1y9fpe2epfdtvv2"
+        "example": "example"
       },
       "IntelligenceConfigurationTtid": {
         "type": "string",
         "nullable": false,
         "pattern": "^intelligence_configuration_[0-7][0-9a-z]{25}$",
         "description": "Unique identifier for a Intelligence Configuration that generated the Operator Result. Assigned by Twilio (TTID).",
-        "example": "intelligence_configuration_01k6fc25s7epm9qtk8rszbv3q5"
+        "example": "example"
       },
       "IntelligenceConfigurationRuleTtid": {
         "type": "string",
         "nullable": false,
         "pattern": "^intelligence_configurationrule_[0-7][0-9a-z]{25}$",
         "description": "Unique identifier of the rule of the Intelligence Configuration that triggered the result. Assigned by Twilio (TTID).",
-        "example": "intelligence_configurationrule_01k6fc25s7epm9qtk8rszbv3q6"
+        "example": "example"
       },
       "ConfigurationTtid": {
         "type": "string",
         "nullable": false,
         "description": "The `id` of the Configuration for a Conversation.",
-        "example": "conv_configuration_00000000000000000000000000"
+        "example": "example"
       },
       "Content": {
         "type": "object",
@@ -2938,7 +2938,7 @@
               },
               "examples": {
                 "createConfigurationRequest": {
-                  "$ref": "#/components/examples/CreateConfigurationRequestExample"
+                  "$ref": "example"
                 }
               }
             }
@@ -3008,7 +3008,7 @@
                 },
                 "examples": {
                   "createConfigurationResponse": {
-                    "$ref": "#/components/examples/IntelligenceConfigurationExample"
+                    "$ref": "example"
                   }
                 }
               }
@@ -3241,7 +3241,7 @@
                 },
                 "examples": {
                   "listConfigurationsResponse": {
-                    "$ref": "#/components/examples/PaginatedConfigurationResponseExample"
+                    "$ref": "example"
                   }
                 }
               }
@@ -3366,7 +3366,7 @@
             "nullable": false,
             "pattern": "^intelligence_configuration_[0-7][0-9a-z]{25}$",
             "description": "Unique identifier for a Intelligence Configuration that generated the Operator Result. Assigned by Twilio (TTID).",
-            "example": "intelligence_configuration_01k6fc25s7epm9qtk8rszbv3q5"
+            "example": "example"
           }
         }
       ],
@@ -3445,7 +3445,7 @@
                 },
                 "examples": {
                   "fetchConfigurationResponse": {
-                    "$ref": "#/components/examples/IntelligenceConfigurationExample"
+                    "$ref": "example"
                   }
                 }
               }
@@ -3582,7 +3582,7 @@
               },
               "examples": {
                 "updateConfigurationRequest": {
-                  "$ref": "#/components/examples/UpdateConfigurationRequestExample"
+                  "$ref": "example"
                 }
               }
             }
@@ -3652,7 +3652,7 @@
                 },
                 "examples": {
                   "updateConfigurationResponse": {
-                    "$ref": "#/components/examples/IntelligenceConfigurationExample"
+                    "$ref": "example"
                   }
                 }
               }
@@ -3968,7 +3968,7 @@
                 },
                 "examples": {
                   "listOperatorsResponse": {
-                    "$ref": "#/components/examples/ListOperatorsResponseExample"
+                    "$ref": "example"
                   }
                 }
               }
@@ -4105,7 +4105,7 @@
               },
               "examples": {
                 "createOperatorRequest": {
-                  "$ref": "#/components/examples/CreateOrUpdateOperatorRequestExample"
+                  "$ref": "example"
                 }
               }
             }
@@ -4153,7 +4153,7 @@
                     },
                     "trainingExamples": {
                       "type": "array",
-                      "description": "An array of example input/output pairs used to illustrate the intended behavior of the Language Operator. These examples help guide the model's understanding of expected input\u2013output relationships and improve consistency during evaluation and testing.\n\n**Note**: Training examples will only be exposed for Custom Operators (`author` = `SELF`). Twilio-authored Operators (`author` = `TWILIO`) will have their training examples omitted from the API.",
+                      "description": "An array of example input/output pairs used to illustrate the intended behavior of the Language Operator. These examples help guide the model's understanding of expected input–output relationships and improve consistency during evaluation and testing.\n\n**Note**: Training examples will only be exposed for Custom Operators (`author` = `SELF`). Twilio-authored Operators (`author` = `TWILIO`) will have their training examples omitted from the API.",
                       "items": {
                         "$ref": "#/components/schemas/OperatorTrainingExample"
                       }
@@ -4168,7 +4168,7 @@
                 },
                 "examples": {
                   "createOperatorResponse": {
-                    "$ref": "#/components/examples/LanguageOperatorExample"
+                    "$ref": "example"
                   }
                 }
               }
@@ -4346,7 +4346,7 @@
             "readOnly": true,
             "pattern": "^intelligence_operator_[0-7][0-9a-z]{25}$",
             "description": "The unique identifier for the Language Operator. Assigned by Twilio (TTID).",
-            "example": "intelligence_operator_01k6fc25s7epm9qtk8rszbv3q5"
+            "example": "example"
           }
         }
       ],
@@ -4398,7 +4398,7 @@
                     },
                     "trainingExamples": {
                       "type": "array",
-                      "description": "An array of example input/output pairs used to illustrate the intended behavior of the Language Operator. These examples help guide the model's understanding of expected input\u2013output relationships and improve consistency during evaluation and testing.\n\n**Note**: Training examples will only be exposed for Custom Operators (`author` = `SELF`). Twilio-authored Operators (`author` = `TWILIO`) will have their training examples omitted from the API.",
+                      "description": "An array of example input/output pairs used to illustrate the intended behavior of the Language Operator. These examples help guide the model's understanding of expected input–output relationships and improve consistency during evaluation and testing.\n\n**Note**: Training examples will only be exposed for Custom Operators (`author` = `SELF`). Twilio-authored Operators (`author` = `TWILIO`) will have their training examples omitted from the API.",
                       "items": {
                         "$ref": "#/components/schemas/OperatorTrainingExample"
                       }
@@ -4413,7 +4413,7 @@
                 },
                 "examples": {
                   "fetchOperatorResponse": {
-                    "$ref": "#/components/examples/LanguageOperatorExample"
+                    "$ref": "example"
                   }
                 }
               }
@@ -4612,7 +4612,7 @@
               },
               "examples": {
                 "updateOperatorRequest": {
-                  "$ref": "#/components/examples/CreateOrUpdateOperatorRequestExample"
+                  "$ref": "example"
                 }
               }
             }
@@ -4660,7 +4660,7 @@
                     },
                     "trainingExamples": {
                       "type": "array",
-                      "description": "An array of example input/output pairs used to illustrate the intended behavior of the Language Operator. These examples help guide the model's understanding of expected input\u2013output relationships and improve consistency during evaluation and testing.\n\n**Note**: Training examples will only be exposed for Custom Operators (`author` = `SELF`). Twilio-authored Operators (`author` = `TWILIO`) will have their training examples omitted from the API.",
+                      "description": "An array of example input/output pairs used to illustrate the intended behavior of the Language Operator. These examples help guide the model's understanding of expected input–output relationships and improve consistency during evaluation and testing.\n\n**Note**: Training examples will only be exposed for Custom Operators (`author` = `SELF`). Twilio-authored Operators (`author` = `TWILIO`) will have their training examples omitted from the API.",
                       "items": {
                         "$ref": "#/components/schemas/OperatorTrainingExample"
                       }
@@ -4675,7 +4675,7 @@
                 },
                 "examples": {
                   "updateOperatorResponse": {
-                    "$ref": "#/components/examples/LanguageOperatorExample"
+                    "$ref": "example"
                   }
                 }
               }
@@ -5092,7 +5092,7 @@
             "readOnly": true,
             "pattern": "^intelligence_operator_[0-7][0-9a-z]{25}$",
             "description": "The unique identifier for the Language Operator. Assigned by Twilio (TTID).",
-            "example": "intelligence_operator_01k6fc25s7epm9qtk8rszbv3q5"
+            "example": "example"
           }
         }
       ],
@@ -5207,7 +5207,7 @@
                 },
                 "examples": {
                   "listOperatorVersionsResponse": {
-                    "$ref": "#/components/examples/ListOperatorVersionsResponseExample"
+                    "$ref": "example"
                   }
                 }
               }
@@ -5375,7 +5375,7 @@
             "readOnly": true,
             "pattern": "^intelligence_operator_[0-7][0-9a-z]{25}$",
             "description": "The unique identifier for the Language Operator. Assigned by Twilio (TTID).",
-            "example": "intelligence_operator_01k6fc25s7epm9qtk8rszbv3q5"
+            "example": "example"
           }
         },
         {
@@ -5436,7 +5436,7 @@
                     },
                     "trainingExamples": {
                       "type": "array",
-                      "description": "An array of example input/output pairs used to illustrate the intended behavior of the Language Operator. These examples help guide the model's understanding of expected input\u2013output relationships and improve consistency during evaluation and testing.\n\n**Note**: Training examples will only be exposed for Custom Operators (`author` = `SELF`). Twilio-authored Operators (`author` = `TWILIO`) will have their training examples omitted from the API.",
+                      "description": "An array of example input/output pairs used to illustrate the intended behavior of the Language Operator. These examples help guide the model's understanding of expected input–output relationships and improve consistency during evaluation and testing.\n\n**Note**: Training examples will only be exposed for Custom Operators (`author` = `SELF`). Twilio-authored Operators (`author` = `TWILIO`) will have their training examples omitted from the API.",
                       "items": {
                         "$ref": "#/components/schemas/OperatorTrainingExample"
                       }
@@ -5463,7 +5463,7 @@
                 },
                 "examples": {
                   "fetchOperatorVersionResponse": {
-                    "$ref": "#/components/examples/LanguageOperatorVersionExample"
+                    "$ref": "example"
                   }
                 }
               }
@@ -5640,7 +5640,7 @@
               "nullable": false,
               "pattern": "^conv_conversation_[0-7][0-9a-z]{25}$",
               "description": "The `id` of the Conversation attached to the Operator Result.",
-              "example": "conv_conversation_01k1etk2y5f1y9fpe2epfdtvv2"
+              "example": "example"
             },
             "description": "Filter Operator Results by attached Conversation `id`."
           },
@@ -5653,7 +5653,7 @@
               "nullable": false,
               "pattern": "^intelligence_configuration_[0-7][0-9a-z]{25}$",
               "description": "Unique identifier for a Intelligence Configuration that generated the Operator Result. Assigned by Twilio (TTID).",
-              "example": "intelligence_configuration_01k6fc25s7epm9qtk8rszbv3q5"
+              "example": "example"
             },
             "description": "Filter Operator Results by Intelligence Configuration `id` used to generate them."
           },
@@ -5667,7 +5667,7 @@
               "readOnly": true,
               "pattern": "^intelligence_operator_[0-7][0-9a-z]{25}$",
               "description": "The unique identifier for the Language Operator. Assigned by Twilio (TTID).",
-              "example": "intelligence_operator_01k6fc25s7epm9qtk8rszbv3q5"
+              "example": "example"
             },
             "description": "Filter Operator Results by Language Operator `id`."
           },
@@ -5739,7 +5739,7 @@
                 },
                 "examples": {
                   "operatorResultList": {
-                    "$ref": "#/components/examples/OperatorResultListExample"
+                    "$ref": "example"
                   }
                 }
               }
@@ -5906,7 +5906,7 @@
             "nullable": false,
             "pattern": "^intelligence_operatorresult_[0-7][0-9a-z]{25}$",
             "description": "A unique identifier for the Operator Result. Assigned by Twilio (TTID).",
-            "example": "intelligence_operatorresult_01k6fc25s7epm9qtk8rszbv3q5"
+            "example": "example"
           }
         }
       ],
@@ -5931,7 +5931,7 @@
                 },
                 "examples": {
                   "operatorResult": {
-                    "$ref": "#/components/examples/OperatorResultExample"
+                    "$ref": "example"
                   }
                 }
               }
@@ -6348,7 +6348,7 @@
               "type": "string",
               "nullable": false,
               "description": "The `id` of the Configuration for a Conversation.",
-              "example": "conv_configuration_00000000000000000000000000"
+              "example": "example"
             }
           },
           {
@@ -6363,7 +6363,7 @@
                 "nullable": false,
                 "pattern": "^intelligence_configuration_[0-7][0-9a-z]{25}$",
                 "description": "Unique identifier for a Intelligence Configuration that generated the Operator Result. Assigned by Twilio (TTID).",
-                "example": "intelligence_configuration_01k6fc25s7epm9qtk8rszbv3q5"
+                "example": "example"
               }
             }
           },
@@ -6380,7 +6380,7 @@
                 "readOnly": true,
                 "pattern": "^intelligence_operator_[0-7][0-9a-z]{25}$",
                 "description": "The unique identifier for the Language Operator. Assigned by Twilio (TTID).",
-                "example": "intelligence_operator_01k6fc25s7epm9qtk8rszbv3q5"
+                "example": "example"
               }
             }
           }
@@ -6431,7 +6431,7 @@
                 },
                 "examples": {
                   "conversationList": {
-                    "$ref": "#/components/examples/ConversationListExample"
+                    "$ref": "example"
                   }
                 }
               }
@@ -6731,7 +6731,7 @@
               "nullable": false,
               "pattern": "^conv_conversation_[0-7][0-9a-z]{25}$",
               "description": "The `id` of the Conversation attached to the Operator Result.",
-              "example": "conv_conversation_01k1etk2y5f1y9fpe2epfdtvv2"
+              "example": "example"
             }
           }
         ],
@@ -6836,7 +6836,7 @@
                 },
                 "examples": {
                   "conversation": {
-                    "$ref": "#/components/examples/ConversationExample"
+                    "$ref": "example"
                   }
                 }
               }

@@ -209,7 +209,7 @@ extension TwilioMemoryContracts.API.V1.Stores.Profiles.Observations.Request {
 }
 
 extension TwilioMemoryContracts.API.V1.Stores.Profiles.Observations.Request {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var acceptEncoding: String?
 
         public init(acceptEncoding: String? = nil) {
@@ -219,7 +219,7 @@ extension TwilioMemoryContracts.API.V1.Stores.Profiles.Observations.Request {
 }
 
 extension TwilioMemoryContracts.API.V1.Stores.Profiles.Observations.Request {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var acceptEncoding: String?
         public var contentEncoding: TwilioMemoryContracts.API.V1.Stores.Profiles.Observations.Request.CreateHeaders.Values.ContentEncoding?
 
@@ -265,7 +265,7 @@ extension TwilioMemoryContracts.API.V1.Stores.Profiles.Observations {
 }
 
 extension TwilioMemoryContracts.API.V1.Stores.Profiles.Observations.Reply {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var contentEncoding: TwilioMemoryContracts.API.V1.Stores.Profiles.Observations.Reply.ListHeaders.Values.ContentEncoding?
         public var canonicalProfileId: String?
 
@@ -290,7 +290,7 @@ extension TwilioMemoryContracts.API.V1.Stores.Profiles.Observations.Reply {
 }
 
 extension TwilioMemoryContracts.API.V1.Stores.Profiles.Observations.Reply {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var contentEncoding: TwilioMemoryContracts.API.V1.Stores.Profiles.Observations.Reply.CreateHeaders.Values.ContentEncoding?
 
         public init(contentEncoding: TwilioMemoryContracts.API.V1.Stores.Profiles.Observations.Reply.CreateHeaders.Values.ContentEncoding? = nil) {
@@ -300,7 +300,7 @@ extension TwilioMemoryContracts.API.V1.Stores.Profiles.Observations.Reply {
 }
 
 extension TwilioMemoryContracts.API.V1.Stores.Profiles.Observations.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var canonicalProfileId: String?
 
         public init(canonicalProfileId: String? = nil) {

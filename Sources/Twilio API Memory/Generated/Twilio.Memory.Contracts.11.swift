@@ -99,7 +99,7 @@ extension TwilioMemoryContracts.API.V1.ControlPlane.Stores.IdentityResolutionSet
 }
 
 extension TwilioMemoryContracts.API.V1.ControlPlane.Stores.IdentityResolutionSettings.Request {
-    public struct UpdateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateHeaders: Hashable, HTTP.Header.Record {
         public var ifMatch: String?
 
         public init(ifMatch: String? = nil) {
@@ -128,7 +128,7 @@ extension TwilioMemoryContracts.API.V1.ControlPlane.Stores.IdentityResolutionSet
 }
 
 extension TwilioMemoryContracts.API.V1.ControlPlane.Stores.IdentityResolutionSettings.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var eTag: String?
 
         public init(eTag: String? = nil) {
@@ -138,7 +138,7 @@ extension TwilioMemoryContracts.API.V1.ControlPlane.Stores.IdentityResolutionSet
 }
 
 extension TwilioMemoryContracts.API.V1.ControlPlane.Stores.IdentityResolutionSettings.Reply {
-    public struct UpdateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateHeaders: Hashable, HTTP.Header.Record {
         public var operationId: String?
         public var location: String?
         public var retryAfter: Int64?

@@ -37,7 +37,7 @@
           "contact_channel_address": {
             "type": "string",
             "nullable": true,
-            "description": "The phone number, SIP address or Client identifier that triggered the Execution. Phone numbers are in E.164 format (e.g. +16175551212). SIP addresses are formatted as `name@company.com`. Client identifiers are formatted `client:name`.",
+            "description": "The phone number, SIP address or Client identifier that triggered the Execution. Phone numbers are in E.164 format (e.g. +14155550100). SIP addresses are formatted as `user@example.com`. Client identifiers are formatted `client:name`.",
             "x-twilio": {
               "pii": {
                 "handling": "standard",
@@ -727,11 +727,11 @@
                       "meta": {
                         "previous_page_url": null,
                         "next_page_url": null,
-                        "url": "https://studio.twilio.com/v2/Flows/FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Executions?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "page": 0,
-                        "first_page_url": "https://studio.twilio.com/v2/Flows/FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Executions?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "page_size": 50,
-                        "key": "executions"
+                        "key": "example"
                       },
                       "executions": []
                     }
@@ -745,21 +745,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -771,7 +771,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -815,12 +815,12 @@
                 "examples": {
                   "create": {
                     "value": {
-                      "url": "https://studio.twilio.com/v2/Flows/FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Executions/FNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "sid": "FNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "flow_sid": "FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "context": {},
-                      "contact_channel_address": "+18001234567",
+                      "contact_channel_address": "+14155550100",
                       "contact_sid": "FCaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "flow_version": 1,
                       "status": "active",
@@ -828,8 +828,8 @@
                       "date_updated": "2015-07-30T20:00:00Z",
                       "initiated_by": "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "links": {
-                        "steps": "https://studio.twilio.com/v2/Flows/FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Executions/FNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Steps",
-                        "execution_context": "https://studio.twilio.com/v2/Flows/FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Executions/FNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Context"
+                        "steps": "https://example.com",
+                        "execution_context": "https://example.com"
                       }
                     }
                   }
@@ -842,21 +842,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -868,7 +868,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -910,10 +910,10 @@
               "examples": {
                 "create": {
                   "value": {
-                    "To": "+18001234567",
-                    "From": "+18007654321",
-                    "Parameters": "{\"first_name\":\"Foo\"}",
-                    "ExternalId": "random_external_id"
+                    "To": "+14155550100",
+                    "From": "+14155550100",
+                    "Parameters": "example",
+                    "ExternalId": "example"
                   }
                 }
               }
@@ -999,7 +999,7 @@
                       "sid": "FNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "flow_sid": "FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "contact_channel_address": "+14155555555",
+                      "contact_channel_address": "+14155550100",
                       "contact_sid": "FCaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "flow_version": 1,
                       "status": "ended",
@@ -1007,10 +1007,10 @@
                       "date_created": "2017-11-06T12:00:00Z",
                       "date_updated": null,
                       "initiated_by": "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "url": "https://studio.twilio.com/v2/Flows/FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Executions/FNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "links": {
-                        "steps": "https://studio.twilio.com/v2/Flows/FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Executions/FNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Steps",
-                        "execution_context": "https://studio.twilio.com/v2/Flows/FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Executions/FNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Context"
+                        "steps": "https://example.com",
+                        "execution_context": "https://example.com"
                       }
                     }
                   }
@@ -1023,21 +1023,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1049,7 +1049,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1149,12 +1149,12 @@
                 "examples": {
                   "update": {
                     "value": {
-                      "url": "https://studio.twilio.com/v2/Flows/FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Executions/FNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "sid": "FNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "flow_sid": "FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "context": {},
-                      "contact_channel_address": "+14155555555",
+                      "contact_channel_address": "+14155550100",
                       "contact_sid": "FCaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "flow_version": 1,
                       "status": "ended",
@@ -1162,8 +1162,8 @@
                       "date_updated": "2017-11-06T12:00:00Z",
                       "initiated_by": "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "links": {
-                        "steps": "https://studio.twilio.com/v2/Flows/FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Executions/FNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Steps",
-                        "execution_context": "https://studio.twilio.com/v2/Flows/FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Executions/FNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Context"
+                        "steps": "https://example.com",
+                        "execution_context": "https://example.com"
                       }
                     }
                   }
@@ -1176,21 +1176,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1202,7 +1202,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1301,11 +1301,11 @@
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "context": {
-                        "foo": "bar"
+                        "foo": "example"
                       },
                       "flow_sid": "FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "execution_sid": "FNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "url": "https://studio.twilio.com/v2/Flows/FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Executions/FNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Context"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -1317,21 +1317,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1343,7 +1343,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1499,11 +1499,11 @@
                       "meta": {
                         "previous_page_url": null,
                         "next_page_url": null,
-                        "url": "https://studio.twilio.com/v2/Flows/FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Executions/FNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Steps?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "page": 0,
-                        "first_page_url": "https://studio.twilio.com/v2/Flows/FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Executions/FNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Steps?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "page_size": 50,
-                        "key": "steps"
+                        "key": "example"
                       },
                       "steps": []
                     }
@@ -1517,21 +1517,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1543,7 +1543,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1643,17 +1643,17 @@
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "flow_sid": "FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "execution_sid": "FNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "name": "incomingRequest",
+                      "name": "example",
                       "context": {},
                       "parent_step_sid": "FTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "transitioned_from": "Trigger",
-                      "transitioned_to": "Ended",
-                      "type": "trigger",
+                      "transitioned_from": "example",
+                      "transitioned_to": "example",
+                      "type": "example",
                       "date_created": "2017-11-06T12:00:00Z",
                       "date_updated": null,
-                      "url": "https://studio.twilio.com/v2/Flows/FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Executions/FNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Steps/FTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "links": {
-                        "step_context": "https://studio.twilio.com/v2/Flows/FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Executions/FNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Steps/FTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Context"
+                        "step_context": "https://example.com"
                       }
                     }
                   }
@@ -1666,21 +1666,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1692,7 +1692,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1779,12 +1779,12 @@
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "context": {
-                        "foo": "bar"
+                        "foo": "example"
                       },
                       "flow_sid": "FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "execution_sid": "FNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "step_sid": "FTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "url": "https://studio.twilio.com/v2/Flows/FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Executions/FNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Steps/FTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Context"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -1796,21 +1796,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1822,7 +1822,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1893,23 +1893,23 @@
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "author_sid": "USaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "definition": {
-                        "initial_state": "Trigger"
+                        "initial_state": "example"
                       },
-                      "friendly_name": "Test Flow",
+                      "friendly_name": "example",
                       "status": "published",
                       "revision": 1,
                       "commit_message": null,
                       "valid": true,
                       "errors": [],
                       "warnings": [],
-                      "webhook_url": "http://webhooks.twilio.com/v1/Accounts/ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Flows/FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "webhook_url": "https://example.com",
                       "date_created": "2017-11-06T12:00:00Z",
                       "date_updated": null,
-                      "url": "https://studio.twilio.com/v2/Flows/FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "links": {
-                        "test_users": "https://studio.twilio.com/v2/Flows/FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/TestUsers",
-                        "revisions": "https://studio.twilio.com/v2/Flows/FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Revisions",
-                        "executions": "https://studio.twilio.com/v2/Flows/FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Executions"
+                        "test_users": "https://example.com",
+                        "revisions": "https://example.com",
+                        "executions": "https://example.com"
                       }
                     }
                   }
@@ -1922,21 +1922,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1948,7 +1948,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1999,9 +1999,9 @@
               "examples": {
                 "create": {
                   "value": {
-                    "FriendlyName": "Test Flow",
+                    "FriendlyName": "example",
                     "Status": "published",
-                    "Definition": "{\"initial_state\": \"Trigger\"}"
+                    "Definition": "example"
                   }
                 }
               }
@@ -2099,18 +2099,18 @@
                       "meta": {
                         "previous_page_url": null,
                         "next_page_url": null,
-                        "url": "https://studio.twilio.com/v2/Flows?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "page": 0,
-                        "first_page_url": "https://studio.twilio.com/v2/Flows?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "page_size": 50,
-                        "key": "flows"
+                        "key": "example"
                       },
                       "flows": [
                         {
                           "sid": "FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "author_sid": "USaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "friendly_name": "Test Flow",
+                          "friendly_name": "example",
                           "status": "published",
                           "revision": 1,
                           "definition": null,
@@ -2118,14 +2118,14 @@
                           "valid": null,
                           "errors": null,
                           "warnings": null,
-                          "webhook_url": "http://webhooks.twilio.com/v1/Accounts/ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Flows/FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "webhook_url": "https://example.com",
                           "date_created": "2017-11-06T12:00:00Z",
                           "date_updated": "2017-11-06T12:00:00Z",
-                          "url": "https://studio.twilio.com/v2/Flows/FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "url": "https://example.com",
                           "links": {
-                            "test_users": "https://studio.twilio.com/v2/Flows/FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/TestUsers",
-                            "revisions": "https://studio.twilio.com/v2/Flows/FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Revisions",
-                            "executions": "https://studio.twilio.com/v2/Flows/FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Executions"
+                            "test_users": "https://example.com",
+                            "revisions": "https://example.com",
+                            "executions": "https://example.com"
                           }
                         }
                       ]
@@ -2140,21 +2140,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2166,7 +2166,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2251,23 +2251,23 @@
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "author_sid": "USaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "definition": {
-                        "initial_state": "Trigger"
+                        "initial_state": "example"
                       },
-                      "friendly_name": "Test Flow",
+                      "friendly_name": "example",
                       "status": "published",
                       "revision": 1,
                       "commit_message": null,
                       "valid": true,
                       "errors": [],
                       "warnings": [],
-                      "webhook_url": "http://webhooks.twilio.com/v1/Accounts/ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Flows/FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "webhook_url": "https://example.com",
                       "date_created": "2017-11-06T12:00:00Z",
                       "date_updated": "2017-11-06T12:00:00Z",
-                      "url": "https://studio.twilio.com/v2/Flows/FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "links": {
-                        "test_users": "https://studio.twilio.com/v2/Flows/FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/TestUsers",
-                        "revisions": "https://studio.twilio.com/v2/Flows/FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Revisions",
-                        "executions": "https://studio.twilio.com/v2/Flows/FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Executions"
+                        "test_users": "https://example.com",
+                        "revisions": "https://example.com",
+                        "executions": "https://example.com"
                       }
                     }
                   }
@@ -2280,21 +2280,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2306,7 +2306,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2355,9 +2355,9 @@
               "examples": {
                 "update": {
                   "value": {
-                    "FriendlyName": "Test Flow",
+                    "FriendlyName": "example",
                     "Status": "published",
-                    "Definition": "{\"initial_state\": \"Trigger\"}"
+                    "Definition": "example"
                   }
                 }
               }
@@ -2398,24 +2398,24 @@
                       "sid": "FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "author_sid": "USaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "Test Flow",
+                      "friendly_name": "example",
                       "definition": {
-                        "initial_state": "Trigger"
+                        "initial_state": "example"
                       },
                       "status": "published",
                       "revision": 1,
-                      "commit_message": "commit",
+                      "commit_message": "example",
                       "valid": true,
                       "errors": [],
                       "warnings": [],
-                      "webhook_url": "http://webhooks.twilio.com/v1/Accounts/ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Flows/FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "webhook_url": "https://example.com",
                       "date_created": "2017-11-06T12:00:00Z",
                       "date_updated": null,
-                      "url": "https://studio.twilio.com/v2/Flows/FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "links": {
-                        "test_users": "https://studio.twilio.com/v2/Flows/FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/TestUsers",
-                        "revisions": "https://studio.twilio.com/v2/Flows/FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Revisions",
-                        "executions": "https://studio.twilio.com/v2/Flows/FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Executions"
+                        "test_users": "https://example.com",
+                        "revisions": "https://example.com",
+                        "executions": "https://example.com"
                       }
                     }
                   }
@@ -2428,21 +2428,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2454,7 +2454,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2621,18 +2621,18 @@
                       "meta": {
                         "previous_page_url": null,
                         "next_page_url": null,
-                        "url": "https://studio.twilio.com/v2/Flows/FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Revisions?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "page": 0,
-                        "first_page_url": "https://studio.twilio.com/v2/Flows/FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Revisions?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "page_size": 50,
-                        "key": "revisions"
+                        "key": "example"
                       },
                       "revisions": [
                         {
                           "sid": "FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "author_sid": "USaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "friendly_name": "Test Flow",
+                          "friendly_name": "example",
                           "status": "published",
                           "revision": 1,
                           "definition": null,
@@ -2641,7 +2641,7 @@
                           "errors": null,
                           "date_created": "2017-11-06T12:00:00Z",
                           "date_updated": "2017-11-06T12:00:00Z",
-                          "url": "https://studio.twilio.com/v2/Flows/FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Revisions/1"
+                          "url": "https://example.com"
                         }
                       ]
                     }
@@ -2655,21 +2655,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2681,7 +2681,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2757,9 +2757,9 @@
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "author_sid": "USaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "definition": {
-                        "initial_state": "Trigger"
+                        "initial_state": "example"
                       },
-                      "friendly_name": "Test Flow",
+                      "friendly_name": "example",
                       "status": "published",
                       "revision": 1,
                       "commit_message": null,
@@ -2767,7 +2767,7 @@
                       "errors": [],
                       "date_created": "2017-11-06T12:00:00Z",
                       "date_updated": null,
-                      "url": "https://studio.twilio.com/v2/Flows/FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Revisions/1"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -2779,21 +2779,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2805,7 +2805,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2862,21 +2862,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2888,7 +2888,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2932,9 +2932,9 @@
               "examples": {
                 "update": {
                   "value": {
-                    "FriendlyName": "Test Flow",
+                    "FriendlyName": "example",
                     "Status": "published",
-                    "Definition": "{\"initial_state\": \"Trigger\"}"
+                    "Definition": "example"
                   }
                 }
               }
@@ -2990,10 +2990,10 @@
                     "value": {
                       "sid": "FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "test_users": [
-                        "user1",
-                        "user2"
+                        "example",
+                        "example"
                       ],
-                      "url": "https://studio.twilio.com/v2/Flows/FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/TestUsers"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -3005,21 +3005,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3031,7 +3031,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3077,10 +3077,10 @@
                     "value": {
                       "sid": "FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "test_users": [
-                        "user1",
-                        "user2"
+                        "example",
+                        "example"
                       ],
-                      "url": "https://studio.twilio.com/v2/Flows/FWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/TestUsers"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -3092,21 +3092,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3118,7 +3118,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3154,8 +3154,8 @@
                 "update": {
                   "value": {
                     "TestUsers": [
-                      "user1",
-                      "user2"
+                      "example",
+                      "example"
                     ]
                   }
                 }

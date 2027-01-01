@@ -181,7 +181,7 @@ extension TwilioSyncContracts.API.V1.Services.Documents.Request {
 }
 
 extension TwilioSyncContracts.API.V1.Services.Documents.Request {
-    public struct UpdateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateHeaders: Hashable, HTTP.Header.Record {
         public var ifMatch: String?
 
         public init(ifMatch: String? = nil) {
@@ -223,7 +223,7 @@ extension TwilioSyncContracts.API.V1.Services.Documents.Reply {
 }
 
 extension TwilioSyncContracts.API.V1.Services.Documents.Reply {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var eTag: String?
 
         public init(eTag: String? = nil) {
@@ -233,7 +233,7 @@ extension TwilioSyncContracts.API.V1.Services.Documents.Reply {
 }
 
 extension TwilioSyncContracts.API.V1.Services.Documents.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var eTag: String?
 
         public init(eTag: String? = nil) {
@@ -243,7 +243,7 @@ extension TwilioSyncContracts.API.V1.Services.Documents.Reply {
 }
 
 extension TwilioSyncContracts.API.V1.Services.Documents.Reply {
-    public struct UpdateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateHeaders: Hashable, HTTP.Header.Record {
         public var eTag: String?
 
         public init(eTag: String? = nil) {

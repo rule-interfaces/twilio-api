@@ -1,4 +1,6 @@
 {
+  "description": "Tests/Fixtures/twilio_messaging_v1.json",
+  "anonymized": true,
   "namespace": "Twilio.Messaging",
   "outer": "Twilio",
   "module": "Twilio API Messaging",

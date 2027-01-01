@@ -194,7 +194,7 @@ extension TwilioKnowledgeContracts.API.V2.ControlPlane.KnowledgeBases.Request {
 }
 
 extension TwilioKnowledgeContracts.API.V2.ControlPlane.KnowledgeBases.Request {
-    public struct UpdateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateHeaders: Hashable, HTTP.Header.Record {
         public var ifMatch: String?
 
         public init(ifMatch: String? = nil) {
@@ -222,7 +222,7 @@ extension TwilioKnowledgeContracts.API.V2.ControlPlane.KnowledgeBases {
 }
 
 extension TwilioKnowledgeContracts.API.V2.ControlPlane.KnowledgeBases.Reply {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var operationId: String?
         public var location: String?
         public var retryAfter: Int64?
@@ -250,7 +250,7 @@ extension TwilioKnowledgeContracts.API.V2.ControlPlane.KnowledgeBases.Reply {
 }
 
 extension TwilioKnowledgeContracts.API.V2.ControlPlane.KnowledgeBases.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var eTag: String?
 
         public init(eTag: String? = nil) {
@@ -260,7 +260,7 @@ extension TwilioKnowledgeContracts.API.V2.ControlPlane.KnowledgeBases.Reply {
 }
 
 extension TwilioKnowledgeContracts.API.V2.ControlPlane.KnowledgeBases.Reply {
-    public struct UpdateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateHeaders: Hashable, HTTP.Header.Record {
         public var operationId: String?
         public var location: String?
         public var retryAfter: Int64?
@@ -288,7 +288,7 @@ extension TwilioKnowledgeContracts.API.V2.ControlPlane.KnowledgeBases.Reply {
 }
 
 extension TwilioKnowledgeContracts.API.V2.ControlPlane.KnowledgeBases.Reply {
-    public struct DeleteHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct DeleteHeaders: Hashable, HTTP.Header.Record {
         public var operationId: String?
         public var location: String?
         public var retryAfter: Int64?

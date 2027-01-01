@@ -1215,7 +1215,7 @@
             "type": "string",
             "format": "phone-number",
             "nullable": true,
-            "description": "Phone number to be hosted. This must be in [E.164](https://en.wikipedia.org/wiki/E.164) format, e.g., +16175551212",
+            "description": "Phone number to be hosted. This must be in [E.164](https://en.wikipedia.org/wiki/E.164) format, e.g., +14155550100",
             "x-twilio": {
               "pii": {
                 "handling": "standard",
@@ -2744,7 +2744,7 @@
             "description": "Represents pricing requirements for country with free-flowing string format",
             "type": "string",
             "nullable": true,
-            "example": "Due to market regulations, there is $250 charge per month for the Sender ID."
+            "example": "example"
           },
           "documentation_url": {
             "description": "Represents public Twilio support URL which has information regarding the instructions and documents required for registration",
@@ -2784,7 +2784,7 @@
             "description": "Sender ID string rules for the country",
             "type": "string",
             "nullable": true,
-            "example": "Enter between 2 - 11 characters.\nInclude at least one letter."
+            "example": "example"
           },
           "uso_enabled": {
             "description": "Whether USO (Unified Sender Onboarding) is enabled for this country",
@@ -3265,20 +3265,20 @@
                 "examples": {
                   "fetch": {
                     "value": {
-                      "address_sid": "AD11111111111111111111111111111111",
+                      "address_sid": "ADaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "cc_emails": [
-                        "aaa@twilio.com",
-                        "bbb@twilio.com"
+                        "user@example.com",
+                        "user@example.com"
                       ],
                       "date_created": "2017-03-28T20:06:39Z",
                       "date_updated": "2017-03-28T20:06:39Z",
-                      "email": "test@twilio.com",
+                      "email": "user@example.com",
                       "links": {
-                        "dependent_hosted_number_orders": "https://numbers.twilio.com/v2/HostedNumber/AuthorizationDocuments/PXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/DependentHostedNumberOrders"
+                        "dependent_hosted_number_orders": "https://example.com"
                       },
                       "sid": "PXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "status": "signing",
-                      "url": "https://numbers.twilio.com/v2/HostedNumber/AuthorizationDocuments/PXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -3290,21 +3290,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3316,7 +3316,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3404,7 +3404,7 @@
             },
             "examples": {
               "readEmpty": {
-                "value": "test+hosted@twilio.com"
+                "value": "user@example.com"
               }
             }
           },
@@ -3502,13 +3502,13 @@
                   "readEmpty": {
                     "value": {
                       "meta": {
-                        "first_page_url": "https://numbers.twilio.com/v2/HostedNumber/AuthorizationDocuments?Status=signed&Email=test%2Bhosted%40twilio.com&PageSize=50&Page=0",
-                        "key": "items",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://numbers.twilio.com/v2/HostedNumber/AuthorizationDocuments?Status=signed&Email=test%2Bhosted%40twilio.com&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       },
                       "items": []
                     }
@@ -3516,30 +3516,30 @@
                   "readFull": {
                     "value": {
                       "meta": {
-                        "first_page_url": "https://numbers.twilio.com/v2/HostedNumber/AuthorizationDocuments?PageSize=50&Page=0",
-                        "key": "items",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://numbers.twilio.com/v2/HostedNumber/AuthorizationDocuments?PageSize=50&Page=0"
+                        "url": "https://example.com"
                       },
                       "items": [
                         {
                           "address_sid": "ADaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "cc_emails": [
-                            "test1@twilio.com",
-                            "test2@twilio.com"
+                            "user@example.com",
+                            "user@example.com"
                           ],
                           "date_created": "2017-03-28T20:06:39Z",
                           "date_updated": "2017-03-28T20:06:39Z",
-                          "email": "test+hosted@twilio.com",
+                          "email": "user@example.com",
                           "links": {
-                            "dependent_hosted_number_orders": "https://numbers.twilio.com/v2/HostedNumber/AuthorizationDocuments/PXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/DependentHostedNumberOrders"
+                            "dependent_hosted_number_orders": "https://example.com"
                           },
                           "sid": "PXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "status": "signing",
-                          "url": "https://numbers.twilio.com/v2/HostedNumber/AuthorizationDocuments/PXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                          "url": "https://example.com"
                         }
                       ]
                     }
@@ -3553,21 +3553,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3579,7 +3579,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3611,18 +3611,18 @@
                     "value": {
                       "address_sid": "ADaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "cc_emails": [
-                        "test1@twilio.com",
-                        "test2@twilio.com"
+                        "user@example.com",
+                        "user@example.com"
                       ],
                       "date_created": "2017-03-28T20:06:39Z",
                       "date_updated": "2017-03-28T20:06:39Z",
-                      "email": "test+hosted@twilio.com",
+                      "email": "user@example.com",
                       "links": {
-                        "dependent_hosted_number_orders": "https://numbers.twilio.com/v2/HostedNumber/AuthorizationDocuments/PXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/DependentHostedNumberOrders"
+                        "dependent_hosted_number_orders": "https://example.com"
                       },
                       "sid": "PXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "status": "signing",
-                      "url": "https://numbers.twilio.com/v2/HostedNumber/AuthorizationDocuments/PXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -3634,21 +3634,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3660,7 +3660,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3726,17 +3726,17 @@
                 "create": {
                   "value": {
                     "AddressSid": "ADaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                    "Email": "test+hosted@twilio.com",
+                    "Email": "user@example.com",
                     "CcEmails": [
-                      "test1@twilio.com",
-                      "test2@twilio.com"
+                      "user@example.com",
+                      "user@example.com"
                     ],
                     "HostedNumberOrderSids": [
-                      "HRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa01",
-                      "HRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa02"
+                      "HRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "HRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                     ],
-                    "ContactTitle": "Mr.",
-                    "ContactPhoneNumber": "+14155555555"
+                    "ContactTitle": "example",
+                    "ContactPhoneNumber": "+14155550100"
                   }
                 }
               }
@@ -3795,65 +3795,65 @@
                 "examples": {
                   "fetchNoParams": {
                     "value": {
-                      "friendly_name": "test",
+                      "friendly_name": "example",
                       "bulk_hosting_sid": "BHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "notification_email": "test@twilio.com",
+                      "notification_email": "user@example.com",
                       "request_status": "PROCESSED",
-                      "url": "https://numbers.twilio.com/v2/HostedNumber/Orders/Bulk/BHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "date_created": "2023-06-29T15:19:37Z",
                       "date_completed": "2023-06-30T15:19:37Z",
                       "total_count": 4,
                       "results": [
                         {
-                          "order_status": "pending_loa",
+                          "order_status": "example",
                           "count": "2",
                           "get_more_info": null,
                           "orders": [
                             {
                               "hosting_order_sid": "HRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                              "phone_number": "+12222222222",
+                              "phone_number": "+14155550100",
                               "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                               "failure_reason": null,
                               "next_step": null,
-                              "url": "https://numbers.twilio.com/v2/HostedNumber/Orders/HRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                              "email": "test@twilio.com",
+                              "url": "https://example.com",
+                              "email": "user@example.com",
                               "signing_document_sid": "PXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                             },
                             {
-                              "hosting_order_sid": "HRbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
-                              "phone_number": "+13333333333",
+                              "hosting_order_sid": "HRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                              "phone_number": "+14155550100",
                               "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                               "failure_reason": null,
                               "next_step": null,
-                              "url": "https://numbers.twilio.com/v2/HostedNumber/Orders/HRbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
-                              "email": "test@twilio.com",
-                              "signing_document_sid": "PXbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+                              "url": "https://example.com",
+                              "email": "user@example.com",
+                              "signing_document_sid": "PXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                             }
                           ]
                         },
                         {
                           "order_status": "failed",
                           "count": "2",
-                          "get_more_info": "For more information, call the Hosted Number Eligibility API: https://www.twilio.com/docs/phone-numbers/hosted-numbers-api/eligibility-api-overview",
+                          "get_more_info": "example",
                           "orders": [
                             {
-                              "hosting_order_sid": "HRcccccccccccccccccccccccccccccccc",
-                              "phone_number": "+14444444444",
+                              "hosting_order_sid": "HRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                              "phone_number": "+14155550100",
                               "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                              "failure_reason": "test failure-reason",
-                              "next_step": "test next-step",
-                              "url": "https://numbers.twilio.com/v2/HostedNumber/Orders/HRcccccccccccccccccccccccccccccccc",
-                              "email": "test@twilio.com",
+                              "failure_reason": "example",
+                              "next_step": "example",
+                              "url": "https://example.com",
+                              "email": "user@example.com",
                               "signing_document_sid": null
                             },
                             {
-                              "hosting_order_sid": "HRdddddddddddddddddddddddddddddddd",
-                              "phone_number": "+15555555555",
+                              "hosting_order_sid": "HRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                              "phone_number": "+14155550100",
                               "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                              "failure_reason": "test failure-reason",
-                              "next_step": "test next-step",
-                              "url": "https://numbers.twilio.com/v2/HostedNumber/Orders/HRdddddddddddddddddddddddddddddddd",
-                              "email": "test@twilio.com",
+                              "failure_reason": "example",
+                              "next_step": "example",
+                              "url": "https://example.com",
+                              "email": "user@example.com",
                               "signing_document_sid": null
                             }
                           ]
@@ -3870,21 +3870,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3896,7 +3896,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3939,11 +3939,11 @@
                 "examples": {
                   "create": {
                     "value": {
-                      "friendly_name": "test",
+                      "friendly_name": "example",
                       "bulk_hosting_sid": "BHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "request_status": "QUEUED",
-                      "notification_email": "test@twilio.com",
-                      "url": "https://numbers.twilio.com/v2/HostedNumber/Orders/Bulk/BHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "notification_email": "user@example.com",
+                      "url": "https://example.com",
                       "date_created": "2023-06-29T15:19:37Z",
                       "date_completed": null,
                       "total_count": 4,
@@ -3959,21 +3959,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3985,7 +3985,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -4072,18 +4072,18 @@
                       "sid": "BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "regulation_sid": "RNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "friendly_name",
+                      "friendly_name": "example",
                       "status": "draft",
-                      "email": "email",
-                      "status_callback": "http://www.example.com",
+                      "email": "example",
+                      "status_callback": "https://example.com",
                       "valid_until": null,
                       "date_created": "2019-07-30T22:29:24Z",
                       "date_updated": "2019-07-31T01:09:00Z",
-                      "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles/BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "links": {
-                        "evaluations": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles/BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Evaluations",
-                        "item_assignments": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles/BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/ItemAssignments",
-                        "bundle_copies": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles/BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Copies"
+                        "evaluations": "https://example.com",
+                        "item_assignments": "https://example.com",
+                        "bundle_copies": "https://example.com"
                       }
                     }
                   }
@@ -4096,21 +4096,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -4122,7 +4122,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -4186,10 +4186,10 @@
               "examples": {
                 "create": {
                   "value": {
-                    "FriendlyName": "friendly_name",
-                    "Email": "email",
+                    "FriendlyName": "example",
+                    "Email": "example",
                     "RegulationSid": "RNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                    "StatusCallback": "http://www.example.com"
+                    "StatusCallback": "https://example.com"
                   }
                 }
               }
@@ -4245,7 +4245,7 @@
             },
             "examples": {
               "readFull": {
-                "value": "friendly_name"
+                "value": "example"
               }
             }
           },
@@ -4296,16 +4296,16 @@
             },
             "examples": {
               "readFull": {
-                "value": "mobile"
+                "value": "example"
               },
               "readApprovedAuMobileWithDate": {
-                "value": "mobile"
+                "value": "example"
               },
               "readApprovedAuMobileDateLess": {
-                "value": "mobile"
+                "value": "example"
               },
               "readApprovedJapanTollfreeDateBetween": {
-                "value": "tollfree"
+                "value": "example"
               }
             }
           },
@@ -4474,11 +4474,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "results"
+                        "key": "example"
                       }
                     }
                   },
@@ -4489,29 +4489,29 @@
                           "sid": "BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "regulation_sid": "RNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "friendly_name": "friendly_name",
+                          "friendly_name": "example",
                           "status": "provisionally-approved",
-                          "email": "email",
-                          "status_callback": "http://www.example.com",
+                          "email": "example",
+                          "status_callback": "https://example.com",
                           "valid_until": "2020-07-31T01:00:00Z",
                           "date_created": "2019-07-30T22:29:24Z",
                           "date_updated": "2019-07-31T01:09:00Z",
-                          "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles/BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "url": "https://example.com",
                           "links": {
-                            "evaluations": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles/BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Evaluations",
-                            "item_assignments": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles/BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/ItemAssignments",
-                            "bundle_copies": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles/BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Copies"
+                            "evaluations": "https://example.com",
+                            "item_assignments": "https://example.com",
+                            "bundle_copies": "https://example.com"
                           }
                         }
                       ],
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles?Status=draft&RegulationSid=RNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&IsoCountry=US&FriendlyName=friendly_name&NumberType=mobile&PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles?Status=draft&RegulationSid=RNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&IsoCountry=US&FriendlyName=friendly_name&NumberType=mobile&PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "results"
+                        "key": "example"
                       }
                     }
                   },
@@ -4522,29 +4522,29 @@
                           "sid": "BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "regulation_sid": "RNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "friendly_name": "friendly_name",
+                          "friendly_name": "example",
                           "status": "twilio-approved",
-                          "email": "email",
-                          "status_callback": "http://www.example.com",
+                          "email": "example",
+                          "status_callback": "https://example.com",
                           "valid_until": "2022-11-29T01:00:00Z",
                           "date_created": "2021-08-30T22:29:24Z",
                           "date_updated": "2021-08-31T01:09:00Z",
-                          "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles/BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "url": "https://example.com",
                           "links": {
-                            "evaluations": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles/BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Evaluations",
-                            "item_assignments": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles/BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/ItemAssignments",
-                            "bundle_copies": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles/BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Copies"
+                            "evaluations": "https://example.com",
+                            "item_assignments": "https://example.com",
+                            "bundle_copies": "https://example.com"
                           }
                         }
                       ],
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles?Status=twilio-approved&IsoCountry=AU&HasValidUntilDate=true&NumberType=mobile&PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles?Status=twilio-approved&IsoCountry=AU&HasValidUntilDate=true&NumberType=mobile&PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "results"
+                        "key": "example"
                       }
                     }
                   },
@@ -4555,29 +4555,29 @@
                           "sid": "BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "regulation_sid": "RNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "friendly_name": "friendly_name",
+                          "friendly_name": "example",
                           "status": "twilio-approved",
-                          "email": "email",
-                          "status_callback": "http://www.example.com",
+                          "email": "example",
+                          "status_callback": "https://example.com",
                           "valid_until": "2022-11-29T01:00:00Z",
                           "date_created": "2021-08-30T22:29:24Z",
                           "date_updated": "2021-08-31T01:09:00Z",
-                          "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles/BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "url": "https://example.com",
                           "links": {
-                            "evaluations": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles/BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Evaluations",
-                            "item_assignments": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles/BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/ItemAssignments",
-                            "bundle_copies": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles/BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Copies"
+                            "evaluations": "https://example.com",
+                            "item_assignments": "https://example.com",
+                            "bundle_copies": "https://example.com"
                           }
                         }
                       ],
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles?Status=twilio-approved&IsoCountry=AU&ValidUntilDate%3C=2022-11-29T23%3A59%3A59Z&NumberType=mobile&PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles?Status=twilio-approved&IsoCountry=AU&ValidUntilDate%3C=2022-11-29T23%3A59%3A59Z&NumberType=mobile&PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "results"
+                        "key": "example"
                       }
                     }
                   },
@@ -4588,29 +4588,29 @@
                           "sid": "BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "regulation_sid": "RNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "friendly_name": "friendly_name",
+                          "friendly_name": "example",
                           "status": "twilio-approved",
-                          "email": "email",
-                          "status_callback": "http://www.example.com",
+                          "email": "example",
+                          "status_callback": "https://example.com",
                           "valid_until": "2022-11-29T01:00:00Z",
                           "date_created": "2021-08-30T22:29:24Z",
                           "date_updated": "2021-08-31T01:09:00Z",
-                          "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles/BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "url": "https://example.com",
                           "links": {
-                            "evaluations": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles/BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Evaluations",
-                            "item_assignments": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles/BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/ItemAssignments",
-                            "bundle_copies": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles/BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Copies"
+                            "evaluations": "https://example.com",
+                            "item_assignments": "https://example.com",
+                            "bundle_copies": "https://example.com"
                           }
                         }
                       ],
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles?Status=twilio-approved&IsoCountry=JP&ValidUntilDate%3E=2022-01-01T00%3A00%3A00Z&ValidUntilDate%3C=2022-11-29T23%3A59%3A59Z&NumberType=tollfree&PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles?Status=twilio-approved&IsoCountry=JP&ValidUntilDate%3E=2022-01-01T00%3A00%3A00Z&ValidUntilDate%3C=2022-11-29T23%3A59%3A59Z&NumberType=tollfree&PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "results"
+                        "key": "example"
                       }
                     }
                   }
@@ -4623,21 +4623,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -4649,7 +4649,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -4739,18 +4739,18 @@
                       "sid": "BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "regulation_sid": "RNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "friendly_name",
+                      "friendly_name": "example",
                       "status": "draft",
                       "valid_until": null,
-                      "email": "email",
-                      "status_callback": "http://www.example.com",
+                      "email": "example",
+                      "status_callback": "https://example.com",
                       "date_created": "2019-07-30T22:29:24Z",
                       "date_updated": "2019-07-31T01:09:00Z",
-                      "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles/BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "links": {
-                        "evaluations": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles/BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Evaluations",
-                        "item_assignments": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles/BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/ItemAssignments",
-                        "bundle_copies": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles/BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Copies"
+                        "evaluations": "https://example.com",
+                        "item_assignments": "https://example.com",
+                        "bundle_copies": "https://example.com"
                       }
                     }
                   }
@@ -4763,21 +4763,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -4789,7 +4789,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -4836,18 +4836,18 @@
                       "sid": "BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "regulation_sid": "RNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "friendly_name",
+                      "friendly_name": "example",
                       "status": "draft",
-                      "email": "email",
-                      "status_callback": "http://www.example.com",
+                      "email": "example",
+                      "status_callback": "https://example.com",
                       "valid_until": null,
                       "date_created": "2019-07-30T22:29:24Z",
                       "date_updated": "2019-07-31T01:09:00Z",
-                      "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles/BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "links": {
-                        "evaluations": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles/BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Evaluations",
-                        "item_assignments": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles/BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/ItemAssignments",
-                        "bundle_copies": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles/BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Copies"
+                        "evaluations": "https://example.com",
+                        "item_assignments": "https://example.com",
+                        "bundle_copies": "https://example.com"
                       }
                     }
                   }
@@ -4860,21 +4860,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -4886,7 +4886,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -4928,9 +4928,9 @@
                 "update": {
                   "value": {
                     "Status": "draft",
-                    "StatusCallback": "http://www.example.com",
-                    "FriendlyName": "friendly_name",
-                    "Email": "email"
+                    "StatusCallback": "https://example.com",
+                    "FriendlyName": "example",
+                    "Email": "example"
                   }
                 }
               }
@@ -5013,17 +5013,17 @@
                 "examples": {
                   "create": {
                     "value": {
-                      "bundle_sid": "BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab",
-                      "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab",
+                      "bundle_sid": "BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "regulation_sid": "RNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "friendly_name",
+                      "friendly_name": "example",
                       "status": "twilio-approved",
                       "valid_until": "2015-07-30T20:00:00Z",
-                      "email": "email",
-                      "status_callback": "http://www.example.com",
+                      "email": "example",
+                      "status_callback": "https://example.com",
                       "date_created": "2015-07-30T20:00:00Z",
                       "date_updated": "2015-07-30T20:00:00Z",
-                      "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles/BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab/Clones"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -5035,21 +5035,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -5061,7 +5061,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -5104,8 +5104,8 @@
               "examples": {
                 "create": {
                   "value": {
-                    "FriendlyName": "friendly_name",
-                    "TargetAccountSid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab"
+                    "FriendlyName": "example",
+                    "TargetAccountSid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                   }
                 }
               }
@@ -5160,11 +5160,11 @@
                       "sid": "BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "regulation_sid": "RNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "friendly_name",
+                      "friendly_name": "example",
                       "status": "draft",
                       "valid_until": "2015-07-30T20:00:00Z",
-                      "email": "email",
-                      "status_callback": "http://www.example.com",
+                      "email": "example",
+                      "status_callback": "https://example.com",
                       "date_created": "2015-07-30T20:00:00Z",
                       "date_updated": "2015-07-30T20:00:00Z"
                     }
@@ -5178,21 +5178,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -5204,7 +5204,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -5233,7 +5233,7 @@
               "examples": {
                 "create": {
                   "value": {
-                    "FriendlyName": "friendly_name"
+                    "FriendlyName": "example"
                   }
                 }
               }
@@ -5344,11 +5344,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles/BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Copies?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles/BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Copies?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "results"
+                        "key": "example"
                       }
                     }
                   },
@@ -5359,10 +5359,10 @@
                           "sid": "BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "regulation_sid": "RNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "friendly_name": "friendly_name",
+                          "friendly_name": "example",
                           "status": "twilio-approved",
-                          "email": "email",
-                          "status_callback": "http://www.example.com",
+                          "email": "example",
+                          "status_callback": "https://example.com",
                           "valid_until": "2020-07-31T01:00:00Z",
                           "date_created": "2019-07-30T22:29:24Z",
                           "date_updated": "2019-07-31T01:09:00Z"
@@ -5371,11 +5371,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles/BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Copies?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles/BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Copies?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "results"
+                        "key": "example"
                       }
                     }
                   }
@@ -5388,21 +5388,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -5414,7 +5414,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -5483,7 +5483,7 @@
             },
             "examples": {
               "readEmpty": {
-                "value": "+14155550111"
+                "value": "+14155550100"
               }
             }
           },
@@ -5603,13 +5603,13 @@
                   "readEmpty": {
                     "value": {
                       "meta": {
-                        "first_page_url": "https://numbers.twilio.com/v2/HostedNumber/AuthorizationDocuments/PXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/DependentHostedNumberOrders?Status=completed&FriendlyName=example&PhoneNumber=%2B19193608000&IncomingPhoneNumberSid=PNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&PageSize=50&Page=0",
-                        "key": "items",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://numbers.twilio.com/v2/HostedNumber/AuthorizationDocuments/PXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/DependentHostedNumberOrders?Status=completed&FriendlyName=example&PhoneNumber=%2B19193608000&IncomingPhoneNumberSid=PNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       },
                       "items": []
                     }
@@ -5617,40 +5617,40 @@
                   "readFull": {
                     "value": {
                       "meta": {
-                        "first_page_url": "https://numbers.twilio.com/v2/HostedNumber/AuthorizationDocuments/PXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/DependentHostedNumberOrders?PageSize=50&Page=0",
-                        "key": "items",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://numbers.twilio.com/v2/HostedNumber/AuthorizationDocuments/PXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/DependentHostedNumberOrders?PageSize=50&Page=0"
+                        "url": "https://example.com"
                       },
                       "items": [
                         {
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "address_sid": "AD11111111111111111111111111111111",
+                          "address_sid": "ADaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "capabilities": {
                             "sms": true,
                             "voice": false
                           },
                           "cc_emails": [
-                            "aaa@twilio.com",
-                            "bbb@twilio.com"
+                            "user@example.com",
+                            "user@example.com"
                           ],
                           "date_created": "2017-03-28T20:06:39Z",
                           "date_updated": "2017-03-28T20:06:39Z",
-                          "email": "test@twilio.com",
-                          "friendly_name": "friendly_name",
-                          "incoming_phone_number_sid": "PN11111111111111111111111111111111",
-                          "phone_number": "+14155550101",
+                          "email": "user@example.com",
+                          "friendly_name": "example",
+                          "incoming_phone_number_sid": "PNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "phone_number": "+14155550100",
                           "sid": "HRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "signing_document_sid": "PX11111111111111111111111111111111",
+                          "signing_document_sid": "PXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "status": "received",
                           "failure_reason": "",
-                          "contact_title": "contact_title_test",
-                          "contact_phone_number": "+12344444444",
-                          "bulk_hosting_request_sid": "BH11111111111111111111111111111111",
-                          "next_step": "Test"
+                          "contact_title": "example",
+                          "contact_phone_number": "+14155550100",
+                          "bulk_hosting_request_sid": "BHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "next_step": "example"
                         }
                       ]
                     }
@@ -5664,21 +5664,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -5690,7 +5690,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -5738,14 +5738,14 @@
                     "value": {
                       "sid": "ITaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "friendly_name",
+                      "friendly_name": "example",
                       "type": "individual",
                       "attributes": {
-                        "email": "foobar@twilio.com"
+                        "email": "user@example.com"
                       },
                       "date_created": "2019-07-30T21:57:45Z",
                       "date_updated": "2019-07-30T21:57:45Z",
-                      "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/EndUsers/ITaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -5757,21 +5757,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -5783,7 +5783,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -5822,9 +5822,9 @@
               "examples": {
                 "create": {
                   "value": {
-                    "FriendlyName": "friendly_name",
+                    "FriendlyName": "example",
                     "Type": "individual",
-                    "Attributes": "{}"
+                    "Attributes": "example"
                   }
                 }
               }
@@ -5923,11 +5923,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://numbers.twilio.com/v2/RegulatoryCompliance/EndUsers?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/EndUsers?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "results"
+                        "key": "example"
                       }
                     }
                   },
@@ -5937,24 +5937,24 @@
                         {
                           "sid": "ITaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "friendly_name": "friendly_name",
+                          "friendly_name": "example",
                           "type": "individual",
                           "attributes": {
-                            "email": "foobar@twilio.com"
+                            "email": "user@example.com"
                           },
                           "date_created": "2019-07-30T21:57:45Z",
                           "date_updated": "2019-07-30T21:57:45Z",
-                          "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/EndUsers/ITaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                          "url": "https://example.com"
                         }
                       ],
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://numbers.twilio.com/v2/RegulatoryCompliance/EndUsers?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/EndUsers?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "results"
+                        "key": "example"
                       }
                     }
                   }
@@ -5967,21 +5967,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -5993,7 +5993,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -6055,14 +6055,14 @@
                     "value": {
                       "sid": "ITaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "friendly_name",
+                      "friendly_name": "example",
                       "type": "individual",
                       "attributes": {
-                        "email": "foobar@twilio.com"
+                        "email": "user@example.com"
                       },
                       "date_created": "2019-07-30T21:57:45Z",
                       "date_updated": "2019-07-30T21:57:45Z",
-                      "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/EndUsers/ITaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -6074,21 +6074,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -6100,7 +6100,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -6146,14 +6146,14 @@
                     "value": {
                       "sid": "ITaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "friendly_name",
+                      "friendly_name": "example",
                       "type": "individual",
                       "attributes": {
-                        "email": "foobar@twilio.com"
+                        "email": "user@example.com"
                       },
                       "date_created": "2019-07-30T21:57:45Z",
                       "date_updated": "2019-07-30T21:57:45Z",
-                      "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/EndUsers/ITaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -6165,21 +6165,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -6191,7 +6191,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -6223,8 +6223,8 @@
               "examples": {
                 "update": {
                   "value": {
-                    "FriendlyName": "friendly_name",
-                    "Attributes": "{}"
+                    "FriendlyName": "example",
+                    "Attributes": "example"
                   }
                 }
               }
@@ -6371,11 +6371,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://numbers.twilio.com/v2/RegulatoryCompliance/EndUserTypes?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/EndUserTypes?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "end_user_types"
+                        "key": "example"
                       }
                     }
                   },
@@ -6384,31 +6384,31 @@
                       "end_user_types": [
                         {
                           "sid": "OYaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "friendly_name": "friendly_name",
-                          "machine_name": "machine_name",
+                          "friendly_name": "example",
+                          "machine_name": "example",
                           "fields": [
                             {
-                              "friendly_name": "Business Purpose",
-                              "machine_name": "business_purpose",
-                              "constraint": "String"
+                              "friendly_name": "example",
+                              "machine_name": "example",
+                              "constraint": "example"
                             },
                             {
-                              "friendly_name": "Last Name",
-                              "machine_name": "last_name",
-                              "constraint": "String"
+                              "friendly_name": "example",
+                              "machine_name": "example",
+                              "constraint": "example"
                             }
                           ],
-                          "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/EndUserTypes/OYaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                          "url": "https://example.com"
                         }
                       ],
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://numbers.twilio.com/v2/RegulatoryCompliance/EndUserTypes?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/EndUserTypes?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "end_user_types"
+                        "key": "example"
                       }
                     }
                   }
@@ -6421,21 +6421,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -6447,7 +6447,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -6505,21 +6505,21 @@
                   "fetch": {
                     "value": {
                       "sid": "OYaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "friendly_name",
-                      "machine_name": "machine_name",
+                      "friendly_name": "example",
+                      "machine_name": "example",
                       "fields": [
                         {
-                          "friendly_name": "Business Purpose",
-                          "machine_name": "business_purpose",
-                          "constraint": "String"
+                          "friendly_name": "example",
+                          "machine_name": "example",
+                          "constraint": "example"
                         },
                         {
-                          "friendly_name": "Last Name",
-                          "machine_name": "last_name",
-                          "constraint": "String"
+                          "friendly_name": "example",
+                          "machine_name": "example",
+                          "constraint": "example"
                         }
                       ],
-                      "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/EndUserTypes/OYaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -6531,21 +6531,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -6557,7 +6557,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -6622,156 +6622,156 @@
                       "bundle_sid": "BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "status": "noncompliant",
                       "date_created": "2020-04-28T18:14:01Z",
-                      "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles/BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Evaluations/ELaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "results": [
                         {
-                          "friendly_name": "Business",
+                          "friendly_name": "example",
                           "object_type": "business",
                           "passed": false,
-                          "failure_reason": "A Business End-User is missing. Please add one to the regulatory bundle.",
+                          "failure_reason": "example",
                           "error_code": 22214,
                           "valid": [],
                           "invalid": [
                             {
-                              "friendly_name": "Business Name",
-                              "object_field": "business_name",
-                              "failure_reason": "The Business Name is missing. Please enter in a Business Name on the Business information.",
+                              "friendly_name": "example",
+                              "object_field": "example",
+                              "failure_reason": "example",
                               "error_code": 22215
                             },
                             {
-                              "friendly_name": "Business Registration Number",
-                              "object_field": "business_registration_number",
-                              "failure_reason": "The Business Registration Number is missing. Please enter in a Business Registration Number on the Business information.",
+                              "friendly_name": "example",
+                              "object_field": "example",
+                              "failure_reason": "example",
                               "error_code": 22215
                             },
                             {
-                              "friendly_name": "First Name",
-                              "object_field": "first_name",
-                              "failure_reason": "The First Name is missing. Please enter in a First Name on the Business information.",
+                              "friendly_name": "example",
+                              "object_field": "example",
+                              "failure_reason": "example",
                               "error_code": 22215
                             },
                             {
-                              "friendly_name": "Last Name",
-                              "object_field": "last_name",
-                              "failure_reason": "The Last Name is missing. Please enter in a Last Name on the Business information.",
+                              "friendly_name": "example",
+                              "object_field": "example",
+                              "failure_reason": "example",
                               "error_code": 22215
                             }
                           ],
-                          "requirement_friendly_name": "Business",
-                          "requirement_name": "business_info"
+                          "requirement_friendly_name": "example",
+                          "requirement_name": "example"
                         },
                         {
-                          "friendly_name": "Excerpt from the commercial register (Extrait K-bis) showing name of Authorized Representative",
-                          "object_type": "commercial_registrar_excerpt",
+                          "friendly_name": "example",
+                          "object_type": "example",
                           "passed": false,
-                          "failure_reason": "An Excerpt from the commercial register (Extrait K-bis) showing name of Authorized Representative is missing. Please add one to the regulatory bundle.",
+                          "failure_reason": "example",
                           "error_code": 22216,
                           "valid": [],
                           "invalid": [
                             {
-                              "friendly_name": "Business Name",
-                              "object_field": "business_name",
-                              "failure_reason": "The Business Name is missing. Or, it does not match the Business Name you entered within Business information. Please enter in the Business Name shown on the Excerpt from the commercial register (Extrait K-bis) showing name of Authorized Representative or make sure both Business Name fields use the same exact inputs.",
+                              "friendly_name": "example",
+                              "object_field": "example",
+                              "failure_reason": "example",
                               "error_code": 22217
                             }
                           ],
-                          "requirement_friendly_name": "Business Name",
-                          "requirement_name": "business_name_info"
+                          "requirement_friendly_name": "example",
+                          "requirement_name": "example"
                         },
                         {
-                          "friendly_name": "Excerpt from the commercial register showing French address",
-                          "object_type": "commercial_registrar_excerpt",
+                          "friendly_name": "example",
+                          "object_type": "example",
                           "passed": false,
-                          "failure_reason": "An Excerpt from the commercial register showing French address is missing. Please add one to the regulatory bundle.",
+                          "failure_reason": "example",
                           "error_code": 22216,
                           "valid": [],
                           "invalid": [
                             {
-                              "friendly_name": "Address sid(s)",
-                              "object_field": "address_sids",
-                              "failure_reason": "The Address is missing. Please enter in the address shown on the Excerpt from the commercial register showing French address.",
+                              "friendly_name": "example",
+                              "object_field": "example",
+                              "failure_reason": "example",
                               "error_code": 22219
                             }
                           ],
-                          "requirement_friendly_name": "Business Address (Proof of Address)",
-                          "requirement_name": "business_address_proof_info"
+                          "requirement_friendly_name": "example",
+                          "requirement_name": "example"
                         },
                         {
-                          "friendly_name": "Excerpt from the commercial register (Extrait K-bis)",
-                          "object_type": "commercial_registrar_excerpt",
+                          "friendly_name": "example",
+                          "object_type": "example",
                           "passed": false,
-                          "failure_reason": "An Excerpt from the commercial register (Extrait K-bis) is missing. Please add one to the regulatory bundle.",
+                          "failure_reason": "example",
                           "error_code": 22216,
                           "valid": [],
                           "invalid": [
                             {
-                              "friendly_name": "Document Number",
-                              "object_field": "document_number",
-                              "failure_reason": "The Document Number is missing. Please enter in the Document Number shown on the Excerpt from the commercial register (Extrait K-bis).",
+                              "friendly_name": "example",
+                              "object_field": "example",
+                              "failure_reason": "example",
                               "error_code": 22217
                             }
                           ],
-                          "requirement_friendly_name": "Business Registration Number",
-                          "requirement_name": "business_reg_no_info"
+                          "requirement_friendly_name": "example",
+                          "requirement_name": "example"
                         },
                         {
-                          "friendly_name": "Government-issued ID",
-                          "object_type": "government_issued_document",
+                          "friendly_name": "example",
+                          "object_type": "example",
                           "passed": false,
-                          "failure_reason": "A Government-issued ID is missing. Please add one to the regulatory bundle.",
+                          "failure_reason": "example",
                           "error_code": 22216,
                           "valid": [],
                           "invalid": [
                             {
-                              "friendly_name": "First Name",
-                              "object_field": "first_name",
-                              "failure_reason": "The First Name is missing. Or, it does not match the First Name you entered within Business information. Please enter in the First Name shown on the Government-issued ID or make sure both First Name fields use the same exact inputs.",
+                              "friendly_name": "example",
+                              "object_field": "example",
+                              "failure_reason": "example",
                               "error_code": 22217
                             },
                             {
-                              "friendly_name": "Last Name",
-                              "object_field": "last_name",
-                              "failure_reason": "The Last Name is missing. Or, it does not match the Last Name you entered within Business information. Please enter in the Last Name shown on the Government-issued ID or make sure both Last Name fields use the same exact inputs.",
+                              "friendly_name": "example",
+                              "object_field": "example",
+                              "failure_reason": "example",
                               "error_code": 22217
                             }
                           ],
-                          "requirement_friendly_name": "Name of Authorized Representative",
-                          "requirement_name": "name_of_auth_rep_info"
+                          "requirement_friendly_name": "example",
+                          "requirement_name": "example"
                         },
                         {
-                          "friendly_name": "Executed Copy of Power of Attorney",
-                          "object_type": "power_of_attorney",
+                          "friendly_name": "example",
+                          "object_type": "example",
                           "passed": false,
-                          "failure_reason": "An Executed Copy of Power of Attorney is missing. Please add one to the regulatory bundle.",
+                          "failure_reason": "example",
                           "error_code": 22216,
                           "valid": [],
                           "invalid": [],
-                          "requirement_friendly_name": "Power of Attorney",
-                          "requirement_name": "power_of_attorney_info"
+                          "requirement_friendly_name": "example",
+                          "requirement_name": "example"
                         },
                         {
-                          "friendly_name": "Government-issued ID",
-                          "object_type": "government_issued_document",
+                          "friendly_name": "example",
+                          "object_type": "example",
                           "passed": false,
-                          "failure_reason": "A Government-issued ID is missing. Please add one to the regulatory bundle.",
+                          "failure_reason": "example",
                           "error_code": 22216,
                           "valid": [],
                           "invalid": [
                             {
-                              "friendly_name": "First Name",
-                              "object_field": "first_name",
-                              "failure_reason": "The First Name is missing on the Governnment-Issued ID.",
+                              "friendly_name": "example",
+                              "object_field": "example",
+                              "failure_reason": "example",
                               "error_code": 22217
                             },
                             {
-                              "friendly_name": "Last Name",
-                              "object_field": "last_name",
-                              "failure_reason": "The Last Name is missing on the Government-issued ID",
+                              "friendly_name": "example",
+                              "object_field": "example",
+                              "failure_reason": "example",
                               "error_code": 22217
                             }
                           ],
-                          "requirement_friendly_name": "Name of Person granted the Power of Attorney",
-                          "requirement_name": "name_in_power_of_attorney_info"
+                          "requirement_friendly_name": "example",
+                          "requirement_name": "example"
                         }
                       ]
                     }
@@ -6785,21 +6785,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -6811,7 +6811,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -6928,11 +6928,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles/BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Evaluations?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles/BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Evaluations?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "results"
+                        "key": "example"
                       }
                     }
                   },
@@ -6946,156 +6946,156 @@
                           "bundle_sid": "BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "status": "noncompliant",
                           "date_created": "2020-04-28T18:14:01Z",
-                          "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles/BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Evaluations/ELaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "url": "https://example.com",
                           "results": [
                             {
-                              "friendly_name": "Business",
+                              "friendly_name": "example",
                               "object_type": "business",
                               "passed": false,
-                              "failure_reason": "A Business End-User is missing. Please add one to the regulatory bundle.",
+                              "failure_reason": "example",
                               "error_code": 22214,
                               "valid": [],
                               "invalid": [
                                 {
-                                  "friendly_name": "Business Name",
-                                  "object_field": "business_name",
-                                  "failure_reason": "The Business Name is missing. Please enter in a Business Name on the Business information.",
+                                  "friendly_name": "example",
+                                  "object_field": "example",
+                                  "failure_reason": "example",
                                   "error_code": 22215
                                 },
                                 {
-                                  "friendly_name": "Business Registration Number",
-                                  "object_field": "business_registration_number",
-                                  "failure_reason": "The Business Registration Number is missing. Please enter in a Business Registration Number on the Business information.",
+                                  "friendly_name": "example",
+                                  "object_field": "example",
+                                  "failure_reason": "example",
                                   "error_code": 22215
                                 },
                                 {
-                                  "friendly_name": "First Name",
-                                  "object_field": "first_name",
-                                  "failure_reason": "The First Name is missing. Please enter in a First Name on the Business information.",
+                                  "friendly_name": "example",
+                                  "object_field": "example",
+                                  "failure_reason": "example",
                                   "error_code": 22215
                                 },
                                 {
-                                  "friendly_name": "Last Name",
-                                  "object_field": "last_name",
-                                  "failure_reason": "The Last Name is missing. Please enter in a Last Name on the Business information.",
+                                  "friendly_name": "example",
+                                  "object_field": "example",
+                                  "failure_reason": "example",
                                   "error_code": 22215
                                 }
                               ],
-                              "requirement_friendly_name": "Business",
-                              "requirement_name": "business_info"
+                              "requirement_friendly_name": "example",
+                              "requirement_name": "example"
                             },
                             {
-                              "friendly_name": "Excerpt from the commercial register (Extrait K-bis) showing name of Authorized Representative",
-                              "object_type": "commercial_registrar_excerpt",
+                              "friendly_name": "example",
+                              "object_type": "example",
                               "passed": false,
-                              "failure_reason": "An Excerpt from the commercial register (Extrait K-bis) showing name of Authorized Representative is missing. Please add one to the regulatory bundle.",
+                              "failure_reason": "example",
                               "error_code": 22216,
                               "valid": [],
                               "invalid": [
                                 {
-                                  "friendly_name": "Business Name",
-                                  "object_field": "business_name",
-                                  "failure_reason": "The Business Name is missing. Or, it does not match the Business Name you entered within Business information. Please enter in the Business Name shown on the Excerpt from the commercial register (Extrait K-bis) showing name of Authorized Representative or make sure both Business Name fields use the same exact inputs.",
+                                  "friendly_name": "example",
+                                  "object_field": "example",
+                                  "failure_reason": "example",
                                   "error_code": 22217
                                 }
                               ],
-                              "requirement_friendly_name": "Business Name",
-                              "requirement_name": "business_name_info"
+                              "requirement_friendly_name": "example",
+                              "requirement_name": "example"
                             },
                             {
-                              "friendly_name": "Excerpt from the commercial register showing French address",
-                              "object_type": "commercial_registrar_excerpt",
+                              "friendly_name": "example",
+                              "object_type": "example",
                               "passed": false,
-                              "failure_reason": "An Excerpt from the commercial register showing French address is missing. Please add one to the regulatory bundle.",
+                              "failure_reason": "example",
                               "error_code": 22216,
                               "valid": [],
                               "invalid": [
                                 {
-                                  "friendly_name": "Address sid(s)",
-                                  "object_field": "address_sids",
-                                  "failure_reason": "The Address is missing. Please enter in the address shown on the Excerpt from the commercial register showing French address.",
+                                  "friendly_name": "example",
+                                  "object_field": "example",
+                                  "failure_reason": "example",
                                   "error_code": 22219
                                 }
                               ],
-                              "requirement_friendly_name": "Business Address (Proof of Address)",
-                              "requirement_name": "business_address_proof_info"
+                              "requirement_friendly_name": "example",
+                              "requirement_name": "example"
                             },
                             {
-                              "friendly_name": "Excerpt from the commercial register (Extrait K-bis)",
-                              "object_type": "commercial_registrar_excerpt",
+                              "friendly_name": "example",
+                              "object_type": "example",
                               "passed": false,
-                              "failure_reason": "An Excerpt from the commercial register (Extrait K-bis) is missing. Please add one to the regulatory bundle.",
+                              "failure_reason": "example",
                               "error_code": 22216,
                               "valid": [],
                               "invalid": [
                                 {
-                                  "friendly_name": "Document Number",
-                                  "object_field": "document_number",
-                                  "failure_reason": "The Document Number is missing. Please enter in the Document Number shown on the Excerpt from the commercial register (Extrait K-bis).",
+                                  "friendly_name": "example",
+                                  "object_field": "example",
+                                  "failure_reason": "example",
                                   "error_code": 22217
                                 }
                               ],
-                              "requirement_friendly_name": "Business Registration Number",
-                              "requirement_name": "business_reg_no_info"
+                              "requirement_friendly_name": "example",
+                              "requirement_name": "example"
                             },
                             {
-                              "friendly_name": "Government-issued ID",
-                              "object_type": "government_issued_document",
+                              "friendly_name": "example",
+                              "object_type": "example",
                               "passed": false,
-                              "failure_reason": "A Government-issued ID is missing. Please add one to the regulatory bundle.",
+                              "failure_reason": "example",
                               "error_code": 22216,
                               "valid": [],
                               "invalid": [
                                 {
-                                  "friendly_name": "First Name",
-                                  "object_field": "first_name",
-                                  "failure_reason": "The First Name is missing. Or, it does not match the First Name you entered within Business information. Please enter in the First Name shown on the Government-issued ID or make sure both First Name fields use the same exact inputs.",
+                                  "friendly_name": "example",
+                                  "object_field": "example",
+                                  "failure_reason": "example",
                                   "error_code": 22217
                                 },
                                 {
-                                  "friendly_name": "Last Name",
-                                  "object_field": "last_name",
-                                  "failure_reason": "The Last Name is missing. Or, it does not match the Last Name you entered within Business information. Please enter in the Last Name shown on the Government-issued ID or make sure both Last Name fields use the same exact inputs.",
+                                  "friendly_name": "example",
+                                  "object_field": "example",
+                                  "failure_reason": "example",
                                   "error_code": 22217
                                 }
                               ],
-                              "requirement_friendly_name": "Name of Authorized Representative",
-                              "requirement_name": "name_of_auth_rep_info"
+                              "requirement_friendly_name": "example",
+                              "requirement_name": "example"
                             },
                             {
-                              "friendly_name": "Executed Copy of Power of Attorney",
-                              "object_type": "power_of_attorney",
+                              "friendly_name": "example",
+                              "object_type": "example",
                               "passed": false,
-                              "failure_reason": "An Executed Copy of Power of Attorney is missing. Please add one to the regulatory bundle.",
+                              "failure_reason": "example",
                               "error_code": 22216,
                               "valid": [],
                               "invalid": [],
-                              "requirement_friendly_name": "Power of Attorney",
-                              "requirement_name": "power_of_attorney_info"
+                              "requirement_friendly_name": "example",
+                              "requirement_name": "example"
                             },
                             {
-                              "friendly_name": "Government-issued ID",
-                              "object_type": "government_issued_document",
+                              "friendly_name": "example",
+                              "object_type": "example",
                               "passed": false,
-                              "failure_reason": "A Government-issued ID is missing. Please add one to the regulatory bundle.",
+                              "failure_reason": "example",
                               "error_code": 22216,
                               "valid": [],
                               "invalid": [
                                 {
-                                  "friendly_name": "First Name",
-                                  "object_field": "first_name",
-                                  "failure_reason": "The First Name is missing on the Governnment-Issued ID.",
+                                  "friendly_name": "example",
+                                  "object_field": "example",
+                                  "failure_reason": "example",
                                   "error_code": 22217
                                 },
                                 {
-                                  "friendly_name": "Last Name",
-                                  "object_field": "last_name",
-                                  "failure_reason": "The Last Name is missing on the Government-issued ID",
+                                  "friendly_name": "example",
+                                  "object_field": "example",
+                                  "failure_reason": "example",
                                   "error_code": 22217
                                 }
                               ],
-                              "requirement_friendly_name": "Name of Person granted the Power of Attorney",
-                              "requirement_name": "name_in_power_of_attorney_info"
+                              "requirement_friendly_name": "example",
+                              "requirement_name": "example"
                             }
                           ]
                         }
@@ -7103,11 +7103,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles/BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Evaluations?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles/BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Evaluations?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "results"
+                        "key": "example"
                       }
                     }
                   }
@@ -7120,21 +7120,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -7146,7 +7146,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -7223,156 +7223,156 @@
                       "bundle_sid": "BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "status": "noncompliant",
                       "date_created": "2020-04-28T18:14:01Z",
-                      "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles/BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Evaluations/ELaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "results": [
                         {
-                          "friendly_name": "Business",
+                          "friendly_name": "example",
                           "object_type": "business",
                           "passed": false,
-                          "failure_reason": "A Business End-User is missing. Please add one to the regulatory bundle.",
+                          "failure_reason": "example",
                           "error_code": 22214,
                           "valid": [],
                           "invalid": [
                             {
-                              "friendly_name": "Business Name",
-                              "object_field": "business_name",
-                              "failure_reason": "The Business Name is missing. Please enter in a Business Name on the Business information.",
+                              "friendly_name": "example",
+                              "object_field": "example",
+                              "failure_reason": "example",
                               "error_code": 22215
                             },
                             {
-                              "friendly_name": "Business Registration Number",
-                              "object_field": "business_registration_number",
-                              "failure_reason": "The Business Registration Number is missing. Please enter in a Business Registration Number on the Business information.",
+                              "friendly_name": "example",
+                              "object_field": "example",
+                              "failure_reason": "example",
                               "error_code": 22215
                             },
                             {
-                              "friendly_name": "First Name",
-                              "object_field": "first_name",
-                              "failure_reason": "The First Name is missing. Please enter in a First Name on the Business information.",
+                              "friendly_name": "example",
+                              "object_field": "example",
+                              "failure_reason": "example",
                               "error_code": 22215
                             },
                             {
-                              "friendly_name": "Last Name",
-                              "object_field": "last_name",
-                              "failure_reason": "The Last Name is missing. Please enter in a Last Name on the Business information.",
+                              "friendly_name": "example",
+                              "object_field": "example",
+                              "failure_reason": "example",
                               "error_code": 22215
                             }
                           ],
-                          "requirement_friendly_name": "Business",
-                          "requirement_name": "business_info"
+                          "requirement_friendly_name": "example",
+                          "requirement_name": "example"
                         },
                         {
-                          "friendly_name": "Excerpt from the commercial register (Extrait K-bis) showing name of Authorized Representative",
-                          "object_type": "commercial_registrar_excerpt",
+                          "friendly_name": "example",
+                          "object_type": "example",
                           "passed": false,
-                          "failure_reason": "An Excerpt from the commercial register (Extrait K-bis) showing name of Authorized Representative is missing. Please add one to the regulatory bundle.",
+                          "failure_reason": "example",
                           "error_code": 22216,
                           "valid": [],
                           "invalid": [
                             {
-                              "friendly_name": "Business Name",
-                              "object_field": "business_name",
-                              "failure_reason": "The Business Name is missing. Or, it does not match the Business Name you entered within Business information. Please enter in the Business Name shown on the Excerpt from the commercial register (Extrait K-bis) showing name of Authorized Representative or make sure both Business Name fields use the same exact inputs.",
+                              "friendly_name": "example",
+                              "object_field": "example",
+                              "failure_reason": "example",
                               "error_code": 22217
                             }
                           ],
-                          "requirement_friendly_name": "Business Name",
-                          "requirement_name": "business_name_info"
+                          "requirement_friendly_name": "example",
+                          "requirement_name": "example"
                         },
                         {
-                          "friendly_name": "Excerpt from the commercial register showing French address",
-                          "object_type": "commercial_registrar_excerpt",
+                          "friendly_name": "example",
+                          "object_type": "example",
                           "passed": false,
-                          "failure_reason": "An Excerpt from the commercial register showing French address is missing. Please add one to the regulatory bundle.",
+                          "failure_reason": "example",
                           "error_code": 22216,
                           "valid": [],
                           "invalid": [
                             {
-                              "friendly_name": "Address sid(s)",
-                              "object_field": "address_sids",
-                              "failure_reason": "The Address is missing. Please enter in the address shown on the Excerpt from the commercial register showing French address.",
+                              "friendly_name": "example",
+                              "object_field": "example",
+                              "failure_reason": "example",
                               "error_code": 22219
                             }
                           ],
-                          "requirement_friendly_name": "Business Address (Proof of Address)",
-                          "requirement_name": "business_address_proof_info"
+                          "requirement_friendly_name": "example",
+                          "requirement_name": "example"
                         },
                         {
-                          "friendly_name": "Excerpt from the commercial register (Extrait K-bis)",
-                          "object_type": "commercial_registrar_excerpt",
+                          "friendly_name": "example",
+                          "object_type": "example",
                           "passed": false,
-                          "failure_reason": "An Excerpt from the commercial register (Extrait K-bis) is missing. Please add one to the regulatory bundle.",
+                          "failure_reason": "example",
                           "error_code": 22216,
                           "valid": [],
                           "invalid": [
                             {
-                              "friendly_name": "Document Number",
-                              "object_field": "document_number",
-                              "failure_reason": "The Document Number is missing. Please enter in the Document Number shown on the Excerpt from the commercial register (Extrait K-bis).",
+                              "friendly_name": "example",
+                              "object_field": "example",
+                              "failure_reason": "example",
                               "error_code": 22217
                             }
                           ],
-                          "requirement_friendly_name": "Business Registration Number",
-                          "requirement_name": "business_reg_no_info"
+                          "requirement_friendly_name": "example",
+                          "requirement_name": "example"
                         },
                         {
-                          "friendly_name": "Government-issued ID",
-                          "object_type": "government_issued_document",
+                          "friendly_name": "example",
+                          "object_type": "example",
                           "passed": false,
-                          "failure_reason": "A Government-issued ID is missing. Please add one to the regulatory bundle.",
+                          "failure_reason": "example",
                           "error_code": 22216,
                           "valid": [],
                           "invalid": [
                             {
-                              "friendly_name": "First Name",
-                              "object_field": "first_name",
-                              "failure_reason": "The First Name is missing. Or, it does not match the First Name you entered within Business information. Please enter in the First Name shown on the Government-issued ID or make sure both First Name fields use the same exact inputs.",
+                              "friendly_name": "example",
+                              "object_field": "example",
+                              "failure_reason": "example",
                               "error_code": 22217
                             },
                             {
-                              "friendly_name": "Last Name",
-                              "object_field": "last_name",
-                              "failure_reason": "The Last Name is missing. Or, it does not match the Last Name you entered within Business information. Please enter in the Last Name shown on the Government-issued ID or make sure both Last Name fields use the same exact inputs.",
+                              "friendly_name": "example",
+                              "object_field": "example",
+                              "failure_reason": "example",
                               "error_code": 22217
                             }
                           ],
-                          "requirement_friendly_name": "Name of Authorized Representative",
-                          "requirement_name": "name_of_auth_rep_info"
+                          "requirement_friendly_name": "example",
+                          "requirement_name": "example"
                         },
                         {
-                          "friendly_name": "Executed Copy of Power of Attorney",
-                          "object_type": "power_of_attorney",
+                          "friendly_name": "example",
+                          "object_type": "example",
                           "passed": false,
-                          "failure_reason": "An Executed Copy of Power of Attorney is missing. Please add one to the regulatory bundle.",
+                          "failure_reason": "example",
                           "error_code": 22216,
                           "valid": [],
                           "invalid": [],
-                          "requirement_friendly_name": "Power of Attorney",
-                          "requirement_name": "power_of_attorney_info"
+                          "requirement_friendly_name": "example",
+                          "requirement_name": "example"
                         },
                         {
-                          "friendly_name": "Government-issued ID",
-                          "object_type": "government_issued_document",
+                          "friendly_name": "example",
+                          "object_type": "example",
                           "passed": false,
-                          "failure_reason": "A Government-issued ID is missing. Please add one to the regulatory bundle.",
+                          "failure_reason": "example",
                           "error_code": 22216,
                           "valid": [],
                           "invalid": [
                             {
-                              "friendly_name": "First Name",
-                              "object_field": "first_name",
-                              "failure_reason": "The First Name is missing on the Governnment-Issued ID.",
+                              "friendly_name": "example",
+                              "object_field": "example",
+                              "failure_reason": "example",
                               "error_code": 22217
                             },
                             {
-                              "friendly_name": "Last Name",
-                              "object_field": "last_name",
-                              "failure_reason": "The Last Name is missing on the Government-issued ID",
+                              "friendly_name": "example",
+                              "object_field": "example",
+                              "failure_reason": "example",
                               "error_code": 22217
                             }
                           ],
-                          "requirement_friendly_name": "Name of Person granted the Power of Attorney",
-                          "requirement_name": "name_in_power_of_attorney_info"
+                          "requirement_friendly_name": "example",
+                          "requirement_name": "example"
                         }
                       ]
                     }
@@ -7386,21 +7386,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -7412,7 +7412,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -7470,30 +7470,30 @@
                   "fetch": {
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "address_sid": "AD11111111111111111111111111111111",
+                      "address_sid": "ADaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "capabilities": {
                         "sms": true,
                         "voice": false
                       },
                       "cc_emails": [
-                        "aaa@twilio.com",
-                        "bbb@twilio.com"
+                        "user@example.com",
+                        "user@example.com"
                       ],
                       "date_created": "2017-03-28T20:06:39Z",
                       "date_updated": "2017-03-28T20:06:39Z",
-                      "email": "test@twilio.com",
+                      "email": "user@example.com",
                       "failure_reason": "",
-                      "bulk_hosting_request_sid": "BH11111111111111111111111111111111",
-                      "next_step": "next_step",
-                      "friendly_name": "friendly_name",
-                      "incoming_phone_number_sid": "PN11111111111111111111111111111111",
-                      "phone_number": "+14155550101",
+                      "bulk_hosting_request_sid": "BHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "next_step": "example",
+                      "friendly_name": "example",
+                      "incoming_phone_number_sid": "PNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "phone_number": "+14155550100",
                       "sid": "HRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "signing_document_sid": "PX11111111111111111111111111111111",
+                      "signing_document_sid": "PXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "status": "received",
-                      "url": "https://numbers.twilio.com/v2/HostedNumber/Orders/HRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "contact_title": "contact_title_test",
-                      "contact_phone_number": "+12344444444",
+                      "url": "https://example.com",
+                      "contact_title": "example",
+                      "contact_phone_number": "+14155550100",
                       "verification_attempts": 0,
                       "verification_call_sids": [],
                       "verification_code": null,
@@ -7511,21 +7511,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -7537,7 +7537,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -7614,31 +7614,31 @@
                   "updateStatus": {
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "address_sid": "AD11111111111111111111111111111111",
-                      "signing_document_sid": "PX11111111111111111111111111111111",
+                      "address_sid": "ADaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "signing_document_sid": "PXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "capabilities": {
                         "mms": true,
                         "sms": true,
                         "voice": false
                       },
                       "cc_emails": [
-                        "aaa@twilio.com",
-                        "bbb@twilio.com"
+                        "user@example.com",
+                        "user@example.com"
                       ],
                       "date_created": "2017-03-28T20:06:39Z",
                       "date_updated": "2017-03-28T20:06:39Z",
-                      "email": "test@twilio.com",
+                      "email": "user@example.com",
                       "failure_reason": "",
-                      "friendly_name": "friendly name",
-                      "incoming_phone_number_sid": "PN11111111111111111111111111111111",
-                      "phone_number": "+14155550101",
+                      "friendly_name": "example",
+                      "incoming_phone_number_sid": "PNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "phone_number": "+14155550100",
                       "sid": "HRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "bulk_hosting_request_sid": "BH11111111111111111111111111111111",
+                      "bulk_hosting_request_sid": "BHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "next_step": "",
                       "status": "pending-verification",
-                      "url": "https://numbers.twilio.com/v2/HostedNumber/Orders/HRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "contact_title": "contact_title_test",
-                      "contact_phone_number": "+12344444444",
+                      "url": "https://example.com",
+                      "contact_title": "example",
+                      "contact_phone_number": "+14155550100",
                       "verification_attempts": 1,
                       "verification_call_delay": 15,
                       "verification_call_extension": "789",
@@ -7656,21 +7656,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -7682,7 +7682,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -7788,7 +7788,7 @@
             },
             "examples": {
               "readEmpty": {
-                "value": "+14155550111"
+                "value": "+14155550100"
               }
             }
           },
@@ -7908,13 +7908,13 @@
                   "readEmpty": {
                     "value": {
                       "meta": {
-                        "first_page_url": "https://numbers.twilio.com/v2/HostedNumber/Orders?Status=completed&FriendlyName=example&PhoneNumber=%2B19193608000&IncomingPhoneNumberSid=PNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&PageSize=50&Page=0",
-                        "key": "items",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://numbers.twilio.com/v2/HostedNumber/Orders?Status=completed&FriendlyName=example&PhoneNumber=%2B19193608000&IncomingPhoneNumberSid=PNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       },
                       "items": []
                     }
@@ -7922,41 +7922,41 @@
                   "readFull": {
                     "value": {
                       "meta": {
-                        "first_page_url": "https://numbers.twilio.com/v2/HostedNumber/Orders?PageSize=50&Page=0",
-                        "key": "items",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://numbers.twilio.com/v2/HostedNumber/Orders?PageSize=50&Page=0"
+                        "url": "https://example.com"
                       },
                       "items": [
                         {
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "address_sid": "AD11111111111111111111111111111111",
+                          "address_sid": "ADaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "capabilities": {
                             "sms": true,
                             "voice": false
                           },
                           "cc_emails": [
-                            "aaa@twilio.com",
-                            "bbb@twilio.com"
+                            "user@example.com",
+                            "user@example.com"
                           ],
                           "date_created": "2017-03-28T20:06:39Z",
                           "date_updated": "2017-03-28T20:06:39Z",
-                          "email": "test@twilio.com",
+                          "email": "user@example.com",
                           "failure_reason": "",
-                          "friendly_name": "friendly_name",
-                          "bulk_hosting_request_sid": "BH11111111111111111111111111111111",
-                          "next_step": "next_step",
-                          "incoming_phone_number_sid": "PN11111111111111111111111111111111",
-                          "phone_number": "+14155550101",
+                          "friendly_name": "example",
+                          "bulk_hosting_request_sid": "BHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "next_step": "example",
+                          "incoming_phone_number_sid": "PNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "phone_number": "+14155550100",
                           "sid": "HRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "signing_document_sid": "PX11111111111111111111111111111111",
+                          "signing_document_sid": "PXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "status": "received",
-                          "url": "https://numbers.twilio.com/v2/HostedNumber/Orders/HRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "contact_title": "contact_title_test",
-                          "contact_phone_number": "+12344444444",
+                          "url": "https://example.com",
+                          "contact_title": "example",
+                          "contact_phone_number": "+14155550100",
                           "verification_attempts": 0,
                           "verification_call_sids": [],
                           "verification_code": null,
@@ -7976,21 +7976,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -8002,7 +8002,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -8033,7 +8033,7 @@
                   "create": {
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "address_sid": "AD11111111111111111111111111111111",
+                      "address_sid": "ADaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "capabilities": {
                         "sms": true,
                         "voice": false
@@ -8041,19 +8041,19 @@
                       "cc_emails": [],
                       "date_created": "2017-03-28T20:06:39Z",
                       "date_updated": "2017-03-28T20:06:39Z",
-                      "email": "test@twilio.com",
+                      "email": "user@example.com",
                       "failure_reason": "",
                       "friendly_name": null,
-                      "incoming_phone_number_sid": "PN11111111111111111111111111111111",
-                      "phone_number": "+14155550101",
-                      "bulk_hosting_request_sid": "BH11111111111111111111111111111111",
-                      "next_step": "next_step",
+                      "incoming_phone_number_sid": "PNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "phone_number": "+14155550100",
+                      "bulk_hosting_request_sid": "BHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "next_step": "example",
                       "sid": "HRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "signing_document_sid": null,
                       "status": "received",
-                      "url": "https://numbers.twilio.com/v2/HostedNumber/Orders/HRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "contact_title": "contact_title_test",
-                      "contact_phone_number": "+12344444444",
+                      "url": "https://example.com",
+                      "contact_title": "example",
+                      "contact_phone_number": "+14155550100",
                       "verification_attempts": 0,
                       "verification_call_sids": [],
                       "verification_code": null,
@@ -8065,7 +8065,7 @@
                   "createWithoutOptionalLoaFields": {
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "address_sid": "AD11111111111111111111111111111111",
+                      "address_sid": "ADaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "capabilities": {
                         "sms": true,
                         "voice": false
@@ -8073,19 +8073,19 @@
                       "cc_emails": [],
                       "date_created": "2017-03-28T20:06:39Z",
                       "date_updated": "2017-03-28T20:06:39Z",
-                      "email": "test@twilio.com",
+                      "email": "user@example.com",
                       "contact_title": null,
                       "failure_reason": "",
                       "friendly_name": null,
-                      "incoming_phone_number_sid": "PN11111111111111111111111111111111",
-                      "phone_number": "+14155550101",
-                      "bulk_hosting_request_sid": "BH11111111111111111111111111111111",
-                      "next_step": "next_step",
+                      "incoming_phone_number_sid": "PNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "phone_number": "+14155550100",
+                      "bulk_hosting_request_sid": "BHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "next_step": "example",
                       "sid": "HRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "signing_document_sid": null,
                       "status": "received",
-                      "url": "https://numbers.twilio.com/v2/HostedNumber/Orders/HRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "contact_phone_number": "+12344444444",
+                      "url": "https://example.com",
+                      "contact_phone_number": "+14155550100",
                       "verification_attempts": 0,
                       "verification_call_sids": [],
                       "verification_code": null,
@@ -8103,21 +8103,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -8129,7 +8129,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -8256,19 +8256,19 @@
               "examples": {
                 "create": {
                   "value": {
-                    "AddressSid": "AD11111111111111111111111111111111",
-                    "PhoneNumber": "+14155550101",
-                    "ContactPhoneNumber": "+12344444444",
-                    "ContactTitle": "contact_title_test",
-                    "Email": "test@twilio.com"
+                    "AddressSid": "ADaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                    "PhoneNumber": "+14155550100",
+                    "ContactPhoneNumber": "+14155550100",
+                    "ContactTitle": "example",
+                    "Email": "user@example.com"
                   }
                 },
                 "createWithoutOptionalLoaFields": {
                   "value": {
-                    "PhoneNumber": "+14155550101",
-                    "ContactPhoneNumber": "+12344444444",
-                    "Email": "test@twilio.com",
-                    "AddressSid": "AD11111111111111111111111111111111"
+                    "PhoneNumber": "+14155550100",
+                    "ContactPhoneNumber": "+14155550100",
+                    "Email": "user@example.com",
+                    "AddressSid": "ADaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                   }
                 }
               }
@@ -8326,7 +8326,7 @@
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "object_sid": "RDaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "date_created": "2019-07-31T02:34:41Z",
-                      "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles/BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/ItemAssignments/BVaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -8338,21 +8338,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -8364,7 +8364,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -8510,11 +8510,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles/BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/ItemAssignments?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles/BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/ItemAssignments?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "results"
+                        "key": "example"
                       }
                     }
                   },
@@ -8527,17 +8527,17 @@
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "object_sid": "RDaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "date_created": "2019-07-31T02:34:41Z",
-                          "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles/BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/ItemAssignments/BVaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                          "url": "https://example.com"
                         }
                       ],
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles/BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/ItemAssignments?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles/BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/ItemAssignments?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "results"
+                        "key": "example"
                       }
                     }
                   }
@@ -8550,21 +8550,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -8576,7 +8576,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -8652,7 +8652,7 @@
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "object_sid": "RDaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "date_created": "2019-07-31T02:34:41Z",
-                      "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/Bundles/BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/ItemAssignments/BVaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -8664,21 +8664,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -8690,7 +8690,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -8806,7 +8806,7 @@
             },
             "examples": {
               "readEmpty": {
-                "value": "mobile"
+                "value": "example"
               }
             }
           },
@@ -8907,11 +8907,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://numbers.twilio.com/v2/RegulatoryCompliance/Regulations?IsoCountry=US&IncludeConstraints=true&EndUserType=business&NumberType=mobile&PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/Regulations?IsoCountry=US&IncludeConstraints=true&EndUserType=business&NumberType=mobile&PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "results"
+                        "key": "example"
                       }
                     }
                   },
@@ -8920,31 +8920,31 @@
                       "results": [
                         {
                           "sid": "RNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "friendly_name": "Australia: Local - Individual",
+                          "friendly_name": "example",
                           "iso_country": "AU",
-                          "number_type": "local",
+                          "number_type": "example",
                           "end_user_type": "individual",
                           "requirements": {
                             "end_user": [
                               {
-                                "name": "Individual",
+                                "name": "example",
                                 "type": "individual",
-                                "requirement_name": "individual_info",
-                                "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/Regulations/individual",
+                                "requirement_name": "example",
+                                "url": "https://example.com",
                                 "fields": [
-                                  "first_name",
-                                  "last_name"
+                                  "example",
+                                  "example"
                                 ],
                                 "detailed_fields": [
                                   {
-                                    "machine_name": "first_name",
-                                    "friendly_name": "First Name",
-                                    "description": "First name of the Individual"
+                                    "machine_name": "example",
+                                    "friendly_name": "example",
+                                    "description": "example"
                                   },
                                   {
-                                    "machine_name": "last_name",
-                                    "friendly_name": "Last Name",
-                                    "description": "Last name of the Individual"
+                                    "machine_name": "example",
+                                    "friendly_name": "example",
+                                    "description": "example"
                                   }
                                 ]
                               }
@@ -8952,23 +8952,23 @@
                             "supporting_document": [
                               [
                                 {
-                                  "name": "Address",
-                                  "type": "document",
-                                  "requirement_name": "proof_of_address",
-                                  "description": "The physical location of the individual or business. Must be within locality or region covered by the phone numbers prefix; a PO Box is not acceptable where a local address is required.",
+                                  "name": "example",
+                                  "type": "example",
+                                  "requirement_name": "example",
+                                  "description": "example",
                                   "accepted_documents": [
                                     {
-                                      "name": "Address Validation",
-                                      "type": "address",
-                                      "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/DocumentTypes/address",
+                                      "name": "example",
+                                      "type": "example",
+                                      "url": "https://example.com",
                                       "fields": [
-                                        "address_sids"
+                                        "example"
                                       ],
                                       "detailed_fields": [
                                         {
-                                          "machine_name": "address_sids",
-                                          "friendly_name": "Address sid(s)",
-                                          "description": "Address sid of the individual"
+                                          "machine_name": "example",
+                                          "friendly_name": "example",
+                                          "description": "example"
                                         }
                                       ]
                                     }
@@ -8977,17 +8977,17 @@
                               ]
                             ]
                           },
-                          "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/Regulations/RNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                          "url": "https://example.com"
                         }
                       ],
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://numbers.twilio.com/v2/RegulatoryCompliance/Regulations?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/Regulations?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "results"
+                        "key": "example"
                       }
                     }
                   }
@@ -9000,21 +9000,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -9026,7 +9026,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -9100,31 +9100,31 @@
                   "fetch": {
                     "value": {
                       "sid": "RNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "Australia: Local - Individual",
+                      "friendly_name": "example",
                       "iso_country": "AU",
-                      "number_type": "local",
+                      "number_type": "example",
                       "end_user_type": "individual",
                       "requirements": {
                         "end_user": [
                           {
-                            "name": "Individual",
+                            "name": "example",
                             "type": "individual",
-                            "requirement_name": "individual_info",
-                            "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/Regulations/individual",
+                            "requirement_name": "example",
+                            "url": "https://example.com",
                             "fields": [
-                              "first_name",
-                              "last_name"
+                              "example",
+                              "example"
                             ],
                             "detailed_fields": [
                               {
-                                "machine_name": "first_name",
-                                "friendly_name": "First Name",
-                                "description": "First name of the Individual"
+                                "machine_name": "example",
+                                "friendly_name": "example",
+                                "description": "example"
                               },
                               {
-                                "machine_name": "last_name",
-                                "friendly_name": "Last Name",
-                                "description": "Last name of the Individual"
+                                "machine_name": "example",
+                                "friendly_name": "example",
+                                "description": "example"
                               }
                             ]
                           }
@@ -9132,23 +9132,23 @@
                         "supporting_document": [
                           [
                             {
-                              "name": "Address",
-                              "type": "document",
-                              "requirement_name": "proof_of_address",
-                              "description": "The physical location of the individual or business. Must be within locality or region covered by the phone numbers prefix; a PO Box is not acceptable where a local address is required.",
+                              "name": "example",
+                              "type": "example",
+                              "requirement_name": "example",
+                              "description": "example",
                               "accepted_documents": [
                                 {
-                                  "name": "Address Validation",
-                                  "type": "address",
-                                  "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/DocumentTypes/address",
+                                  "name": "example",
+                                  "type": "example",
+                                  "url": "https://example.com",
                                   "fields": [
-                                    "address_sids"
+                                    "example"
                                   ],
                                   "detailed_fields": [
                                     {
-                                      "machine_name": "address_sids",
-                                      "friendly_name": "Address sid(s)",
-                                      "description": "Address sid of the individual"
+                                      "machine_name": "example",
+                                      "friendly_name": "example",
+                                      "description": "example"
                                     }
                                   ]
                                 }
@@ -9157,7 +9157,7 @@
                           ]
                         ]
                       },
-                      "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/Regulations/RNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -9169,21 +9169,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -9195,7 +9195,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -9268,11 +9268,11 @@
                       "sid": "BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "regulation_sid": "RNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "friendly_name",
+                      "friendly_name": "example",
                       "status": "draft",
                       "valid_until": "2015-07-30T20:00:00Z",
-                      "email": "email",
-                      "status_callback": "http://www.example.com",
+                      "email": "example",
+                      "status_callback": "https://example.com",
                       "date_created": "2015-07-30T20:00:00Z",
                       "date_updated": "2015-07-30T20:00:00Z"
                     }
@@ -9286,21 +9286,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -9312,7 +9312,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -9347,7 +9347,7 @@
               "examples": {
                 "create": {
                   "value": {
-                    "FromBundleSid": "BUbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+                    "FromBundleSid": "BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                   }
                 }
               }
@@ -9389,19 +9389,19 @@
                     "value": {
                       "sid": "RDaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "friendly_name",
-                      "mime_type": "mime_type",
+                      "friendly_name": "example",
+                      "mime_type": "example",
                       "status": "draft",
                       "failure_reason": null,
                       "errors": null,
-                      "type": "type",
+                      "type": "example",
                       "attributes": {
-                        "first_name": "foo",
-                        "last_name": "bar"
+                        "first_name": "example",
+                        "last_name": "example"
                       },
                       "date_created": "2019-07-31T02:11:52Z",
                       "date_updated": "2019-07-31T02:11:52Z",
-                      "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/SupportingDocuments/RDaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -9413,21 +9413,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -9439,7 +9439,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -9479,9 +9479,9 @@
               "examples": {
                 "create": {
                   "value": {
-                    "FriendlyName": "friendly_name",
-                    "Type": "type",
-                    "Attributes": "{}"
+                    "FriendlyName": "example",
+                    "Type": "example",
+                    "Attributes": "example"
                   }
                 }
               }
@@ -9580,11 +9580,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://numbers.twilio.com/v2/RegulatoryCompliance/SupportingDocuments?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/SupportingDocuments?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "results"
+                        "key": "example"
                       }
                     }
                   },
@@ -9594,29 +9594,29 @@
                         {
                           "sid": "RDaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "friendly_name": "friendly_name",
-                          "mime_type": "mime_type",
+                          "friendly_name": "example",
+                          "mime_type": "example",
                           "status": "draft",
                           "failure_reason": null,
                           "errors": null,
-                          "type": "type",
+                          "type": "example",
                           "attributes": {
-                            "first_name": "foo",
-                            "last_name": "bar"
+                            "first_name": "example",
+                            "last_name": "example"
                           },
                           "date_created": "2019-07-31T02:11:52Z",
                           "date_updated": "2019-07-31T02:11:52Z",
-                          "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/SupportingDocuments/RDaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                          "url": "https://example.com"
                         }
                       ],
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://numbers.twilio.com/v2/RegulatoryCompliance/SupportingDocuments?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/SupportingDocuments?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "results"
+                        "key": "example"
                       }
                     }
                   },
@@ -9626,33 +9626,33 @@
                         {
                           "sid": "RDaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "friendly_name": "friendly_name",
-                          "mime_type": "mime_type",
+                          "friendly_name": "example",
+                          "mime_type": "example",
                           "status": "rejected",
-                          "failure_reason": "Some failure reason.",
+                          "failure_reason": "example",
                           "errors": [
                             {
                               "code": 18001
                             }
                           ],
-                          "type": "type",
+                          "type": "example",
                           "attributes": {
-                            "first_name": "foo",
-                            "last_name": "bar"
+                            "first_name": "example",
+                            "last_name": "example"
                           },
                           "date_created": "2019-07-31T02:11:52Z",
                           "date_updated": "2019-07-31T02:11:52Z",
-                          "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/SupportingDocuments/RDaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                          "url": "https://example.com"
                         }
                       ],
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://numbers.twilio.com/v2/RegulatoryCompliance/SupportingDocuments?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/SupportingDocuments?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "results"
+                        "key": "example"
                       }
                     }
                   }
@@ -9665,21 +9665,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -9691,7 +9691,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -9753,19 +9753,19 @@
                     "value": {
                       "sid": "RDaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "friendly_name",
-                      "mime_type": "mime_type",
+                      "friendly_name": "example",
+                      "mime_type": "example",
                       "status": "draft",
                       "failure_reason": null,
                       "errors": null,
-                      "type": "type",
+                      "type": "example",
                       "attributes": {
-                        "first_name": "foo",
-                        "last_name": "bar"
+                        "first_name": "example",
+                        "last_name": "example"
                       },
                       "date_created": "2019-07-31T02:11:52Z",
                       "date_updated": "2019-07-31T02:11:52Z",
-                      "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/SupportingDocuments/RDaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -9777,21 +9777,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -9803,7 +9803,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -9849,19 +9849,19 @@
                     "value": {
                       "sid": "RDaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "friendly_name",
-                      "mime_type": "mime_type",
+                      "friendly_name": "example",
+                      "mime_type": "example",
                       "status": "draft",
                       "failure_reason": null,
                       "errors": null,
-                      "type": "type",
+                      "type": "example",
                       "attributes": {
-                        "first_name": "foo",
-                        "last_name": "bar"
+                        "first_name": "example",
+                        "last_name": "example"
                       },
                       "date_created": "2019-07-31T02:11:52Z",
                       "date_updated": "2019-07-31T02:11:52Z",
-                      "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/SupportingDocuments/RDaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -9873,21 +9873,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -9899,7 +9899,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -9931,8 +9931,8 @@
               "examples": {
                 "update": {
                   "value": {
-                    "FriendlyName": "friendly_name",
-                    "Attributes": "{}"
+                    "FriendlyName": "example",
+                    "Attributes": "example"
                   }
                 }
               }
@@ -10079,11 +10079,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://numbers.twilio.com/v2/RegulatoryCompliance/SupportingDocumentTypes?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/SupportingDocumentTypes?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "supporting_document_types"
+                        "key": "example"
                       }
                     }
                   },
@@ -10092,26 +10092,26 @@
                       "supporting_document_types": [
                         {
                           "sid": "OYaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "friendly_name": "Passport",
-                          "machine_name": "passport",
+                          "friendly_name": "example",
+                          "machine_name": "example",
                           "fields": [
                             {
-                              "friendly_name": "Last Name",
-                              "machine_name": "last_name",
-                              "constraint": "String"
+                              "friendly_name": "example",
+                              "machine_name": "example",
+                              "constraint": "example"
                             }
                           ],
-                          "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/SupportingDocumentTypes/OYaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                          "url": "https://example.com"
                         }
                       ],
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://numbers.twilio.com/v2/RegulatoryCompliance/SupportingDocumentTypes?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/SupportingDocumentTypes?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "supporting_document_types"
+                        "key": "example"
                       }
                     }
                   }
@@ -10124,21 +10124,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -10150,7 +10150,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -10208,16 +10208,16 @@
                   "fetch": {
                     "value": {
                       "sid": "OYaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "Passport",
-                      "machine_name": "passport",
+                      "friendly_name": "example",
+                      "machine_name": "example",
                       "fields": [
                         {
-                          "friendly_name": "Last Name",
-                          "machine_name": "last_name",
-                          "constraint": "String"
+                          "friendly_name": "example",
+                          "machine_name": "example",
+                          "constraint": "example"
                         }
                       ],
-                      "url": "https://numbers.twilio.com/v2/RegulatoryCompliance/SupportingDocumentTypes/OYaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -10229,21 +10229,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -10255,7 +10255,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },

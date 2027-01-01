@@ -257,7 +257,7 @@ extension TwilioTaskrouterContracts.API.V1.Workspaces {
 }
 
 extension TwilioTaskrouterContracts.API.V1.Workspaces.Reply {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var xRateLimitLimit: String?
         public var xRateLimitRemaining: String?
         public var xRateLimitConfig: String?
@@ -284,7 +284,7 @@ extension TwilioTaskrouterContracts.API.V1.Workspaces.Reply {
 }
 
 extension TwilioTaskrouterContracts.API.V1.Workspaces.Reply {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var xRateLimitLimit: String?
         public var xRateLimitRemaining: String?
         public var xRateLimitConfig: String?
@@ -298,7 +298,7 @@ extension TwilioTaskrouterContracts.API.V1.Workspaces.Reply {
 }
 
 extension TwilioTaskrouterContracts.API.V1.Workspaces.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var xRateLimitLimit: String?
         public var xRateLimitRemaining: String?
         public var xRateLimitConfig: String?
@@ -312,7 +312,7 @@ extension TwilioTaskrouterContracts.API.V1.Workspaces.Reply {
 }
 
 extension TwilioTaskrouterContracts.API.V1.Workspaces.Reply {
-    public struct UpdateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateHeaders: Hashable, HTTP.Header.Record {
         public var xRateLimitLimit: String?
         public var xRateLimitRemaining: String?
         public var xRateLimitConfig: String?
@@ -326,7 +326,7 @@ extension TwilioTaskrouterContracts.API.V1.Workspaces.Reply {
 }
 
 extension TwilioTaskrouterContracts.API.V1.Workspaces.Reply {
-    public struct DeleteHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct DeleteHeaders: Hashable, HTTP.Header.Record {
         public var xRateLimitLimit: String?
         public var xRateLimitRemaining: String?
         public var xRateLimitConfig: String?

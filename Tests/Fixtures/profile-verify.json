@@ -1,4 +1,6 @@
 {
+  "description": "Tests/Fixtures/twilio_verify_v2.json",
+  "anonymized": true,
   "namespace": "Twilio.Verify",
   "outer": "Twilio",
   "module": "Twilio API Verify",

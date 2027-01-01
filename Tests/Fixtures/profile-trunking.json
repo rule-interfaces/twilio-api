@@ -1,4 +1,6 @@
 {
+  "description": "Tests/Fixtures/twilio_trunking_v1.json",
+  "anonymized": true,
   "namespace": "Twilio.Trunking",
   "outer": "Twilio",
   "module": "Twilio API Trunking",

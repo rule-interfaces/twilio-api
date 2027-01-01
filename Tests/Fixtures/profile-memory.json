@@ -1,4 +1,6 @@
 {
+  "description": "Tests/Fixtures/twilio_memory_v1.json",
+  "anonymized": true,
   "namespace": "Twilio.Memory",
   "outer": "Twilio",
   "module": "Twilio API Memory",

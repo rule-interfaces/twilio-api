@@ -1,4 +1,6 @@
 {
+  "description": "Tests/Fixtures/twilio_sync_v1.json",
+  "anonymized": true,
   "namespace": "Twilio.Sync",
   "outer": "Twilio",
   "module": "Twilio API Sync",

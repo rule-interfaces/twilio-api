@@ -949,20 +949,20 @@
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "sid": "LYaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "My New Operator",
-                      "description": "New Operator",
+                      "friendly_name": "example",
+                      "description": "example",
                       "author": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "operator_type": "operator-type-name",
+                      "operator_type": "example",
                       "version": 1,
                       "availability": "public",
                       "config": {
                         "configuration": {
-                          "field": "value"
+                          "field": "example"
                         }
                       },
                       "date_created": "2010-08-31T20:36:28Z",
                       "date_updated": "2010-08-31T20:36:28Z",
-                      "url": "https://intelligence.twilio.com/v2/Operators/Custom/LYaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -994,21 +994,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1020,7 +1020,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1061,9 +1061,9 @@
               "examples": {
                 "create": {
                   "value": {
-                    "FriendlyName": "My New Operator",
-                    "Config": "{ \"configuration\" : { \"field\": \"value\"}}",
-                    "OperatorType": "operator-type-name"
+                    "FriendlyName": "example",
+                    "Config": "example",
+                    "OperatorType": "example"
                   }
                 }
               }
@@ -1103,10 +1103,10 @@
             },
             "examples": {
               "readFull": {
-                "value": "en"
+                "value": "example"
               },
               "readEmpty": {
-                "value": "en"
+                "value": "example"
               }
             }
           },
@@ -1194,30 +1194,30 @@
                         {
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "sid": "LYaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "friendly_name": "My New Operator",
-                          "description": "New Operator",
+                          "friendly_name": "example",
+                          "description": "example",
                           "author": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "operator_type": "operator-type-name",
+                          "operator_type": "example",
                           "version": 1,
                           "availability": "public",
                           "config": {
                             "configuration": {
-                              "field": "value"
+                              "field": "example"
                             }
                           },
                           "date_created": "2010-08-31T20:36:28Z",
                           "date_updated": "2010-08-31T20:36:28Z",
-                          "url": "https://intelligence.twilio.com/v2/Operators/Custom/LYaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                          "url": "https://example.com"
                         }
                       ],
                       "meta": {
-                        "first_page_url": "https://intelligence.twilio.com/v2/Operators/Custom?LanguageCode=en&Availability=public&PageSize=50&Page=0",
-                        "key": "operators",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://intelligence.twilio.com/v2/Operators/Custom?LanguageCode=en&Availability=public&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   },
@@ -1225,13 +1225,13 @@
                     "value": {
                       "operators": [],
                       "meta": {
-                        "first_page_url": "https://intelligence.twilio.com/v2/Operators/Custom?LanguageCode=en&Availability=public&PageSize=50&Page=0",
-                        "key": "operators",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://intelligence.twilio.com/v2/Operators/Custom?LanguageCode=en&Availability=public&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   }
@@ -1259,21 +1259,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1285,7 +1285,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1354,20 +1354,20 @@
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "sid": "LYaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "My New Operator",
-                      "description": "My New Operator",
+                      "friendly_name": "example",
+                      "description": "example",
                       "author": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "operator_type": "operator-type-name",
+                      "operator_type": "example",
                       "version": 2,
                       "availability": "public",
                       "config": {
                         "configuration": {
-                          "field": "value"
+                          "field": "example"
                         }
                       },
                       "date_created": "2010-08-31T20:36:28Z",
                       "date_updated": "2010-08-31T20:36:28Z",
-                      "url": "https://intelligence.twilio.com/v2/Operators/Custom/LYaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -1399,21 +1399,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1425,7 +1425,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1461,8 +1461,8 @@
               "examples": {
                 "update": {
                   "value": {
-                    "FriendlyName": "My New Operator",
-                    "Config": "{ \"configuration\" : { \"field\": \"value\"}}"
+                    "FriendlyName": "example",
+                    "Config": "example"
                   }
                 }
               }
@@ -1551,20 +1551,20 @@
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "sid": "LYaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "My New Operator",
-                      "description": "New Operator",
+                      "friendly_name": "example",
+                      "description": "example",
                       "author": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "operator_type": "operator-type-name",
+                      "operator_type": "example",
                       "version": 1,
                       "availability": "public",
                       "config": {
                         "configuration": {
-                          "field": "value"
+                          "field": "example"
                         }
                       },
                       "date_created": "2010-08-31T20:36:28Z",
                       "date_updated": "2010-08-31T20:36:28Z",
-                      "url": "https://intelligence.twilio.com/v2/Operators/Custom/LYaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -1596,21 +1596,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1622,7 +1622,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1681,7 +1681,7 @@
             },
             "examples": {
               "fetchRedacted": {
-                "value": "True"
+                "value": "example"
               }
             }
           }
@@ -1697,21 +1697,21 @@
                   "fetch": {
                     "value": {
                       "locations": [
-                        "https://com.twilio.us1.operatorresults.s3.amazonaws.com/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/OperatorResults1",
-                        "https://com.twilio.us1.operatorresults.s3.amazonaws.com/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/OperatorResults2"
+                        "https://example.com",
+                        "https://example.com"
                       ],
                       "transcript_sid": "GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "url": "https://intelligence.twilio.com/v2/Transcripts/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/OperatorResults/Encrypted"
+                      "url": "https://example.com"
                     }
                   },
                   "fetchRedacted": {
                     "value": {
                       "locations": [
-                        "https://com.twilio.us1.operatorresults.s3.amazonaws.com/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/OperatorResults1",
-                        "https://com.twilio.us1.operatorresults.s3.amazonaws.com/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/OperatorResults2"
+                        "https://example.com",
+                        "https://example.com"
                       ],
                       "transcript_sid": "GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "url": "https://intelligence.twilio.com/v2/Transcripts/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/OperatorResults/Encrypted"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -1723,21 +1723,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1749,7 +1749,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1808,7 +1808,7 @@
             },
             "examples": {
               "fetchRedacted": {
-                "value": "True"
+                "value": "example"
               }
             }
           }
@@ -1823,16 +1823,16 @@
                 "examples": {
                   "fetch": {
                     "value": {
-                      "location": "https://com.twilio.us1.sentences.s3.amazonaws.com/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "location": "https://example.com",
                       "transcript_sid": "GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "url": "https://intelligence.twilio.com/v2/Transcripts/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Sentences/Encrypted"
+                      "url": "https://example.com"
                     }
                   },
                   "fetchRedacted": {
                     "value": {
-                      "location": "https://com.twilio.us1.sentences.s3.amazonaws.com/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "location": "https://example.com",
                       "transcript_sid": "GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "url": "https://intelligence.twilio.com/v2/Transcripts/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Sentences/Encrypted"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -1844,21 +1844,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1870,7 +1870,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1929,7 +1929,7 @@
             },
             "examples": {
               "fetchParams": {
-                "value": "True"
+                "value": "example"
               }
             }
           }
@@ -1947,8 +1947,8 @@
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "service_sid": "GAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "sid": "GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "media_url": "https://media.server.com/media.wav",
-                      "url": "https://intelligence.twilio.com/v2/Transcripts/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Media"
+                      "media_url": "https://example.com",
+                      "url": "https://example.com"
                     }
                   },
                   "fetchParams": {
@@ -1956,8 +1956,8 @@
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "service_sid": "GAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "sid": "GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "media_url": "https://media.server.com/media.wav",
-                      "url": "https://intelligence.twilio.com/v2/Transcripts/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Media"
+                      "media_url": "https://example.com",
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -1984,21 +1984,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2010,7 +2010,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2070,20 +2070,20 @@
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "sid": "LYaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "My New Operator",
-                      "description": "New Operator",
+                      "friendly_name": "example",
+                      "description": "example",
                       "author": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "operator_type": "operator-type-name",
+                      "operator_type": "example",
                       "version": 1,
                       "availability": "public",
                       "config": {
                         "configuration": {
-                          "field": "value"
+                          "field": "example"
                         }
                       },
                       "date_created": "2010-08-31T20:36:28Z",
                       "date_updated": "2010-08-31T20:36:28Z",
-                      "url": "https://intelligence.twilio.com/v2/Operators/LYaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -2110,21 +2110,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2136,7 +2136,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2196,10 +2196,10 @@
             },
             "examples": {
               "readFull": {
-                "value": "en"
+                "value": "example"
               },
               "readEmpty": {
-                "value": "en"
+                "value": "example"
               }
             }
           },
@@ -2287,30 +2287,30 @@
                         {
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "sid": "LYaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "friendly_name": "My New Operator",
-                          "description": "New Operator",
+                          "friendly_name": "example",
+                          "description": "example",
                           "author": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "operator_type": "operator-type-name",
+                          "operator_type": "example",
                           "version": 1,
                           "availability": "public",
                           "config": {
                             "configuration": {
-                              "field": "value"
+                              "field": "example"
                             }
                           },
                           "date_created": "2010-08-31T20:36:28Z",
                           "date_updated": "2010-08-31T20:36:28Z",
-                          "url": "https://intelligence.twilio.com/v2/Operators/LYaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                          "url": "https://example.com"
                         }
                       ],
                       "meta": {
-                        "first_page_url": "https://intelligence.twilio.com/v2/Operators?LanguageCode=en&Availability=public&PageSize=50&Page=0",
-                        "key": "operators",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://intelligence.twilio.com/v2/Operators?LanguageCode=en&Availability=public&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   },
@@ -2318,13 +2318,13 @@
                     "value": {
                       "operators": [],
                       "meta": {
-                        "first_page_url": "https://intelligence.twilio.com/v2/Operators?LanguageCode=en&Availability=public&PageSize=50&Page=0",
-                        "key": "operators",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://intelligence.twilio.com/v2/Operators?LanguageCode=en&Availability=public&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   }
@@ -2352,21 +2352,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2378,7 +2378,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2452,7 +2452,7 @@
                     "value": {
                       "operator_sid": "LYaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "service_sid": "GAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "url": "https://intelligence.twilio.com/v2/Services/GAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Operators/LYaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -2464,21 +2464,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2490,7 +2490,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2597,9 +2597,9 @@
                       "service_sid": "GAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "operator_sids": [
                         "LYaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                        "LYaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab"
+                        "LYaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                       ],
-                      "url": "https://intelligence.twilio.com/v2/Services/GAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Operators"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -2611,21 +2611,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2637,7 +2637,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2694,7 +2694,7 @@
             },
             "examples": {
               "readFull": {
-                "value": "True"
+                "value": "example"
               }
             }
           },
@@ -2782,11 +2782,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://intelligence.twilio.com/v2/Transcripts/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/OperatorResults?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://intelligence.twilio.com/v2/Transcripts/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/OperatorResults?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "operator_results"
+                        "key": "example"
                       }
                     }
                   },
@@ -2795,33 +2795,33 @@
                       "operator_results": [
                         {
                           "operator_type": "conversation-classify",
-                          "name": "name",
+                          "name": "example",
                           "operator_sid": "LYaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "extract_match": false,
                           "match_probability": "0.05",
-                          "normalized_result": "normalized_result",
+                          "normalized_result": "example",
                           "utterance_results": [
                             {}
                           ],
                           "utterance_match": false,
-                          "predicted_label": "predicted_label",
+                          "predicted_label": "example",
                           "predicted_probability": "0.05",
                           "label_probabilities": {},
                           "extract_results": {},
                           "text_generation_results": {},
                           "json_results": {},
                           "transcript_sid": "GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "url": "https://intelligence.twilio.com/v2/Transcripts/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/OperatorResults/LYaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                          "url": "https://example.com"
                         }
                       ],
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://intelligence.twilio.com/v2/Transcripts/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/OperatorResults?Redacted=true&PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://intelligence.twilio.com/v2/Transcripts/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/OperatorResults?Redacted=true&PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "operator_results"
+                        "key": "example"
                       }
                     }
                   }
@@ -2849,21 +2849,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2875,7 +2875,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2944,7 +2944,7 @@
             },
             "examples": {
               "fetch": {
-                "value": "False"
+                "value": "example"
               }
             }
           }
@@ -2960,23 +2960,23 @@
                   "fetch": {
                     "value": {
                       "operator_type": "conversation-classify",
-                      "name": "name",
+                      "name": "example",
                       "operator_sid": "LYaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "extract_match": false,
                       "match_probability": "0.05",
-                      "normalized_result": "normalized_result",
+                      "normalized_result": "example",
                       "utterance_results": [
                         {}
                       ],
                       "utterance_match": false,
-                      "predicted_label": "predicted_label",
+                      "predicted_label": "example",
                       "predicted_probability": "0.05",
                       "label_probabilities": {},
                       "extract_results": {},
                       "text_generation_results": {},
                       "json_results": {},
                       "transcript_sid": "GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "url": "https://intelligence.twilio.com/v2/Transcripts/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/OperatorResults/LYaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -3003,21 +3003,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3029,7 +3029,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3102,10 +3102,10 @@
             },
             "examples": {
               "readFull": {
-                "value": "en"
+                "value": "example"
               },
               "readEmpty": {
-                "value": "en"
+                "value": "example"
               }
             }
           }
@@ -3163,34 +3163,34 @@
                     "value": {
                       "operator_types": [
                         {
-                          "name": "Summarization",
+                          "name": "example",
                           "sid": "EYaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "friendly_name": "Summarize Conversations",
-                          "description": "Summarize Conversations",
-                          "docs_link": "https://www.twilio.com/docs/conversational-intelligence/key-concepts#language-operators",
+                          "friendly_name": "example",
+                          "description": "example",
+                          "docs_link": "https://example.com",
                           "output_type": "text-generation",
                           "supported_languages": [
-                            "en"
+                            "example"
                           ],
                           "provider": "openai",
                           "availability": "general-availability",
                           "configurable": true,
                           "config_schema": {
-                            "field": "value"
+                            "field": "example"
                           },
                           "date_created": "2010-08-31T20:36:28Z",
                           "date_updated": "2010-08-31T20:36:28Z",
-                          "url": "https://intelligence.twilio.com/v2/OperatorTypes/EYaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                          "url": "https://example.com"
                         }
                       ],
                       "meta": {
-                        "first_page_url": "https://intelligence.twilio.com/v2/OperatorTypes?PageSize=50&Page=0",
-                        "key": "operator_types",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://intelligence.twilio.com/v2/OperatorTypes?PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   },
@@ -3198,13 +3198,13 @@
                     "value": {
                       "operator_types": [],
                       "meta": {
-                        "first_page_url": "https://intelligence.twilio.com/v2/OperatorTypes?PageSize=50&Page=0",
-                        "key": "operator_types",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://intelligence.twilio.com/v2/OperatorTypes?PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   }
@@ -3232,21 +3232,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3258,7 +3258,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3314,24 +3314,24 @@
                 "examples": {
                   "fetch": {
                     "value": {
-                      "name": "Summarization",
+                      "name": "example",
                       "sid": "EYaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "Summarize Conversations",
-                      "description": "Summarize Conversations",
-                      "docs_link": "https://www.twilio.com/docs/conversational-intelligence/key-concepts#language-operators",
+                      "friendly_name": "example",
+                      "description": "example",
+                      "docs_link": "https://example.com",
                       "output_type": "text-generation",
                       "supported_languages": [
-                        "en"
+                        "example"
                       ],
                       "provider": "openai",
                       "availability": "general-availability",
                       "configurable": true,
                       "config_schema": {
-                        "field": "value"
+                        "field": "example"
                       },
                       "date_created": "2010-08-31T20:36:28Z",
                       "date_updated": "2010-08-31T20:36:28Z",
-                      "url": "https://intelligence.twilio.com/v2/OperatorTypes/EYaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -3358,21 +3358,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3384,7 +3384,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3445,20 +3445,20 @@
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "sid": "LYaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "My New Operator",
-                      "description": "New Operator",
+                      "friendly_name": "example",
+                      "description": "example",
                       "author": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "operator_type": "operator-type-name",
+                      "operator_type": "example",
                       "version": 1,
                       "availability": "public",
                       "config": {
                         "configuration": {
-                          "field": "value"
+                          "field": "example"
                         }
                       },
                       "date_created": "2010-08-31T20:36:28Z",
                       "date_updated": "2010-08-31T20:36:28Z",
-                      "url": "https://intelligence.twilio.com/v2/Operators/PreBuilt/LYaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -3485,21 +3485,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3511,7 +3511,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3572,10 +3572,10 @@
             },
             "examples": {
               "readFull": {
-                "value": "en"
+                "value": "example"
               },
               "readEmpty": {
-                "value": "en"
+                "value": "example"
               }
             }
           },
@@ -3663,30 +3663,30 @@
                         {
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "sid": "LYaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "friendly_name": "My New Operator",
-                          "description": "New Operator",
+                          "friendly_name": "example",
+                          "description": "example",
                           "author": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "operator_type": "operator-type-name",
+                          "operator_type": "example",
                           "version": 1,
                           "availability": "public",
                           "config": {
                             "configuration": {
-                              "field": "value"
+                              "field": "example"
                             }
                           },
                           "date_created": "2010-08-31T20:36:28Z",
                           "date_updated": "2010-08-31T20:36:28Z",
-                          "url": "https://intelligence.twilio.com/v2/Operators/PreBuilt/LYaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                          "url": "https://example.com"
                         }
                       ],
                       "meta": {
-                        "first_page_url": "https://intelligence.twilio.com/v2/Operators/PreBuilt?LanguageCode=en&Availability=public&PageSize=50&Page=0",
-                        "key": "operators",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://intelligence.twilio.com/v2/Operators/PreBuilt?LanguageCode=en&Availability=public&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   },
@@ -3694,13 +3694,13 @@
                     "value": {
                       "operators": [],
                       "meta": {
-                        "first_page_url": "https://intelligence.twilio.com/v2/Operators/PreBuilt?LanguageCode=en&Availability=public&PageSize=50&Page=0",
-                        "key": "operators",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://intelligence.twilio.com/v2/Operators/PreBuilt?LanguageCode=en&Availability=public&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   }
@@ -3728,21 +3728,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3754,7 +3754,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3818,7 +3818,7 @@
             },
             "examples": {
               "readParams": {
-                "value": "True"
+                "value": "example"
               }
             }
           },
@@ -3831,7 +3831,7 @@
             },
             "examples": {
               "readParams": {
-                "value": "True"
+                "value": "example"
               }
             }
           },
@@ -3921,17 +3921,17 @@
                           "sentence_index": 0,
                           "start_time": null,
                           "end_time": null,
-                          "transcript": "test test",
+                          "transcript": "example",
                           "sid": "GXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "confidence": null,
                           "words": [
                             {
-                              "word": "test",
+                              "word": "example",
                               "start_time": null,
                               "end_time": null
                             },
                             {
-                              "word": "test",
+                              "word": "example",
                               "start_time": null,
                               "end_time": null
                             }
@@ -3939,11 +3939,11 @@
                         }
                       ],
                       "meta": {
-                        "key": "sentences",
+                        "key": "example",
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://intelligence.twilio.com/v2/Transcripts/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Sentences?PageSize=50&Page=0",
-                        "url": "https://intelligence.twilio.com/v2/Transcripts/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Sentences?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
+                        "url": "https://example.com",
                         "next_page_url": null,
                         "previous_page_url": null
                       }
@@ -3957,17 +3957,17 @@
                           "sentence_index": 0,
                           "start_time": null,
                           "end_time": null,
-                          "transcript": "test test",
+                          "transcript": "example",
                           "sid": "GXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "confidence": null,
                           "words": [
                             {
-                              "word": "test",
+                              "word": "example",
                               "start_time": null,
                               "end_time": null
                             },
                             {
-                              "word": "test",
+                              "word": "example",
                               "start_time": null,
                               "end_time": null
                             }
@@ -3975,11 +3975,11 @@
                         }
                       ],
                       "meta": {
-                        "key": "sentences",
+                        "key": "example",
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://intelligence.twilio.com/v2/Transcripts/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Sentences?Redacted=true&WordTimestamps=true&PageSize=50&Page=0",
-                        "url": "https://intelligence.twilio.com/v2/Transcripts/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Sentences?Redacted=true&WordTimestamps=true&PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
+                        "url": "https://example.com",
                         "next_page_url": null,
                         "previous_page_url": null
                       }
@@ -4009,21 +4009,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -4035,7 +4035,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -4085,8 +4085,8 @@
                   "create": {
                     "value": {
                       "sid": "GAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "unique_name": "something",
-                      "friendly_name": "some friendly name",
+                      "unique_name": "example",
+                      "friendly_name": "example",
                       "date_created": "2010-08-31T20:36:28Z",
                       "date_updated": "2010-08-31T20:36:28Z",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
@@ -4095,14 +4095,14 @@
                       "auto_transcribe": true,
                       "data_logging": true,
                       "language_code": "en-US",
-                      "webhook_url": "https://www.twilio.com",
+                      "webhook_url": "https://example.com",
                       "webhook_http_method": "POST",
                       "read_only_attached_operator_sids": [
                         "LYaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                       ],
                       "version": 1,
                       "encryption_credential_sid": "CRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "url": "https://intelligence.twilio.com/v2/Services/GAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -4134,21 +4134,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -4160,7 +4160,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -4230,10 +4230,10 @@
               "examples": {
                 "create": {
                   "value": {
-                    "UniqueName": "something",
-                    "FriendlyName": "some friendly name",
+                    "UniqueName": "example",
+                    "FriendlyName": "example",
                     "LanguageCode": "en-US",
-                    "WebhookUrl": "https://www.twilio.com",
+                    "WebhookUrl": "https://example.com",
                     "WebhookHttpMethod": "POST",
                     "EncryptionCredentialSid": "CRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                   }
@@ -4333,8 +4333,8 @@
                       "services": [
                         {
                           "sid": "GAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "unique_name": "something",
-                          "friendly_name": "some friendly name",
+                          "unique_name": "example",
+                          "friendly_name": "example",
                           "date_created": "2010-08-31T20:36:28Z",
                           "date_updated": "2010-08-31T20:36:28Z",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
@@ -4343,24 +4343,24 @@
                           "auto_transcribe": true,
                           "data_logging": true,
                           "language_code": "en-US",
-                          "webhook_url": "https://www.twilio.com",
+                          "webhook_url": "https://example.com",
                           "webhook_http_method": "POST",
                           "read_only_attached_operator_sids": [
                             "LYaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                           ],
                           "encryption_credential_sid": "CRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "version": 1,
-                          "url": "https://intelligence.twilio.com/v2/Services/GAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                          "url": "https://example.com"
                         }
                       ],
                       "meta": {
-                        "key": "services",
+                        "key": "example",
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://intelligence.twilio.com/v2/Services?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "next_page_url": null,
                         "previous_page_url": null,
-                        "url": "https://intelligence.twilio.com/v2/Services?PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   },
@@ -4368,13 +4368,13 @@
                     "value": {
                       "services": [],
                       "meta": {
-                        "key": "services",
+                        "key": "example",
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://intelligence.twilio.com/v2/Services?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "next_page_url": null,
                         "previous_page_url": null,
-                        "url": "https://intelligence.twilio.com/v2/Services?PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   }
@@ -4402,21 +4402,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -4428,7 +4428,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -4540,8 +4540,8 @@
                   "fetch": {
                     "value": {
                       "sid": "GAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "unique_name": "something",
-                      "friendly_name": "some friendly name",
+                      "unique_name": "example",
+                      "friendly_name": "example",
                       "date_created": "2010-08-31T20:36:28Z",
                       "date_updated": "2010-08-31T20:36:28Z",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
@@ -4550,14 +4550,14 @@
                       "auto_transcribe": true,
                       "data_logging": true,
                       "language_code": "en-US",
-                      "webhook_url": "https://www.twilio.com",
+                      "webhook_url": "https://example.com",
                       "webhook_http_method": "POST",
                       "read_only_attached_operator_sids": [
                         "LYaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                       ],
                       "encryption_credential_sid": "CRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "version": 1,
-                      "url": "https://intelligence.twilio.com/v2/Services/GAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -4589,21 +4589,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -4615,7 +4615,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -4665,8 +4665,8 @@
                   "update": {
                     "value": {
                       "sid": "GAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "unique_name": "something",
-                      "friendly_name": "some friendly name",
+                      "unique_name": "example",
+                      "friendly_name": "example",
                       "date_created": "2010-08-31T20:36:28Z",
                       "date_updated": "2010-08-31T20:36:28Z",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
@@ -4674,7 +4674,7 @@
                       "media_redaction": false,
                       "auto_transcribe": true,
                       "data_logging": true,
-                      "webhook_url": "https://www.sendgrid.com",
+                      "webhook_url": "https://example.com",
                       "webhook_http_method": "GET",
                       "language_code": "en-US",
                       "read_only_attached_operator_sids": [
@@ -4682,7 +4682,7 @@
                       ],
                       "version": 2,
                       "encryption_credential_sid": "CRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "url": "https://intelligence.twilio.com/v2/Services/GAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -4714,21 +4714,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -4740,7 +4740,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -4803,9 +4803,9 @@
               "examples": {
                 "update": {
                   "value": {
-                    "UniqueName": "something",
-                    "FriendlyName": "some friendly name",
-                    "WebhookUrl": "https://www.sendgrid.com",
+                    "UniqueName": "example",
+                    "FriendlyName": "example",
+                    "WebhookUrl": "https://example.com",
                     "WebhookHttpMethod": "GET",
                     "EncryptionCredentialSid": "CRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                   }
@@ -4889,23 +4889,23 @@
                       "status": "queued",
                       "channel": {
                         "media_properties": {
-                          "media_url": "http://foobar.test/ClusterTests/call1.wav"
+                          "media_url": "https://example.com"
                         }
                       },
                       "data_logging": false,
                       "language_code": "en-US",
                       "media_start_time": null,
                       "duration": 0,
-                      "customer_key": "aaaaaaaa",
-                      "url": "https://intelligence.twilio.com/v2/Transcripts/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "customer_key": "example",
+                      "url": "https://example.com",
                       "redaction": true,
                       "encryption_credential_sid": "CRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "links": {
-                        "sentences": "https://intelligence.twilio.com/v2/Transcripts/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Sentences",
-                        "encrypted_sentences": "https://intelligence.twilio.com/v2/Transcripts/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Sentences/Encrypted",
-                        "media": "https://intelligence.twilio.com/v2/Transcripts/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Media",
-                        "operator_results": "https://intelligence.twilio.com/v2/Transcripts/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/OperatorResults",
-                        "encrypted_operator_results": "https://intelligence.twilio.com/v2/Transcripts/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/OperatorResults/Encrypted"
+                        "sentences": "https://example.com",
+                        "encrypted_sentences": "https://example.com",
+                        "media": "https://example.com",
+                        "operator_results": "https://example.com",
+                        "encrypted_operator_results": "https://example.com"
                       }
                     }
                   },
@@ -4919,7 +4919,7 @@
                       "status": "queued",
                       "channel": {
                         "media_properties": {
-                          "media_url": "http://foobar.test/ClusterTests/call1.wav"
+                          "media_url": "https://example.com"
                         }
                       },
                       "data_logging": false,
@@ -4927,15 +4927,15 @@
                       "media_start_time": null,
                       "duration": 0,
                       "customer_key": null,
-                      "url": "https://intelligence.twilio.com/v2/Transcripts/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "redaction": true,
                       "encryption_credential_sid": null,
                       "links": {
-                        "sentences": "https://intelligence.twilio.com/v2/Transcripts/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Sentences",
-                        "encrypted_sentences": "https://intelligence.twilio.com/v2/Transcripts/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Sentences/Encrypted",
-                        "media": "https://intelligence.twilio.com/v2/Transcripts/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Media",
-                        "operator_results": "https://intelligence.twilio.com/v2/Transcripts/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/OperatorResults",
-                        "encrypted_operator_results": "https://intelligence.twilio.com/v2/Transcripts/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/OperatorResults/Encrypted"
+                        "sentences": "https://example.com",
+                        "encrypted_sentences": "https://example.com",
+                        "media": "https://example.com",
+                        "operator_results": "https://example.com",
+                        "encrypted_operator_results": "https://example.com"
                       }
                     }
                   }
@@ -4963,21 +4963,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -4989,7 +4989,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -5038,15 +5038,15 @@
                 "create": {
                   "value": {
                     "ServiceSid": "GAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                    "Channel": "{ \"media_properties\" : { \"media_url\": \"http://foobar.test/ClusterTests/call1.wav\"}}",
-                    "CustomerKey": "aaaaaaaa"
+                    "Channel": "example",
+                    "CustomerKey": "example"
                   }
                 },
                 "createParams": {
                   "value": {
                     "ServiceSid": "GAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                    "Channel": "{ \"media_properties\" : { \"media_url\": \"http://foobar.test/ClusterTests/call1.wav\"}}",
-                    "CustomerKey": "aaaaaaaa"
+                    "Channel": "example",
+                    "CustomerKey": "example"
                   }
                 }
               }
@@ -5248,26 +5248,26 @@
                           "media_start_time": null,
                           "duration": 0,
                           "customer_key": null,
-                          "url": "https://intelligence.twilio.com/v2/Transcripts/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "url": "https://example.com",
                           "redaction": true,
                           "encryption_credential_sid": null,
                           "links": {
-                            "sentences": "https://intelligence.twilio.com/v2/Transcripts/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Sentences",
-                            "encrypted_sentences": "https://intelligence.twilio.com/v2/Transcripts/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Sentences/Encrypted",
-                            "media": "https://intelligence.twilio.com/v2/Transcripts/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Media",
-                            "operator_results": "https://intelligence.twilio.com/v2/Transcripts/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/OperatorResults",
-                            "encrypted_operator_results": "https://intelligence.twilio.com/v2/Transcripts/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/OperatorResults/Encrypted"
+                            "sentences": "https://example.com",
+                            "encrypted_sentences": "https://example.com",
+                            "media": "https://example.com",
+                            "operator_results": "https://example.com",
+                            "encrypted_operator_results": "https://example.com"
                           }
                         }
                       ],
                       "meta": {
-                        "key": "transcripts",
+                        "key": "example",
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://intelligence.twilio.com/v2/Transcripts?LanguageCode=en-US&SourceSid=REaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&ServiceSid=GAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&AfterDateCreated=2019-11-22T23%3A46%3A00Z&PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "next_page_url": null,
                         "previous_page_url": null,
-                        "url": "https://intelligence.twilio.com/v2/Transcripts?LanguageCode=en-US&SourceSid=REaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&ServiceSid=GAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&AfterDateCreated=2019-11-22T23%3A46%3A00Z&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   },
@@ -5275,13 +5275,13 @@
                     "value": {
                       "transcripts": [],
                       "meta": {
-                        "key": "transcripts",
+                        "key": "example",
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://intelligence.twilio.com/v2/Transcripts?ServiceSid=GAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "next_page_url": null,
                         "previous_page_url": null,
-                        "url": "https://intelligence.twilio.com/v2/Transcripts?ServiceSid=GAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   },
@@ -5301,26 +5301,26 @@
                           "media_start_time": null,
                           "duration": 0,
                           "customer_key": null,
-                          "url": "https://intelligence.twilio.com/v2/Transcripts/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "url": "https://example.com",
                           "redaction": true,
                           "encryption_credential_sid": null,
                           "links": {
-                            "sentences": "https://intelligence.twilio.com/v2/Transcripts/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Sentences",
-                            "encrypted_sentences": "https://intelligence.twilio.com/v2/Transcripts/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Sentences/Encrypted",
-                            "media": "https://intelligence.twilio.com/v2/Transcripts/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Media",
-                            "operator_results": "https://intelligence.twilio.com/v2/Transcripts/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/OperatorResults",
-                            "encrypted_operator_results": "https://intelligence.twilio.com/v2/Transcripts/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/OperatorResults/Encrypted"
+                            "sentences": "https://example.com",
+                            "encrypted_sentences": "https://example.com",
+                            "media": "https://example.com",
+                            "operator_results": "https://example.com",
+                            "encrypted_operator_results": "https://example.com"
                           }
                         }
                       ],
                       "meta": {
-                        "key": "transcripts",
+                        "key": "example",
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://intelligence.twilio.com/v2/Transcripts?ServiceSid=GAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "next_page_url": null,
                         "previous_page_url": null,
-                        "url": "https://intelligence.twilio.com/v2/Transcripts?ServiceSid=GAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   }
@@ -5348,21 +5348,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -5374,7 +5374,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -5480,15 +5480,15 @@
                       "media_start_time": null,
                       "duration": 0,
                       "customer_key": null,
-                      "url": "https://intelligence.twilio.com/v2/Transcripts/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "redaction": true,
                       "encryption_credential_sid": null,
                       "links": {
-                        "sentences": "https://intelligence.twilio.com/v2/Transcripts/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Sentences",
-                        "encrypted_sentences": "https://intelligence.twilio.com/v2/Transcripts/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Sentences/Encrypted",
-                        "media": "https://intelligence.twilio.com/v2/Transcripts/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Media",
-                        "operator_results": "https://intelligence.twilio.com/v2/Transcripts/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/OperatorResults",
-                        "encrypted_operator_results": "https://intelligence.twilio.com/v2/Transcripts/GTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/OperatorResults/Encrypted"
+                        "sentences": "https://example.com",
+                        "encrypted_sentences": "https://example.com",
+                        "media": "https://example.com",
+                        "operator_results": "https://example.com",
+                        "encrypted_operator_results": "https://example.com"
                       }
                     }
                   }
@@ -5516,21 +5516,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -5542,7 +5542,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },

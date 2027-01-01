@@ -49,7 +49,7 @@ extension TwilioConversationsContracts1.V1.ConversationWithParticipants {
 }
 
 extension TwilioConversationsContracts1.V1.ConversationWithParticipants.Request {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var xTwilioWebhookEnabled: TwilioConversationsContracts1.V1.ConversationWithParticipants.Request.CreateHeaders.Values.XTwilioWebhookEnabled?
 
         public init(xTwilioWebhookEnabled: TwilioConversationsContracts1.V1.ConversationWithParticipants.Request.CreateHeaders.Values.XTwilioWebhookEnabled? = nil) {

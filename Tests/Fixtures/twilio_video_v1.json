@@ -1578,7 +1578,7 @@
                       "room_sid": "RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "audio_sources": [
                         "PAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                        "user*"
+                        "example"
                       ],
                       "audio_sources_excluded": [
                         "RTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
@@ -1586,12 +1586,12 @@
                       "video_layout": {
                         "grid": {
                           "video_sources": [
-                            "*"
+                            "example"
                           ],
                           "video_sources_excluded": [
                             "MTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                           ],
-                          "reuse": "show_oldest",
+                          "reuse": "example",
                           "x_pos": 100,
                           "y_pos": 600,
                           "z_pos": 10,
@@ -1603,10 +1603,10 @@
                         },
                         "pip": {
                           "video_sources": [
-                            "RTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab"
+                            "RTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                           ],
                           "video_sources_excluded": [],
-                          "reuse": "none",
+                          "reuse": "example",
                           "x_pos": 100,
                           "y_pos": 600,
                           "z_pos": 10,
@@ -1617,18 +1617,18 @@
                           "cells_excluded": []
                         }
                       },
-                      "resolution": "1280x720",
+                      "resolution": "example",
                       "format": "webm",
                       "bitrate": 64,
                       "size": 4,
                       "duration": 6,
                       "trim": true,
                       "media_external_location": null,
-                      "url": "https://video.twilio.com/v1/Compositions/CJaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "status_callback": "https://mycallbackurl.com",
+                      "url": "https://example.com",
+                      "status_callback": "https://example.com",
                       "status_callback_method": "POST",
                       "links": {
-                        "media": "https://video.twilio.com/v1/Compositions/CJaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Media"
+                        "media": "https://example.com"
                       }
                     }
                   }
@@ -1641,21 +1641,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1667,7 +1667,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1893,11 +1893,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 10,
-                        "first_page_url": "https://video.twilio.com/v1/Compositions?Status=enqueued&PageSize=10&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://video.twilio.com/v1/Compositions?Status=enqueued&PageSize=10&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "compositions"
+                        "key": "example"
                       }
                     }
                   },
@@ -1907,11 +1907,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://video.twilio.com/v1/Compositions?Status=completed&PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://video.twilio.com/v1/Compositions?Status=completed&PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "compositions"
+                        "key": "example"
                       }
                     }
                   },
@@ -1928,16 +1928,16 @@
                           "room_sid": "RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "audio_sources": [
                             "RTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                            "user*"
+                            "example"
                           ],
                           "audio_sources_excluded": [],
                           "video_layout": {
                             "grid": {
                               "video_sources": [
-                                "user*"
+                                "example"
                               ],
                               "video_sources_excluded": [],
-                              "reuse": "show_oldest",
+                              "reuse": "example",
                               "x_pos": 100,
                               "y_pos": 600,
                               "z_pos": 10,
@@ -1949,10 +1949,10 @@
                             },
                             "pip": {
                               "video_sources": [
-                                "RTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab"
+                                "RTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                               ],
                               "video_sources_excluded": [],
-                              "reuse": "none",
+                              "reuse": "example",
                               "x_pos": 100,
                               "y_pos": 600,
                               "z_pos": 10,
@@ -1963,29 +1963,29 @@
                               "cells_excluded": []
                             }
                           },
-                          "resolution": "1280x720",
+                          "resolution": "example",
                           "format": "webm",
                           "bitrate": 64,
                           "size": 4,
                           "duration": 6,
                           "trim": true,
                           "media_external_location": null,
-                          "url": "https://video.twilio.com/v1/Compositions/CJaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "status_callback": "https://mycallbackurl.com",
+                          "url": "https://example.com",
+                          "status_callback": "https://example.com",
                           "status_callback_method": "POST",
                           "links": {
-                            "media": "https://video.twilio.com/v1/Compositions/CJaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Media"
+                            "media": "https://example.com"
                           }
                         }
                       ],
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://video.twilio.com/v1/Compositions?Status=completed&RoomSid=RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&DateCreatedAfter=2017-01-01T00%3A00%3A01Z&DateCreatedBefore=2017-12-31T23%3A59%3A59Z&PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://video.twilio.com/v1/Compositions?Status=completed&RoomSid=RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&DateCreatedAfter=2017-01-01T00%3A00%3A01Z&DateCreatedBefore=2017-12-31T23%3A59%3A59Z&PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "compositions"
+                        "key": "example"
                       }
                     }
                   }
@@ -1998,21 +1998,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2024,7 +2024,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2063,20 +2063,20 @@
                       "room_sid": "RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "audio_sources": [
                         "RTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                        "user*"
+                        "example"
                       ],
                       "audio_sources_excluded": [
-                        "RTbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                        "RTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                       ],
                       "video_layout": {
                         "custom": {
                           "video_sources": [
-                            "user*"
+                            "example"
                           ],
                           "video_sources_excluded": [
-                            "RTcaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                            "RTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                           ],
-                          "reuse": "show_oldest",
+                          "reuse": "example",
                           "x_pos": 100,
                           "y_pos": 600,
                           "z_pos": 10,
@@ -2092,16 +2092,16 @@
                       },
                       "trim": true,
                       "format": "mp4",
-                      "resolution": "1920x1080",
+                      "resolution": "example",
                       "bitrate": 0,
                       "size": 0,
                       "duration": 0,
                       "media_external_location": null,
-                      "url": "https://video.twilio.com/v1/Compositions/CJaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "status_callback": "https://mycallbackurl.com",
+                      "url": "https://example.com",
+                      "status_callback": "https://example.com",
                       "status_callback_method": "POST",
                       "links": {
-                        "media": "https://video.twilio.com/v1/Compositions/CJaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Media"
+                        "media": "https://example.com"
                       }
                     }
                   }
@@ -2114,21 +2114,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2140,7 +2140,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2220,15 +2220,15 @@
                     "RoomSid": "RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                     "AudioSources": [
                       "RTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "user*"
+                      "example"
                     ],
                     "AudioSourcesExcluded": [
-                      "RTbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "RTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                     ],
-                    "VideoLayout": "{}",
+                    "VideoLayout": "example",
                     "Trim": true,
                     "Format": "mp4",
-                    "Resolution": "1920x1080"
+                    "Resolution": "example"
                   }
                 }
               }
@@ -2283,26 +2283,26 @@
                   "fetch": {
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "My composition hook",
+                      "friendly_name": "example",
                       "enabled": true,
                       "date_created": "2015-07-30T20:00:00Z",
                       "date_updated": "2015-07-30T20:01:33Z",
                       "sid": "HKaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "audio_sources": [
-                        "user*"
+                        "example"
                       ],
                       "audio_sources_excluded": [
-                        "moderator*"
+                        "example"
                       ],
                       "video_layout": {
                         "grid": {
                           "video_sources": [
-                            "*"
+                            "example"
                           ],
                           "video_sources_excluded": [
-                            "moderator*"
+                            "example"
                           ],
-                          "reuse": "show_oldest",
+                          "reuse": "example",
                           "x_pos": 100,
                           "y_pos": 600,
                           "z_pos": 10,
@@ -2314,10 +2314,10 @@
                         },
                         "pip": {
                           "video_sources": [
-                            "student*"
+                            "example"
                           ],
                           "video_sources_excluded": [],
-                          "reuse": "none",
+                          "reuse": "example",
                           "x_pos": 100,
                           "y_pos": 600,
                           "z_pos": 10,
@@ -2328,12 +2328,12 @@
                           "cells_excluded": []
                         }
                       },
-                      "resolution": "1280x720",
+                      "resolution": "example",
                       "format": "webm",
                       "trim": true,
-                      "status_callback": "http://www.example.com",
+                      "status_callback": "https://example.com",
                       "status_callback_method": "POST",
-                      "url": "https://video.twilio.com/v1/CompositionHooks/HKaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -2345,21 +2345,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2371,7 +2371,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2447,28 +2447,28 @@
                 "examples": {
                   "updateAllFields": {
                     "value": {
-                      "friendly_name": "My composition hook",
+                      "friendly_name": "example",
                       "enabled": true,
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "date_created": "2015-07-30T20:00:00Z",
                       "date_updated": "2015-07-30T20:00:00Z",
                       "sid": "HKaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "audio_sources": [
-                        "user*",
-                        "moderator"
+                        "example",
+                        "example"
                       ],
                       "audio_sources_excluded": [
-                        "admin"
+                        "example"
                       ],
                       "video_layout": {
                         "custom": {
                           "video_sources": [
-                            "user*"
+                            "example"
                           ],
                           "video_sources_excluded": [
-                            "moderator"
+                            "example"
                           ],
-                          "reuse": "show_oldest",
+                          "reuse": "example",
                           "x_pos": 100,
                           "y_pos": 600,
                           "z_pos": 10,
@@ -2484,34 +2484,34 @@
                       },
                       "trim": true,
                       "format": "mp4",
-                      "resolution": "1280x720",
-                      "status_callback": "http://www.example.com",
+                      "resolution": "example",
+                      "status_callback": "https://example.com",
                       "status_callback_method": "POST",
-                      "url": "https://video.twilio.com/v1/CompositionHooks/HKaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   },
                   "updateWithDefaults": {
                     "value": {
-                      "friendly_name": "My composition hook",
+                      "friendly_name": "example",
                       "enabled": true,
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "date_created": "2015-07-30T20:00:00Z",
                       "date_updated": "2015-07-30T20:00:00Z",
                       "sid": "HKaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "audio_sources": [
-                        "user*",
-                        "moderator"
+                        "example",
+                        "example"
                       ],
                       "audio_sources_excluded": [
-                        "admin"
+                        "example"
                       ],
                       "video_layout": {},
                       "trim": true,
                       "format": "mp4",
-                      "resolution": "1280x720",
+                      "resolution": "example",
                       "status_callback": null,
                       "status_callback_method": "POST",
-                      "url": "https://video.twilio.com/v1/CompositionHooks/HKaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -2523,21 +2523,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2549,7 +2549,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2627,35 +2627,35 @@
               "examples": {
                 "updateAllFields": {
                   "value": {
-                    "FriendlyName": "My composition hook",
+                    "FriendlyName": "example",
                     "Enabled": true,
                     "AudioSources": [
-                      "user*",
-                      "moderator"
+                      "example",
+                      "example"
                     ],
                     "AudioSourcesExcluded": [
-                      "admin"
+                      "example"
                     ],
-                    "VideoLayout": "{}",
+                    "VideoLayout": "example",
                     "Trim": true,
                     "Format": "mp4",
-                    "Resolution": "1280x720",
-                    "StatusCallback": "http://www.example.com",
+                    "Resolution": "example",
+                    "StatusCallback": "https://example.com",
                     "StatusCallbackMethod": "POST"
                   }
                 },
                 "updateWithDefaults": {
                   "value": {
-                    "FriendlyName": "My composition hook",
+                    "FriendlyName": "example",
                     "AudioSources": [
-                      "user*",
-                      "moderator"
+                      "example",
+                      "example"
                     ],
                     "AudioSourcesExcluded": [
-                      "admin"
+                      "example"
                     ],
                     "Format": "mp4",
-                    "Resolution": "1280x720"
+                    "Resolution": "example"
                   }
                 }
               }
@@ -2739,7 +2739,7 @@
             },
             "examples": {
               "readResults": {
-                "value": "*Hook*"
+                "value": "example"
               }
             }
           },
@@ -2827,11 +2827,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://video.twilio.com/v1/CompositionHooks?Enabled=true&PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://video.twilio.com/v1/CompositionHooks?Enabled=true&PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "composition_hooks"
+                        "key": "example"
                       }
                     }
                   },
@@ -2840,24 +2840,24 @@
                       "composition_hooks": [
                         {
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "friendly_name": "My Special Hook1",
+                          "friendly_name": "example",
                           "enabled": true,
                           "date_created": "2015-07-30T20:00:00Z",
                           "date_updated": "2015-07-30T20:01:33Z",
                           "sid": "HKaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "audio_sources": [
-                            "*"
+                            "example"
                           ],
                           "audio_sources_excluded": [],
                           "video_layout": {
                             "grid": {
                               "video_sources": [
-                                "*"
+                                "example"
                               ],
                               "video_sources_excluded": [
-                                "moderator*"
+                                "example"
                               ],
-                              "reuse": "show_oldest",
+                              "reuse": "example",
                               "x_pos": 100,
                               "y_pos": 600,
                               "z_pos": 10,
@@ -2869,10 +2869,10 @@
                             },
                             "pip": {
                               "video_sources": [
-                                "student*"
+                                "example"
                               ],
                               "video_sources_excluded": [],
-                              "reuse": "none",
+                              "reuse": "example",
                               "x_pos": 100,
                               "y_pos": 600,
                               "z_pos": 10,
@@ -2883,22 +2883,22 @@
                               "cells_excluded": []
                             }
                           },
-                          "resolution": "1280x720",
+                          "resolution": "example",
                           "format": "webm",
                           "trim": true,
-                          "status_callback": "http://www.example.com",
+                          "status_callback": "https://example.com",
                           "status_callback_method": "POST",
-                          "url": "https://video.twilio.com/v1/CompositionHooks/HKaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                          "url": "https://example.com"
                         }
                       ],
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://video.twilio.com/v1/CompositionHooks?FriendlyName=%2AHook%2A&DateCreatedBefore=2017-12-31T23%3A59%3A59Z&DateCreatedAfter=2017-01-01T00%3A00%3A01Z&Enabled=true&PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://video.twilio.com/v1/CompositionHooks?FriendlyName=%2AHook%2A&DateCreatedBefore=2017-12-31T23%3A59%3A59Z&DateCreatedAfter=2017-01-01T00%3A00%3A01Z&Enabled=true&PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "composition_hooks"
+                        "key": "example"
                       }
                     }
                   }
@@ -2911,21 +2911,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2937,7 +2937,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2967,28 +2967,28 @@
                 "examples": {
                   "create": {
                     "value": {
-                      "friendly_name": "My composition hook",
+                      "friendly_name": "example",
                       "enabled": false,
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "date_created": "2015-07-30T20:00:00Z",
                       "date_updated": null,
                       "sid": "HKaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "audio_sources": [
-                        "user*",
-                        "moderator"
+                        "example",
+                        "example"
                       ],
                       "audio_sources_excluded": [
-                        "admin"
+                        "example"
                       ],
                       "video_layout": {
                         "custom": {
                           "video_sources": [
-                            "user*"
+                            "example"
                           ],
                           "video_sources_excluded": [
-                            "moderator"
+                            "example"
                           ],
-                          "reuse": "show_oldest",
+                          "reuse": "example",
                           "x_pos": 100,
                           "y_pos": 600,
                           "z_pos": 10,
@@ -3004,10 +3004,10 @@
                       },
                       "trim": true,
                       "format": "mp4",
-                      "resolution": "1280x720",
-                      "status_callback": "http://www.example.com",
+                      "resolution": "example",
+                      "status_callback": "https://example.com",
                       "status_callback_method": "POST",
-                      "url": "https://video.twilio.com/v1/CompositionHooks/HKaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -3019,21 +3019,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3045,7 +3045,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3123,20 +3123,20 @@
               "examples": {
                 "create": {
                   "value": {
-                    "FriendlyName": "My composition hook",
+                    "FriendlyName": "example",
                     "Enabled": false,
                     "AudioSources": [
-                      "user*",
-                      "moderator"
+                      "example",
+                      "example"
                     ],
                     "AudioSourcesExcluded": [
-                      "admin"
+                      "example"
                     ],
-                    "VideoLayout": "{}",
+                    "VideoLayout": "example",
                     "Trim": true,
                     "Format": "mp4",
-                    "Resolution": "1280x720",
-                    "StatusCallback": "http://www.example.com",
+                    "Resolution": "example",
+                    "StatusCallback": "https://example.com",
                     "StatusCallbackMethod": "POST"
                   }
                 }
@@ -3180,13 +3180,13 @@
                   "fetch": {
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "string",
+                      "friendly_name": "example",
                       "aws_credentials_sid": "CRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "encryption_key_sid": "CRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "aws_s3_url": "https://my-super-duper-bucket.s3.amazonaws.com/my/path/",
+                      "aws_s3_url": "https://example.com",
                       "aws_storage_enabled": true,
                       "encryption_enabled": true,
-                      "url": "https://video.twilio.com/v1/CompositionSettings/Default"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -3198,21 +3198,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3224,7 +3224,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3255,13 +3255,13 @@
                   "create": {
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "friendly_name",
+                      "friendly_name": "example",
                       "aws_credentials_sid": "CRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "encryption_key_sid": "CRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "aws_s3_url": "https://my-super-duper-bucket.s3.amazonaws.com/my/path/",
+                      "aws_s3_url": "https://example.com",
                       "aws_storage_enabled": true,
                       "encryption_enabled": true,
-                      "url": "https://video.twilio.com/v1/CompositionSettings/Default"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -3273,21 +3273,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3299,7 +3299,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3358,10 +3358,10 @@
               "examples": {
                 "create": {
                   "value": {
-                    "FriendlyName": "friendly_name",
+                    "FriendlyName": "example",
                     "AwsCredentialsSid": "CRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                    "EncryptionKeySid": "CRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab",
-                    "AwsS3Url": "https://my-super-duper-bucket.s3.amazonaws.com/my/path/",
+                    "EncryptionKeySid": "CRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                    "AwsS3Url": "https://example.com",
                     "AwsStorageEnabled": true,
                     "EncryptionEnabled": true
                   }
@@ -3434,21 +3434,21 @@
                       "sid": "RTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "source_sid": "MTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "size": 0,
-                      "url": "https://video.twilio.com/v1/Recordings/RTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "type": "audio",
                       "duration": 0,
                       "container_format": "mka",
-                      "codec": "opus",
-                      "track_name": "A name",
+                      "codec": "example",
+                      "track_name": "example",
                       "offset": 10,
-                      "status_callback": "https://mycallbackurl.com",
+                      "status_callback": "https://example.com",
                       "status_callback_method": "POST",
                       "grouping_sids": {
                         "room_sid": "RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                       },
-                      "media_external_location": "https://my-super-duper-bucket.s3.amazonaws.com/my/path/",
+                      "media_external_location": "https://example.com",
                       "links": {
-                        "media": "https://video.twilio.com/v1/Recordings/RTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Media"
+                        "media": "https://example.com"
                       }
                     }
                   }
@@ -3461,21 +3461,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3487,7 +3487,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3757,11 +3757,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://video.twilio.com/v1/Recordings?Status=completed&SourceSid=MTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&MediaType=audio&GroupingSid=RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://video.twilio.com/v1/Recordings?Status=completed&SourceSid=MTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&MediaType=audio&GroupingSid=RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "recordings"
+                        "key": "example"
                       }
                     }
                   },
@@ -3778,30 +3778,30 @@
                           "type": "audio",
                           "duration": 10,
                           "container_format": "mka",
-                          "codec": "opus",
-                          "track_name": "A name",
+                          "codec": "example",
+                          "track_name": "example",
                           "offset": 10,
-                          "status_callback": "https://mycallbackurl.com",
+                          "status_callback": "https://example.com",
                           "status_callback_method": "POST",
                           "grouping_sids": {
                             "room_sid": "RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                             "participant_sid": "PAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                           },
-                          "media_external_location": "https://my-super-duper-bucket.s3.amazonaws.com/my/path/",
-                          "url": "https://video.twilio.com/v1/Recordings/RTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "media_external_location": "https://example.com",
+                          "url": "https://example.com",
                           "links": {
-                            "media": "https://video.twilio.com/v1/Recordings/RTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Media"
+                            "media": "https://example.com"
                           }
                         }
                       ],
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://video.twilio.com/v1/Recordings?Status=completed&DateCreatedAfter=2017-01-01T00%3A00%3A01Z&DateCreatedBefore=2017-12-31T23%3A59%3A59Z&SourceSid=MTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&MediaType=audio&GroupingSid=RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://video.twilio.com/v1/Recordings?Status=completed&DateCreatedAfter=2017-01-01T00%3A00%3A01Z&DateCreatedBefore=2017-12-31T23%3A59%3A59Z&SourceSid=MTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&MediaType=audio&GroupingSid=RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "recordings"
+                        "key": "example"
                       }
                     }
                   }
@@ -3814,21 +3814,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3840,7 +3840,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3889,13 +3889,13 @@
                   "fetch": {
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "string",
+                      "friendly_name": "example",
                       "aws_credentials_sid": "CRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "encryption_key_sid": "CRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "aws_s3_url": "https://my-super-duper-bucket.s3.amazonaws.com/my/path/",
+                      "aws_s3_url": "https://example.com",
                       "aws_storage_enabled": true,
                       "encryption_enabled": true,
-                      "url": "https://video.twilio.com/v1/RecordingSettings/Default"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -3907,21 +3907,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3933,7 +3933,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3964,13 +3964,13 @@
                   "create": {
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "friendly_name",
+                      "friendly_name": "example",
                       "aws_credentials_sid": "CRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "encryption_key_sid": "CRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "aws_s3_url": "https://my-super-duper-bucket.s3.amazonaws.com/my/path/",
+                      "aws_s3_url": "https://example.com",
                       "aws_storage_enabled": true,
                       "encryption_enabled": true,
-                      "url": "https://video.twilio.com/v1/RecordingSettings/Default"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -3982,21 +3982,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -4008,7 +4008,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -4067,10 +4067,10 @@
               "examples": {
                 "create": {
                   "value": {
-                    "FriendlyName": "friendly_name",
+                    "FriendlyName": "example",
                     "AwsCredentialsSid": "CRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                    "EncryptionKeySid": "CRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab",
-                    "AwsS3Url": "https://my-super-duper-bucket.s3.amazonaws.com/my/path/",
+                    "EncryptionKeySid": "CRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                    "AwsS3Url": "https://example.com",
                     "AwsStorageEnabled": true,
                     "EncryptionEnabled": true
                   }
@@ -4156,7 +4156,7 @@
                       "type": "peer-to-peer",
                       "sid": "RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "enable_turn": true,
-                      "unique_name": "unique_name",
+                      "unique_name": "example",
                       "max_participants": 10,
                       "max_participant_duration": 86400,
                       "max_concurrent_published_tracks": 0,
@@ -4168,17 +4168,17 @@
                         "VP8"
                       ],
                       "audio_only": false,
-                      "media_region": "us1",
+                      "media_region": "example",
                       "empty_room_timeout": 5,
                       "unused_room_timeout": 5,
                       "end_time": "2015-07-30T20:00:00Z",
                       "large_room": false,
-                      "url": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "links": {
-                        "participants": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants",
-                        "recordings": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Recordings",
-                        "transcriptions": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Transcriptions",
-                        "recording_rules": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/RecordingRules"
+                        "participants": "https://example.com",
+                        "recordings": "https://example.com",
+                        "transcriptions": "https://example.com",
+                        "recording_rules": "https://example.com"
                       }
                     }
                   }
@@ -4191,21 +4191,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -4217,7 +4217,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -4265,7 +4265,7 @@
                       "type": "peer-to-peer",
                       "sid": "RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "enable_turn": true,
-                      "unique_name": "unique_name",
+                      "unique_name": "example",
                       "max_participants": 10,
                       "max_participant_duration": 86400,
                       "max_concurrent_published_tracks": 10,
@@ -4275,19 +4275,19 @@
                       "video_codecs": [
                         "VP8"
                       ],
-                      "media_region": "us1",
+                      "media_region": "example",
                       "audio_only": false,
                       "empty_room_timeout": 5,
                       "unused_room_timeout": 5,
                       "end_time": "2015-07-30T20:00:00Z",
                       "large_room": false,
                       "duration": 10,
-                      "url": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "links": {
-                        "participants": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants",
-                        "recordings": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Recordings",
-                        "transcriptions": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Transcriptions",
-                        "recording_rules": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/RecordingRules"
+                        "participants": "https://example.com",
+                        "recordings": "https://example.com",
+                        "transcriptions": "https://example.com",
+                        "recording_rules": "https://example.com"
                       }
                     }
                   }
@@ -4300,21 +4300,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -4326,7 +4326,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -4441,18 +4441,18 @@
                       "video_codecs": [
                         "VP8"
                       ],
-                      "media_region": "us1",
+                      "media_region": "example",
                       "audio_only": false,
                       "empty_room_timeout": 5,
                       "unused_room_timeout": 5,
                       "end_time": "2015-07-30T20:00:00Z",
                       "large_room": false,
-                      "url": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "links": {
-                        "participants": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants",
-                        "recordings": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Recordings",
-                        "transcriptions": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Transcriptions",
-                        "recording_rules": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/RecordingRules"
+                        "participants": "https://example.com",
+                        "recordings": "https://example.com",
+                        "transcriptions": "https://example.com",
+                        "recording_rules": "https://example.com"
                       }
                     }
                   },
@@ -4465,7 +4465,7 @@
                       "type": "go",
                       "sid": "RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "enable_turn": true,
-                      "unique_name": "room1",
+                      "unique_name": "example",
                       "max_participants": 10,
                       "max_participant_duration": 86400,
                       "max_concurrent_published_tracks": 0,
@@ -4476,18 +4476,18 @@
                       "video_codecs": [
                         "VP8"
                       ],
-                      "media_region": "us1",
+                      "media_region": "example",
                       "audio_only": false,
                       "empty_room_timeout": 5,
                       "unused_room_timeout": 5,
                       "end_time": "2015-07-30T20:00:00Z",
                       "large_room": false,
-                      "url": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "links": {
-                        "participants": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants",
-                        "recordings": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Recordings",
-                        "transcriptions": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Transcriptions",
-                        "recording_rules": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/RecordingRules"
+                        "participants": "https://example.com",
+                        "recordings": "https://example.com",
+                        "transcriptions": "https://example.com",
+                        "recording_rules": "https://example.com"
                       }
                     }
                   },
@@ -4500,7 +4500,7 @@
                       "type": "group",
                       "sid": "RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "enable_turn": true,
-                      "unique_name": "grouproom",
+                      "unique_name": "example",
                       "max_participants": 50,
                       "max_participant_duration": 86400,
                       "max_concurrent_published_tracks": 170,
@@ -4511,18 +4511,18 @@
                       "video_codecs": [
                         "VP8"
                       ],
-                      "media_region": "us1",
+                      "media_region": "example",
                       "audio_only": false,
                       "empty_room_timeout": 5,
                       "unused_room_timeout": 5,
                       "end_time": "2015-07-30T20:00:00Z",
                       "large_room": false,
-                      "url": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "links": {
-                        "participants": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants",
-                        "recordings": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Recordings",
-                        "transcriptions": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Transcriptions",
-                        "recording_rules": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/RecordingRules"
+                        "participants": "https://example.com",
+                        "recordings": "https://example.com",
+                        "transcriptions": "https://example.com",
+                        "recording_rules": "https://example.com"
                       }
                     }
                   },
@@ -4535,7 +4535,7 @@
                       "type": "group",
                       "sid": "RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "enable_turn": true,
-                      "unique_name": "grouproom",
+                      "unique_name": "example",
                       "max_participants": 50,
                       "max_participant_duration": 86400,
                       "max_concurrent_published_tracks": 170,
@@ -4544,18 +4544,18 @@
                       "status_callback": null,
                       "record_participants_on_connect": false,
                       "video_codecs": [],
-                      "media_region": "us1",
+                      "media_region": "example",
                       "audio_only": true,
                       "empty_room_timeout": 5,
                       "unused_room_timeout": 5,
                       "end_time": "2015-07-30T20:00:00Z",
                       "large_room": false,
-                      "url": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "links": {
-                        "participants": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants",
-                        "recordings": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Recordings",
-                        "transcriptions": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Transcriptions",
-                        "recording_rules": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/RecordingRules"
+                        "participants": "https://example.com",
+                        "recordings": "https://example.com",
+                        "transcriptions": "https://example.com",
+                        "recording_rules": "https://example.com"
                       }
                     }
                   },
@@ -4568,7 +4568,7 @@
                       "type": "group-small",
                       "sid": "RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "enable_turn": true,
-                      "unique_name": "SmallDailyStandup",
+                      "unique_name": "example",
                       "max_participants": 4,
                       "max_participant_duration": 86400,
                       "max_concurrent_published_tracks": 170,
@@ -4579,18 +4579,18 @@
                       "video_codecs": [
                         "VP8"
                       ],
-                      "media_region": "us1",
+                      "media_region": "example",
                       "audio_only": false,
                       "empty_room_timeout": 5,
                       "unused_room_timeout": 5,
                       "end_time": "2015-07-30T20:00:00Z",
                       "large_room": false,
-                      "url": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "links": {
-                        "participants": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants",
-                        "recordings": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Recordings",
-                        "transcriptions": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Transcriptions",
-                        "recording_rules": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/RecordingRules"
+                        "participants": "https://example.com",
+                        "recordings": "https://example.com",
+                        "transcriptions": "https://example.com",
+                        "recording_rules": "https://example.com"
                       }
                     }
                   },
@@ -4603,7 +4603,7 @@
                       "type": "group",
                       "sid": "RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "enable_turn": true,
-                      "unique_name": "MyWebinar",
+                      "unique_name": "example",
                       "max_participants": 50,
                       "max_participant_duration": 86400,
                       "max_concurrent_published_tracks": 16,
@@ -4614,18 +4614,18 @@
                       "video_codecs": [
                         "VP8"
                       ],
-                      "media_region": "us1",
+                      "media_region": "example",
                       "audio_only": false,
                       "empty_room_timeout": 5,
                       "unused_room_timeout": 5,
                       "end_time": "2015-07-30T20:00:00Z",
                       "large_room": false,
-                      "url": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "links": {
-                        "participants": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants",
-                        "recordings": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Recordings",
-                        "transcriptions": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Transcriptions",
-                        "recording_rules": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/RecordingRules"
+                        "participants": "https://example.com",
+                        "recordings": "https://example.com",
+                        "transcriptions": "https://example.com",
+                        "recording_rules": "https://example.com"
                       }
                     }
                   },
@@ -4638,7 +4638,7 @@
                       "type": "group",
                       "sid": "RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "enable_turn": true,
-                      "unique_name": "MyWebinar",
+                      "unique_name": "example",
                       "max_participants": 50,
                       "max_participant_duration": 86400,
                       "max_concurrent_published_tracks": 16,
@@ -4647,18 +4647,18 @@
                       "status_callback": null,
                       "record_participants_on_connect": false,
                       "video_codecs": [],
-                      "media_region": "us1",
+                      "media_region": "example",
                       "audio_only": true,
                       "empty_room_timeout": 5,
                       "unused_room_timeout": 5,
                       "end_time": "2015-07-30T20:00:00Z",
                       "large_room": false,
-                      "url": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "links": {
-                        "participants": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants",
-                        "recordings": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Recordings",
-                        "transcriptions": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Transcriptions",
-                        "recording_rules": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/RecordingRules"
+                        "participants": "https://example.com",
+                        "recordings": "https://example.com",
+                        "transcriptions": "https://example.com",
+                        "recording_rules": "https://example.com"
                       }
                     }
                   }
@@ -4671,21 +4671,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -4697,7 +4697,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -4801,41 +4801,41 @@
                 "createWebrtcGo": {
                   "value": {
                     "Type": "go",
-                    "UniqueName": "room1"
+                    "UniqueName": "example"
                   }
                 },
                 "createGroupRooms": {
                   "value": {
                     "Type": "group",
-                    "UniqueName": "grouproom",
-                    "RecordingRules": "%5B%7B%22type%22%3A%22exclude%22%2C%22all%22%3A%20true%7D%5D"
+                    "UniqueName": "example",
+                    "RecordingRules": "example"
                   }
                 },
                 "createGroupRoomsWithAudioOnlyEnabled": {
                   "value": {
                     "Type": "group",
-                    "UniqueName": "grouproom",
-                    "RecordingRules": "%5B%7B%22type%22%3A%22exclude%22%2C%22all%22%3A%20true%7D%5D",
+                    "UniqueName": "example",
+                    "RecordingRules": "example",
                     "AudioOnly": true
                   }
                 },
                 "createSmallGroupRooms": {
                   "value": {
                     "Type": "group-small",
-                    "UniqueName": "SmallDailyStandup"
+                    "UniqueName": "example"
                   }
                 },
                 "createLargeGroupRooms": {
                   "value": {
                     "Type": "group",
-                    "UniqueName": "MyWebinar",
+                    "UniqueName": "example",
                     "MaxParticipants": 90
                   }
                 },
                 "createLargeGroupRoomsWithAudioOnlyEnabled": {
                   "value": {
                     "Type": "group",
-                    "UniqueName": "MyWebinar",
+                    "UniqueName": "example",
                     "MaxParticipants": 90,
                     "AudioOnly": true
                   }
@@ -4975,11 +4975,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://video.twilio.com/v1/Rooms?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://video.twilio.com/v1/Rooms?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "rooms"
+                        "key": "example"
                       }
                     }
                   },
@@ -4987,14 +4987,14 @@
                     "value": {
                       "rooms": [
                         {
-                          "sid": "RM4070b618362c1682b2385b1f9982833c",
+                          "sid": "RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "status": "completed",
                           "date_created": "2017-04-03T22:21:49Z",
                           "date_updated": "2017-04-03T22:21:51Z",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "type": "peer-to-peer",
                           "enable_turn": true,
-                          "unique_name": "RM4070b618362c1682b2385b1f9982833c",
+                          "unique_name": "RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "status_callback": null,
                           "status_callback_method": "POST",
                           "end_time": "2017-04-03T22:21:51Z",
@@ -5006,28 +5006,28 @@
                           "video_codecs": [
                             "VP8"
                           ],
-                          "media_region": "us1",
+                          "media_region": "example",
                           "audio_only": false,
                           "empty_room_timeout": 5,
                           "unused_room_timeout": 5,
                           "large_room": false,
-                          "url": "https://video.twilio.com/v1/Rooms/RM4070b618362c1682b2385b1f9982833c",
+                          "url": "https://example.com",
                           "links": {
-                            "participants": "https://video.twilio.com/v1/Rooms/RM4070b618362c1682b2385b1f9982833c/Participants",
-                            "recordings": "https://video.twilio.com/v1/Rooms/RM4070b618362c1682b2385b1f9982833c/Recordings",
-                            "transcriptions": "https://video.twilio.com/v1/Rooms/RM4070b618362c1682b2385b1f9982833c/Transcriptions",
-                            "recording_rules": "https://video.twilio.com/v1/Rooms/RM4070b618362c1682b2385b1f9982833c/RecordingRules"
+                            "participants": "https://example.com",
+                            "recordings": "https://example.com",
+                            "transcriptions": "https://example.com",
+                            "recording_rules": "https://example.com"
                           }
                         }
                       ],
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://video.twilio.com/v1/Rooms?Status=completed&PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://video.twilio.com/v1/Rooms?Status=completed&PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "rooms"
+                        "key": "example"
                       }
                     }
                   }
@@ -5040,21 +5040,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -5066,7 +5066,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -5170,15 +5170,15 @@
                       "start_time": "2015-07-30T20:00:00Z",
                       "end_time": null,
                       "sid": "PAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "identity": "bob",
+                      "identity": "example",
                       "status": "connected",
-                      "url": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants/PAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "duration": null,
                       "links": {
-                        "published_tracks": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants/PAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/PublishedTracks",
-                        "subscribed_tracks": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants/PAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/SubscribedTracks",
-                        "subscribe_rules": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants/PAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/SubscribeRules",
-                        "anonymize": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants/PAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Anonymize"
+                        "published_tracks": "https://example.com",
+                        "subscribed_tracks": "https://example.com",
+                        "subscribe_rules": "https://example.com",
+                        "anonymize": "https://example.com"
                       }
                     }
                   }
@@ -5191,21 +5191,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -5217,7 +5217,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -5274,15 +5274,15 @@
                       "start_time": "2017-07-30T20:00:00Z",
                       "end_time": "2017-07-30T20:00:01Z",
                       "sid": "PAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "identity": "alice",
+                      "identity": "example",
                       "status": "disconnected",
-                      "url": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants/PAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "duration": 1,
                       "links": {
-                        "published_tracks": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants/PAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/PublishedTracks",
-                        "subscribed_tracks": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants/PAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/SubscribedTracks",
-                        "subscribe_rules": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants/PAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/SubscribeRules",
-                        "anonymize": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants/PAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Anonymize"
+                        "published_tracks": "https://example.com",
+                        "subscribed_tracks": "https://example.com",
+                        "subscribe_rules": "https://example.com",
+                        "anonymize": "https://example.com"
                       }
                     }
                   }
@@ -5295,21 +5295,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -5321,7 +5321,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -5442,7 +5442,7 @@
             },
             "examples": {
               "readFilters": {
-                "value": "alice"
+                "value": "example"
               }
             }
           },
@@ -5558,11 +5558,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "participants"
+                        "key": "example"
                       }
                     }
                   },
@@ -5577,26 +5577,26 @@
                           "start_time": "2017-07-30T20:00:00Z",
                           "end_time": "2017-07-30T20:00:01Z",
                           "sid": "PAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "identity": "alice",
+                          "identity": "example",
                           "status": "disconnected",
-                          "url": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants/PAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "url": "https://example.com",
                           "duration": 1,
                           "links": {
-                            "published_tracks": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants/PAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/PublishedTracks",
-                            "subscribed_tracks": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants/PAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/SubscribedTracks",
-                            "subscribe_rules": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants/PAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/SubscribeRules",
-                            "anonymize": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants/PAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Anonymize"
+                            "published_tracks": "https://example.com",
+                            "subscribed_tracks": "https://example.com",
+                            "subscribe_rules": "https://example.com",
+                            "anonymize": "https://example.com"
                           }
                         }
                       ],
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants?Status=disconnected&DateCreatedAfter=2017-01-01T00%3A00%3A01Z&DateCreatedBefore=2017-12-31T23%3A59%3A59Z&Identity=alice&PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants?Status=disconnected&DateCreatedAfter=2017-01-01T00%3A00%3A01Z&DateCreatedBefore=2017-12-31T23%3A59%3A59Z&Identity=alice&PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "participants"
+                        "key": "example"
                       }
                     }
                   }
@@ -5609,21 +5609,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -5635,7 +5635,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -5711,7 +5711,7 @@
                       "sid": "PAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "identity": "PAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "status": "disconnected",
-                      "url": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants/PAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Anonymize",
+                      "url": "https://example.com",
                       "duration": 1
                     }
                   }
@@ -5724,21 +5724,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -5750,7 +5750,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -5832,10 +5832,10 @@
                       "date_updated": "2015-07-30T20:00:00Z",
                       "participant_sid": "PAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "sid": "MTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "name": "bob-track",
+                      "name": "example",
                       "kind": "data",
                       "enabled": true,
-                      "url": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants/PAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/PublishedTracks/MTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -5847,21 +5847,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -5873,7 +5873,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -6014,11 +6014,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants/PAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/PublishedTracks?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants/PAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/PublishedTracks?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "published_tracks"
+                        "key": "example"
                       }
                     }
                   }
@@ -6031,21 +6031,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -6057,7 +6057,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -6131,7 +6131,7 @@
                       "date_updated": null,
                       "rules": [
                         {
-                          "type": "include",
+                          "type": "example",
                           "all": true,
                           "publisher": null,
                           "track": null,
@@ -6150,21 +6150,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -6176,7 +6176,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -6232,7 +6232,7 @@
                       "date_updated": null,
                       "rules": [
                         {
-                          "type": "exclude",
+                          "type": "example",
                           "all": true,
                           "publisher": null,
                           "track": null,
@@ -6251,21 +6251,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -6277,7 +6277,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -6305,7 +6305,7 @@
               "examples": {
                 "updateFilters": {
                   "value": {
-                    "Rules": "%5B%7B%22type%22%3A%22exclude%22%2C%22all%22%3A%20true%7D%5D"
+                    "Rules": "example"
                   }
                 }
               }
@@ -6383,12 +6383,12 @@
                       "date_created": "2015-07-30T20:00:00Z",
                       "date_updated": "2015-07-30T20:00:00Z",
                       "participant_sid": "PAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "publisher_sid": "PAbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "publisher_sid": "PAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "sid": "MTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "name": "bob-track",
+                      "name": "example",
                       "kind": "data",
                       "enabled": true,
-                      "url": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants/PAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/SubscribedTracks/MTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -6400,21 +6400,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -6426,7 +6426,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -6567,11 +6567,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants/PAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/SubscribedTracks?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants/PAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/SubscribedTracks?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "subscribed_tracks"
+                        "key": "example"
                       }
                     }
                   }
@@ -6584,21 +6584,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -6610,7 +6610,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -6705,17 +6705,17 @@
                       "type": "audio",
                       "duration": 0,
                       "container_format": "mka",
-                      "codec": "opus",
-                      "track_name": "A name",
+                      "codec": "example",
+                      "track_name": "example",
                       "offset": 10,
                       "grouping_sids": {
                         "room_sid": "RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                       },
-                      "media_external_location": "https://my-super-duper-bucket.s3.amazonaws.com/my/path/",
+                      "media_external_location": "https://example.com",
                       "room_sid": "RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "url": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Recordings/RTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "links": {
-                        "media": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Recordings/RTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Media"
+                        "media": "https://example.com"
                       }
                     }
                   }
@@ -6728,21 +6728,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -6754,7 +6754,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -7002,11 +7002,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Recordings?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Recordings?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "recordings"
+                        "key": "example"
                       }
                     }
                   },
@@ -7023,29 +7023,29 @@
                           "type": "audio",
                           "duration": 10,
                           "container_format": "mka",
-                          "codec": "opus",
-                          "track_name": "A name",
+                          "codec": "example",
+                          "track_name": "example",
                           "offset": 10,
                           "grouping_sids": {
                             "room_sid": "RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                             "participant_sid": "PAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                           },
-                          "media_external_location": "https://my-super-duper-bucket.s3.amazonaws.com/my/path/",
+                          "media_external_location": "https://example.com",
                           "room_sid": "RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "url": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Recordings/RTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "url": "https://example.com",
                           "links": {
-                            "media": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Recordings/RTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Media"
+                            "media": "https://example.com"
                           }
                         }
                       ],
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Recordings?Status=completed&DateCreatedBefore=2017-12-31T23%3A59%3A59Z&DateCreatedAfter=2017-01-01T00%3A00%3A01Z&SourceSid=MTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Recordings?Status=completed&DateCreatedBefore=2017-12-31T23%3A59%3A59Z&DateCreatedAfter=2017-01-01T00%3A00%3A01Z&SourceSid=MTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "recordings"
+                        "key": "example"
                       }
                     }
                   }
@@ -7058,21 +7058,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -7084,7 +7084,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -7147,7 +7147,7 @@
                       "date_updated": "2015-07-30T20:00:00Z",
                       "rules": [
                         {
-                          "type": "include",
+                          "type": "example",
                           "all": true
                         }
                       ]
@@ -7162,21 +7162,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -7188,7 +7188,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -7234,7 +7234,7 @@
                       "date_updated": "2015-07-30T20:00:00Z",
                       "rules": [
                         {
-                          "type": "include",
+                          "type": "example",
                           "all": true
                         }
                       ]
@@ -7249,21 +7249,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -7275,7 +7275,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -7303,7 +7303,7 @@
               "examples": {
                 "update": {
                   "value": {
-                    "Rules": "%5B%7B%22type%22%3A%22exclude%22%2C%22all%22%3A%20true%7D%5D"
+                    "Rules": "example"
                   }
                 }
               }
@@ -7365,7 +7365,7 @@
                 "examples": {
                   "fetch": {
                     "value": {
-                      "ttid": "video_extension_2c70be23-4788-423d-9351-df6705efa035",
+                      "ttid": "example",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "room_sid": "RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "source_sid": "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
@@ -7378,7 +7378,7 @@
                         "languageCode": "en-US"
                       },
                       "status": "started",
-                      "url": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Transcriptions/video_extension_2c70be23-4788-423d-9351-df6705efa035"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -7390,21 +7390,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -7416,7 +7416,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -7466,7 +7466,7 @@
                 "examples": {
                   "update": {
                     "value": {
-                      "ttid": "video_extension_2c70be23-4788-423d-9351-df6705efa035",
+                      "ttid": "example",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "room_sid": "RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "source_sid": "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
@@ -7479,7 +7479,7 @@
                         "languageCode": "en-US"
                       },
                       "status": "started",
-                      "url": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Transcriptions/video_extension_2c70be23-4788-423d-9351-df6705efa035"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -7491,21 +7491,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -7517,7 +7517,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -7554,13 +7554,13 @@
                 },
                 "updateConfiguration": {
                   "value": {
-                    "Configuration": "{\"LanguageCode\": \"EN-us\", \"ProfanityFilter\": true}"
+                    "Configuration": "example"
                   }
                 },
                 "updateAllFields": {
                   "value": {
                     "Status": "started",
-                    "Configuration": "{\"LanguageCode\": \"EN-us\", \"ProfanityFilter\": true}"
+                    "Configuration": "example"
                   }
                 }
               }
@@ -7686,11 +7686,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Transcriptions?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Transcriptions?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "transcriptions"
+                        "key": "example"
                       }
                     }
                   },
@@ -7698,7 +7698,7 @@
                     "value": {
                       "transcriptions": [
                         {
-                          "ttid": "video_extension_2c70be23-4788-423d-9351-df6705efa035",
+                          "ttid": "example",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "room_sid": "RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "source_sid": "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
@@ -7711,17 +7711,17 @@
                             "languageCode": "en-US"
                           },
                           "status": "started",
-                          "url": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Transcriptions/video_extension_2c70be23-4788-423d-9351-df6705efa035"
+                          "url": "https://example.com"
                         }
                       ],
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Transcriptions?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Transcriptions?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "transcriptions"
+                        "key": "example"
                       }
                     }
                   }
@@ -7734,21 +7734,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -7760,7 +7760,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -7801,7 +7801,7 @@
                 "examples": {
                   "update": {
                     "value": {
-                      "ttid": "video_extension_2c70be23-4788-423d-9351-df6705efa035",
+                      "ttid": "example",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "room_sid": "RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "source_sid": "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
@@ -7814,7 +7814,7 @@
                         "languageCode": "en-US"
                       },
                       "status": "started",
-                      "url": "https://video.twilio.com/v1/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Transcriptions/video_extension_2c70be23-4788-423d-9351-df6705efa035"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -7826,21 +7826,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -7852,7 +7852,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -7881,7 +7881,7 @@
               "examples": {
                 "create": {
                   "value": {
-                    "Configuration": "{\"LanguageCode\": \"EN-us\", \"ProfanityFilter\": true}"
+                    "Configuration": "example"
                   }
                 }
               }

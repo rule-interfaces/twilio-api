@@ -222,16 +222,16 @@
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "service_sid": "ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "messaging_service_sid": "MGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "friendly_name",
-                      "unique_name": "unique_name",
-                      "attributes": "{ \"foo\": \"bar\" }",
+                      "friendly_name": "example",
+                      "unique_name": "example",
+                      "attributes": "example",
                       "type": "public",
                       "date_created": "2015-12-16T22:18:37Z",
                       "date_updated": "2015-12-16T22:18:38Z",
-                      "created_by": "username",
+                      "created_by": "example",
                       "members_count": 0,
                       "messages_count": 0,
-                      "url": "https://chat.twilio.com/v3/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels/CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -243,21 +243,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -269,7 +269,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },

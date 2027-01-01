@@ -99,7 +99,7 @@
             },
             "examples": {
               "fetch": {
-                "value": "code"
+                "value": "example"
               }
             }
           },
@@ -112,7 +112,7 @@
             },
             "examples": {
               "fetch": {
-                "value": "OQ7cda1a615f05a95634e643aaaf7081d7"
+                "value": "OQaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
               }
             }
           },
@@ -125,7 +125,7 @@
             },
             "examples": {
               "fetch": {
-                "value": "www.twilio.com"
+                "value": "example"
               }
             }
           },
@@ -138,7 +138,7 @@
             },
             "examples": {
               "fetch": {
-                "value": "offline_access"
+                "value": "example"
               }
             }
           },
@@ -151,7 +151,7 @@
             },
             "examples": {
               "fetch": {
-                "value": "xvz"
+                "value": "example"
               }
             }
           }
@@ -166,7 +166,7 @@
                 "examples": {
                   "fetch": {
                     "value": {
-                      "redirect_to": "https://www.twilio.com/authorize?response_type=code&client_id=OQ7cda1a615f05a95634e643aaaf7081d7&redirect_uri=www.twilio.com&scope=offline_access&state=xvz"
+                      "redirect_to": "https://example.com"
                     }
                   }
                 }
@@ -178,21 +178,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -204,7 +204,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -242,11 +242,11 @@
                 "examples": {
                   "create": {
                     "value": {
-                      "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c",
-                      "refresh_token": "ghjbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c",
-                      "id_token": "eyJhbdGciOiIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c",
+                      "access_token": "example",
+                      "refresh_token": "example",
+                      "id_token": "example",
                       "expires_in": 1438315200000,
-                      "token_type": "bearer"
+                      "token_type": "example"
                     }
                   }
                 }
@@ -258,21 +258,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -284,7 +284,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -341,14 +341,14 @@
               "examples": {
                 "create": {
                   "value": {
-                    "ClientId": "OQ7cda1a615f05a95634e643aaaf7081d7",
-                    "ClientSecret": "sUWblrQ4wx_aYkdAWjHXNvHinynkYOgBoiRyEQUeEntpgDEG47qnBFD98yoEzsTh",
-                    "GrantType": "client_credentials",
+                    "ClientId": "OQaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                    "ClientSecret": "example",
+                    "GrantType": "example",
                     "RedirectUri": "",
                     "Audience": "",
                     "Code": "",
-                    "RefreshToken": "refresh_token",
-                    "Scope": "scope"
+                    "RefreshToken": "example",
+                    "Scope": "example"
                   }
                 }
               }

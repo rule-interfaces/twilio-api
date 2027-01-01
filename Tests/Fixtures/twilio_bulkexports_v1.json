@@ -33,7 +33,7 @@
           "resource_type": {
             "type": "string",
             "nullable": true,
-            "description": "The type of communication \u2013 Messages, Calls, Conferences, and Participants"
+            "description": "The type of communication – Messages, Calls, Conferences, and Participants"
           }
         }
       },
@@ -53,7 +53,7 @@
           "resource_type": {
             "type": "string",
             "nullable": true,
-            "description": "The type of communication \u2013 Messages, Calls, Conferences, and Participants"
+            "description": "The type of communication – Messages, Calls, Conferences, and Participants"
           },
           "url": {
             "type": "string",
@@ -91,7 +91,7 @@
           "resource_type": {
             "type": "string",
             "nullable": true,
-            "description": "The type of communication \u2013 Messages, Calls, Conferences, and Participants"
+            "description": "The type of communication – Messages, Calls, Conferences, and Participants"
           },
           "url": {
             "type": "string",
@@ -112,7 +112,7 @@
           "resource_type": {
             "type": "string",
             "nullable": true,
-            "description": "The type of communication \u2013 Messages, Calls, Conferences, and Participants"
+            "description": "The type of communication – Messages, Calls, Conferences, and Participants"
           },
           "start_day": {
             "type": "string",
@@ -184,7 +184,7 @@
           "resource_type": {
             "type": "string",
             "nullable": true,
-            "description": "The type of communication \u2013 Messages, Calls, Conferences, and Participants"
+            "description": "The type of communication – Messages, Calls, Conferences, and Participants"
           },
           "friendly_name": {
             "type": "string",
@@ -311,7 +311,7 @@
           {
             "name": "ResourceType",
             "in": "path",
-            "description": "The type of communication \u2013 Messages, Calls, Conferences, and Participants",
+            "description": "The type of communication – Messages, Calls, Conferences, and Participants",
             "schema": {
               "type": "string"
             },
@@ -337,7 +337,7 @@
                 "examples": {
                   "fetch": {
                     "value": {
-                      "redirect_to": "https://documentation-example-twilio-bucket.s3.amazonaws.com/ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "redirect_to": "https://example.com"
                     }
                   }
                 }
@@ -349,21 +349,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -375,7 +375,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -419,7 +419,7 @@
           {
             "name": "ResourceType",
             "in": "path",
-            "description": "The type of communication \u2013 Messages, Calls, Conferences, and Participants",
+            "description": "The type of communication – Messages, Calls, Conferences, and Participants",
             "schema": {
               "type": "string"
             },
@@ -509,11 +509,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://bulkexports.twilio.com/v1/Exports/Messages/Days?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://bulkexports.twilio.com/v1/Exports/Messages/Days?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "days"
+                        "key": "example"
                       }
                     }
                   },
@@ -523,19 +523,19 @@
                         {
                           "day": "2017-04-01",
                           "size": 100,
-                          "resource_type": "Messages",
+                          "resource_type": "example",
                           "create_date": "2017-04-02",
-                          "friendly_name": "friendly_name"
+                          "friendly_name": "example"
                         }
                       ],
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://bulkexports.twilio.com/v1/Exports/Messages/Days?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://bulkexports.twilio.com/v1/Exports/Messages/Days?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "days"
+                        "key": "example"
                       }
                     }
                   }
@@ -548,21 +548,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -574,7 +574,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -624,7 +624,7 @@
           {
             "name": "ResourceType",
             "in": "path",
-            "description": "The type of communication \u2013 Messages, Calls, Conferences, and Participants",
+            "description": "The type of communication – Messages, Calls, Conferences, and Participants",
             "schema": {
               "type": "string"
             },
@@ -641,12 +641,12 @@
                 "examples": {
                   "fetch": {
                     "value": {
-                      "resource_type": "Messages",
-                      "url": "https://bulkexports.twilio.com/v1/Exports/Messages",
+                      "resource_type": "example",
+                      "url": "https://example.com",
                       "links": {
-                        "days": "https://bulkexports.twilio.com/v1/Exports/Messages/Days",
-                        "export_custom_jobs": "https://bulkexports.twilio.com/v1/Exports/Messages/Jobs",
-                        "jobs": "https://bulkexports.twilio.com/v1/Exports/Jobs"
+                        "days": "https://example.com",
+                        "export_custom_jobs": "https://example.com",
+                        "jobs": "https://example.com"
                       }
                     }
                   }
@@ -659,21 +659,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -685,7 +685,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -754,7 +754,7 @@
           {
             "name": "ResourceType",
             "in": "path",
-            "description": "The type of communication \u2013 Messages, Calls, Conferences, and Participants",
+            "description": "The type of communication – Messages, Calls, Conferences, and Participants",
             "schema": {
               "type": "string"
             },
@@ -771,11 +771,11 @@
                 "examples": {
                   "fetch": {
                     "value": {
-                      "url": "https://bulkexports.twilio.com/v1/Exports/Messages/Configuration",
+                      "url": "https://example.com",
                       "enabled": true,
                       "webhook_url": "",
                       "webhook_method": "",
-                      "resource_type": "Messages"
+                      "resource_type": "example"
                     }
                   }
                 }
@@ -787,21 +787,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -813,7 +813,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -837,7 +837,7 @@
           {
             "name": "ResourceType",
             "in": "path",
-            "description": "The type of communication \u2013 Messages, Calls, Conferences, and Participants",
+            "description": "The type of communication – Messages, Calls, Conferences, and Participants",
             "schema": {
               "type": "string"
             },
@@ -854,10 +854,10 @@
                 "examples": {
                   "update": {
                     "value": {
-                      "url": "https://bulkexports.twilio.com/v1/Exports/Messages/Configuration",
+                      "url": "https://example.com",
                       "enabled": true,
                       "webhook_url": "",
-                      "resource_type": "Messages",
+                      "resource_type": "example",
                       "webhook_method": ""
                     }
                   }
@@ -870,21 +870,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -896,7 +896,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -978,7 +978,7 @@
           {
             "name": "ResourceType",
             "in": "path",
-            "description": "The type of communication \u2013 Messages, Calls, Conferences, and Participants",
+            "description": "The type of communication – Messages, Calls, Conferences, and Participants",
             "schema": {
               "type": "string"
             },
@@ -1066,10 +1066,10 @@
                     "value": {
                       "meta": {
                         "previous_page_url": null,
-                        "url": "https://bulkexports.twilio.com/v1/Exports/Messages/Jobs?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "page_size": 50,
-                        "key": "jobs",
-                        "first_page_url": "https://bulkexports.twilio.com/v1/Exports/Messages/Jobs?PageSize=50&Page=0",
+                        "key": "example",
+                        "first_page_url": "https://example.com",
                         "next_page_url": null,
                         "page": 0
                       },
@@ -1080,26 +1080,26 @@
                     "value": {
                       "meta": {
                         "previous_page_url": null,
-                        "url": "https://bulkexports.twilio.com/v1/Exports/Messages/Jobs?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "page_size": 50,
-                        "key": "jobs",
-                        "first_page_url": "https://bulkexports.twilio.com/v1/Exports/Messages/Jobs?PageSize=50&Page=0",
+                        "key": "example",
+                        "first_page_url": "https://example.com",
                         "next_page_url": null,
                         "page": 0
                       },
                       "jobs": [
                         {
-                          "start_day": "start_day",
+                          "start_day": "example",
                           "job_sid": "JSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "friendly_name": "friendly_name",
-                          "webhook_method": "webhook_method",
+                          "friendly_name": "example",
+                          "webhook_method": "example",
                           "details": [
                             {}
                           ],
-                          "end_day": "end_day",
-                          "webhook_url": "webhook_url",
-                          "email": "email",
-                          "resource_type": "resource_type",
+                          "end_day": "example",
+                          "webhook_url": "example",
+                          "email": "example",
+                          "resource_type": "example",
                           "job_queue_position": "1",
                           "estimated_completion_time": "2021-03-15T20:20:14.547"
                         }
@@ -1115,21 +1115,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1141,7 +1141,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1165,7 +1165,7 @@
           {
             "name": "ResourceType",
             "in": "path",
-            "description": "The type of communication \u2013 Messages or Calls, Conferences, and Participants",
+            "description": "The type of communication – Messages or Calls, Conferences, and Participants",
             "schema": {
               "type": "string"
             },
@@ -1182,17 +1182,17 @@
                 "examples": {
                   "create": {
                     "value": {
-                      "start_day": "start_day",
+                      "start_day": "example",
                       "job_sid": "JSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "friendly_name",
-                      "webhook_method": "webhook_method",
+                      "friendly_name": "example",
+                      "webhook_method": "example",
                       "details": [
                         {}
                       ],
-                      "end_day": "end_day",
-                      "webhook_url": "webhook_url",
-                      "email": "email",
-                      "resource_type": "resource_type",
+                      "end_day": "example",
+                      "webhook_url": "example",
+                      "email": "example",
+                      "resource_type": "example",
                       "job_queue_position": "1",
                       "estimated_completion_time": "2021-03-15T20:20:14.547"
                     }
@@ -1206,21 +1206,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1232,7 +1232,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1286,12 +1286,12 @@
               "examples": {
                 "create": {
                   "value": {
-                    "EndDay": "end_day_value",
-                    "StartDay": "start_day_value",
-                    "WebhookUrl": "webhook_url_value",
-                    "WebhookMethod": "webhook_method_value",
-                    "FriendlyName": "friendly_name_value",
-                    "Email": "email_value"
+                    "EndDay": "example",
+                    "StartDay": "example",
+                    "WebhookUrl": "example",
+                    "WebhookMethod": "example",
+                    "FriendlyName": "example",
+                    "Email": "example"
                   }
                 }
               }
@@ -1354,18 +1354,18 @@
                 "examples": {
                   "fetch": {
                     "value": {
-                      "start_day": "start_day",
+                      "start_day": "example",
                       "job_sid": "JSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "url": "https://bulkexports.twilio.com/v1/Exports/Jobs/JSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "friendly_name",
-                      "end_day": "end_day",
+                      "url": "https://example.com",
+                      "friendly_name": "example",
+                      "end_day": "example",
                       "details": [
                         {}
                       ],
-                      "webhook_url": "https://webhookexample.com",
-                      "webhook_method": "webhook_method",
-                      "email": "email",
-                      "resource_type": "resource_type",
+                      "webhook_url": "https://example.com",
+                      "webhook_method": "example",
+                      "email": "example",
+                      "resource_type": "example",
                       "job_queue_position": "1",
                       "estimated_completion_time": "2021-03-15T20:20:14.547"
                     }
@@ -1379,21 +1379,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1405,7 +1405,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },

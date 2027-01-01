@@ -554,23 +554,23 @@
                   "fetch": {
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "address": "a7c658f4111ec4ff5a1a647f9d0edd819025b9f20522d2fae897049f32873e73",
+                      "address": "example",
                       "binding_type": "apn",
                       "credential_sid": null,
                       "date_created": "2015-07-30T20:00:00Z",
                       "date_updated": "2015-07-30T20:00:00Z",
-                      "endpoint": "26607274",
-                      "identity": "24987039",
+                      "endpoint": "(415) 555-0100",
+                      "identity": "(415) 555-0100",
                       "notification_protocol_version": "3",
                       "service_sid": "ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "sid": "BSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "tags": [
-                        "26607274"
+                        "(415) 555-0100"
                       ],
                       "links": {
-                        "user": "https://notify.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Users/24987039"
+                        "user": "https://example.com"
                       },
-                      "url": "https://notify.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Bindings/BSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -582,21 +582,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -608,7 +608,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -716,23 +716,23 @@
                   "create": {
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "address": "a7c658f4111ec4ff5a1a647f9d0edd819025b9f20522d2fae897049f32873e73",
+                      "address": "example",
                       "binding_type": "apn",
                       "credential_sid": null,
                       "date_created": "2015-07-30T20:00:00Z",
                       "date_updated": "2015-07-30T20:00:00Z",
-                      "endpoint": "26607274",
-                      "identity": "24987039",
+                      "endpoint": "(415) 555-0100",
+                      "identity": "(415) 555-0100",
                       "notification_protocol_version": "3",
                       "service_sid": "ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "sid": "BSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "tags": [
-                        "26607274"
+                        "(415) 555-0100"
                       ],
                       "links": {
-                        "user": "https://notify.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Users/24987039"
+                        "user": "https://example.com"
                       },
-                      "url": "https://notify.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Bindings/BSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -744,21 +744,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -770,7 +770,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -833,14 +833,14 @@
               "examples": {
                 "create": {
                   "value": {
-                    "Address": "address",
+                    "Address": "example",
                     "BindingType": "apn",
                     "CredentialSid": "CRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                    "Endpoint": "endpoint",
-                    "Identity": "24987039",
-                    "NotificationProtocolVersion": "notification_protocol_version",
+                    "Endpoint": "example",
+                    "Identity": "(415) 555-0100",
+                    "NotificationProtocolVersion": "example",
                     "Tag": [
-                      "tag"
+                      "example"
                     ]
                   }
                 }
@@ -905,12 +905,12 @@
             "examples": {
               "readEmpty": {
                 "value": [
-                  "identity"
+                  "example"
                 ]
               },
               "readFull": {
                 "value": [
-                  "identity"
+                  "example"
                 ]
               }
             }
@@ -928,12 +928,12 @@
             "examples": {
               "readEmpty": {
                 "value": [
-                  "tag"
+                  "example"
                 ]
               },
               "readFull": {
                 "value": [
-                  "tag"
+                  "example"
                 ]
               }
             }
@@ -1020,13 +1020,13 @@
                     "value": {
                       "bindings": [],
                       "meta": {
-                        "first_page_url": "https://notify.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Bindings?Tag=tag&Identity=identity&PageSize=50&Page=0",
-                        "key": "bindings",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://notify.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Bindings?Tag=tag&Identity=identity&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   },
@@ -1035,33 +1035,33 @@
                       "bindings": [
                         {
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "address": "a7c658f4111ec4ff5a1a647f9d0edd819025b9f20522d2fae897049f32873e73",
+                          "address": "example",
                           "binding_type": "apn",
                           "credential_sid": null,
                           "date_created": "2015-07-30T20:00:00Z",
                           "date_updated": "2015-07-30T20:00:00Z",
-                          "endpoint": "26607274",
-                          "identity": "24987039",
+                          "endpoint": "(415) 555-0100",
+                          "identity": "(415) 555-0100",
                           "notification_protocol_version": "3",
                           "service_sid": "ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "sid": "BSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "tags": [
-                            "26607274"
+                            "(415) 555-0100"
                           ],
                           "links": {
-                            "user": "https://notify.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Users/24987039"
+                            "user": "https://example.com"
                           },
-                          "url": "https://notify.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Bindings/BSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                          "url": "https://example.com"
                         }
                       ],
                       "meta": {
-                        "first_page_url": "https://notify.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Bindings?Tag=tag&Identity=identity&PageSize=50&Page=0",
-                        "key": "bindings",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://notify.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Bindings?Tag=tag&Identity=identity&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   }
@@ -1074,21 +1074,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1100,7 +1100,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1221,22 +1221,22 @@
                         {
                           "sid": "CRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "friendly_name": "Test slow create",
+                          "friendly_name": "example",
                           "type": "apn",
-                          "sandbox": "False",
+                          "sandbox": "example",
                           "date_created": "2015-10-07T17:50:01Z",
                           "date_updated": "2015-10-07T17:50:01Z",
-                          "url": "https://notify.twilio.com/v1/Credentials/CRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                          "url": "https://example.com"
                         }
                       ],
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://notify.twilio.com/v1/Credentials?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://notify.twilio.com/v1/Credentials?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "credentials"
+                        "key": "example"
                       }
                     }
                   },
@@ -1246,11 +1246,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://notify.twilio.com/v1/Credentials?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://notify.twilio.com/v1/Credentials?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "credentials"
+                        "key": "example"
                       }
                     }
                   }
@@ -1263,21 +1263,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1289,7 +1289,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1321,12 +1321,12 @@
                     "value": {
                       "sid": "CRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "Test slow create",
+                      "friendly_name": "example",
                       "type": "apn",
-                      "sandbox": "False",
+                      "sandbox": "example",
                       "date_created": "2015-10-07T17:50:01Z",
                       "date_updated": "2015-10-07T17:50:01Z",
-                      "url": "https://notify.twilio.com/v1/Credentials/CRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -1338,21 +1338,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1364,7 +1364,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1475,12 +1475,12 @@
                     "value": {
                       "sid": "CRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "Test slow create",
+                      "friendly_name": "example",
                       "type": "apn",
-                      "sandbox": "False",
+                      "sandbox": "example",
                       "date_created": "2015-10-07T17:50:01Z",
                       "date_updated": "2015-10-07T17:50:01Z",
-                      "url": "https://notify.twilio.com/v1/Credentials/CRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -1492,21 +1492,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1518,7 +1518,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1564,12 +1564,12 @@
                     "value": {
                       "sid": "CRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "Test slow create",
+                      "friendly_name": "example",
                       "type": "apn",
-                      "sandbox": "False",
+                      "sandbox": "example",
                       "date_created": "2015-10-07T17:50:01Z",
                       "date_updated": "2015-10-07T17:50:01Z",
-                      "url": "https://notify.twilio.com/v1/Credentials/CRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -1581,21 +1581,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1607,7 +1607,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1656,7 +1656,7 @@
               "examples": {
                 "update": {
                   "value": {
-                    "FriendlyName": "Test slow create"
+                    "FriendlyName": "example"
                   }
                 }
               }
@@ -1743,19 +1743,19 @@
                 "examples": {
                   "create": {
                     "value": {
-                      "sid": "NTb8021351170b4e1286adaac3fdd6d082",
+                      "sid": "NTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "service_sid": "IS699b53e02da45a1ba9d13b7d7d2766af",
+                      "service_sid": "ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "date_created": "2016-03-24T23:42:28Z",
                       "identities": [
-                        "jing"
+                        "example"
                       ],
                       "tags": [],
                       "segments": [],
                       "priority": "high",
                       "ttl": 2419200,
-                      "title": "test",
-                      "body": "body",
+                      "title": "example",
+                      "body": "example",
                       "sound": null,
                       "action": null,
                       "data": null,
@@ -1769,9 +1769,9 @@
                   },
                   "createDirectNotification": {
                     "value": {
-                      "sid": "NTb8021351170b4e1286adaac3fdd6d082",
+                      "sid": "NTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "service_sid": "IS699b53e02da45a1ba9d13b7d7d2766af",
+                      "service_sid": "ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "date_created": "2016-03-24T23:42:28Z",
                       "identities": [],
                       "tags": [],
@@ -1779,7 +1779,7 @@
                       "priority": "high",
                       "ttl": 2419200,
                       "title": null,
-                      "body": "body",
+                      "body": "example",
                       "sound": null,
                       "action": null,
                       "data": null,
@@ -1800,21 +1800,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1826,7 +1826,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1927,17 +1927,17 @@
               "examples": {
                 "create": {
                   "value": {
-                    "Identity": "jing",
-                    "Body": "body",
+                    "Identity": "example",
+                    "Body": "example",
                     "Priority": "high",
-                    "Title": "test",
-                    "DeliveryCallbackUrl": "hello"
+                    "Title": "example",
+                    "DeliveryCallbackUrl": "example"
                   }
                 },
                 "createDirectNotification": {
                   "value": {
-                    "ToBinding": "{\"binding_type\":\"apn\", \"address\":\"0efb85d06b3cc1bf290545fde4775a929d46b3541aaa4aa167e420b6c8b0ff15\"}",
-                    "Body": "body"
+                    "ToBinding": "example",
+                    "Body": "example"
                   }
                 }
               }
@@ -2013,7 +2013,7 @@
                     "value": {
                       "sid": "ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "733c7f0f-6541-42ec-84ce-e2ae1cac588c",
+                      "friendly_name": "example",
                       "date_created": "2016-03-09T20:22:31Z",
                       "date_updated": "2016-03-09T20:22:31Z",
                       "apn_credential_sid": null,
@@ -2027,14 +2027,14 @@
                       "default_fcm_notification_protocol_version": "3",
                       "default_alexa_notification_protocol_version": "3",
                       "log_enabled": true,
-                      "delivery_callback_url": "Hello",
+                      "delivery_callback_url": "example",
                       "delivery_callback_enabled": true,
-                      "url": "https://notify.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "links": {
-                        "bindings": "https://notify.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Bindings",
-                        "notifications": "https://notify.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Notifications",
-                        "segments": "https://notify.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Segments",
-                        "users": "https://notify.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Users"
+                        "bindings": "https://example.com",
+                        "notifications": "https://example.com",
+                        "segments": "https://example.com",
+                        "users": "https://example.com"
                       }
                     }
                   }
@@ -2047,21 +2047,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2073,7 +2073,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2166,7 +2166,7 @@
               "examples": {
                 "create": {
                   "value": {
-                    "FriendlyName": "friendly_name",
+                    "FriendlyName": "example",
                     "ApnCredentialSid": "CRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                     "GcmCredentialSid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                     "MessagingServiceSid": "MGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
@@ -2174,10 +2174,10 @@
                     "DefaultApnNotificationProtocolVersion": "3",
                     "DefaultGcmNotificationProtocolVersion": "3",
                     "DefaultFcmNotificationProtocolVersion": "3",
-                    "LogEnabled": "True",
-                    "Type": "S",
-                    "DeliveryCallbackUrl": "Hello",
-                    "DeliveryCallbackEnabled": "True"
+                    "LogEnabled": "example",
+                    "Type": "example",
+                    "DeliveryCallbackUrl": "example",
+                    "DeliveryCallbackEnabled": "example"
                   }
                 }
               }
@@ -2283,17 +2283,17 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://notify.twilio.com/v1/Services?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://notify.twilio.com/v1/Services?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "services"
+                        "key": "example"
                       },
                       "services": [
                         {
                           "sid": "ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "friendly_name": "733c7f0f-6541-42ec-84ce-e2ae1cac588c",
+                          "friendly_name": "example",
                           "date_created": "2016-03-09T20:22:31Z",
                           "date_updated": "2016-03-09T20:22:31Z",
                           "apn_credential_sid": null,
@@ -2307,14 +2307,14 @@
                           "default_fcm_notification_protocol_version": "3",
                           "default_alexa_notification_protocol_version": "3",
                           "log_enabled": true,
-                          "delivery_callback_url": "Hello",
+                          "delivery_callback_url": "example",
                           "delivery_callback_enabled": true,
-                          "url": "https://notify.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "url": "https://example.com",
                           "links": {
-                            "bindings": "https://notify.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Bindings",
-                            "notifications": "https://notify.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Notifications",
-                            "segments": "https://notify.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Segments",
-                            "users": "https://notify.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Users"
+                            "bindings": "https://example.com",
+                            "notifications": "https://example.com",
+                            "segments": "https://example.com",
+                            "users": "https://example.com"
                           }
                         }
                       ]
@@ -2325,11 +2325,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://notify.twilio.com/v1/Services?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://notify.twilio.com/v1/Services?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "services"
+                        "key": "example"
                       },
                       "services": []
                     }
@@ -2343,21 +2343,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2369,7 +2369,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2489,7 +2489,7 @@
                     "value": {
                       "sid": "ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "733c7f0f-6541-42ec-84ce-e2ae1cac588c",
+                      "friendly_name": "example",
                       "date_created": "2016-03-09T20:22:31Z",
                       "date_updated": "2016-03-09T20:22:31Z",
                       "apn_credential_sid": null,
@@ -2503,14 +2503,14 @@
                       "default_fcm_notification_protocol_version": "3",
                       "default_alexa_notification_protocol_version": "3",
                       "log_enabled": true,
-                      "delivery_callback_url": "Hello",
+                      "delivery_callback_url": "example",
                       "delivery_callback_enabled": true,
-                      "url": "https://notify.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "links": {
-                        "bindings": "https://notify.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Bindings",
-                        "notifications": "https://notify.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Notifications",
-                        "segments": "https://notify.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Segments",
-                        "users": "https://notify.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Users"
+                        "bindings": "https://example.com",
+                        "notifications": "https://example.com",
+                        "segments": "https://example.com",
+                        "users": "https://example.com"
                       }
                     }
                   }
@@ -2523,21 +2523,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2549,7 +2549,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2595,7 +2595,7 @@
                     "value": {
                       "sid": "ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "733c7f0f-6541-42ec-84ce-e2ae1cac588c",
+                      "friendly_name": "example",
                       "date_created": "2016-03-09T20:22:31Z",
                       "date_updated": "2016-03-09T20:22:31Z",
                       "apn_credential_sid": null,
@@ -2609,14 +2609,14 @@
                       "alexa_skill_id": null,
                       "facebook_messenger_page_id": "4",
                       "log_enabled": true,
-                      "delivery_callback_url": "Hello",
+                      "delivery_callback_url": "example",
                       "delivery_callback_enabled": true,
-                      "url": "https://notify.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "links": {
-                        "bindings": "https://notify.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Bindings",
-                        "notifications": "https://notify.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Notifications",
-                        "segments": "https://notify.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Segments",
-                        "users": "https://notify.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Users"
+                        "bindings": "https://example.com",
+                        "notifications": "https://example.com",
+                        "segments": "https://example.com",
+                        "users": "https://example.com"
                       }
                     }
                   }
@@ -2629,21 +2629,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2655,7 +2655,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2748,7 +2748,7 @@
               "examples": {
                 "update": {
                   "value": {
-                    "FriendlyName": "friendly_name",
+                    "FriendlyName": "example",
                     "ApnCredentialSid": "CRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                     "GcmCredentialSid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                     "MessagingServiceSid": "MGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
@@ -2756,10 +2756,10 @@
                     "DefaultApnNotificationProtocolVersion": "3",
                     "DefaultGcmNotificationProtocolVersion": "3",
                     "DefaultFcmNotificationProtocolVersion": "3",
-                    "LogEnabled": "True",
-                    "Type": "S",
-                    "DeliveryCallbackUrl": "Hello",
-                    "DeliveryCallbackEnabled": "True"
+                    "LogEnabled": "example",
+                    "Type": "example",
+                    "DeliveryCallbackUrl": "example",
+                    "DeliveryCallbackEnabled": "example"
                   }
                 }
               }

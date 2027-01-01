@@ -1,4 +1,6 @@
 {
+  "description": "Tests/Fixtures/twilio_flex_v1.json",
+  "anonymized": true,
   "namespace": "Twilio.Flex",
   "outer": "Twilio",
   "module": "Twilio API Flex",

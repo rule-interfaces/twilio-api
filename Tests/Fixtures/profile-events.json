@@ -1,4 +1,6 @@
 {
+  "description": "Tests/Fixtures/twilio_events_v1.json",
+  "anonymized": true,
   "namespace": "Twilio.Events",
   "outer": "Twilio",
   "module": "Twilio API Events",

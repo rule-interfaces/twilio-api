@@ -1,4 +1,6 @@
 {
+  "description": "Tests/Fixtures/twilio_api_v2010.json",
+  "anonymized": true,
   "namespace": "Twilio",
   "outer": "Twilio",
   "module": "Twilio API",

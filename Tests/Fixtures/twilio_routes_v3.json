@@ -262,11 +262,11 @@
                 "examples": {
                   "update": {
                     "value": {
-                      "phoneNumber": "+18001234567",
-                      "url": "https://routes.twilio.com/v3/PhoneNumbers/+18001234567",
+                      "phoneNumber": "+14155550100",
+                      "url": "https://example.com",
                       "accountSid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendlyName": "friendly_name",
-                      "voiceRegion": "au1",
+                      "friendlyName": "example",
+                      "voiceRegion": "example",
                       "messagingRegion": "us1",
                       "dateCreated": "2015-07-30T20:00:00Z",
                       "dateUpdated": "2015-07-30T20:00:00Z"
@@ -281,21 +281,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -307,7 +307,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -344,8 +344,8 @@
               "examples": {
                 "update": {
                   "value": {
-                    "friendlyName": "friendly_name",
-                    "voiceRegion": "au1",
+                    "friendlyName": "example",
+                    "voiceRegion": "example",
                     "messagingRegion": "us1"
                   }
                 }
@@ -381,11 +381,11 @@
                 "examples": {
                   "fetch": {
                     "value": {
-                      "phoneNumber": "+18001234567",
-                      "url": "https://routes.twilio.com/v3/PhoneNumbers/+18001234567",
+                      "phoneNumber": "+14155550100",
+                      "url": "https://example.com",
                       "accountSid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendlyName": "friendly_name",
-                      "voiceRegion": "au1",
+                      "friendlyName": "example",
+                      "voiceRegion": "example",
                       "messagingRegion": "us1",
                       "dateCreated": "2015-07-30T20:00:00Z",
                       "dateUpdated": "2015-07-30T20:00:00Z"
@@ -400,21 +400,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -426,7 +426,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -493,9 +493,9 @@
                     "value": {
                       "isoCountryCode": "US",
                       "shortCode": "12345",
-                      "url": "https://routes.twilio.com/v3/ShortCodes/US/12345",
+                      "url": "https://example.com",
                       "accountSid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendlyName": "friendly_name",
+                      "friendlyName": "example",
                       "messagingRegion": "us1",
                       "dateCreated": "2015-07-30T20:00:00Z",
                       "dateUpdated": "2015-07-30T20:00:00Z"
@@ -510,21 +510,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -536,7 +536,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -569,7 +569,7 @@
               "examples": {
                 "update": {
                   "value": {
-                    "friendlyName": "friendly_name",
+                    "friendlyName": "example",
                     "messagingRegion": "us1"
                   }
                 }
@@ -616,9 +616,9 @@
                     "value": {
                       "isoCountryCode": "US",
                       "shortCode": "12345",
-                      "url": "https://routes.twilio.com/v3/ShortCodes/US/12345",
+                      "url": "https://example.com",
                       "accountSid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendlyName": "friendly_name",
+                      "friendlyName": "example",
                       "messagingRegion": "us1",
                       "dateCreated": "2015-07-30T20:00:00Z",
                       "dateUpdated": "2015-07-30T20:00:00Z"
@@ -633,21 +633,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -659,7 +659,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },

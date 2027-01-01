@@ -59,7 +59,7 @@
       },
       "post": {
         "summary": "Send a typing indicator",
-        "description": "Send a typing indicator to notify the recipient that you are composing a message. Supported channels: WhatsApp, Apple Messages for Business, RCS. The request body varies by channel \u2014 use the `channel` field as the discriminator.\n",
+        "description": "Send a typing indicator to notify the recipient that you are composing a message. Supported channels: WhatsApp, Apple Messages for Business, RCS. The request body varies by channel — use the `channel` field as the discriminator.\n",
         "tags": [
           "MessagingV3TypingIndicator"
         ],
@@ -73,30 +73,30 @@
               },
               "examples": {
                 "whatsapp_typing_indicator": {
-                  "summary": "WhatsApp Typing Indicator",
-                  "description": "Send a typing indicator for an active WhatsApp conversation",
+                  "summary": "example",
+                  "description": "example",
                   "value": {
                     "channel": "WHATSAPP",
-                    "messageId": "SM1234567890abcdef1234567890abcdef"
+                    "messageId": "SMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                   }
                 },
                 "apple_typing_indicator": {
-                  "summary": "Apple Typing Indicator",
-                  "description": "Send a typing indicator for an Apple Messages for Business conversation",
+                  "summary": "example",
+                  "description": "example",
                   "value": {
                     "channel": "APPLE",
-                    "from": "apple:a89a691c-15c0-4fd1-a589-1ded34b59c39",
-                    "to": "apple:urn:mbid:AQAAYyUbut6E4B3T9FLv5EbG",
+                    "from": "example",
+                    "to": "example",
                     "event": "START"
                   }
                 },
                 "rcs_typing_indicator": {
-                  "summary": "RCS Typing Indicator",
-                  "description": "Send a typing indicator for an RCS conversation",
+                  "summary": "example",
+                  "description": "example",
                   "value": {
                     "channel": "RCS",
-                    "from": "rcs:agent_id",
-                    "to": "rcs:+18001234567",
+                    "from": "example",
+                    "to": "example",
                     "event": "START"
                   }
                 }
@@ -134,21 +134,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -160,7 +160,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             }
@@ -402,7 +402,7 @@
                           }
                         }
                       ],
-                      "disclaimer": "Estimates are historical and informational only; actual delivery and cost may vary."
+                      "disclaimer": "example"
                     }
                   }
                 }
@@ -414,21 +414,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -440,7 +440,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             }
@@ -699,7 +699,7 @@
             "type": "string",
             "pattern": "^(SM|MM)[0-9a-fA-F]{32}$",
             "description": "The SID of a recent inbound message from the recipient. Must be an SM or MM SID format.\n",
-            "example": "SM1234567890abcdef1234567890abcdef"
+            "example": "SMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
           }
         }
       },
@@ -724,12 +724,12 @@
           "from": {
             "type": "string",
             "description": "The Apple Messages for Business identifier of the sender (business).",
-            "example": "apple:a89a691c-15c0-4fd1-a589-1ded34b59c39"
+            "example": "example"
           },
           "to": {
             "type": "string",
             "description": "The Apple Messages for Business identifier of the recipient (customer).",
-            "example": "apple:urn:mbid:AQAAYyUbut6E4B3T9FLv5EbG"
+            "example": "example"
           },
           "event": {
             "type": "string",
@@ -764,12 +764,12 @@
           "from": {
             "type": "string",
             "description": "The RCS agent identifier of the sender (business).",
-            "example": "rcs:agent_id"
+            "example": "example"
           },
           "to": {
             "type": "string",
             "description": "The RCS recipient identifier in E.164 format prefixed with \"rcs:\".",
-            "example": "rcs:+18001234567"
+            "example": "example"
           },
           "event": {
             "type": "string",

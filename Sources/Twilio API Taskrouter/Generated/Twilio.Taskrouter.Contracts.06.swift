@@ -114,7 +114,7 @@ extension TwilioTaskrouterContracts.API.V1.Workspaces.TaskQueues.RealTimeStatist
 }
 
 extension TwilioTaskrouterContracts.API.V1.Workspaces.TaskQueues.RealTimeStatistics.Reply {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var xRateLimitLimit: String?
         public var xRateLimitRemaining: String?
         public var xRateLimitConfig: String?
@@ -128,7 +128,7 @@ extension TwilioTaskrouterContracts.API.V1.Workspaces.TaskQueues.RealTimeStatist
 }
 
 extension TwilioTaskrouterContracts.API.V1.Workspaces.TaskQueues.RealTimeStatistics.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var xRateLimitLimit: String?
         public var xRateLimitRemaining: String?
         public var xRateLimitConfig: String?

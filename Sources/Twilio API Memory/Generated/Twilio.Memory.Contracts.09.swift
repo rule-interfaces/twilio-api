@@ -180,7 +180,7 @@ extension TwilioMemoryContracts.API.V1.Stores.Profiles.Request {
 }
 
 extension TwilioMemoryContracts.API.V1.Stores.Profiles.Request {
-    public struct RecallHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct RecallHeaders: Hashable, HTTP.Header.Record {
         public var acceptEncoding: String?
         public var contentEncoding: TwilioMemoryContracts.API.V1.Stores.Profiles.Request.RecallHeaders.Values.ContentEncoding?
 
@@ -266,7 +266,7 @@ extension TwilioMemoryContracts.API.V1.Stores.Profiles {
 }
 
 extension TwilioMemoryContracts.API.V1.Stores.Profiles.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var canonicalProfileId: String?
 
         public init(canonicalProfileId: String? = nil) {
@@ -298,7 +298,7 @@ extension TwilioMemoryContracts.API.V1.Stores.Profiles.Reply {
 }
 
 extension TwilioMemoryContracts.API.V1.Stores.Profiles.Reply {
-    public struct RecallHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct RecallHeaders: Hashable, HTTP.Header.Record {
         public var contentEncoding: TwilioMemoryContracts.API.V1.Stores.Profiles.Reply.RecallHeaders.Values.ContentEncoding?
         public var canonicalProfileId: String?
 

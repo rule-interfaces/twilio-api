@@ -118,7 +118,7 @@ extension TwilioFlexContracts.API.V1.PluginService.Plugins.Versions.Request {
 }
 
 extension TwilioFlexContracts.API.V1.PluginService.Plugins.Versions.Request {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var flexMetadata: String?
 
         public init(flexMetadata: String? = nil) {
@@ -128,7 +128,7 @@ extension TwilioFlexContracts.API.V1.PluginService.Plugins.Versions.Request {
 }
 
 extension TwilioFlexContracts.API.V1.PluginService.Plugins.Versions.Request {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var flexMetadata: String?
 
         public init(flexMetadata: String? = nil) {
@@ -165,7 +165,7 @@ extension TwilioFlexContracts.API.V1.PluginService.Plugins.Versions.Request {
 }
 
 extension TwilioFlexContracts.API.V1.PluginService.Plugins.Versions.Request {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var flexMetadata: String?
 
         public init(flexMetadata: String? = nil) {
@@ -175,7 +175,7 @@ extension TwilioFlexContracts.API.V1.PluginService.Plugins.Versions.Request {
 }
 
 extension TwilioFlexContracts.API.V1.PluginService.Plugins.Versions.Request {
-    public struct ArchiveHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ArchiveHeaders: Hashable, HTTP.Header.Record {
         public var flexMetadata: String?
 
         public init(flexMetadata: String? = nil) {

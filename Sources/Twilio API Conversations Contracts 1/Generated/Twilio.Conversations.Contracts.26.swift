@@ -134,7 +134,7 @@ extension TwilioConversationsContracts1.V1.Services.Request {
 }
 
 extension TwilioConversationsContracts1.V1.Services.Request {
-    public struct CreateConversationWithParticipantHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateConversationWithParticipantHeaders: Hashable, HTTP.Header.Record {
         public var xTwilioWebhookEnabled: TwilioConversationsContracts1.V1.Services.Request.CreateConversationWithParticipantHeaders.Values.XTwilioWebhookEnabled?
 
         public init(xTwilioWebhookEnabled: TwilioConversationsContracts1.V1.Services.Request.CreateConversationWithParticipantHeaders.Values.XTwilioWebhookEnabled? = nil) {

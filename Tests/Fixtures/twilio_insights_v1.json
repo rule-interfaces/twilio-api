@@ -2229,7 +2229,7 @@
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "voice_trace": true,
                       "advanced_features": true,
-                      "url": "https://insights.twilio.com/v1/Voice/Settings"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -2241,21 +2241,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2267,7 +2267,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2300,7 +2300,7 @@
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "voice_trace": true,
                       "advanced_features": true,
-                      "url": "https://insights.twilio.com/v1/Voice/Settings"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -2312,21 +2312,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2338,7 +2338,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2380,7 +2380,7 @@
                   "value": {
                     "VoiceTrace": true,
                     "AdvancedFeatures": true,
-                    "SubaccountSid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab"
+                    "SubaccountSid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                   }
                 }
               }
@@ -2444,9 +2444,9 @@
                       ],
                       "spam": true,
                       "call_score": 2,
-                      "comment": "this is a call",
-                      "incident": "https://twilio.zendesk.com/support/tickets/17353089",
-                      "url": "https://insights.twilio.com/v1/Voice/CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Annotation"
+                      "comment": "example",
+                      "incident": "https://example.com",
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -2458,21 +2458,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2484,7 +2484,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2542,11 +2542,11 @@
                   "value": {
                     "AnsweredBy": "human",
                     "ConnectivityIssue": "invalid_number",
-                    "QualityIssues": "low_volume,choppy_robotic",
+                    "QualityIssues": "example",
                     "Spam": true,
                     "CallScore": 2,
-                    "Comment": "this is a call",
-                    "Incident": "https://twilio.zendesk.com/support/tickets/17353089"
+                    "Comment": "example",
+                    "Incident": "https://example.com"
                   }
                 }
               }
@@ -2593,9 +2593,9 @@
                       ],
                       "spam": true,
                       "call_score": 2,
-                      "comment": "this is a call",
-                      "incident": "https://twilio.zendesk.com/support/tickets/17353089",
-                      "url": "https://insights.twilio.com/v1/Voice/CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Annotation"
+                      "comment": "example",
+                      "incident": "https://example.com",
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -2607,21 +2607,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2633,7 +2633,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2717,12 +2717,12 @@
                   "fetch": {
                     "value": {
                       "sid": "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "url": "https://insights.twilio.com/v1/Voice/CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "links": {
-                        "events": "https://insights.twilio.com/v1/Voice/CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Events",
-                        "metrics": "https://insights.twilio.com/v1/Voice/CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Metrics",
-                        "summary": "https://insights.twilio.com/v1/Voice/CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Summary",
-                        "annotation": "https://insights.twilio.com/v1/Voice/CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Annotation"
+                        "events": "https://example.com",
+                        "metrics": "https://example.com",
+                        "summary": "https://example.com",
+                        "annotation": "https://example.com"
                       }
                     }
                   }
@@ -2735,21 +2735,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2761,7 +2761,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2851,7 +2851,7 @@
             },
             "examples": {
               "readWithCarrier": {
-                "value": "AT&T Wireless"
+                "value": "example"
               }
             }
           },
@@ -2906,16 +2906,16 @@
             },
             "examples": {
               "readWithCarrier": {
-                "value": "4h"
+                "value": "example"
               },
               "readWithSubaccount": {
-                "value": "7d"
+                "value": "example"
               },
               "readWithTrust": {
-                "value": "1d"
+                "value": "example"
               },
               "readWithAbnormalSession": {
-                "value": "15d"
+                "value": "example"
               }
             }
           },
@@ -2939,7 +2939,7 @@
                 "value": "client"
               },
               "readWithAbnormalSession": {
-                "value": "sip,trunking"
+                "value": "example"
               }
             }
           },
@@ -2965,7 +2965,7 @@
             },
             "examples": {
               "readWithTrust": {
-                "value": "outbound_api,outbound_dial,trunking_terminating"
+                "value": "example"
               }
             }
           },
@@ -2999,7 +2999,7 @@
             },
             "examples": {
               "readWithSubaccount": {
-                "value": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab"
+                "value": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
               }
             }
           },
@@ -3052,7 +3052,7 @@
             },
             "examples": {
               "readWithAnnotationParameters": {
-                "value": "invalid_number,dropped_call"
+                "value": "example"
               }
             }
           },
@@ -3065,7 +3065,7 @@
             },
             "examples": {
               "readWithAnnotationParameters": {
-                "value": "choppy_robotic,echo"
+                "value": "example"
               }
             }
           },
@@ -3091,7 +3091,7 @@
             },
             "examples": {
               "readWithAnnotationParameters": {
-                "value": "1,2"
+                "value": "example"
               }
             }
           },
@@ -3292,11 +3292,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 25,
-                        "first_page_url": "https://insights.twilio.com/v1/Voice/Summaries?PageSize=25&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
                         "next_page_url": null,
-                        "key": "call_summaries",
-                        "url": "https://insights.twilio.com/v1/Voice/Summaries?PageSize=25&Page=0"
+                        "key": "example",
+                        "url": "https://example.com"
                       },
                       "call_summaries": []
                     }
@@ -3306,11 +3306,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 25,
-                        "first_page_url": "https://insights.twilio.com/v1/Voice/Summaries?ToCarrier=AT%26T+Wireless&AnsweredBy=machine_start&VoiceIntegrityEnabled=true&StartTime=4h&BrandedEnabled=true&PageSize=25&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
                         "next_page_url": null,
-                        "key": "call_summaries",
-                        "url": "https://insights.twilio.com/v1/Voice/Summaries?ToCarrier=AT%26T+Wireless&AnsweredBy=machine_start&VoiceIntegrityEnabled=true&StartTime=4h&BrandedEnabled=true&PageSize=25&Page=0"
+                        "key": "example",
+                        "url": "https://example.com"
                       },
                       "call_summaries": [
                         {
@@ -3325,9 +3325,9 @@
                           "call_state": "completed",
                           "answered_by": "machine_start",
                           "from": {
-                            "caller": "+15555555555",
-                            "carrier": "T-Mobile USA, Inc.",
-                            "connection": "mobile",
+                            "caller": "+14155550100",
+                            "carrier": "example",
+                            "connection": "example",
                             "number_prefix": "1555",
                             "location": {
                               "lat": 40.83885,
@@ -3336,9 +3336,9 @@
                             "country_code": "US"
                           },
                           "to": {
-                            "callee": "+15555555556",
-                            "carrier": "AT&T Wireless",
-                            "connection": "mobile",
+                            "callee": "+14155550100",
+                            "carrier": "example",
+                            "connection": "example",
                             "number_prefix": "1555",
                             "location": {
                               "lat": 33.42767,
@@ -3354,13 +3354,13 @@
                             "properties": {
                               "media_region": "us1",
                               "signaling_region": "us1",
-                              "edge_location": "xxxxx",
+                              "edge_location": "example",
                               "direction": "inbound"
                             },
                             "metrics": {
                               "inbound": {
                                 "codec": 0,
-                                "codec_name": "pcmu",
+                                "codec_name": "example",
                                 "packets_received": 202,
                                 "packets_lost": 0,
                                 "packets_loss_percentage": 0.0,
@@ -3371,7 +3371,7 @@
                               },
                               "outbound": {
                                 "codec": 0,
-                                "codec_name": "pcmu",
+                                "codec_name": "example",
                                 "packets_sent": 218,
                                 "packets_lost": 0,
                                 "packets_loss_percentage": 0.0,
@@ -3392,7 +3392,7 @@
                           "properties": {
                             "last_sip_response_num": 200,
                             "pdd_ms": 121,
-                            "disconnected_by": "callee",
+                            "disconnected_by": "example",
                             "direction": "inbound"
                           },
                           "trust": {
@@ -3401,29 +3401,29 @@
                             },
                             "branded": {
                               "enabled": true,
-                              "display_name": "Owl bank",
-                              "long_display_name": "Owl bank Ltd",
-                              "bundle_sid": "BU5ceeea51b1424478fc541dfef0e2b167",
+                              "display_name": "example",
+                              "long_display_name": "example",
+                              "bundle_sid": "BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                               "logo": true,
-                              "type": "in_band",
-                              "use_case": "Customer Care",
-                              "call_reason": "Branded CTIA"
+                              "type": "example",
+                              "use_case": "example",
+                              "call_reason": "example"
                             },
                             "business_profile": {
-                              "bundle_sid": "BU5ceeea51b1424478fc541dfef0e2b167",
-                              "identity": "direct_customer",
-                              "industry": "BANKING",
-                              "type": "corporate"
+                              "bundle_sid": "BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                              "identity": "example",
+                              "industry": "example",
+                              "type": "example"
                             },
                             "voice_integrity": {
                               "enabled": true,
-                              "bundle_sid": "BU5ceeea51b1424478fc541dfef0e2b167",
-                              "use_case": "customer_support"
+                              "bundle_sid": "BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                              "use_case": "example"
                             }
                           },
                           "annotation": null,
                           "agent_session_summaries": null,
-                          "url": "https://insights.twilio.com/v1/Voice/Summaries"
+                          "url": "https://example.com"
                         },
                         {
                           "call_sid": "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
@@ -3437,9 +3437,9 @@
                           "call_state": "completed",
                           "answered_by": "machine_start",
                           "from": {
-                            "caller": "+15555555555",
-                            "carrier": "T-Mobile USA, Inc.",
-                            "connection": "mobile",
+                            "caller": "+14155550100",
+                            "carrier": "example",
+                            "connection": "example",
                             "number_prefix": "1555",
                             "location": {
                               "lat": 40.83885,
@@ -3448,9 +3448,9 @@
                             "country_code": "US"
                           },
                           "to": {
-                            "callee": "+15555555556",
-                            "carrier": "AT&T Wireless",
-                            "connection": "mobile",
+                            "callee": "+14155550100",
+                            "carrier": "example",
+                            "connection": "example",
                             "number_prefix": "1555",
                             "location": {
                               "lat": 33.42767,
@@ -3466,13 +3466,13 @@
                             "properties": {
                               "media_region": "us1",
                               "signaling_region": "us1",
-                              "edge_location": "xxxxx",
+                              "edge_location": "example",
                               "direction": "inbound"
                             },
                             "metrics": {
                               "inbound": {
                                 "codec": 0,
-                                "codec_name": "pcmu",
+                                "codec_name": "example",
                                 "packets_received": 100,
                                 "packets_lost": 0,
                                 "packets_loss_percentage": 0.0,
@@ -3483,7 +3483,7 @@
                               },
                               "outbound": {
                                 "codec": 0,
-                                "codec_name": "pcmu",
+                                "codec_name": "example",
                                 "packets_sent": 102,
                                 "packets_lost": 0,
                                 "packets_loss_percentage": 0.0,
@@ -3501,7 +3501,7 @@
                           "properties": {
                             "last_sip_response_num": 200,
                             "pdd_ms": 121,
-                            "disconnected_by": "callee",
+                            "disconnected_by": "example",
                             "direction": "inbound"
                           },
                           "trust": {
@@ -3510,29 +3510,29 @@
                             },
                             "branded": {
                               "enabled": true,
-                              "display_name": "Owl bank",
-                              "long_display_name": "Owl bank Ltd",
-                              "bundle_sid": "BU5ceeea51b1424478fc541dfef0e2b167",
+                              "display_name": "example",
+                              "long_display_name": "example",
+                              "bundle_sid": "BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                               "logo": true,
-                              "type": "in_band",
-                              "use_case": "Customer Care",
-                              "call_reason": "Branded CTIA"
+                              "type": "example",
+                              "use_case": "example",
+                              "call_reason": "example"
                             },
                             "business_profile": {
-                              "bundle_sid": "BU5ceeea51b1424478fc541dfef0e2b167",
-                              "identity": "direct_customer",
-                              "industry": "BANKING",
-                              "type": "corporate"
+                              "bundle_sid": "BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                              "identity": "example",
+                              "industry": "example",
+                              "type": "example"
                             },
                             "voice_integrity": {
                               "enabled": true,
-                              "bundle_sid": "BU5ceeea51b1424478fc541dfef0e2b167",
-                              "use_case": "customer_support"
+                              "bundle_sid": "BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                              "use_case": "example"
                             }
                           },
                           "annotation": null,
                           "agent_session_summaries": null,
-                          "url": "https://insights.twilio.com/v1/Voice/Summaries"
+                          "url": "https://example.com"
                         }
                       ]
                     }
@@ -3542,11 +3542,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 25,
-                        "first_page_url": "https://insights.twilio.com/v1/Voice/Summaries?PageSize=25&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
                         "next_page_url": null,
-                        "key": "call_summaries",
-                        "url": "https://insights.twilio.com/v1/Voice/Summaries?PageSize=25&Page=0"
+                        "key": "example",
+                        "url": "https://example.com"
                       },
                       "call_summaries": [
                         {
@@ -3561,13 +3561,13 @@
                           "call_state": "completed",
                           "answered_by": "human",
                           "from": {
-                            "caller": "client:TBBXXXXXXXXXXXX",
-                            "connection": "twilio_sdk"
+                            "caller": "sip:user@example.com",
+                            "connection": "example"
                           },
                           "to": {
-                            "callee": "+15555555556",
-                            "carrier": "AT&T Wireless",
-                            "connection": "mobile",
+                            "callee": "+14155550100",
+                            "carrier": "example",
+                            "connection": "example",
                             "number_prefix": "1555",
                             "location": {
                               "lat": 33.42767,
@@ -3582,9 +3582,9 @@
                             "properties": {
                               "media_region": "us1",
                               "signaling_region": "us1",
-                              "twilio_media_ip": "54.xxx.xx.xxx",
-                              "external_media_ip": "54.xxx.xx.xxx",
-                              "edge_location": "xxxxxx",
+                              "twilio_media_ip": "example",
+                              "external_media_ip": "example",
+                              "edge_location": "example",
                               "direction": "inbound"
                             },
                             "metrics": {
@@ -3616,13 +3616,13 @@
                             "properties": {
                               "media_region": "us1",
                               "signaling_region": "us1",
-                              "edge_location": "xxxxx",
+                              "edge_location": "example",
                               "direction": "inbound"
                             },
                             "metrics": {
                               "inbound": {
                                 "codec": 0,
-                                "codec_name": "pcmu",
+                                "codec_name": "example",
                                 "packets_received": 202,
                                 "packets_lost": 0,
                                 "packets_loss_percentage": 0.0,
@@ -3633,7 +3633,7 @@
                               },
                               "outbound": {
                                 "codec": 0,
-                                "codec_name": "pcmu",
+                                "codec_name": "example",
                                 "packets_sent": 218,
                                 "packets_lost": 0,
                                 "packets_loss_percentage": 0.0,
@@ -3645,19 +3645,19 @@
                             }
                           },
                           "tags": [
-                            "hd_audio",
-                            "downsampled"
+                            "example",
+                            "example"
                           ],
                           "properties": {
                             "last_sip_response_num": 200,
                             "pdd_ms": 121,
-                            "disconnected_by": "callee",
+                            "disconnected_by": "example",
                             "direction": "inbound"
                           },
                           "trust": null,
                           "annotation": null,
                           "agent_session_summaries": null,
-                          "url": "https://insights.twilio.com/v1/Voice/Summaries"
+                          "url": "https://example.com"
                         }
                       ]
                     }
@@ -3667,16 +3667,16 @@
                       "meta": {
                         "page": 0,
                         "page_size": 25,
-                        "first_page_url": "https://insights.twilio.com/v1/Voice/Summaries?CallType=client&StartTime=7d&HasTag=true&Subaccount=ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab&PageSize=25&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
                         "next_page_url": null,
-                        "key": "call_summaries",
-                        "url": "https://insights.twilio.com/v1/Voice/Summaries?CallType=client&StartTime=7d&HasTag=true&Subaccount=ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab&PageSize=25&Page=0"
+                        "key": "example",
+                        "url": "https://example.com"
                       },
                       "call_summaries": [
                         {
                           "call_sid": "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab",
+                          "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "created_time": "2021-08-25T04:16:35Z",
                           "start_time": "2021-08-25T04:16:36Z",
                           "end_time": "2021-08-25T04:16:42Z",
@@ -3686,12 +3686,12 @@
                           "call_state": "completed",
                           "answered_by": "machine_start",
                           "from": {
-                            "caller": "client:+15555555555",
-                            "connection": "twilio_sdk"
+                            "caller": "sip:user@example.com",
+                            "connection": "example"
                           },
                           "to": {
-                            "callee": "client:TBBXXXXXXXXXXXX",
-                            "connection": "twilio_sdk"
+                            "callee": "sip:user@example.com",
+                            "connection": "example"
                           },
                           "processing_state": "complete",
                           "sdk_edge": null,
@@ -3700,15 +3700,15 @@
                             "properties": {
                               "media_region": "us1",
                               "signaling_region": "us1",
-                              "twilio_media_ip": "54.xxx.xx.xxx",
-                              "external_media_ip": "54.xxx.xx.xxx",
-                              "edge_location": "xxxxxx",
+                              "twilio_media_ip": "example",
+                              "external_media_ip": "example",
+                              "edge_location": "example",
                               "direction": "inbound"
                             },
                             "metrics": {
                               "inbound": {
                                 "codec": 0,
-                                "codec_name": "pcmu",
+                                "codec_name": "example",
                                 "packets_received": 252,
                                 "packets_lost": 0,
                                 "packets_loss_percentage": 0.0,
@@ -3719,7 +3719,7 @@
                               },
                               "outbound": {
                                 "codec": 0,
-                                "codec_name": "pcmu",
+                                "codec_name": "example",
                                 "packets_sent": 229,
                                 "packets_lost": 0,
                                 "packets_loss_percentage": 0.0,
@@ -3732,7 +3732,7 @@
                           },
                           "carrier_edge": null,
                           "tags": [
-                            "high_pdd"
+                            "example"
                           ],
                           "attributes": {
                             "conference_participant": false
@@ -3740,17 +3740,17 @@
                           "properties": {
                             "last_sip_response_num": 200,
                             "pdd_ms": 58,
-                            "disconnected_by": "callee",
+                            "disconnected_by": "example",
                             "direction": "inbound"
                           },
                           "trust": null,
                           "annotation": null,
                           "agent_session_summaries": null,
-                          "url": "https://insights.twilio.com/v1/Voice/Summaries"
+                          "url": "https://example.com"
                         },
                         {
                           "call_sid": "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab",
+                          "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "created_time": "2021-08-25T04:16:35Z",
                           "start_time": "2021-08-25T04:16:37Z",
                           "end_time": "2021-08-25T04:16:40Z",
@@ -3760,9 +3760,9 @@
                           "call_state": "completed",
                           "answered_by": "machine_start",
                           "from": {
-                            "caller": "+15555555555",
-                            "carrier": "Verizon",
-                            "connection": "landline",
+                            "caller": "+14155550100",
+                            "carrier": "example",
+                            "connection": "example",
                             "number_prefix": "1555",
                             "location": {
                               "lat": 40.83885,
@@ -3771,8 +3771,8 @@
                             "country_code": "US"
                           },
                           "to": {
-                            "callee": "client:TBBTXXXXXX",
-                            "connection": "twilio_sdk"
+                            "callee": "sip:user@example.com",
+                            "connection": "example"
                           },
                           "processing_state": "complete",
                           "sdk_edge": null,
@@ -3781,15 +3781,15 @@
                             "properties": {
                               "media_region": "us1",
                               "signaling_region": "us1",
-                              "twilio_media_ip": "54.xxx.xx.xxx",
-                              "external_media_ip": "54.xxx.xx.xxx",
-                              "edge_location": "xxxxx",
+                              "twilio_media_ip": "example",
+                              "external_media_ip": "example",
+                              "edge_location": "example",
                               "direction": "outbound"
                             },
                             "metrics": {
                               "inbound": {
                                 "codec": 0,
-                                "codec_name": "pcmu",
+                                "codec_name": "example",
                                 "packets_received": 110,
                                 "packets_lost": 0,
                                 "packets_loss_percentage": 0.0,
@@ -3800,7 +3800,7 @@
                               },
                               "outbound": {
                                 "codec": 0,
-                                "codec_name": "pcmu",
+                                "codec_name": "example",
                                 "packets_sent": 147,
                                 "packets_lost": 0,
                                 "packets_loss_percentage": 0.0,
@@ -3819,13 +3819,13 @@
                           "properties": {
                             "last_sip_response_num": 200,
                             "pdd_ms": 35,
-                            "disconnected_by": "callee",
+                            "disconnected_by": "example",
                             "direction": "outbound_api"
                           },
                           "trust": null,
                           "annotation": null,
                           "agent_session_summaries": null,
-                          "url": "https://insights.twilio.com/v1/Voice/Summaries"
+                          "url": "https://example.com"
                         }
                       ]
                     }
@@ -3835,11 +3835,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 25,
-                        "first_page_url": "https://insights.twilio.com/v1/Voice/Summaries?Direction=outbound_api%2Coutbound_dial%2Ctrunking_terminating&StartTime=1d&VerifiedCaller=true&PageSize=25&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
                         "next_page_url": null,
-                        "key": "call_summaries",
-                        "url": "https://insights.twilio.com/v1/Voice/Summaries?Direction=outbound_api%2Coutbound_dial%2Ctrunking_terminating&StartTime=1d&VerifiedCaller=true&PageSize=25&Page=0"
+                        "key": "example",
+                        "url": "https://example.com"
                       },
                       "call_summaries": [
                         {
@@ -3854,9 +3854,9 @@
                           "call_state": "completed",
                           "answered_by": "machine_start",
                           "from": {
-                            "caller": "+15555555555",
+                            "caller": "+14155550100",
                             "carrier": "ACS",
-                            "connection": "landline",
+                            "connection": "example",
                             "number_prefix": "1555",
                             "location": {
                               "lat": 60.268353,
@@ -3865,9 +3865,9 @@
                             "country_code": "US"
                           },
                           "to": {
-                            "callee": "+15555555556",
-                            "carrier": "Hawaiian Telcom, Inc. - HI",
-                            "connection": "landline",
+                            "callee": "+14155550100",
+                            "carrier": "example",
+                            "connection": "example",
                             "number_prefix": "1555",
                             "location": {
                               "lat": 20.956036,
@@ -3881,19 +3881,19 @@
                             "properties": {
                               "media_region": "us1",
                               "signaling_region": "us1",
-                              "twilio_media_ip": "54.xxx.xx.xx",
-                              "twilio_signaling_ip": "54.xxx.xx.xx",
-                              "external_signaling_ip": "54.xxx.xx.xx",
-                              "sip_call_id": "xxxxx@0.0.0.0",
-                              "user_agent": "xxxx",
-                              "edge_location": "xxxxx",
-                              "trunk_sid": "xxxxxxx",
+                              "twilio_media_ip": "example",
+                              "twilio_signaling_ip": "example",
+                              "external_signaling_ip": "example",
+                              "sip_call_id": "user@example.com",
+                              "user_agent": "example",
+                              "edge_location": "example",
+                              "trunk_sid": "example",
                               "direction": "inbound"
                             },
                             "metrics": {
                               "outbound": {
                                 "codec": 0,
-                                "codec_name": "pcmu",
+                                "codec_name": "example",
                                 "packets_sent": 1953,
                                 "packets_lost": 0,
                                 "packets_loss_percentage": 0.0,
@@ -3913,12 +3913,12 @@
                             "properties": {
                               "media_region": "us1",
                               "signaling_region": "us1",
-                              "edge_location": "xxxx",
+                              "edge_location": "example",
                               "direction": "outbound"
                             }
                           },
                           "tags": [
-                            "silence"
+                            "example"
                           ],
                           "attributes": {
                             "conference_participant": false
@@ -3926,7 +3926,7 @@
                           "properties": {
                             "last_sip_response_num": 200,
                             "pdd_ms": 1990,
-                            "disconnected_by": "caller",
+                            "disconnected_by": "example",
                             "direction": "trunking_terminating"
                           },
                           "trust": {
@@ -3936,7 +3936,7 @@
                           },
                           "annotation": null,
                           "agent_session_summaries": null,
-                          "url": "https://insights.twilio.com/v1/Voice/Summaries"
+                          "url": "https://example.com"
                         },
                         {
                           "call_sid": "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
@@ -3950,9 +3950,9 @@
                           "call_state": "completed",
                           "answered_by": "machine_start",
                           "from": {
-                            "caller": "+15555555555",
-                            "carrier": "T-Mobile USA, Inc.",
-                            "connection": "mobile",
+                            "caller": "+14155550100",
+                            "carrier": "example",
+                            "connection": "example",
                             "number_prefix": "1555",
                             "location": {
                               "lat": 40.83885,
@@ -3961,9 +3961,9 @@
                             "country_code": "US"
                           },
                           "to": {
-                            "callee": "+15555555556",
-                            "carrier": "T-Mobile USA, Inc.",
-                            "connection": "mobile",
+                            "callee": "+14155550100",
+                            "carrier": "example",
+                            "connection": "example",
                             "number_prefix": "1555",
                             "location": {
                               "lat": 34.186115,
@@ -3979,13 +3979,13 @@
                             "properties": {
                               "media_region": "us1",
                               "signaling_region": "us1",
-                              "edge_location": "xxxx",
+                              "edge_location": "example",
                               "direction": "outbound"
                             },
                             "metrics": {
                               "inbound": {
                                 "codec": 0,
-                                "codec_name": "pcmu",
+                                "codec_name": "example",
                                 "packets_received": 229,
                                 "packets_lost": 0,
                                 "packets_loss_percentage": 0.0,
@@ -3996,7 +3996,7 @@
                               },
                               "outbound": {
                                 "codec": 0,
-                                "codec_name": "pcmu",
+                                "codec_name": "example",
                                 "packets_sent": 273,
                                 "packets_lost": 0,
                                 "packets_loss_percentage": 0.0,
@@ -4014,7 +4014,7 @@
                           "properties": {
                             "last_sip_response_num": 200,
                             "pdd_ms": 315,
-                            "disconnected_by": "callee",
+                            "disconnected_by": "example",
                             "direction": "outbound_api"
                           },
                           "trust": {
@@ -4024,10 +4024,10 @@
                           },
                           "annotation": null,
                           "agent_session_summaries": null,
-                          "url": "https://insights.twilio.com/v1/Voice/Summaries"
+                          "url": "https://example.com"
                         },
                         {
-                          "call_sid": "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab",
+                          "call_sid": "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "created_time": "2021-08-24T22:28:17Z",
                           "start_time": "2021-08-24T22:28:20Z",
@@ -4038,9 +4038,9 @@
                           "call_state": "completed",
                           "answered_by": "machine_start",
                           "from": {
-                            "caller": "+15555555555",
-                            "carrier": "Hawaiian Telcom, Inc. - HI",
-                            "connection": "landline",
+                            "caller": "+14155550100",
+                            "carrier": "example",
+                            "connection": "example",
                             "number_prefix": "1555",
                             "location": {
                               "lat": 20.956036,
@@ -4049,8 +4049,8 @@
                             "country_code": "US"
                           },
                           "to": {
-                            "callee": "+15555555556",
-                            "connection": "pstn"
+                            "callee": "+14155550100",
+                            "connection": "example"
                           },
                           "processing_state": "complete",
                           "sdk_edge": null,
@@ -4060,13 +4060,13 @@
                             "properties": {
                               "media_region": "us1",
                               "signaling_region": "us1",
-                              "edge_location": "xxxx",
+                              "edge_location": "example",
                               "direction": "outbound"
                             },
                             "metrics": {
                               "outbound": {
                                 "codec": 0,
-                                "codec_name": "pcmu",
+                                "codec_name": "example",
                                 "packets_sent": 103,
                                 "packets_lost": 0,
                                 "packets_loss_percentage": 0.0,
@@ -4078,19 +4078,19 @@
                             }
                           },
                           "tags": [
-                            "silence"
+                            "example"
                           ],
                           "attributes": null,
                           "properties": {
                             "last_sip_response_num": 200,
                             "pdd_ms": 105,
-                            "disconnected_by": "caller",
+                            "disconnected_by": "example",
                             "direction": "outbound_dial"
                           },
                           "trust": null,
                           "annotation": null,
                           "agent_session_summaries": null,
-                          "url": "https://insights.twilio.com/v1/Voice/Summaries"
+                          "url": "https://example.com"
                         }
                       ]
                     }
@@ -4100,15 +4100,15 @@
                       "meta": {
                         "page": 0,
                         "page_size": 25,
-                        "first_page_url": "https://insights.twilio.com/v1/Voice/Summaries?CallType=sip%2Ctrunking&CallState=completed&StartTime=15d&AbnormalSession=true&PageSize=25&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
                         "next_page_url": null,
-                        "key": "call_summaries",
-                        "url": "https://insights.twilio.com/v1/Voice/Summaries?CallType=sip%2Ctrunking&CallState=completed&StartTime=15d&AbnormalSession=true&PageSize=25&Page=0"
+                        "key": "example",
+                        "url": "https://example.com"
                       },
                       "call_summaries": [
                         {
-                          "call_sid": "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab",
+                          "call_sid": "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "created_time": "2021-08-25T14:46:40Z",
                           "start_time": "2021-08-25T14:46:40Z",
@@ -4119,9 +4119,9 @@
                           "call_state": "completed",
                           "answered_by": "machine_start",
                           "from": {
-                            "caller": "+15555555555",
-                            "carrier": "XO Communications, Inc.",
-                            "connection": "landline",
+                            "caller": "+14155550100",
+                            "carrier": "example",
+                            "connection": "example",
                             "number_prefix": "1555",
                             "location": {
                               "lat": 40.83885,
@@ -4130,8 +4130,8 @@
                             "country_code": "US"
                           },
                           "to": {
-                            "callee": "sip:xxxx@xx.xxx.xx.xxx",
-                            "connection": "sip_interface"
+                            "callee": "sip:user@example.com",
+                            "connection": "example"
                           },
                           "processing_state": "complete",
                           "sdk_edge": null,
@@ -4139,18 +4139,18 @@
                             "properties": {
                               "media_region": "us1",
                               "signaling_region": "us1",
-                              "twilio_media_ip": "xx.xxx.xx.xxx",
-                              "twilio_signaling_ip": "xx.xx.xx.xx",
-                              "external_media_ip": "xx.xxx.xx.xxx",
-                              "external_signaling_ip": "xx.xxx.xx.xxx",
-                              "sip_call_id": "xxxxxxxx@0.0.0.0",
-                              "edge_location": "xxxxx",
+                              "twilio_media_ip": "example",
+                              "twilio_signaling_ip": "example",
+                              "external_media_ip": "example",
+                              "external_signaling_ip": "example",
+                              "sip_call_id": "user@example.com",
+                              "edge_location": "example",
                               "direction": "outbound"
                             },
                             "metrics": {
                               "inbound": {
                                 "codec": 0,
-                                "codec_name": "pcmu",
+                                "codec_name": "example",
                                 "packets_received": 525,
                                 "packets_lost": 0,
                                 "packets_loss_percentage": 0.0,
@@ -4161,7 +4161,7 @@
                               },
                               "outbound": {
                                 "codec": 0,
-                                "codec_name": "pcmu",
+                                "codec_name": "example",
                                 "packets_sent": 245,
                                 "packets_lost": 0,
                                 "packets_loss_percentage": 0.0,
@@ -4181,13 +4181,13 @@
                           "properties": {
                             "last_sip_response_num": 200,
                             "pdd_ms": 255,
-                            "disconnected_by": "callee",
+                            "disconnected_by": "example",
                             "direction": "outbound_dial"
                           },
                           "trust": null,
                           "annotation": null,
                           "agent_session_summaries": null,
-                          "url": "https://insights.twilio.com/v1/Voice/Summaries"
+                          "url": "https://example.com"
                         },
                         {
                           "call_sid": "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
@@ -4201,9 +4201,9 @@
                           "call_state": "completed",
                           "answered_by": "machine_start",
                           "from": {
-                            "caller": "+15555555555",
+                            "caller": "+14155550100",
                             "carrier": "ACS",
-                            "connection": "landline",
+                            "connection": "example",
                             "number_prefix": "1555",
                             "location": {
                               "lat": 60.268353,
@@ -4212,9 +4212,9 @@
                             "country_code": "US"
                           },
                           "to": {
-                            "callee": "+15555555556",
-                            "carrier": "Hawaiian Telcom, Inc. - HI",
-                            "connection": "landline",
+                            "callee": "+14155550100",
+                            "carrier": "example",
+                            "connection": "example",
                             "number_prefix": "1555",
                             "location": {
                               "lat": 20.956036,
@@ -4228,19 +4228,19 @@
                             "properties": {
                               "media_region": "us1",
                               "signaling_region": "us1",
-                              "twilio_media_ip": "54.xxx.xx.xx",
-                              "twilio_signaling_ip": "54.xxx.xx.xx",
-                              "external_signaling_ip": "54.xxx.xx.xx",
-                              "sip_call_id": "xxxxx@0.0.0.0",
-                              "user_agent": "xxxx",
-                              "edge_location": "xxxxx",
-                              "trunk_sid": "xxxxxxx",
+                              "twilio_media_ip": "example",
+                              "twilio_signaling_ip": "example",
+                              "external_signaling_ip": "example",
+                              "sip_call_id": "user@example.com",
+                              "user_agent": "example",
+                              "edge_location": "example",
+                              "trunk_sid": "example",
                               "direction": "inbound"
                             },
                             "metrics": {
                               "outbound": {
                                 "codec": 0,
-                                "codec_name": "pcmu",
+                                "codec_name": "example",
                                 "packets_sent": 1953,
                                 "packets_lost": 0,
                                 "packets_loss_percentage": 0.0,
@@ -4260,12 +4260,12 @@
                             "properties": {
                               "media_region": "us1",
                               "signaling_region": "us1",
-                              "edge_location": "xxxx",
+                              "edge_location": "example",
                               "direction": "outbound"
                             }
                           },
                           "tags": [
-                            "silence"
+                            "example"
                           ],
                           "attributes": {
                             "conference_participant": false
@@ -4273,7 +4273,7 @@
                           "properties": {
                             "last_sip_response_num": 200,
                             "pdd_ms": 1990,
-                            "disconnected_by": "caller",
+                            "disconnected_by": "example",
                             "direction": "trunking_terminating"
                           },
                           "trust": {
@@ -4283,7 +4283,7 @@
                           },
                           "annotation": null,
                           "agent_session_summaries": null,
-                          "url": "https://insights.twilio.com/v1/Voice/Summaries"
+                          "url": "https://example.com"
                         }
                       ]
                     }
@@ -4293,15 +4293,15 @@
                       "meta": {
                         "page": 0,
                         "page_size": 25,
-                        "first_page_url": "https://insights.twilio.com/v1/Voice/Summaries?AnsweredByAnnotation=human&SpamAnnotation=true&CallScoreAnnotation=1%2C2&ConnectivityIssueAnnotation=invalid_number%2Cdropped_call&QualityIssueAnnotation=choppy_robotic%2Cecho&PageSize=25&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
                         "next_page_url": null,
-                        "key": "call_summaries",
-                        "url": "https://insights.twilio.com/v1/Voice/Summaries?AnsweredByAnnotation=human&SpamAnnotation=true&CallScoreAnnotation=1%2C2&ConnectivityIssueAnnotation=invalid_number%2Cdropped_call&QualityIssueAnnotation=choppy_robotic%2Cecho&PageSize=25&Page=0"
+                        "key": "example",
+                        "url": "https://example.com"
                       },
                       "call_summaries": [
                         {
-                          "call_sid": "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab",
+                          "call_sid": "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "created_time": "2021-08-25T14:46:40Z",
                           "start_time": "2021-08-25T14:46:40Z",
@@ -4312,9 +4312,9 @@
                           "call_state": "completed",
                           "answered_by": "machine_start",
                           "from": {
-                            "caller": "+15555555555",
-                            "carrier": "XO Communications, Inc.",
-                            "connection": "landline",
+                            "caller": "+14155550100",
+                            "carrier": "example",
+                            "connection": "example",
                             "number_prefix": "1555",
                             "location": {
                               "lat": 40.83885,
@@ -4323,8 +4323,8 @@
                             "country_code": "US"
                           },
                           "to": {
-                            "callee": "sip:xxxx@xx.xxx.xx.xxx",
-                            "connection": "sip_interface"
+                            "callee": "sip:user@example.com",
+                            "connection": "example"
                           },
                           "processing_state": "complete",
                           "sdk_edge": null,
@@ -4332,18 +4332,18 @@
                             "properties": {
                               "media_region": "us1",
                               "signaling_region": "us1",
-                              "twilio_media_ip": "xx.xxx.xx.xxx",
-                              "twilio_signaling_ip": "xx.xx.xx.xx",
-                              "external_media_ip": "xx.xxx.xx.xxx",
-                              "external_signaling_ip": "xx.xxx.xx.xxx",
-                              "sip_call_id": "xxxxxxxx@0.0.0.0",
-                              "edge_location": "xxxxx",
+                              "twilio_media_ip": "example",
+                              "twilio_signaling_ip": "example",
+                              "external_media_ip": "example",
+                              "external_signaling_ip": "example",
+                              "sip_call_id": "user@example.com",
+                              "edge_location": "example",
                               "direction": "outbound"
                             },
                             "metrics": {
                               "inbound": {
                                 "codec": 0,
-                                "codec_name": "pcmu",
+                                "codec_name": "example",
                                 "packets_received": 525,
                                 "packets_lost": 0,
                                 "packets_loss_percentage": 0.0,
@@ -4354,7 +4354,7 @@
                               },
                               "outbound": {
                                 "codec": 0,
-                                "codec_name": "pcmu",
+                                "codec_name": "example",
                                 "packets_sent": 245,
                                 "packets_lost": 0,
                                 "packets_loss_percentage": 0.0,
@@ -4374,7 +4374,7 @@
                           "properties": {
                             "last_sip_response_num": 200,
                             "pdd_ms": 255,
-                            "disconnected_by": "callee",
+                            "disconnected_by": "example",
                             "direction": "outbound_dial"
                           },
                           "trust": null,
@@ -4388,7 +4388,7 @@
                             "call_score": 1
                           },
                           "agent_session_summaries": null,
-                          "url": "https://insights.twilio.com/v1/Voice/Summaries"
+                          "url": "https://example.com"
                         },
                         {
                           "call_sid": "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
@@ -4402,9 +4402,9 @@
                           "call_state": "completed",
                           "answered_by": "machine_start",
                           "from": {
-                            "caller": "+15555555555",
+                            "caller": "+14155550100",
                             "carrier": "ACS",
-                            "connection": "landline",
+                            "connection": "example",
                             "number_prefix": "1555",
                             "location": {
                               "lat": 60.268353,
@@ -4413,9 +4413,9 @@
                             "country_code": "US"
                           },
                           "to": {
-                            "callee": "+15555555556",
-                            "carrier": "Hawaiian Telcom, Inc. - HI",
-                            "connection": "landline",
+                            "callee": "+14155550100",
+                            "carrier": "example",
+                            "connection": "example",
                             "number_prefix": "1555",
                             "location": {
                               "lat": 20.956036,
@@ -4429,19 +4429,19 @@
                             "properties": {
                               "media_region": "us1",
                               "signaling_region": "us1",
-                              "twilio_media_ip": "54.xxx.xx.xx",
-                              "twilio_signaling_ip": "54.xxx.xx.xx",
-                              "external_signaling_ip": "54.xxx.xx.xx",
-                              "sip_call_id": "xxxxx@0.0.0.0",
-                              "user_agent": "xxxx",
-                              "edge_location": "xxxxx",
-                              "trunk_sid": "xxxxxxx",
+                              "twilio_media_ip": "example",
+                              "twilio_signaling_ip": "example",
+                              "external_signaling_ip": "example",
+                              "sip_call_id": "user@example.com",
+                              "user_agent": "example",
+                              "edge_location": "example",
+                              "trunk_sid": "example",
                               "direction": "inbound"
                             },
                             "metrics": {
                               "outbound": {
                                 "codec": 0,
-                                "codec_name": "pcmu",
+                                "codec_name": "example",
                                 "packets_sent": 1953,
                                 "packets_lost": 0,
                                 "packets_loss_percentage": 0.0,
@@ -4461,12 +4461,12 @@
                             "properties": {
                               "media_region": "us1",
                               "signaling_region": "us1",
-                              "edge_location": "xxxx",
+                              "edge_location": "example",
                               "direction": "outbound"
                             }
                           },
                           "tags": [
-                            "silence"
+                            "example"
                           ],
                           "attributes": {
                             "conference_participant": false
@@ -4474,7 +4474,7 @@
                           "properties": {
                             "last_sip_response_num": 200,
                             "pdd_ms": 1990,
-                            "disconnected_by": "caller",
+                            "disconnected_by": "example",
                             "direction": "trunking_terminating"
                           },
                           "trust": {
@@ -4492,7 +4492,7 @@
                             "call_score": 1
                           },
                           "agent_session_summaries": null,
-                          "url": "https://insights.twilio.com/v1/Voice/Summaries"
+                          "url": "https://example.com"
                         },
                         {
                           "call_sid": "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
@@ -4506,9 +4506,9 @@
                           "call_state": "completed",
                           "answered_by": "machine_start",
                           "from": {
-                            "caller": "+15555555555",
+                            "caller": "+14155550100",
                             "carrier": "ACS",
-                            "connection": "landline",
+                            "connection": "example",
                             "number_prefix": "1555",
                             "location": {
                               "lat": 60.268353,
@@ -4517,9 +4517,9 @@
                             "country_code": "US"
                           },
                           "to": {
-                            "callee": "+15555555556",
-                            "carrier": "Hawaiian Telcom, Inc. - HI",
-                            "connection": "landline",
+                            "callee": "+14155550100",
+                            "carrier": "example",
+                            "connection": "example",
                             "number_prefix": "1555",
                             "location": {
                               "lat": 20.956036,
@@ -4533,19 +4533,19 @@
                             "properties": {
                               "media_region": "us1",
                               "signaling_region": "us1",
-                              "twilio_media_ip": "54.xxx.xx.xx",
-                              "twilio_signaling_ip": "54.xxx.xx.xx",
-                              "external_signaling_ip": "54.xxx.xx.xx",
-                              "sip_call_id": "xxxxx@0.0.0.0",
-                              "user_agent": "xxxx",
-                              "edge_location": "xxxxx",
-                              "trunk_sid": "xxxxxxx",
+                              "twilio_media_ip": "example",
+                              "twilio_signaling_ip": "example",
+                              "external_signaling_ip": "example",
+                              "sip_call_id": "user@example.com",
+                              "user_agent": "example",
+                              "edge_location": "example",
+                              "trunk_sid": "example",
                               "direction": "inbound"
                             },
                             "metrics": {
                               "outbound": {
                                 "codec": 0,
-                                "codec_name": "pcmu",
+                                "codec_name": "example",
                                 "packets_sent": 1953,
                                 "packets_lost": 0,
                                 "packets_loss_percentage": 0.0,
@@ -4565,12 +4565,12 @@
                             "properties": {
                               "media_region": "us1",
                               "signaling_region": "us1",
-                              "edge_location": "xxxx",
+                              "edge_location": "example",
                               "direction": "outbound"
                             }
                           },
                           "tags": [
-                            "silence"
+                            "example"
                           ],
                           "attributes": {
                             "conference_participant": false
@@ -4578,7 +4578,7 @@
                           "properties": {
                             "last_sip_response_num": 200,
                             "pdd_ms": 1990,
-                            "disconnected_by": "caller",
+                            "disconnected_by": "example",
                             "direction": "trunking_terminating"
                           },
                           "trust": {
@@ -4597,7 +4597,7 @@
                           },
                           "agent_session_summaries": [
                             {
-                              "session_id": "session-123",
+                              "session_id": "example",
                               "tts_latency_ms": {
                                 "min": 100.0,
                                 "max": 200.0,
@@ -4647,7 +4647,7 @@
                               "session_state": "ended"
                             }
                           ],
-                          "url": "https://insights.twilio.com/v1/Voice/Summaries"
+                          "url": "https://example.com"
                         }
                       ]
                     }
@@ -4661,21 +4661,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -4687,7 +4687,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -4756,7 +4756,7 @@
                     "value": {
                       "conference_sid": "CFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "conference1",
+                      "friendly_name": "example",
                       "start_time": "2021-10-08T02:58:51Z",
                       "create_time": "2021-10-08T02:58:47Z",
                       "end_time": "2021-10-08T03:00:02Z",
@@ -4783,9 +4783,9 @@
                         "participant_behavior_issues"
                       ],
                       "tag_info": null,
-                      "url": "https://insights.twilio.com/v1/Conferences/CFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "links": {
-                        "conference_participants": "https://insights.twilio.com/v1/Conferences/CFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants"
+                        "conference_participants": "https://example.com"
                       }
                     }
                   }
@@ -4798,21 +4798,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -4824,7 +4824,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -4891,7 +4891,7 @@
             },
             "examples": {
               "readWithFriendlynameStartfailure": {
-                "value": "outboundConfCallTransferThrice_1"
+                "value": "example"
               }
             }
           },
@@ -4983,7 +4983,7 @@
             },
             "examples": {
               "readWithDetectedIssueEndreason": {
-                "value": "call_quality"
+                "value": "example"
               }
             }
           },
@@ -5083,17 +5083,17 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://insights.twilio.com/v1/Conferences?CreatedAfter=2021-10-09T17%3A20%3A53Z&CreatedBefore=2021-10-12T18%3A37%3A53Z&PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://insights.twilio.com/v1/Conferences?CreatedAfter=2021-10-09T17%3A20%3A53Z&CreatedBefore=2021-10-12T18%3A37%3A53Z&PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "conferences"
+                        "key": "example"
                       },
                       "conferences": [
                         {
                           "conference_sid": "CFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "friendly_name": "conference 1",
+                          "friendly_name": "example",
                           "start_time": "2021-10-12T18:11:10Z",
                           "create_time": "2021-10-12T18:11:09Z",
                           "end_time": "2021-10-12T18:11:15Z",
@@ -5116,15 +5116,15 @@
                           },
                           "tags": null,
                           "tag_info": null,
-                          "url": "https://insights.twilio.com/v1/Conferences/CFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "url": "https://example.com",
                           "links": {
-                            "conference_participants": "https://insights.twilio.com/v1/Conferences/CFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants"
+                            "conference_participants": "https://example.com"
                           }
                         },
                         {
-                          "conference_sid": "CFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab",
+                          "conference_sid": "CFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "friendly_name": "conference 2",
+                          "friendly_name": "example",
                           "start_time": null,
                           "create_time": "2021-10-12T18:09:21Z",
                           "end_time": "2021-10-12T18:09:21Z",
@@ -5135,7 +5135,7 @@
                           "max_concurrent_participants": 2,
                           "unique_participants": 3,
                           "end_reason": "last_participant_left",
-                          "ended_by": "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab",
+                          "ended_by": "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "mixer_region": "us1",
                           "mixer_region_requested": null,
                           "recording_enabled": false,
@@ -5150,9 +5150,9 @@
                             "participant_behavior_issues"
                           ],
                           "tag_info": null,
-                          "url": "https://insights.twilio.com/v1/Conferences/CFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab",
+                          "url": "https://example.com",
                           "links": {
-                            "conference_participants": "https://insights.twilio.com/v1/Conferences/CFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab/Participants"
+                            "conference_participants": "https://example.com"
                           }
                         }
                       ]
@@ -5163,17 +5163,17 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://insights.twilio.com/v1/Conferences?MixerRegion=au1&Status=completed&PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://insights.twilio.com/v1/Conferences?MixerRegion=au1&Status=completed&PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "conferences"
+                        "key": "example"
                       },
                       "conferences": [
                         {
                           "conference_sid": "CFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "friendly_name": "conference 1",
+                          "friendly_name": "example",
                           "start_time": "2021-10-12T18:19:10Z",
                           "create_time": "2021-10-12T18:19:09Z",
                           "end_time": "2021-10-12T18:20:17Z",
@@ -5198,15 +5198,15 @@
                             "region_configuration_issues"
                           ],
                           "tag_info": null,
-                          "url": "https://insights.twilio.com/v1/Conferences/CFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "url": "https://example.com",
                           "links": {
-                            "conference_participants": "https://insights.twilio.com/v1/Conferences/CFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants"
+                            "conference_participants": "https://example.com"
                           }
                         },
                         {
-                          "conference_sid": "CFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab",
+                          "conference_sid": "CFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "friendly_name": "conference 2",
+                          "friendly_name": "example",
                           "start_time": "2021-10-12T18:16:53Z",
                           "create_time": "2021-10-12T18:16:51Z",
                           "end_time": "2021-10-12T18:17:20Z",
@@ -5217,7 +5217,7 @@
                           "max_concurrent_participants": 2,
                           "unique_participants": 2,
                           "end_reason": "last_participant_left",
-                          "ended_by": "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab",
+                          "ended_by": "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "mixer_region": "au1",
                           "mixer_region_requested": null,
                           "recording_enabled": false,
@@ -5233,9 +5233,9 @@
                             "participant_behavior_issues"
                           ],
                           "tag_info": null,
-                          "url": "https://insights.twilio.com/v1/Conferences/CFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab",
+                          "url": "https://example.com",
                           "links": {
-                            "conference_participants": "https://insights.twilio.com/v1/Conferences/CFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab/Participants"
+                            "conference_participants": "https://example.com"
                           }
                         }
                       ]
@@ -5246,17 +5246,17 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://insights.twilio.com/v1/Conferences?FriendlyName=outboundConfCallTransferThrice_1&Status=not_started&PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://insights.twilio.com/v1/Conferences?FriendlyName=outboundConfCallTransferThrice_1&Status=not_started&PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "conferences"
+                        "key": "example"
                       },
                       "conferences": [
                         {
                           "conference_sid": "CFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "friendly_name": "outboundConfCallTransferThrice_1",
+                          "friendly_name": "example",
                           "start_time": null,
                           "create_time": "2021-11-18T00:09:09Z",
                           "end_time": "2021-11-18T00:09:52Z",
@@ -5286,9 +5286,9 @@
                               "reason": "no_concurrent_participants"
                             }
                           },
-                          "url": "https://insights.twilio.com/v1/Conferences/CFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "url": "https://example.com",
                           "links": {
-                            "conference_participants": "https://insights.twilio.com/v1/Conferences/CFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants"
+                            "conference_participants": "https://example.com"
                           }
                         }
                       ]
@@ -5299,17 +5299,17 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://insights.twilio.com/v1/Conferences?Tags=duplicate_identity&PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://insights.twilio.com/v1/Conferences?Tags=duplicate_identity&PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "conferences"
+                        "key": "example"
                       },
                       "conferences": [
                         {
                           "conference_sid": "CFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "friendly_name": "conference 1",
+                          "friendly_name": "example",
                           "start_time": "2021-11-17T16:21:45Z",
                           "create_time": "2021-11-17T16:21:40Z",
                           "end_time": "2021-11-17T16:22:11Z",
@@ -5336,9 +5336,9 @@
                             "participant_behavior_issues"
                           ],
                           "tag_info": null,
-                          "url": "https://insights.twilio.com/v1/Conferences/CFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "url": "https://example.com",
                           "links": {
-                            "conference_participants": "https://insights.twilio.com/v1/Conferences/CFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants"
+                            "conference_participants": "https://example.com"
                           }
                         }
                       ]
@@ -5349,17 +5349,17 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://insights.twilio.com/v1/Conferences?DetectedIssues=call_quality&EndReason=participant_with_end_conference_on_exit_left&PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://insights.twilio.com/v1/Conferences?DetectedIssues=call_quality&EndReason=participant_with_end_conference_on_exit_left&PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "conferences"
+                        "key": "example"
                       },
                       "conferences": [
                         {
                           "conference_sid": "CFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "friendly_name": "conference 1",
+                          "friendly_name": "example",
                           "start_time": "2021-11-17T16:21:45Z",
                           "create_time": "2021-11-17T16:21:40Z",
                           "end_time": "2021-11-17T16:22:11Z",
@@ -5389,9 +5389,9 @@
                             "detected_silence"
                           ],
                           "tag_info": null,
-                          "url": "https://insights.twilio.com/v1/Conferences/CFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "url": "https://example.com",
                           "links": {
-                            "conference_participants": "https://insights.twilio.com/v1/Conferences/CFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants"
+                            "conference_participants": "https://example.com"
                           }
                         }
                       ]
@@ -5406,21 +5406,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -5432,7 +5432,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -5529,8 +5529,8 @@
                       "call_sid": "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "call_direction": "outbound",
-                      "from": "+10000000000",
-                      "to": "+1000000001",
+                      "from": "+14155550100",
+                      "to": "+14155550100",
                       "call_status": "completed",
                       "country_code": "US",
                       "is_moderator": true,
@@ -5589,7 +5589,7 @@
                           "mos": 4.4
                         }
                       },
-                      "url": "https://insights.twilio.com/v1/Conferences/CFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants/CPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -5601,21 +5601,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -5627,7 +5627,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -5797,11 +5797,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://insights.twilio.com/v1/Conferences/CFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://insights.twilio.com/v1/Conferences/CFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "participants"
+                        "key": "example"
                       },
                       "participants": [
                         {
@@ -5811,8 +5811,8 @@
                           "call_sid": "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "call_direction": "outbound",
-                          "from": "+10000000000",
-                          "to": "+10000000001",
+                          "from": "+14155550100",
+                          "to": "+14155550100",
                           "call_status": "completed",
                           "country_code": "US",
                           "is_moderator": true,
@@ -5867,17 +5867,17 @@
                             }
                           },
                           "events": null,
-                          "url": "https://insights.twilio.com/v1/Conferences/CFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants/CPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                          "url": "https://example.com"
                         },
                         {
-                          "participant_sid": "CPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab",
+                          "participant_sid": "CPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "label": null,
                           "conference_sid": "CFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "call_sid": "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab",
+                          "call_sid": "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "call_direction": "outbound",
-                          "from": "+10000000000",
-                          "to": "+10000000002",
+                          "from": "+14155550100",
+                          "to": "+14155550100",
                           "call_status": "completed",
                           "country_code": "US",
                           "is_moderator": true,
@@ -5930,7 +5930,7 @@
                               },
                               "mos": 4.4,
                               "tags": [
-                                "silent"
+                                "example"
                               ]
                             }
                           },
@@ -5939,7 +5939,7 @@
                               1633705131000
                             ]
                           },
-                          "url": "https://insights.twilio.com/v1/Conferences/CFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants/CPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab"
+                          "url": "https://example.com"
                         }
                       ]
                     }
@@ -5949,11 +5949,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://insights.twilio.com/v1/Conferences/CFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants?Label=client&PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://insights.twilio.com/v1/Conferences/CFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants?Label=client&PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "participants"
+                        "key": "example"
                       },
                       "participants": [
                         {
@@ -5962,8 +5962,8 @@
                           "call_sid": "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "call_direction": "outbound",
-                          "from": "+10000000000",
-                          "to": "+10000000001",
+                          "from": "+14155550100",
+                          "to": "+14155550100",
                           "call_status": "completed",
                           "country_code": "US",
                           "is_moderator": true,
@@ -6019,7 +6019,7 @@
                             }
                           },
                           "events": null,
-                          "url": "https://insights.twilio.com/v1/Conferences/CFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants/CPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                          "url": "https://example.com"
                         }
                       ]
                     }
@@ -6033,21 +6033,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -6059,7 +6059,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -6203,50 +6203,50 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://insights.twilio.com/v1/Voice/CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Events?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
                         "next_page_url": null,
-                        "key": "events",
-                        "url": "https://insights.twilio.com/v1/Voice/CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Events?PageSize=50&Page=0"
+                        "key": "example",
+                        "url": "https://example.com"
                       },
                       "events": [
                         {
                           "timestamp": "2019-09-19T22:15:23Z",
-                          "call_sid": "CA03a02b156c6faa96c86906f7e9ad0f38",
+                          "call_sid": "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "conversation_relay_data": null,
                           "edge": "sdk_edge",
-                          "group": "connection",
-                          "name": "error",
+                          "group": "example",
+                          "name": "example",
                           "level": "ERROR",
                           "sdk_edge": {
                             "error": {
                               "code": 31600
                             },
                             "metadata": {
-                              "client_name": "GTI9300323095d271b890c91568931321395",
+                              "client_name": "example",
                               "location": {
                                 "lat": 37.4192,
                                 "lon": -122.0574
                               },
-                              "city": "Mountain View",
+                              "city": "example",
                               "country_code": "US",
-                              "country_subdivision": "California",
-                              "ip_address": "108.177.7.83",
+                              "country_subdivision": "example",
+                              "ip_address": "(415) 555-0100",
                               "sdk": {
-                                "type": "twilio-voice-android",
-                                "version": "4.5.1",
-                                "platform": "android",
+                                "type": "example",
+                                "version": "example",
+                                "platform": "example",
                                 "selected_region": "gll",
                                 "os": {
-                                  "name": "android",
+                                  "name": "example",
                                   "version": "4.3"
                                 },
                                 "device": {
-                                  "model": "GT-I9300",
-                                  "type": "GT-I9300",
-                                  "vendor": "samsung",
-                                  "arch": "armeabi-v7a"
+                                  "model": "example",
+                                  "type": "example",
+                                  "vendor": "example",
+                                  "arch": "example"
                                 }
                               }
                             }
@@ -6257,10 +6257,10 @@
                         },
                         {
                           "timestamp": "2019-09-19T22:15:23Z",
-                          "call_sid": "CA03a02b156c6faa96c86906f7e9ad0f38",
+                          "call_sid": "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "name": "configurations",
-                          "group": "conversation_relay",
+                          "name": "example",
+                          "group": "example",
                           "sdk_edge": null,
                           "sip_edge": null,
                           "client_edge": null,
@@ -6268,32 +6268,32 @@
                           "level": null,
                           "edge": null,
                           "conversation_relay_data": {
-                            "session_id": "VXce0a58d9f117d5df4af782aa8a8defb6",
+                            "session_id": "VXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                             "sequence_number": 1,
                             "configurations": {
                               "configurations": {
-                                "voice": "UgBBYS2sOqTuMpoF3BR0",
-                                "ttsProvider": "block_elevenlabs",
-                                "transcriptionProvider": "google",
-                                "debug": "[]",
-                                "speechProvider": "telephony",
+                                "voice": "example",
+                                "ttsProvider": "example",
+                                "transcriptionProvider": "example",
+                                "debug": "example",
+                                "speechProvider": "example",
                                 "transcriptionLanguage": "en-US",
-                                "welcomeGreetingInterruptible": "TRUE",
+                                "welcomeGreetingInterruptible": "example",
                                 "partialPromptOnHangup": "false",
-                                "interruptible": "TRUE",
+                                "interruptible": "example",
                                 "partialPrompts": "false",
-                                "interruptOptions": "InterruptOptions{interruptConfidenceThreshold=0.7, skipInterruptOnFeedbackWords=false, interruptCheckThresholdType=by-chars, interruptInputLengthThreshold=3}",
-                                "preemptible": "FALSE",
+                                "interruptOptions": "example",
+                                "preemptible": "example",
                                 "dtmfDetection": "false",
                                 "ttsLanguage": "en-US",
-                                "reportInputDuringAgentSpeech": "NONE"
+                                "reportInputDuringAgentSpeech": "example"
                               },
                               "languages": {
                                 "en": {
-                                  "tts_provider": "block_elevenlabs",
-                                  "voice": "UgBBYS2sOqTuMpoF3BR0",
-                                  "transcription_provider": "google",
-                                  "speech_model": "telephony"
+                                  "tts_provider": "example",
+                                  "voice": "example",
+                                  "transcription_provider": "example",
+                                  "speech_model": "example"
                                 }
                               }
                             }
@@ -6301,10 +6301,10 @@
                         },
                         {
                           "timestamp": "2019-09-19T22:15:23Z",
-                          "call_sid": "CA03a02b156c6faa96c86906f7e9ad0f38",
+                          "call_sid": "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "name": "call_wrap_up",
-                          "group": "conversation_relay",
+                          "name": "example",
+                          "group": "example",
                           "sdk_edge": null,
                           "sip_edge": null,
                           "client_edge": null,
@@ -6312,7 +6312,7 @@
                           "edge": null,
                           "level": null,
                           "conversation_relay_data": {
-                            "session_id": "VXce0a58d9f117d5df4af782aa8a8defb6",
+                            "session_id": "VXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                             "sequence_number": 11,
                             "call_wrap_up": {
                               "duration_in_seconds": 17,
@@ -6322,17 +6322,17 @@
                         },
                         {
                           "timestamp": "2019-09-19T22:15:23Z",
-                          "call_sid": "CA03a02b156c6faa96c86906f7e9ad0f38",
+                          "call_sid": "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "name": "final_token_received",
-                          "group": "conversation_relay",
+                          "name": "example",
+                          "group": "example",
                           "sdk_edge": null,
                           "sip_edge": null,
                           "client_edge": null,
                           "carrier_edge": null,
                           "level": null,
                           "conversation_relay_data": {
-                            "session_id": "VXce0a58d9f117d5df4af782aa8a8defb6",
+                            "session_id": "VXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                             "sequence_number": 7,
                             "last_token_received": {
                               "total_tokens": 6,
@@ -6348,50 +6348,50 @@
                       "meta": {
                         "page": 10,
                         "page_size": 5,
-                        "first_page_url": "https://insights.twilio.com/v1/Voice/CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Events?PageSize=5&Page=0",
-                        "previous_page_url": "https://insights.twilio.com/v1/Voice/CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Events?PageSize=5&Page=9&PageToken=PT10",
+                        "first_page_url": "https://example.com",
+                        "previous_page_url": "https://example.com",
                         "next_page_url": null,
-                        "key": "events",
-                        "url": "https://insights.twilio.com/v1/Voice/CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Events?PageSize=5&Page=10"
+                        "key": "example",
+                        "url": "https://example.com"
                       },
                       "events": [
                         {
                           "timestamp": "2019-09-19T22:15:23Z",
-                          "call_sid": "CA03a02b156c6faa96c86906f7e9ad0f38",
+                          "call_sid": "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "edge": "sdk_edge",
-                          "group": "connection",
+                          "group": "example",
                           "conversation_relay_data": null,
-                          "name": "error",
+                          "name": "example",
                           "level": "ERROR",
                           "sdk_edge": {
                             "error": {
                               "code": 31600
                             },
                             "metadata": {
-                              "client_name": "GTI9300323095d271b890c91568931321395",
+                              "client_name": "example",
                               "location": {
                                 "lat": 37.4192,
                                 "lon": -122.0574
                               },
-                              "city": "Mountain View",
+                              "city": "example",
                               "country_code": "US",
-                              "country_subdivision": "California",
-                              "ip_address": "108.177.7.83",
+                              "country_subdivision": "example",
+                              "ip_address": "(415) 555-0100",
                               "sdk": {
-                                "type": "twilio-voice-android",
-                                "version": "4.5.1",
-                                "platform": "android",
+                                "type": "example",
+                                "version": "example",
+                                "platform": "example",
                                 "selected_region": "gll",
                                 "os": {
-                                  "name": "android",
+                                  "name": "example",
                                   "version": "4.3"
                                 },
                                 "device": {
-                                  "model": "GT-I9300",
-                                  "type": "GT-I9300",
-                                  "vendor": "samsung",
-                                  "arch": "armeabi-v7a"
+                                  "model": "example",
+                                  "type": "example",
+                                  "vendor": "example",
+                                  "arch": "example"
                                 }
                               }
                             }
@@ -6402,10 +6402,10 @@
                         },
                         {
                           "timestamp": "2019-09-19T22:15:23Z",
-                          "call_sid": "CA03a02b156c6faa96c86906f7e9ad0f38",
+                          "call_sid": "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "name": "configurations",
-                          "group": "conversation_relay",
+                          "name": "example",
+                          "group": "example",
                           "edge": null,
                           "carrier_edge": null,
                           "level": null,
@@ -6413,32 +6413,32 @@
                           "sip_edge": null,
                           "client_edge": null,
                           "conversation_relay_data": {
-                            "session_id": "VXce0a58d9f117d5df4af782aa8a8defb6",
+                            "session_id": "VXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                             "sequence_number": 1,
                             "configurations": {
                               "configurations": {
-                                "voice": "UgBBYS2sOqTuMpoF3BR0",
-                                "ttsProvider": "block_elevenlabs",
-                                "transcriptionProvider": "google",
-                                "debug": "[]",
-                                "speechProvider": "telephony",
+                                "voice": "example",
+                                "ttsProvider": "example",
+                                "transcriptionProvider": "example",
+                                "debug": "example",
+                                "speechProvider": "example",
                                 "transcriptionLanguage": "en-US",
-                                "welcomeGreetingInterruptible": "TRUE",
+                                "welcomeGreetingInterruptible": "example",
                                 "partialPromptOnHangup": "false",
-                                "interruptible": "TRUE",
+                                "interruptible": "example",
                                 "partialPrompts": "false",
-                                "interruptOptions": "InterruptOptions{interruptConfidenceThreshold=0.7, skipInterruptOnFeedbackWords=false, interruptCheckThresholdType=by-chars, interruptInputLengthThreshold=3}",
-                                "preemptible": "FALSE",
+                                "interruptOptions": "example",
+                                "preemptible": "example",
                                 "dtmfDetection": "false",
                                 "ttsLanguage": "en-US",
-                                "reportInputDuringAgentSpeech": "NONE"
+                                "reportInputDuringAgentSpeech": "example"
                               },
                               "languages": {
                                 "en": {
-                                  "tts_provider": "block_elevenlabs",
-                                  "voice": "UgBBYS2sOqTuMpoF3BR0",
-                                  "transcription_provider": "google",
-                                  "speech_model": "telephony"
+                                  "tts_provider": "example",
+                                  "voice": "example",
+                                  "transcription_provider": "example",
+                                  "speech_model": "example"
                                 }
                               }
                             }
@@ -6446,10 +6446,10 @@
                         },
                         {
                           "timestamp": "2019-09-19T22:15:23Z",
-                          "call_sid": "CA03a02b156c6faa96c86906f7e9ad0f38",
+                          "call_sid": "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "name": "call_wrap_up",
-                          "group": "conversation_relay",
+                          "name": "example",
+                          "group": "example",
                           "sdk_edge": null,
                           "sip_edge": null,
                           "client_edge": null,
@@ -6457,7 +6457,7 @@
                           "edge": null,
                           "level": null,
                           "conversation_relay_data": {
-                            "session_id": "VXce0a58d9f117d5df4af782aa8a8defb6",
+                            "session_id": "VXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                             "sequence_number": 11,
                             "call_wrap_up": {
                               "duration_in_seconds": 17,
@@ -6467,10 +6467,10 @@
                         },
                         {
                           "timestamp": "2019-09-19T22:15:23Z",
-                          "call_sid": "CA03a02b156c6faa96c86906f7e9ad0f38",
+                          "call_sid": "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "name": "final_token_received",
-                          "group": "conversation_relay",
+                          "name": "example",
+                          "group": "example",
                           "edge": null,
                           "carrier_edge": null,
                           "level": null,
@@ -6478,7 +6478,7 @@
                           "sip_edge": null,
                           "client_edge": null,
                           "conversation_relay_data": {
-                            "session_id": "VXce0a58d9f117d5df4af782aa8a8defb6",
+                            "session_id": "VXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                             "sequence_number": 7,
                             "last_token_received": {
                               "total_tokens": 6,
@@ -6488,10 +6488,10 @@
                         },
                         {
                           "timestamp": "2019-09-19T22:15:23Z",
-                          "call_sid": "CA03a02b156c6faa96c86906f7e9ad0f38",
+                          "call_sid": "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "name": "tts_latency",
-                          "group": "conversation_relay",
+                          "name": "example",
+                          "group": "example",
                           "edge": null,
                           "carrier_edge": null,
                           "level": null,
@@ -6499,7 +6499,7 @@
                           "sip_edge": null,
                           "client_edge": null,
                           "conversation_relay_data": {
-                            "session_id": "VXce0a58d9f117d5df4af782aa8a8defb6",
+                            "session_id": "VXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                             "sequence_number": 8,
                             "tts_latency": {
                               "latency_ms": 150
@@ -6508,10 +6508,10 @@
                         },
                         {
                           "timestamp": "2019-09-19T22:15:23Z",
-                          "call_sid": "CA03a02b156c6faa96c86906f7e9ad0f38",
+                          "call_sid": "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "name": "stt_latency",
-                          "group": "conversation_relay",
+                          "name": "example",
+                          "group": "example",
                           "edge": null,
                           "carrier_edge": null,
                           "level": null,
@@ -6519,7 +6519,7 @@
                           "sip_edge": null,
                           "client_edge": null,
                           "conversation_relay_data": {
-                            "session_id": "VXce0a58d9f117d5df4af782aa8a8defb6",
+                            "session_id": "VXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                             "sequence_number": 9,
                             "stt_latency": {
                               "latency_ms": 200
@@ -6528,10 +6528,10 @@
                         },
                         {
                           "timestamp": "2019-09-19T22:15:23Z",
-                          "call_sid": "CA03a02b156c6faa96c86906f7e9ad0f38",
+                          "call_sid": "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "name": "interrupt",
-                          "group": "conversation_relay",
+                          "name": "example",
+                          "group": "example",
                           "edge": null,
                           "carrier_edge": null,
                           "level": null,
@@ -6539,7 +6539,7 @@
                           "sip_edge": null,
                           "client_edge": null,
                           "conversation_relay_data": {
-                            "session_id": "VXce0a58d9f117d5df4af782aa8a8defb6",
+                            "session_id": "VXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                             "sequence_number": 10,
                             "interrupt": {
                               "type": "SPEECH"
@@ -6548,10 +6548,10 @@
                         },
                         {
                           "timestamp": "2019-09-19T22:15:23Z",
-                          "call_sid": "CA03a02b156c6faa96c86906f7e9ad0f38",
+                          "call_sid": "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "name": "language_changed",
-                          "group": "conversation_relay",
+                          "name": "example",
+                          "group": "example",
                           "edge": null,
                           "carrier_edge": null,
                           "level": null,
@@ -6559,7 +6559,7 @@
                           "sip_edge": null,
                           "client_edge": null,
                           "conversation_relay_data": {
-                            "session_id": "VXce0a58d9f117d5df4af782aa8a8defb6",
+                            "session_id": "VXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                             "sequence_number": 12,
                             "language_changed": {
                               "tts_language_code": "en-US",
@@ -6569,10 +6569,10 @@
                         },
                         {
                           "timestamp": "2019-09-19T22:15:23Z",
-                          "call_sid": "CA03a02b156c6faa96c86906f7e9ad0f38",
+                          "call_sid": "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "name": "error",
-                          "group": "conversation_relay",
+                          "name": "example",
+                          "group": "example",
                           "edge": null,
                           "carrier_edge": null,
                           "level": "ERROR",
@@ -6580,11 +6580,11 @@
                           "sip_edge": null,
                           "client_edge": null,
                           "conversation_relay_data": {
-                            "session_id": "VXce0a58d9f117d5df4af782aa8a8defb6",
+                            "session_id": "VXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                             "sequence_number": 13,
                             "error": {
                               "error_code": 1001,
-                              "message": "Connection timeout"
+                              "message": "example"
                             }
                           }
                         }
@@ -6600,21 +6600,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -6626,7 +6626,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -6789,16 +6789,16 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://insights.twilio.com/v1/Voice/CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Metrics?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
                         "next_page_url": null,
-                        "key": "metrics",
-                        "url": "https://insights.twilio.com/v1/Voice/CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Metrics?PageSize=50&Page=0"
+                        "key": "example",
+                        "url": "https://example.com"
                       },
                       "metrics": [
                         {
                           "timestamp": "2019-10-07T22:32:06Z",
-                          "call_sid": "CA7569efe0253644fa4a88aa97beca3310",
+                          "call_sid": "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "edge": "sdk_edge",
                           "direction": "both",
@@ -6842,16 +6842,16 @@
                       "meta": {
                         "page": 10,
                         "page_size": 5,
-                        "first_page_url": "https://insights.twilio.com/v1/Voice/CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Metrics?Direction=both&Edge=sdk_edge&PageSize=5&Page=0",
-                        "previous_page_url": "https://insights.twilio.com/v1/Voice/CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Metrics?Direction=both&Edge=sdk_edge&PageSize=5&Page=9&PageToken=PT10",
+                        "first_page_url": "https://example.com",
+                        "previous_page_url": "https://example.com",
                         "next_page_url": null,
-                        "key": "metrics",
-                        "url": "https://insights.twilio.com/v1/Voice/CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Metrics?Direction=both&Edge=sdk_edge&PageSize=5&Page=10"
+                        "key": "example",
+                        "url": "https://example.com"
                       },
                       "metrics": [
                         {
                           "timestamp": "2019-10-07T22:32:06Z",
-                          "call_sid": "CA7569efe0253644fa4a88aa97beca3310",
+                          "call_sid": "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "edge": "sdk_edge",
                           "direction": "both",
@@ -6899,21 +6899,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -6925,7 +6925,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -7009,9 +7009,9 @@
                       "duration": 100,
                       "connect_duration": 99,
                       "from": {
-                        "caller": "+15555555555",
-                        "carrier": "T-Mobile USA, Inc.",
-                        "connection": "mobile",
+                        "caller": "+14155550100",
+                        "carrier": "example",
+                        "connection": "example",
                         "number_prefix": "1555",
                         "location": {
                           "lat": 40.83885,
@@ -7020,9 +7020,9 @@
                         "country_code": "US"
                       },
                       "to": {
-                        "callee": "+15555555556",
-                        "carrier": "AT&T Wireless",
-                        "connection": "mobile",
+                        "callee": "+14155550100",
+                        "carrier": "example",
+                        "connection": "example",
                         "number_prefix": "1555",
                         "location": {
                           "lat": 33.42767,
@@ -7034,13 +7034,13 @@
                         "properties": {
                           "media_region": "us1",
                           "signaling_region": "us1",
-                          "edge_location": "xxxxx",
+                          "edge_location": "example",
                           "direction": "inbound"
                         },
                         "metrics": {
                           "inbound": {
                             "codec": 0,
-                            "codec_name": "pcmu",
+                            "codec_name": "example",
                             "packets_received": 202,
                             "packets_lost": 0,
                             "packets_loss_percentage": 0.0,
@@ -7051,7 +7051,7 @@
                           },
                           "outbound": {
                             "codec": 0,
-                            "codec_name": "pcmu",
+                            "codec_name": "example",
                             "packets_sent": 218,
                             "packets_lost": 0,
                             "packets_loss_percentage": 0.0,
@@ -7066,15 +7066,15 @@
                         "properties": {
                           "media_region": "us1",
                           "signaling_region": "us1",
-                          "twilio_media_ip": "54.xxx.xx.xxx",
-                          "external_media_ip": "54.xxx.xx.xxx",
-                          "edge_location": "xxxxxx",
+                          "twilio_media_ip": "example",
+                          "external_media_ip": "example",
+                          "edge_location": "example",
                           "direction": "inbound"
                         },
                         "metrics": {
                           "inbound": {
                             "codec": 0,
-                            "codec_name": "pcmu",
+                            "codec_name": "example",
                             "packets_received": 252,
                             "packets_lost": 0,
                             "packets_loss_percentage": 0.0,
@@ -7085,7 +7085,7 @@
                           },
                           "outbound": {
                             "codec": 0,
-                            "codec_name": "pcmu",
+                            "codec_name": "example",
                             "packets_sent": 229,
                             "packets_lost": 0,
                             "packets_loss_percentage": 0.0,
@@ -7100,13 +7100,13 @@
                         "properties": {
                           "media_region": "us1",
                           "signaling_region": "us1",
-                          "edge_location": "xxxxx",
+                          "edge_location": "example",
                           "direction": "inbound"
                         },
                         "metrics": {
                           "inbound": {
                             "codec": 0,
-                            "codec_name": "pcmu",
+                            "codec_name": "example",
                             "packets_received": 3900,
                             "packets_lost": 0,
                             "packets_loss_percentage": 0.0,
@@ -7117,7 +7117,7 @@
                           },
                           "outbound": {
                             "codec": 0,
-                            "codec_name": "pcmu",
+                            "codec_name": "example",
                             "packets_sent": 3934,
                             "packets_lost": 0,
                             "packets_loss_percentage": 0.0,
@@ -7132,19 +7132,19 @@
                         "properties": {
                           "media_region": "us1",
                           "signaling_region": "us1",
-                          "twilio_media_ip": "54.xxx.xx.xx",
-                          "twilio_signaling_ip": "54.xxx.xx.xx",
-                          "external_signaling_ip": "54.xxx.xx.xx",
-                          "sip_call_id": "xxxxx@0.0.0.0",
-                          "user_agent": "xxxx",
-                          "edge_location": "xxxxx",
-                          "trunk_sid": "xxxxxxx",
+                          "twilio_media_ip": "example",
+                          "twilio_signaling_ip": "example",
+                          "external_signaling_ip": "example",
+                          "sip_call_id": "user@example.com",
+                          "user_agent": "example",
+                          "edge_location": "example",
+                          "trunk_sid": "example",
                           "direction": "inbound"
                         },
                         "metrics": {
                           "outbound": {
                             "codec": 0,
-                            "codec_name": "pcmu",
+                            "codec_name": "example",
                             "packets_sent": 1953,
                             "packets_lost": 0,
                             "packets_loss_percentage": 0.0,
@@ -7169,7 +7169,7 @@
                       "properties": {
                         "last_sip_response_num": 200,
                         "pdd_ms": 121,
-                        "disconnected_by": "callee",
+                        "disconnected_by": "example",
                         "direction": "inbound"
                       },
                       "trust": {
@@ -7178,24 +7178,24 @@
                         },
                         "branded": {
                           "enabled": true,
-                          "display_name": "Owl bank",
-                          "long_display_name": "Owl bank Ltd",
-                          "bundle_sid": "BU5ceeea51b1424478fc541dfef0e2b167",
+                          "display_name": "example",
+                          "long_display_name": "example",
+                          "bundle_sid": "BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "logo": true,
-                          "type": "in_band",
-                          "use_case": "Customer Care",
-                          "call_reason": "Branded CTIA"
+                          "type": "example",
+                          "use_case": "example",
+                          "call_reason": "example"
                         },
                         "business_profile": {
-                          "bundle_sid": "BU5ceeea51b1424478fc541dfef0e2b167",
-                          "identity": "direct_customer",
-                          "industry": "BANKING",
-                          "type": "corporate"
+                          "bundle_sid": "BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "identity": "example",
+                          "industry": "example",
+                          "type": "example"
                         },
                         "voice_integrity": {
                           "enabled": true,
-                          "bundle_sid": "BU5ceeea51b1424478fc541dfef0e2b167",
-                          "use_case": "customer_support"
+                          "bundle_sid": "BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "use_case": "example"
                         }
                       },
                       "annotation": {
@@ -7208,12 +7208,12 @@
                         ],
                         "spam": true,
                         "call_score": 2,
-                        "comment": "this is a call",
-                        "incident": "https://twilio.zendesk.com/support/tickets/17353089"
+                        "comment": "example",
+                        "incident": "https://example.com"
                       },
                       "agent_session_summaries": [
                         {
-                          "session_id": "session-123",
+                          "session_id": "example",
                           "tts_latency_ms": {
                             "min": 100.0,
                             "max": 200.0,
@@ -7263,7 +7263,7 @@
                           "session_state": "ended"
                         }
                       ],
-                      "url": "https://insights.twilio.com/v1/Voice/CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Summary"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -7275,21 +7275,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -7301,7 +7301,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -7370,21 +7370,21 @@
                       "edge_location": "ashburn",
                       "join_time": "2015-07-30T20:00:00Z",
                       "leave_time": "2015-07-30T20:00:00Z",
-                      "end_reason": "disconnected_via_api",
+                      "end_reason": "example",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "error_code": 0,
                       "media_region": "us1",
                       "properties": {},
                       "room_sid": "RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "error_code_url": "error_code_url",
+                      "error_code_url": "example",
                       "participant_sid": "PAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "codecs": [
                         "VP8"
                       ],
                       "status": "in_progress",
                       "duration_sec": 50000000,
-                      "participant_identity": "participant_identity",
-                      "url": "https://insights.twilio.com/v1/Video/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants/PAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "participant_identity": "example",
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -7396,21 +7396,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -7422,7 +7422,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -7548,9 +7548,9 @@
                   "readEmpty": {
                     "value": {
                       "meta": {
-                        "url": "https://insights.twilio.com/v1/Video/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants?PageSize=50&Page=0",
-                        "key": "participants",
-                        "first_page_url": "https://insights.twilio.com/v1/Video/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants?PageSize=50&Page=0",
+                        "url": "https://example.com",
+                        "key": "example",
+                        "first_page_url": "https://example.com",
                         "page_size": 50,
                         "next_page_url": null,
                         "page": 0,
@@ -7562,9 +7562,9 @@
                   "readFull": {
                     "value": {
                       "meta": {
-                        "url": "https://insights.twilio.com/v1/Video/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants?PageSize=50&Page=0",
-                        "key": "participants",
-                        "first_page_url": "https://insights.twilio.com/v1/Video/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants?PageSize=50&Page=0",
+                        "url": "https://example.com",
+                        "key": "example",
+                        "first_page_url": "https://example.com",
                         "page_size": 50,
                         "next_page_url": null,
                         "page": 0,
@@ -7576,21 +7576,21 @@
                           "edge_location": "ashburn",
                           "join_time": "2015-07-30T20:00:00Z",
                           "leave_time": "2015-07-30T20:00:00Z",
-                          "end_reason": "disconnected_via_api",
+                          "end_reason": "example",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "error_code": 53205,
                           "media_region": "us1",
                           "properties": {},
                           "room_sid": "RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "error_code_url": "error_code_url",
+                          "error_code_url": "example",
                           "participant_sid": "PAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "codecs": [
                             "VP8"
                           ],
                           "status": "in_progress",
                           "duration_sec": 50000000,
-                          "participant_identity": "participant_identity",
-                          "url": "https://insights.twilio.com/v1/Video/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants/PAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                          "participant_identity": "example",
+                          "url": "https://example.com"
                         }
                       ]
                     }
@@ -7604,21 +7604,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -7630,7 +7630,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -7710,7 +7710,7 @@
                       "edge_location": "ashburn",
                       "max_concurrent_participants": 0,
                       "unique_participants": 0,
-                      "room_name": "room_name",
+                      "room_name": "example",
                       "created_method": "sdk",
                       "total_participant_duration_sec": 50000000,
                       "status_callback_method": "GET",
@@ -7719,10 +7719,10 @@
                       "total_recording_duration_sec": 50000000,
                       "processing_state": "complete",
                       "concurrent_participants": 0,
-                      "status_callback": "http://www.example.com",
-                      "url": "https://insights.twilio.com/v1/Video/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "status_callback": "https://example.com",
+                      "url": "https://example.com",
                       "links": {
-                        "participants": "https://insights.twilio.com/v1/Video/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants"
+                        "participants": "https://example.com"
                       }
                     }
                   }
@@ -7735,21 +7735,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -7761,7 +7761,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -7936,11 +7936,11 @@
                   "readEmpty": {
                     "value": {
                       "meta": {
-                        "first_page_url": "https://insights.twilio.com/v1/Video/Rooms?PageSize=50&Page=0",
-                        "url": "https://insights.twilio.com/v1/Video/Rooms?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
+                        "url": "https://example.com",
                         "page_size": 50,
                         "next_page_url": null,
-                        "key": "rooms",
+                        "key": "example",
                         "page": 0,
                         "previous_page_url": null
                       },
@@ -7950,11 +7950,11 @@
                   "readFull": {
                     "value": {
                       "meta": {
-                        "first_page_url": "https://insights.twilio.com/v1/Video/Rooms?PageSize=50&Page=0",
-                        "url": "https://insights.twilio.com/v1/Video/Rooms?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
+                        "url": "https://example.com",
                         "page_size": 50,
                         "next_page_url": null,
-                        "key": "rooms",
+                        "key": "example",
                         "page": 0,
                         "previous_page_url": null
                       },
@@ -7976,7 +7976,7 @@
                           "edge_location": "ashburn",
                           "max_concurrent_participants": 0,
                           "unique_participants": 0,
-                          "room_name": "room_name",
+                          "room_name": "example",
                           "created_method": "sdk",
                           "total_participant_duration_sec": 50000000,
                           "status_callback_method": "GET",
@@ -7985,10 +7985,10 @@
                           "total_recording_duration_sec": 50000000,
                           "processing_state": "complete",
                           "concurrent_participants": 0,
-                          "status_callback": "http://www.example.com",
-                          "url": "https://insights.twilio.com/v1/Video/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "status_callback": "https://example.com",
+                          "url": "https://example.com",
                           "links": {
-                            "participants": "https://insights.twilio.com/v1/Video/Rooms/RMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Participants"
+                            "participants": "https://example.com"
                           }
                         }
                       ]
@@ -8003,21 +8003,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -8029,7 +8029,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },

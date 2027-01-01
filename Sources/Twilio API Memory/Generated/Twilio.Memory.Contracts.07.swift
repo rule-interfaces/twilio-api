@@ -91,7 +91,7 @@ extension TwilioMemoryContracts.API.V1.Stores.Profiles.Traits {
 }
 
 extension TwilioMemoryContracts.API.V1.Stores.Profiles.Traits.Reply {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var canonicalProfileId: String?
 
         public init(canonicalProfileId: String? = nil) {

@@ -141,7 +141,7 @@ extension TwilioChatContracts.API.V2.Services.Users.Channels.Request {
 }
 
 extension TwilioChatContracts.API.V2.Services.Users.Channels.Request {
-    public struct DeleteHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct DeleteHeaders: Hashable, HTTP.Header.Record {
         public var xTwilioWebhookEnabled: TwilioChatContracts.API.V2.Services.Users.Channels.Request.DeleteHeaders.Values.XTwilioWebhookEnabled?
 
         public init(xTwilioWebhookEnabled: TwilioChatContracts.API.V2.Services.Users.Channels.Request.DeleteHeaders.Values.XTwilioWebhookEnabled? = nil) {

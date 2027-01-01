@@ -198,7 +198,7 @@ extension TwilioMemoryContracts.API.V1.Stores.Profiles.ConversationSummaries.Req
 }
 
 extension TwilioMemoryContracts.API.V1.Stores.Profiles.ConversationSummaries.Request {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var acceptEncoding: String?
 
         public init(acceptEncoding: String? = nil) {
@@ -208,7 +208,7 @@ extension TwilioMemoryContracts.API.V1.Stores.Profiles.ConversationSummaries.Req
 }
 
 extension TwilioMemoryContracts.API.V1.Stores.Profiles.ConversationSummaries.Request {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var acceptEncoding: String?
         public var contentEncoding: TwilioMemoryContracts.API.V1.Stores.Profiles.ConversationSummaries.Request.CreateHeaders.Values.ContentEncoding?
 
@@ -254,7 +254,7 @@ extension TwilioMemoryContracts.API.V1.Stores.Profiles.ConversationSummaries {
 }
 
 extension TwilioMemoryContracts.API.V1.Stores.Profiles.ConversationSummaries.Reply {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var contentEncoding: TwilioMemoryContracts.API.V1.Stores.Profiles.ConversationSummaries.Reply.ListHeaders.Values.ContentEncoding?
         public var canonicalProfileId: String?
 
@@ -279,7 +279,7 @@ extension TwilioMemoryContracts.API.V1.Stores.Profiles.ConversationSummaries.Rep
 }
 
 extension TwilioMemoryContracts.API.V1.Stores.Profiles.ConversationSummaries.Reply {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var contentEncoding: TwilioMemoryContracts.API.V1.Stores.Profiles.ConversationSummaries.Reply.CreateHeaders.Values.ContentEncoding?
 
         public init(contentEncoding: TwilioMemoryContracts.API.V1.Stores.Profiles.ConversationSummaries.Reply.CreateHeaders.Values.ContentEncoding? = nil) {
@@ -289,7 +289,7 @@ extension TwilioMemoryContracts.API.V1.Stores.Profiles.ConversationSummaries.Rep
 }
 
 extension TwilioMemoryContracts.API.V1.Stores.Profiles.ConversationSummaries.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var canonicalProfileId: String?
 
         public init(canonicalProfileId: String? = nil) {

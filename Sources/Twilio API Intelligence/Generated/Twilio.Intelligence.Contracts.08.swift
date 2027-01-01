@@ -70,7 +70,7 @@ extension TwilioIntelligenceContracts.API.V2.Transcripts.Media {
 }
 
 extension TwilioIntelligenceContracts.API.V2.Transcripts.Media.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var xRateLimitLimit: String?
         public var xRateLimitRemaining: String?
         public var xRateLimitConfig: String?

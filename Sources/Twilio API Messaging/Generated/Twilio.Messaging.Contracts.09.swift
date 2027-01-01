@@ -133,7 +133,7 @@ extension TwilioMessagingContracts.API.V1.Services.Compliance.Usa2p.Request {
 }
 
 extension TwilioMessagingContracts.API.V1.Services.Compliance.Usa2p.Request {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var xTwilioApiVersion: String?
 
         public init(xTwilioApiVersion: String? = nil) {
@@ -143,7 +143,7 @@ extension TwilioMessagingContracts.API.V1.Services.Compliance.Usa2p.Request {
 }
 
 extension TwilioMessagingContracts.API.V1.Services.Compliance.Usa2p.Request {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var xTwilioApiVersion: String?
 
         public init(xTwilioApiVersion: String? = nil) {
@@ -235,7 +235,7 @@ extension TwilioMessagingContracts.API.V1.Services.Compliance.Usa2p.Request {
 }
 
 extension TwilioMessagingContracts.API.V1.Services.Compliance.Usa2p.Request {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var xTwilioApiVersion: String?
 
         public init(xTwilioApiVersion: String? = nil) {
@@ -245,7 +245,7 @@ extension TwilioMessagingContracts.API.V1.Services.Compliance.Usa2p.Request {
 }
 
 extension TwilioMessagingContracts.API.V1.Services.Compliance.Usa2p.Request {
-    public struct UpdateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateHeaders: Hashable, HTTP.Header.Record {
         public var xTwilioApiVersion: String?
 
         public init(xTwilioApiVersion: String? = nil) {

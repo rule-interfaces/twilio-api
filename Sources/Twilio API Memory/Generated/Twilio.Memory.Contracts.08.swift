@@ -141,7 +141,7 @@ extension TwilioMemoryContracts.API.V1.Stores.Profiles.Imports.Reply {
 }
 
 extension TwilioMemoryContracts.API.V1.Stores.Profiles.Imports.Reply {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var operationId: String?
         public var location: String?
         public var retryAfter: Int64?

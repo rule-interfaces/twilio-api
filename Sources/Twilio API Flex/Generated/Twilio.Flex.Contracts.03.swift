@@ -83,7 +83,7 @@ extension TwilioFlexContracts.API.V1.PluginService.Configurations.Plugins.Reques
 }
 
 extension TwilioFlexContracts.API.V1.PluginService.Configurations.Plugins.Request {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var flexMetadata: String?
 
         public init(flexMetadata: String? = nil) {
@@ -93,7 +93,7 @@ extension TwilioFlexContracts.API.V1.PluginService.Configurations.Plugins.Reques
 }
 
 extension TwilioFlexContracts.API.V1.PluginService.Configurations.Plugins.Request {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var flexMetadata: String?
 
         public init(flexMetadata: String? = nil) {

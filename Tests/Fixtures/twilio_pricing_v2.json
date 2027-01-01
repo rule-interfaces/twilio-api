@@ -574,19 +574,19 @@
                     "value": {
                       "countries": [
                         {
-                          "country": "Andorra",
+                          "country": "example",
                           "iso_country": "AD",
-                          "url": "https://pricing.twilio.com/v2/Trunking/Countries/AD"
+                          "url": "https://example.com"
                         }
                       ],
                       "meta": {
-                        "first_page_url": "https://pricing.twilio.com/v2/Trunking/Countries?PageSize=50&Page=0",
-                        "key": "countries",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://pricing.twilio.com/v2/Trunking/Countries?PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   },
@@ -594,13 +594,13 @@
                     "value": {
                       "countries": [],
                       "meta": {
-                        "first_page_url": "https://pricing.twilio.com/v2/Trunking/Countries?PageSize=50&Page=0",
-                        "key": "countries",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://pricing.twilio.com/v2/Trunking/Countries?PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   }
@@ -613,21 +613,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -639,7 +639,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -696,17 +696,17 @@
                 "examples": {
                   "fetch": {
                     "value": {
-                      "country": "United States",
+                      "country": "example",
                       "originating_call_prices": [
                         {
                           "base_price": null,
                           "current_price": "0.0085",
-                          "number_type": "local"
+                          "number_type": "example"
                         },
                         {
                           "base_price": null,
                           "current_price": "0.022",
-                          "number_type": "toll free"
+                          "number_type": "example"
                         }
                       ],
                       "iso_country": "US",
@@ -717,7 +717,7 @@
                           "destination_prefixes": [
                             "1907"
                           ],
-                          "friendly_name": "Outbound Trunking Minute - United States - Alaska",
+                          "friendly_name": "example",
                           "origination_prefixes": [
                             "ALL"
                           ]
@@ -728,7 +728,7 @@
                           "destination_prefixes": [
                             "1808"
                           ],
-                          "friendly_name": "Outbound Trunking Minute - United States - Hawaii",
+                          "friendly_name": "example",
                           "origination_prefixes": [
                             "ALL"
                           ]
@@ -744,7 +744,7 @@
                             "1877",
                             "1888"
                           ],
-                          "friendly_name": "Outbound Trunking Minute - United States & Canada - Toll Free",
+                          "friendly_name": "example",
                           "origination_prefixes": [
                             "ALL"
                           ]
@@ -755,14 +755,14 @@
                           "destination_prefixes": [
                             "1"
                           ],
-                          "friendly_name": "Outbound Trunking Minute - United States & Canada",
+                          "friendly_name": "example",
                           "origination_prefixes": [
                             "ALL"
                           ]
                         }
                       ],
                       "price_unit": "USD",
-                      "url": "https://pricing.twilio.com/v2/Trunking/Countries/US"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -774,21 +774,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -800,7 +800,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -857,7 +857,7 @@
             },
             "examples": {
               "fetchWithOrigination": {
-                "value": "+15105556789"
+                "value": "+14155550100"
               }
             }
           }
@@ -872,8 +872,8 @@
                 "examples": {
                   "fetch": {
                     "value": {
-                      "country": "United States",
-                      "destination_number": "+18001234567",
+                      "country": "example",
+                      "destination_number": "+14155550100",
                       "originating_call_price": {
                         "base_price": null,
                         "current_price": null,
@@ -888,27 +888,27 @@
                           "destination_prefixes": [
                             "1800"
                           ],
-                          "friendly_name": "Trunking Outbound Minute - United States Zone 1b",
+                          "friendly_name": "example",
                           "origination_prefixes": [
                             "ALL"
                           ]
                         }
                       ],
                       "price_unit": "USD",
-                      "url": "https://pricing.twilio.com/v2/Trunking/Numbers/+18001234567"
+                      "url": "https://example.com"
                     }
                   },
                   "fetchWithOrigination": {
                     "value": {
-                      "country": "United States",
-                      "destination_number": "+18001234567",
+                      "country": "example",
+                      "destination_number": "+14155550100",
                       "originating_call_price": {
                         "base_price": null,
                         "current_price": "0.013",
-                        "number_type": "tollfree"
+                        "number_type": "example"
                       },
                       "iso_country": "US",
-                      "origination_number": "+15105556789",
+                      "origination_number": "+14155550100",
                       "terminating_prefix_prices": [
                         {
                           "base_price": null,
@@ -916,14 +916,14 @@
                           "destination_prefixes": [
                             "1800"
                           ],
-                          "friendly_name": "Trunking Outbound Minute - United States - Toll Free",
+                          "friendly_name": "example",
                           "origination_prefixes": [
                             "ALL"
                           ]
                         }
                       ],
                       "price_unit": "USD",
-                      "url": "https://pricing.twilio.com/v2/Trunking/Numbers/+18001234567"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -935,21 +935,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -961,7 +961,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1094,19 +1094,19 @@
                     "value": {
                       "countries": [
                         {
-                          "country": "Andorra",
+                          "country": "example",
                           "iso_country": "AD",
-                          "url": "https://pricing.twilio.com/v2/Voice/Countries/AD"
+                          "url": "https://example.com"
                         }
                       ],
                       "meta": {
-                        "first_page_url": "https://pricing.twilio.com/v2/Voice/Countries?PageSize=50&Page=0",
-                        "key": "countries",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://pricing.twilio.com/v2/Voice/Countries?PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   },
@@ -1114,13 +1114,13 @@
                     "value": {
                       "countries": [],
                       "meta": {
-                        "first_page_url": "https://pricing.twilio.com/v2/Voice/Countries?PageSize=50&Page=0",
-                        "key": "countries",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://pricing.twilio.com/v2/Voice/Countries?PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   }
@@ -1133,21 +1133,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1159,7 +1159,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1217,17 +1217,17 @@
                 "examples": {
                   "fetch": {
                     "value": {
-                      "country": "United States",
+                      "country": "example",
                       "inbound_call_prices": [
                         {
                           "base_price": "0.0085",
                           "current_price": "0.0085",
-                          "number_type": "local"
+                          "number_type": "example"
                         },
                         {
                           "base_price": "0.022",
                           "current_price": "0.022",
-                          "number_type": "toll free"
+                          "number_type": "example"
                         }
                       ],
                       "iso_country": "US",
@@ -1238,7 +1238,7 @@
                           "destination_prefixes": [
                             "1907"
                           ],
-                          "friendly_name": "Programmable Outbound Minute - United States - Alaska",
+                          "friendly_name": "example",
                           "origination_prefixes": [
                             "ALL"
                           ]
@@ -1249,7 +1249,7 @@
                           "destination_prefixes": [
                             "1808"
                           ],
-                          "friendly_name": "Programmable Outbound Minute - United States - Hawaii",
+                          "friendly_name": "example",
                           "origination_prefixes": [
                             "ALL"
                           ]
@@ -1265,7 +1265,7 @@
                             "1877",
                             "1888"
                           ],
-                          "friendly_name": "Programmable Outbound Minute - United States & Canada - Toll Free",
+                          "friendly_name": "example",
                           "origination_prefixes": [
                             "ALL"
                           ]
@@ -1276,14 +1276,14 @@
                           "destination_prefixes": [
                             "1"
                           ],
-                          "friendly_name": "Programmable Outbound Minute - United States & Canada",
+                          "friendly_name": "example",
                           "origination_prefixes": [
                             "ALL"
                           ]
                         }
                       ],
                       "price_unit": "USD",
-                      "url": "https://pricing.twilio.com/v2/Voice/Countries/US"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -1295,21 +1295,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1321,7 +1321,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1379,7 +1379,7 @@
             },
             "examples": {
               "fetch": {
-                "value": "+18001234567"
+                "value": "+14155550100"
               }
             }
           }
@@ -1394,15 +1394,15 @@
                 "examples": {
                   "fetch": {
                     "value": {
-                      "country": "United States",
-                      "destination_number": "+18001234567",
+                      "country": "example",
+                      "destination_number": "+14155550100",
                       "inbound_call_price": {
                         "base_price": null,
                         "current_price": null,
                         "number_type": null
                       },
                       "iso_country": "US",
-                      "origination_number": "+987654321",
+                      "origination_number": "+14155550100",
                       "outbound_call_prices": [
                         {
                           "base_price": "0.013",
@@ -1413,7 +1413,7 @@
                         }
                       ],
                       "price_unit": "USD",
-                      "url": "https://pricing.twilio.com/v2/Voice/Numbers/+18001234567"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -1425,21 +1425,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1451,7 +1451,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },

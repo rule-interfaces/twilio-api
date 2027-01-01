@@ -166,7 +166,7 @@ extension TwilioTaskrouterContracts.API.V1.Workspaces.Events {
 }
 
 extension TwilioTaskrouterContracts.API.V1.Workspaces.Events.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var xRateLimitLimit: String?
         public var xRateLimitRemaining: String?
         public var xRateLimitConfig: String?
@@ -180,7 +180,7 @@ extension TwilioTaskrouterContracts.API.V1.Workspaces.Events.Reply {
 }
 
 extension TwilioTaskrouterContracts.API.V1.Workspaces.Events.Reply {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var xRateLimitLimit: String?
         public var xRateLimitRemaining: String?
         public var xRateLimitConfig: String?

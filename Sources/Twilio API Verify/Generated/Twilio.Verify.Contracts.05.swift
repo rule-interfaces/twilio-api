@@ -265,7 +265,7 @@ extension TwilioVerifyContracts.API.V2.Services.Entities.Factors {
 }
 
 extension TwilioVerifyContracts.API.V2.Services.Entities.Factors.Reply {
-    public struct UpdateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateHeaders: Hashable, HTTP.Header.Record {
         public var twilioVerifyFactorSignature: String?
 
         public init(twilioVerifyFactorSignature: String? = nil) {

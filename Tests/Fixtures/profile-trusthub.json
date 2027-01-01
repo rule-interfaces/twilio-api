@@ -1,4 +1,6 @@
 {
+  "description": "Tests/Fixtures/twilio_trusthub_v1.json",
+  "anonymized": true,
   "namespace": "Twilio.Trusthub",
   "outer": "Twilio",
   "module": "Twilio API Trusthub",

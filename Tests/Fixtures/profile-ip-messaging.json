@@ -1,4 +1,6 @@
 {
+  "description": "Tests/Fixtures/twilio_ip_messaging_v1.json",
+  "anonymized": true,
   "namespace": "Twilio.IP.Messaging",
   "outer": "Twilio",
   "module": "Twilio API IP Messaging",

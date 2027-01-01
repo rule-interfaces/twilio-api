@@ -362,7 +362,7 @@
             "pattern": "OR[0-9a-f]{32}",
             "type": "string",
             "format": "OrganizationSid",
-            "example": "OR33f4f3aa6fffe840d000f8ef22e883db",
+            "example": "ORaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
             "description": "Unique Twilio organization sid"
           },
           "friendlyName": {
@@ -511,7 +511,7 @@
             "pattern": "OR[0-9a-f]{32}",
             "type": "string",
             "format": "OrganizationSid",
-            "example": "OR33f4f3aa6fffe840d000f8ef22e883db",
+            "example": "ORaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
             "description": "Unique Twilio organization sid"
           },
           "name": {
@@ -569,7 +569,7 @@
           },
           "scope": {
             "type": "string",
-            "description": "The SID of the entity requested to join (OR\u2026, AC\u2026, etc)"
+            "description": "The SID of the entity requested to join (OR…, AC…, etc)"
           },
           "scopeType": {
             "type": "string",
@@ -621,7 +621,7 @@
             "pattern": "OR[0-9a-f]{32}",
             "type": "string",
             "format": "OrganizationSid",
-            "example": "OR33f4f3aa6fffe840d000f8ef22e883db",
+            "example": "ORaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
             "description": "Unique Twilio sid of the organization to request to join"
           },
           "roleSids": {
@@ -633,7 +633,7 @@
               "format": "IamRoleSid"
             },
             "example": [
-              "IX8b69703c2a65ec199f061b0ae2974511"
+              "IXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
             ]
           }
         }
@@ -661,7 +661,7 @@
           },
           "scope": {
             "type": "string",
-            "description": "The SID of the entity requested to join (OR\u2026, AC\u2026, etc)"
+            "description": "The SID of the entity requested to join (OR…, AC…, etc)"
           },
           "scopeType": {
             "type": "string",
@@ -719,7 +719,7 @@
             "type": "string",
             "pattern": "WX[0-9a-f]{32}",
             "format": "WorkflowExecutionSid",
-            "example": "WXe0c97ff86651669fefcd6cc4ecd96e9a",
+            "example": "WXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
             "description": "The SID of the workflow that will handle accepting the join request"
           }
         }
@@ -734,7 +734,7 @@
             },
             "description": "List of features enabled for the organization",
             "example": [
-              "sso"
+              "example"
             ]
           }
         }
@@ -766,14 +766,14 @@
             "type": "string",
             "pattern": "DN[0-9a-f]{32}",
             "format": "DomainVerificationSid",
-            "example": "DN33f4f3aa6fffe840d000f8ef22e883db"
+            "example": "DNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
           },
           "token": {
             "description": "Verification token for the domain",
             "type": "string",
             "minLength": 32,
             "maxLength": 32,
-            "example": "c1b92294dfe76c592d5d77c24456aad2"
+            "example": "example"
           }
         }
       },
@@ -785,7 +785,7 @@
             "type": "string",
             "pattern": "DN[0-9a-f]{32}",
             "format": "DomainVerificationSid",
-            "example": "DN33f4f3aa6fffe840d000f8ef22e883db"
+            "example": "DNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
           },
           "name": {
             "description": "Name of the domain",
@@ -797,7 +797,7 @@
             "type": "string",
             "minLength": 32,
             "maxLength": 32,
-            "example": "c1b92294dfe76c592d5d77c24456aad2"
+            "example": "example"
           },
           "status": {
             "description": "Status of the domain",
@@ -859,14 +859,14 @@
             "pattern": "OR[0-9a-f]{32}",
             "type": "string",
             "format": "OrganizationSid",
-            "example": "OR33f4f3aa6fffe840d000f8ef22e883db",
+            "example": "ORaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
             "description": "Unique Twilio organization sid"
           },
           "userSid": {
             "pattern": "US[0-9a-f]{32}",
             "type": "string",
             "format": "UserSid",
-            "example": "USb51dccce9ac8e67b938253c7bcaa4f45",
+            "example": "USaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
             "description": "Unique Twilio user sid"
           },
           "firstName": {
@@ -917,14 +917,14 @@
             "pattern": "OR[0-9a-f]{32}",
             "type": "string",
             "format": "OrganizationSid",
-            "example": "OR33f4f3aa6fffe840d000f8ef22e883db",
+            "example": "ORaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
             "description": "Unique Twilio organization sid"
           },
           "userSid": {
             "pattern": "US[0-9a-f]{32}",
             "type": "string",
             "format": "UserSid",
-            "example": "USb51dccce9ac8e67b938253c7bcaa4f45",
+            "example": "USaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
             "description": "Unique Twilio user sid"
           },
           "email": {
@@ -963,14 +963,14 @@
                   "type": "string",
                   "format": "IamRoleAssignmentSid",
                   "description": "Unique identifier for the role assignment",
-                  "example": "IY1234567890abcdef1234567890abcdef"
+                  "example": "IYaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                 },
                 "roleSid": {
                   "pattern": "IX[0-9a-f]{32}",
                   "type": "string",
                   "format": "IamRoleSid",
                   "description": "Unique identifier for the role",
-                  "example": "IX1234567890abcdef1234567890abcdef"
+                  "example": "IXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                 },
                 "roleName": {
                   "type": "string",
@@ -978,7 +978,7 @@
                 },
                 "scope": {
                   "type": "string",
-                  "description": "SID of the entity that the role is scoped to (AC\u2026, OR\u2026, etc)"
+                  "description": "SID of the entity that the role is scoped to (AC…, OR…, etc)"
                 },
                 "scopeType": {
                   "type": "string",
@@ -1010,14 +1010,14 @@
           "id": {
             "type": "string",
             "description": "Unique identifier for the import run",
-            "example": "123e4567-e89b-12d3-a456-426614174000"
+            "example": "example"
           },
           "organizationSid": {
             "type": "string",
             "pattern": "OR[0-9a-f]{32}",
             "description": "Unique Twilio organization sid",
             "format": "OrganizationSid",
-            "example": "OR33f4f3aa6fffe840d000f8ef22e883db"
+            "example": "ORaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
           },
           "status": {
             "type": "string",
@@ -1060,7 +1060,7 @@
             "pattern": "US[0-9a-f]{32}",
             "type": "string",
             "format": "UserSid",
-            "example": "USb51dccce9ac8e67b938253c7bcaa4f45",
+            "example": "USaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
             "description": "Unique Twilio user sid"
           },
           "imported": {
@@ -1080,7 +1080,7 @@
             "pattern": "US[0-9a-f]{32}",
             "type": "string",
             "format": "UserSid",
-            "example": "USb51dccce9ac8e67b938253c7bcaa4f45",
+            "example": "USaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
             "description": "Unique Twilio user sid"
           },
           "displayName": {
@@ -1141,7 +1141,7 @@
             "pattern": "US[0-9a-f]{32}",
             "type": "string",
             "format": "UserSid",
-            "example": "USb51dccce9ac8e67b938253c7bcaa4f45",
+            "example": "USaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
             "description": "Unique Twilio user sid"
           },
           "firstName": {
@@ -1175,7 +1175,7 @@
             "pattern": "OR[0-9a-f]{32}",
             "type": "string",
             "format": "OrganizationSid",
-            "example": "OR33f4f3aa6fffe840d000f8ef22e883db",
+            "example": "ORaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
             "description": "Unique Twilio organization sid"
           },
           "organizationFriendlyName": {
@@ -1220,7 +1220,7 @@
           "timeZone": {
             "type": "string",
             "description": "The user's timezone in IANA Time Zone Database format",
-            "example": "America/New_York"
+            "example": "example"
           }
         }
       },
@@ -1231,7 +1231,7 @@
             "pattern": "US[0-9a-f]{32}",
             "type": "string",
             "format": "UserSid",
-            "example": "USb51dccce9ac8e67b938253c7bcaa4f45",
+            "example": "USaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
             "description": "Unique Twilio user sid"
           },
           "firstName": {
@@ -1249,7 +1249,7 @@
           "timeZone": {
             "type": "string",
             "description": "The user's timezone in IANA Time Zone Database format",
-            "example": "America/New_York"
+            "example": "example"
           }
         }
       },
@@ -1272,7 +1272,7 @@
             "pattern": "NF[0-9a-f]{32}",
             "type": "string",
             "format": "IdentityNotificationSid",
-            "example": "NFbfd75767416fbd8418bedafce743700a",
+            "example": "NFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
             "description": "Unique Twilio notification sid"
           }
         }
@@ -1284,7 +1284,7 @@
             "pattern": "NF[0-9a-f]{32}",
             "type": "string",
             "format": "IdentityNotificationSid",
-            "example": "NFbfd75767416fbd8418bedafce743700a",
+            "example": "NFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
             "description": "Unique Twilio notification sid"
           },
           "code": {
@@ -1303,7 +1303,7 @@
             "pattern": "NF[0-9a-f]{32}",
             "type": "string",
             "format": "IdentityNotificationSid",
-            "example": "NFbfd75767416fbd8418bedafce743700a",
+            "example": "NFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
             "description": "Unique Twilio notification sid"
           }
         }
@@ -1313,7 +1313,7 @@
         "properties": {
           "phoneNumber": {
             "type": "string",
-            "description": "The user\u2019s phone number."
+            "description": "The user’s phone number."
           },
           "phoneVerified": {
             "type": "boolean",
@@ -1381,7 +1381,7 @@
           "sms",
           "totp"
         ],
-        "description": "The method used to challenge the user (e.g. \u201cSMS\u201d, \u201cTOTP\u201d)."
+        "description": "The method used to challenge the user (e.g. “SMS”, “TOTP”)."
       },
       "iam.v1.OneConsoleProvisioningStatus": {
         "type": "object",
@@ -1484,14 +1484,14 @@
             "pattern": "OR[0-9a-f]{32}",
             "type": "string",
             "format": "OrganizationSid",
-            "example": "OR33f4f3aa6fffe840d000f8ef22e883db",
+            "example": "ORaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
             "description": "Unique Twilio organization sid"
           },
           "userSid": {
             "pattern": "US[0-9a-f]{32}",
             "type": "string",
             "format": "UserSid",
-            "example": "USb51dccce9ac8e67b938253c7bcaa4f45",
+            "example": "USaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
             "description": "Unique Twilio user sid"
           },
           "firstName": {
@@ -1543,7 +1543,7 @@
             "items": {
               "type": "string",
               "format": "IamRoleSid",
-              "example": "IX00000000000000000000000000000000",
+              "example": "IXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
               "pattern": "^IX[0-9a-fA-F]{32}$"
             },
             "uniqueItems": true,
@@ -1582,16 +1582,16 @@
           "sid": {
             "type": "string",
             "format": "IamRoleSid",
-            "example": "IX1234567890abcdef1234567890abcdef",
+            "example": "IXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
             "pattern": "^IX[0-9a-fA-F]{32}$"
           },
           "name": {
             "type": "string",
-            "example": "Administrator"
+            "example": "example"
           },
           "description": {
             "type": "string",
-            "example": "Full access to the account."
+            "example": "example"
           }
         }
       },
@@ -1689,7 +1689,7 @@
               "properties": {
                 "scope": {
                   "type": "string",
-                  "description": "The SID of the entity that the role is scoped to (AC\u2026, OR\u2026, etc)"
+                  "description": "The SID of the entity that the role is scoped to (AC…, OR…, etc)"
                 },
                 "scopeType": {
                   "type": "string",
@@ -1727,7 +1727,7 @@
             "pattern": "US[0-9a-f]{32}",
             "type": "string",
             "format": "UserSid",
-            "example": "USb51dccce9ac8e67b938253c7bcaa4f45",
+            "example": "USaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
             "description": "The SID of the new owner to transfer the account to"
           }
         }
@@ -1739,7 +1739,7 @@
             "type": "string",
             "pattern": "WX[0-9a-f]{32}",
             "format": "WorkflowExecutionSid",
-            "example": "WXe0c97ff86651669fefcd6cc4ecd96e9a",
+            "example": "WXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
             "description": "The SID of the workflow that will handle the account ownership change"
           }
         }
@@ -1751,7 +1751,7 @@
             "pattern": "OR[0-9a-f]{32}",
             "type": "string",
             "format": "OrganizationSid",
-            "example": "OR33f4f3aa6fffe840d000f8ef22e883db",
+            "example": "ORaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
             "description": "Unique Twilio organization sid"
           }
         }
@@ -2529,14 +2529,14 @@
           "ownerId": {
             "type": "string",
             "description": "The owner of the account to be provisioned.",
-            "example": "USd41d8cd98f00b204e9800998ecf8427e",
+            "example": "USaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
             "pattern": "^US[0-9A-Fa-f]{32}$"
           },
           "friendlyName": {
             "maxLength": 64,
             "minLength": 0,
             "type": "string",
-            "example": "My first Twilio Account"
+            "example": "example"
           },
           "tags": {
             "type": "object",
@@ -2544,7 +2544,7 @@
               "type": "string"
             },
             "example": {
-              "custom-tag": "tag-value"
+              "custom-tag": "example"
             }
           }
         }
@@ -2566,7 +2566,7 @@
             "maxLength": 64,
             "minLength": 0,
             "type": "string",
-            "example": "My first Twilio Account"
+            "example": "example"
           },
           "tags": {
             "type": "object",
@@ -2574,7 +2574,7 @@
               "type": "string"
             },
             "example": {
-              "custom-tag": "tag-value"
+              "custom-tag": "example"
             }
           }
         }
@@ -2586,18 +2586,18 @@
             "type": "string",
             "description": "ID of the operation",
             "pattern": "^[0-9abcdefghjkmnpqrstvwxyz]{26}$",
-            "example": "01k1y98s21fp3ajns480x4gzbr"
+            "example": "example"
           },
           "parentId": {
             "type": "string",
             "description": "ID of the operation's parent operation, if applicable",
             "pattern": "^[0-9abcdefghjkmnpqrstvwxyz]{26}$",
-            "example": "01k1y98s21fp3ajns480x4gzbr"
+            "example": "example"
           },
           "type": {
             "type": "string",
             "description": "The type of the operation.",
-            "example": "ProvisionUnifiedAccount"
+            "example": "example"
           },
           "state": {
             "type": "string",
@@ -2638,7 +2638,7 @@
             "additionalProperties": {},
             "description": "A polymorphic input object. Fields vary depending on the operation.",
             "example": {
-              "resourceId": "abc123"
+              "resourceId": "example"
             }
           },
           "result": {
@@ -2646,7 +2646,7 @@
             "additionalProperties": {},
             "description": "A polymorphic result object. Fields vary depending on the operation.\nCommon fields include:\n  - `resourceId`: string\n",
             "example": {
-              "resourceId": "abc123"
+              "resourceId": "example"
             }
           },
           "error": {
@@ -2655,12 +2655,12 @@
               "reason": {
                 "type": "string",
                 "description": "The reason for the failure of the operation, if applicable.",
-                "example": "ACCOUNT_LIMIT_EXCEEDED"
+                "example": "example"
               },
               "message": {
                 "type": "string",
                 "description": "A human-readable error message describing the error, if applicable.",
-                "example": "The account limit has been exceeded."
+                "example": "example"
               }
             }
           }
@@ -2672,12 +2672,12 @@
           "operationId": {
             "type": "string",
             "description": "ID of the operation",
-            "example": "op-1234567890"
+            "example": "example"
           },
           "ownerId": {
             "type": "string",
             "description": "The owner of the account to be provisioned.",
-            "example": "USd41d8cd98f00b204e9800998ecf8427e",
+            "example": "USaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
             "pattern": "^US[0-9A-Fa-f]{32}$"
           },
           "status": {
@@ -2694,7 +2694,7 @@
           "accountId": {
             "type": "string",
             "description": "The ID of the provisioned account (only available when status is SUCCEEDED)",
-            "example": "AC1234567890"
+            "example": "example"
           },
           "error": {
             "type": "object",
@@ -2702,12 +2702,12 @@
               "reason": {
                 "type": "string",
                 "description": "The reason for the failure of the operation, if applicable.",
-                "example": "ACCOUNT_LIMIT_EXCEEDED"
+                "example": "example"
               },
               "message": {
                 "type": "string",
                 "description": "A human-readable error message describing the error, if applicable.",
-                "example": "The account limit has been exceeded."
+                "example": "example"
               }
             }
           }
@@ -2732,7 +2732,7 @@
             "type": "string",
             "pattern": "WX[0-9a-f]{32}",
             "format": "WorkflowExecutionSid",
-            "example": "WXe0c97ff86651669fefcd6cc4ecd96e9a",
+            "example": "WXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
             "description": "The SID of the workflow that will handle the account ownership change"
           }
         }
@@ -3300,7 +3300,7 @@
             "maxLength": 40,
             "pattern": "^iam_operation_[0-9a-hjkmnp-tv-z]{26}$",
             "description": "The unique identifier for this batch operation, also used as the public Job ID.",
-            "example": "iam_operation_00000000000000000000000000"
+            "example": "example"
           },
           "accountId": {
             "type": "string",
@@ -3328,7 +3328,7 @@
             "type": "string",
             "nullable": true,
             "description": "The email of the user who submitted the batch.",
-            "example": "someone@example.com"
+            "example": "user@example.com"
           },
           "totalCount": {
             "type": "integer",
@@ -3398,7 +3398,7 @@
             "maxLength": 40,
             "pattern": "^iam_operation_[0-9a-hjkmnp-tv-z]{26}$",
             "description": "The generated batch identifier, also used as the public Job ID.",
-            "example": "iam_operation_00000000000000000000000000"
+            "example": "example"
           }
         }
       },
@@ -3425,7 +3425,7 @@
             },
             "example": [
               "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-              "ACbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+              "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
             ]
           }
         }
@@ -3440,7 +3440,7 @@
           "downloadUrl": {
             "type": "string",
             "description": "A pre-signed, time-limited S3 URL for the CSV. The lifetime is short and server-configured; read `expiresAt` rather than assuming a fixed duration.",
-            "example": "https://com-twilio-iam-prod-us1-icp-subaccount-batches.s3.amazonaws.com/results/iam_operation_00000000000000000000000000.csv?X-Amz-Signature=..."
+            "example": "https://example.com"
           },
           "expiresAt": {
             "type": "string",
@@ -3476,12 +3476,12 @@
             "type": "string",
             "nullable": true,
             "description": "The name shown to a user being asked to authorize the Connect App.",
-            "example": "SmartScheduler"
+            "example": "example"
           },
           "companyName": {
             "type": "string",
             "description": "The name of the company that publishes the Connect App.",
-            "example": "SmartScheduler Inc"
+            "example": "example"
           },
           "description": {
             "type": "string",
@@ -3498,7 +3498,7 @@
             "type": "string",
             "format": "uri",
             "description": "Where the user is sent after allowing or denying authorization.",
-            "example": "https://example.com/callback"
+            "example": "https://example.com"
           },
           "deauthorizeCallbackUrl": {
             "type": "string",
@@ -3592,7 +3592,7 @@
               "list_key": {
                 "type": "string",
                 "description": "The response property holding the page content.",
-                "example": "content"
+                "example": "example"
               },
               "direct_token": {
                 "type": "boolean",
@@ -3614,7 +3614,7 @@
           "imageKey": {
             "type": "string",
             "description": "The key of the uploaded image. Pass it as imageKey when creating or updating the Connect App.",
-            "example": "images/temp/ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/9f1c2e7b4a6d48e3b05c7a1d2e3f4a5b-logo.png"
+            "example": "example"
           },
           "contentType": {
             "type": "string",
@@ -3738,7 +3738,7 @@
             "type": "string",
             "format": "uri",
             "description": "On ALLOW, the authorizeRedirectUrl with AccountSid (the Connect subaccount) and state added. On DENY, the authorizeRedirectUrl with error=unauthorized_client and state added.",
-            "example": "https://example.com/callback?AccountSid=ACbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb&state=abc123"
+            "example": "https://example.com"
           }
         }
       },
@@ -3749,12 +3749,12 @@
           "name": {
             "type": "string",
             "description": "The Connect App's friendly name.",
-            "example": "SmartScheduler"
+            "example": "example"
           },
           "company": {
             "type": "string",
             "description": "The company that owns the Connect App.",
-            "example": "SmartScheduler Inc"
+            "example": "example"
           },
           "description": {
             "type": "string",
@@ -3806,18 +3806,18 @@
             "pattern": "^AC[0-9a-fA-F]{32}$",
             "format": "AccountSid",
             "description": "The Connect subaccount created for this authorization, through which the app has access.",
-            "example": "ACbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+            "example": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
           },
           "friendlyName": {
             "type": "string",
             "nullable": true,
             "description": "The Connect App's name.",
-            "example": "SmartScheduler"
+            "example": "example"
           },
           "companyName": {
             "type": "string",
             "description": "The name of the company that publishes the Connect App.",
-            "example": "SmartScheduler Inc"
+            "example": "example"
           },
           "description": {
             "type": "string",
@@ -3895,7 +3895,7 @@
               "list_key": {
                 "type": "string",
                 "description": "The response property holding the page content.",
-                "example": "content"
+                "example": "example"
               },
               "direct_token": {
                 "type": "boolean",
@@ -4055,11 +4055,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://iam.twilio.com/v1/Keys?AccountSid=ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://iam.twilio.com/v1/Keys?AccountSid=ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "keys"
+                        "key": "example"
                       }
                     }
                   },
@@ -4068,33 +4068,33 @@
                       "keys": [
                         {
                           "sid": "SKaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "friendly_name": "foo",
+                          "friendly_name": "example",
                           "date_created": "Mon, 13 Jun 2016 22:50:08 +0000",
                           "date_updated": "Mon, 13 Jun 2016 22:50:08 +0000",
                           "flags": [
-                            "rest_api",
-                            "signing"
+                            "example",
+                            "example"
                           ]
                         },
                         {
-                          "sid": "SKaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab",
-                          "friendly_name": "bar",
+                          "sid": "SKaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "friendly_name": "example",
                           "date_created": "Mon, 13 Jun 2016 20:50:08 +0000",
                           "date_updated": "Mon, 13 Jun 2016 20:50:08 +0000",
                           "flags": [
-                            "rest_api",
-                            "signing"
+                            "example",
+                            "example"
                           ]
                         }
                       ],
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://iam.twilio.com/v1/Keys?AccountSid=ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://iam.twilio.com/v1/Keys?AccountSid=ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "keys"
+                        "key": "example"
                       }
                     }
                   }
@@ -4107,21 +4107,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -4133,7 +4133,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -4163,23 +4163,23 @@
                   "createStandardKey": {
                     "value": {
                       "sid": "SKaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "foo",
+                      "friendly_name": "example",
                       "date_created": "Mon, 13 Jun 2016 22:50:08 +0000",
                       "date_updated": "Mon, 13 Jun 2016 22:50:08 +0000",
-                      "secret": "foobar",
+                      "secret": "example",
                       "policy": null
                     }
                   },
                   "createRestrictedKey": {
                     "value": {
                       "sid": "SKaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "foo",
+                      "friendly_name": "example",
                       "date_created": "Mon, 13 Jun 2016 22:50:08 +0000",
                       "date_updated": "Mon, 13 Jun 2016 22:50:08 +0000",
-                      "secret": "foobar",
+                      "secret": "example",
                       "policy": {
                         "allow": [
-                          "/twilio/messaging/messages/read"
+                          "example"
                         ]
                       }
                     }
@@ -4193,21 +4193,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -4219,7 +4219,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -4265,16 +4265,16 @@
               "examples": {
                 "createStandardKey": {
                   "value": {
-                    "FriendlyName": "foo",
+                    "FriendlyName": "example",
                     "AccountSid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                   }
                 },
                 "createRestrictedKey": {
                   "value": {
-                    "FriendlyName": "foo",
+                    "FriendlyName": "example",
                     "AccountSid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                    "KeyType": "restricted",
-                    "Policy": "{\"allow\":[\"/twilio/messaging/messages/read\"]}"
+                    "KeyType": "example",
+                    "Policy": "example"
                   }
                 }
               }
@@ -4332,7 +4332,7 @@
                   "fetchStandardKey": {
                     "value": {
                       "sid": "SKaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "foo",
+                      "friendly_name": "example",
                       "date_created": "Mon, 13 Jun 2016 22:50:08 +0000",
                       "date_updated": "Mon, 13 Jun 2016 22:50:08 +0000",
                       "policy": null
@@ -4341,12 +4341,12 @@
                   "fetchRestrictedKey": {
                     "value": {
                       "sid": "SKaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "foo",
+                      "friendly_name": "example",
                       "date_created": "Mon, 13 Jun 2016 22:50:08 +0000",
                       "date_updated": "Mon, 13 Jun 2016 22:50:08 +0000",
                       "policy": {
                         "allow": [
-                          "/twilio/messaging/messages/read"
+                          "example"
                         ]
                       }
                     }
@@ -4360,21 +4360,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -4386,7 +4386,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -4430,7 +4430,7 @@
                   "updateStandardKey": {
                     "value": {
                       "sid": "SKaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "foo",
+                      "friendly_name": "example",
                       "date_created": "Mon, 13 Jun 2016 22:50:08 +0000",
                       "date_updated": "Mon, 13 Jun 2016 22:50:08 +0000",
                       "policy": null
@@ -4439,13 +4439,13 @@
                   "updateRestrictedKey": {
                     "value": {
                       "sid": "SKaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "foo",
+                      "friendly_name": "example",
                       "date_created": "Mon, 13 Jun 2016 22:50:08 +0000",
                       "date_updated": "Mon, 13 Jun 2016 22:50:08 +0000",
                       "policy": {
                         "allow": [
-                          "/twilio/messaging/messages/read",
-                          "/twilio/messaging/messages/update"
+                          "example",
+                          "example"
                         ]
                       }
                     }
@@ -4459,21 +4459,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -4485,7 +4485,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -4517,13 +4517,13 @@
               "examples": {
                 "updateStandardKey": {
                   "value": {
-                    "FriendlyName": "foo"
+                    "FriendlyName": "example"
                   }
                 },
                 "updateRestrictedKey": {
                   "value": {
-                    "FriendlyName": "foo",
-                    "Policy": "{\"allow\":[\"/twilio/messaging/messages/read\", \"/twilio/messaging/messages/update\"]}"
+                    "FriendlyName": "example",
+                    "Policy": "example"
                   }
                 }
               }
@@ -4678,11 +4678,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://iam.twilio.com/v1/Roles/IXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Permissions?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://iam.twilio.com/v1/Roles/IXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Permissions?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "permissions"
+                        "key": "example"
                       }
                     }
                   },
@@ -4691,21 +4691,21 @@
                       "permissions": [
                         {
                           "sid": "IZaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "namespace": "twilio",
-                          "product": "iam",
-                          "resource": "roles",
-                          "action": "read",
-                          "externalDescription": "Read access to IAM roles"
+                          "namespace": "example",
+                          "product": "example",
+                          "resource": "example",
+                          "action": "example",
+                          "externalDescription": "example"
                         }
                       ],
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://iam.twilio.com/v1/Roles/IXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Permissions?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://iam.twilio.com/v1/Roles/IXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Permissions?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "permissions"
+                        "key": "example"
                       }
                     }
                   }
@@ -4718,21 +4718,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -4744,7 +4744,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -4782,11 +4782,11 @@
                 "examples": {
                   "create": {
                     "value": {
-                      "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c",
-                      "refresh_token": "ghjbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c",
-                      "id_token": "eyJhbdGciOiIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c",
+                      "access_token": "example",
+                      "refresh_token": "example",
+                      "id_token": "example",
                       "expires_in": 1438315200000,
-                      "token_type": "bearer"
+                      "token_type": "example"
                     }
                   }
                 }
@@ -4843,14 +4843,14 @@
               "examples": {
                 "create": {
                   "value": {
-                    "client_id": "OQ7cda1a615f05a95634e643aaaf7081d7",
-                    "client_secret": "sUWblrQ4wx_aYkdAWjHXNvHinynkYOgBoiRyEQUeEntpgDEG47qnBFD98yoEzsTh",
-                    "grant_type": "client_credentials",
+                    "client_id": "OQaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                    "client_secret": "example",
+                    "grant_type": "example",
                     "redirect_uri": "",
                     "audience": "",
                     "code": "",
-                    "refresh_token": "refresh_token",
-                    "scope": "scope"
+                    "refresh_token": "example",
+                    "scope": "example"
                   }
                 }
               }

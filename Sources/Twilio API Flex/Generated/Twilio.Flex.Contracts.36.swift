@@ -40,7 +40,7 @@ extension TwilioFlexContracts.API.V2.WebChats {
 }
 
 extension TwilioFlexContracts.API.V2.WebChats.Request {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var uiVersion: String?
 
         public init(uiVersion: String? = nil) {

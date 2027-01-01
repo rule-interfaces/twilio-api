@@ -458,7 +458,7 @@
             "type": "string",
             "nullable": false,
             "description": "The key of the list property contains the actual data items.\nThis enables programmatic iteration over paginated results.\n",
-            "example": "items"
+            "example": "example"
           },
           "pageSize": {
             "type": "integer",
@@ -470,13 +470,13 @@
             "type": "string",
             "nullable": true,
             "description": "Token to fetch the previous page of results.\nOnly included if there is a previous page, otherwise omitted.\n",
-            "example": "eyJwYWdlIjowLCJxdWVyeSI6ImJvb2tzIn0="
+            "example": "example"
           },
           "nextToken": {
             "type": "string",
             "nullable": true,
             "description": "Token to fetch the next page of results.\nOnly included if there is a next page, otherwise omitted.\n",
-            "example": "eyJwYWdlIjoyLCJxdWVyeSI6ImJvb2tzIn0="
+            "example": "example"
           }
         }
       },
@@ -491,7 +491,7 @@
               "type": "string"
             },
             "example": [
-              "OperatorResult.Count"
+              "example"
             ]
           },
           "dimensions": {
@@ -501,8 +501,8 @@
               "type": "string"
             },
             "example": [
-              "DateCreated",
-              "OperatorResults"
+              "example",
+              "example"
             ]
           },
           "filters": {
@@ -553,7 +553,7 @@
                       },
                       "field": {
                         "type": "string",
-                        "example": "OperatorResult.Value"
+                        "example": "example"
                       },
                       "values": {
                         "type": "array",
@@ -561,8 +561,8 @@
                           "type": "string"
                         },
                         "example": [
-                          "positive",
-                          "negative"
+                          "example",
+                          "example"
                         ]
                       }
                     }
@@ -580,7 +580,7 @@
                 "field": {
                   "type": "string",
                   "description": "Dimension or measure to order by",
-                  "example": "OperatorResults.CreatedDate"
+                  "example": "example"
                 },
                 "direction": {
                   "type": "string",
@@ -604,7 +604,7 @@
         "properties": {
           "domain": {
             "type": "string",
-            "example": "Conversations",
+            "example": "example",
             "description": "The business domain to execute the query against"
           },
           "properties": {
@@ -614,7 +614,7 @@
               "timezone": {
                 "type": "string",
                 "description": "Optional IANA timezone identifier used to evaluate and group time-based fields. Defaults to `UTC`.",
-                "example": "America/Los_Angeles"
+                "example": "example"
               }
             }
           },
@@ -628,7 +628,7 @@
         "properties": {
           "domain": {
             "type": "string",
-            "example": "Insights",
+            "example": "example",
             "description": "Indicates the business domain the query was executed against"
           },
           "items": {
@@ -643,25 +643,25 @@
             },
             "example": [
               {
-                "Id": "conv1",
+                "Id": "example",
                 "Languages": [
-                  "en"
+                  "example"
                 ],
                 "Channels": [
-                  "voice"
+                  "example"
                 ],
-                "OperatorResult.Value": "positive"
+                "OperatorResult.Value": "example"
               },
               {
-                "Id": "conv2",
+                "Id": "example",
                 "Languages": [
-                  "en",
-                  "es"
+                  "example",
+                  "example"
                 ],
                 "Channels": [
-                  "chat"
+                  "example"
                 ],
-                "OperatorResult.Value": "negative"
+                "OperatorResult.Value": "example"
               }
             ]
           },
@@ -676,7 +676,7 @@
         "properties": {
           "domain": {
             "type": "string",
-            "example": "Insights",
+            "example": "example",
             "description": "The business domain name for which metadata is being provided"
           },
           "cubes": {
@@ -786,7 +786,7 @@
           "message": {
             "description": "A human readable error message",
             "type": "string",
-            "example": "Query execution timeout exceeded"
+            "example": "example"
           },
           "httpStatusCode": {
             "description": "HTTP status code that would have been returned for a synchronous failure",
@@ -798,7 +798,7 @@
             "description": "Additional context about the failure",
             "type": "string",
             "nullable": true,
-            "example": "Query exceeded the 120s execution limit."
+            "example": "example"
           }
         }
       },
@@ -817,7 +817,7 @@
             "type": "string",
             "format": "Proc_JobTtid",
             "description": "The unique identifier for the asynchronous query operation, in TTID format.",
-            "example": "proc_job_01h9d8r0vte3hz8tykdj329t7r"
+            "example": "example"
           },
           "status": {
             "$ref": "#/components/schemas/LongRunningOperationStatus"
@@ -826,7 +826,7 @@
             "type": "string",
             "format": "uri",
             "description": "The URI to poll for operation status.",
-            "example": "https://insights.twilio.com/v3/InsightsDomains/Conversations/QueryJobs/proc_job_01h9d8r0vte3hz8tykdj329t7r"
+            "example": "https://example.com"
           },
           "createdAt": {
             "type": "string",
@@ -850,7 +850,7 @@
             "type": "string",
             "format": "Proc_JobTtid",
             "description": "The unique identifier for the asynchronous query operation, in TTID format.",
-            "example": "proc_job_01h9d8r0vte3hz8tykdj329t7r"
+            "example": "example"
           },
           "status": {
             "$ref": "#/components/schemas/LongRunningOperationStatus"
@@ -858,7 +858,7 @@
           "statusUrl": {
             "type": "string",
             "format": "uri",
-            "example": "https://insights.twilio.com/v3/InsightsDomains/Conversations/QueryJobs/proc_job_01h9d8r0vte3hz8tykdj329t7r"
+            "example": "https://example.com"
           },
           "createdAt": {
             "type": "string",
@@ -886,20 +886,20 @@
             "format": "uri",
             "nullable": true,
             "description": "The URL to retrieve query results, present only when status is COMPLETED.\nSupports pagination via the pageSize and pageToken query parameters.\n",
-            "example": "https://insights.twilio.com/v3/InsightsDomains/Conversations/QueryJobs/proc_job_01h9d8r0vte3hz8tykdj329t7r/Results"
+            "example": "https://example.com"
           },
           "resultId": {
             "type": "string",
             "nullable": true,
             "description": "The identifier of the results resource, present only when status is COMPLETED.\nEqual to operationId, since results are keyed by the operation ID.\n",
-            "example": "proc_job_01h9d8r0vte3hz8tykdj329t7r"
+            "example": "example"
           },
           "resultRetentionPeriod": {
             "type": "string",
             "format": "duration",
             "nullable": true,
             "description": "The duration for how long results are retained, in ISO 8601 format.",
-            "example": "P7D"
+            "example": "example"
           }
         }
       },
@@ -948,18 +948,18 @@
             "type": "string",
             "description": "The ID of the Conversational Intelligence operator whose output\nsupplies this field's value. Must match\n`^intelligence_operator_[0-7][0-9a-z]{25}$`. Cannot be changed after\nregistration.\n",
             "pattern": "^intelligence_operator_[0-7][0-9a-z]{25}$",
-            "example": "intelligence_operator_01kcgy1ew0e9x8re6jq542zt8b"
+            "example": "example"
           },
           "operatorName": {
             "type": "string",
             "description": "Optional, display-only name of the operator. Stored as supplied and\nnot validated against the operator.\n",
-            "example": "Sentiment Analysis"
+            "example": "example"
           },
           "field": {
             "type": "string",
-            "description": "Path to the property in the operator's output schema that supplies\nthis field's value. Rules:\n- one or two segments separated by `.` \u2014 a top-level property\n  (`leadScore`) or one level of nesting (`scores.leadScore`);\n- each segment contains only letters, digits and `_`; array\n  indexing (such as `items[0]`) is not supported;\n- the path must exist in the output schema of the operator's\n  latest active version and resolve to a property of type `number`\n  or `integer`.\n",
+            "description": "Path to the property in the operator's output schema that supplies\nthis field's value. Rules:\n- one or two segments separated by `.` — a top-level property\n  (`leadScore`) or one level of nesting (`scores.leadScore`);\n- each segment contains only letters, digits and `_`; array\n  indexing (such as `items[0]`) is not supported;\n- the path must exist in the output schema of the operator's\n  latest active version and resolve to a property of type `number`\n  or `integer`.\n",
             "pattern": "^[A-Za-z0-9_]+(\\.[A-Za-z0-9_]+)?$",
-            "example": "leadScore"
+            "example": "example"
           }
         }
       },
@@ -995,13 +995,13 @@
             "type": "string",
             "description": "Name of the custom field, used to reference it in Insights queries.\nContains only letters, digits and `_`, and must not be empty.\nMust be unique within the account across every `sourceType`;\nregistering an existing name returns `409`. Cannot be changed after\nregistration.\n",
             "pattern": "^[A-Za-z0-9_]+$",
-            "example": "LeadScore"
+            "example": "example"
           },
           "description": {
             "type": "string",
-            "description": "Optional, free-text description of this custom field mapping, up to\n150 characters. Display-only \u2014 not part of any uniqueness check.\n",
+            "description": "Optional, free-text description of this custom field mapping, up to\n150 characters. Display-only — not part of any uniqueness check.\n",
             "maxLength": 150,
-            "example": "Lead quality score derived from sentiment analysis"
+            "example": "example"
           },
           "entityMetadata": {
             "$ref": "#/components/schemas/EntityMetadata"
@@ -1045,7 +1045,7 @@
             "type": "string",
             "description": "New path to the property in the operator's output schema. Follows the\nsame rules as `field` at registration: one or two `.`-separated\nsegments of letters, digits and `_`, resolving to a `number` or\n`integer` property on the operator's latest active version.\n",
             "pattern": "^[A-Za-z0-9_]+(\\.[A-Za-z0-9_]+)?$",
-            "example": "scores.leadScore"
+            "example": "example"
           }
         }
       },
@@ -1061,7 +1061,7 @@
           "id": {
             "type": "string",
             "description": "The unique identifier of the custom field mapping.",
-            "example": "convinsights_mapping_01m31967b7em08vh1pqgbam3mj"
+            "example": "example"
           },
           "category": {
             "$ref": "#/components/schemas/MappingCategory"
@@ -1069,13 +1069,13 @@
           "name": {
             "type": "string",
             "description": "Name of the custom field, unique within the account.",
-            "example": "LeadScore"
+            "example": "example"
           },
           "description": {
             "type": "string",
-            "description": "Optional, free-text description supplied at registration time.\nDisplay-only \u2014 not part of any uniqueness check.\n",
+            "description": "Optional, free-text description supplied at registration time.\nDisplay-only — not part of any uniqueness check.\n",
             "maxLength": 150,
-            "example": "Lead quality score derived from sentiment analysis"
+            "example": "example"
           },
           "entityMetadata": {
             "$ref": "#/components/schemas/EntityMetadata"
@@ -1156,12 +1156,12 @@
           "chatId": {
             "type": "string",
             "description": "The conversation's chat. Maps 1:1 to the AgentCore `runtimeSessionId`.",
-            "example": "chat_chat_01jz8k3m4n5p6q7r8s9t111111"
+            "example": "example"
           },
           "token": {
             "type": "string",
             "description": "Token the Chat SDK uses to subscribe to the chat's events. Scoped to this single `chatId`\nand **subscribe-only**. This is a credential. It must not be logged by any component on the path.\n",
-            "example": "eyJhbGciOiJIUzI1NiIsInR5cCI600000000..."
+            "example": "example"
           },
           "ttlSeconds": {
             "type": "integer",
@@ -1182,19 +1182,19 @@
           "chatId": {
             "type": "string",
             "description": "The conversation's chat. Maps 1:1 to the AgentCore `runtimeSessionId`.",
-            "example": "chat_chat_01jz8k3m4n5p6q7r8s9t111111"
+            "example": "example"
           },
           "title": {
             "type": "string",
             "nullable": true,
             "description": "The chat title, set from the first user message. Null for a chat with no messages.",
-            "example": "Which operators fired most on failed conversations"
+            "example": "example"
           },
           "lastMessagePreview": {
             "type": "string",
             "nullable": true,
             "description": "A short preview of the most recent message. Null for a chat with no messages.",
-            "example": "Escalation and Sentiment fired most often\u2026"
+            "example": "example"
           },
           "lastMessageAt": {
             "type": "string",
@@ -1235,14 +1235,14 @@
             "minLength": 1,
             "maxLength": 10000,
             "description": "The user's message. It is also the agent's prompt.",
-            "example": "How many calls did we get yesterday?"
+            "example": "example"
           },
           "runId": {
             "type": "string",
             "minLength": 1,
             "maxLength": 128,
             "description": "Client-generated id of this run.",
-            "example": "run-1"
+            "example": "example"
           }
         }
       },
@@ -1257,16 +1257,16 @@
         "properties": {
           "chatId": {
             "type": "string",
-            "example": "chat_chat_01jz8k3m4n5p6q7r8s9t0v1w2x"
+            "example": "example"
           },
           "runId": {
             "type": "string",
-            "example": "run-1"
+            "example": "example"
           },
           "messageId": {
             "type": "string",
             "description": "The message that was posted to the chat.",
-            "example": "chat_message_01jz8k3m4n5p6q7r8s9t0v1w2x"
+            "example": "example"
           },
           "acceptedAt": {
             "type": "string",
@@ -1505,7 +1505,7 @@
             "required": true,
             "schema": {
               "type": "string",
-              "example": "eyJwYWdlIjoyLCJxdWVyeSI6ImJvb2tzIn0="
+              "example": "example"
             }
           }
         ],
@@ -1898,7 +1898,7 @@
             "schema": {
               "type": "string",
               "format": "uuid",
-              "example": "01890a5d-aa0f-7c80-b8e6-0242ac140004"
+              "example": "example"
             }
           }
         ],
@@ -1921,7 +1921,7 @@
                 "schema": {
                   "type": "string",
                   "format": "uri",
-                  "example": "https://insights.twilio.com/v3/InsightsDomains/Conversations/QueryJobs/proc_job_01h9d8r0vte3hz8tykdj329t7r"
+                  "example": "https://example.com"
                 }
               },
               "Retry-After": {
@@ -1938,9 +1938,9 @@
                   "$ref": "#/components/schemas/QueryJobSubmitResponse"
                 },
                 "example": {
-                  "operationId": "proc_job_01h9d8r0vte3hz8tykdj329t7r",
+                  "operationId": "example",
                   "status": "PENDING",
-                  "statusUrl": "https://insights.twilio.com/v3/InsightsDomains/Conversations/QueryJobs/proc_job_01h9d8r0vte3hz8tykdj329t7r",
+                  "statusUrl": "https://example.com",
                   "createdAt": "2026-05-25T14:30:00Z"
                 }
               }
@@ -2203,15 +2203,15 @@
                 "example": {
                   "items": [
                     {
-                      "operationId": "proc_job_01h9d8r0vte3hz8tykdj329t7r",
+                      "operationId": "example",
                       "status": "RUNNING",
                       "createdAt": "2026-05-25T14:30:00Z",
-                      "statusUrl": "https://insights.twilio.com/v3/InsightsDomains/Conversations/QueryJobs/proc_job_01h9d8r0vte3hz8tykdj329t7r",
-                      "resultId": "proc_job_01h9d8r0vte3hz8tykdj329t7r"
+                      "statusUrl": "https://example.com",
+                      "resultId": "example"
                     }
                   ],
                   "meta": {
-                    "key": "items",
+                    "key": "example",
                     "pageSize": 1
                   }
                 }
@@ -2406,7 +2406,7 @@
             "schema": {
               "type": "string",
               "format": "Proc_JobTtid",
-              "example": "proc_job_01h9d8r0vte3hz8tykdj329t7r"
+              "example": "example"
             }
           }
         ],
@@ -2429,38 +2429,38 @@
                 },
                 "examples": {
                   "running": {
-                    "summary": "Operation still running",
+                    "summary": "example",
                     "value": {
-                      "operationId": "proc_job_01h9d8r0vte3hz8tykdj329t7r",
+                      "operationId": "example",
                       "status": "RUNNING",
                       "createdAt": "2026-05-25T14:30:00Z",
-                      "statusUrl": "https://insights.twilio.com/v3/InsightsDomains/Conversations/QueryJobs/proc_job_01h9d8r0vte3hz8tykdj329t7r"
+                      "statusUrl": "https://example.com"
                     }
                   },
                   "completed": {
-                    "summary": "Operation completed",
+                    "summary": "example",
                     "value": {
-                      "operationId": "proc_job_01h9d8r0vte3hz8tykdj329t7r",
+                      "operationId": "example",
                       "status": "COMPLETED",
                       "createdAt": "2026-05-25T14:30:00Z",
                       "completedAt": "2026-05-25T14:32:17Z",
-                      "statusUrl": "https://insights.twilio.com/v3/InsightsDomains/Conversations/QueryJobs/proc_job_01h9d8r0vte3hz8tykdj329t7r",
-                      "resultRetentionPeriod": "P7D"
+                      "statusUrl": "https://example.com",
+                      "resultRetentionPeriod": "example"
                     }
                   },
                   "failed": {
-                    "summary": "Operation failed",
+                    "summary": "example",
                     "value": {
-                      "operationId": "proc_job_01h9d8r0vte3hz8tykdj329t7r",
+                      "operationId": "example",
                       "status": "FAILED",
                       "createdAt": "2026-05-25T14:30:00Z",
                       "completedAt": "2026-05-25T14:30:12Z",
-                      "statusUrl": "https://insights.twilio.com/v3/InsightsDomains/Conversations/QueryJobs/proc_job_01h9d8r0vte3hz8tykdj329t7r",
+                      "statusUrl": "https://example.com",
                       "error": {
                         "code": 50001,
-                        "message": "Query execution timeout exceeded",
+                        "message": "example",
                         "httpStatusCode": 504,
-                        "detail": "Query exceeded the 120s execution limit for this account."
+                        "detail": "example"
                       }
                     }
                   }
@@ -2649,13 +2649,13 @@
             "schema": {
               "type": "string",
               "format": "Proc_JobTtid",
-              "example": "proc_job_01h9d8r0vte3hz8tykdj329t7r"
+              "example": "example"
             }
           }
         ],
         "responses": {
           "200": {
-            "description": "Cancellation request processed \u2014 returns the operation's current status",
+            "description": "Cancellation request processed — returns the operation's current status",
             "headers": {
               "Retry-After": {
                 "description": "Seconds before the client should poll for confirmation.",
@@ -2671,10 +2671,10 @@
                   "$ref": "#/components/schemas/QueryJobStatusResponse"
                 },
                 "example": {
-                  "operationId": "proc_job_01h9d8r0vte3hz8tykdj329t7r",
+                  "operationId": "example",
                   "status": "RUNNING",
                   "createdAt": "2026-05-25T14:30:00Z",
-                  "statusUrl": "https://insights.twilio.com/v3/InsightsDomains/Conversations/QueryJobs/proc_job_01h9d8r0vte3hz8tykdj329t7r"
+                  "statusUrl": "https://example.com"
                 }
               }
             }
@@ -2720,7 +2720,7 @@
                 },
                 "example": {
                   "code": 40900,
-                  "message": "Operation is already in terminal state CANCELLED",
+                  "message": "example",
                   "httpStatusCode": 409
                 }
               }
@@ -2914,7 +2914,7 @@
             "schema": {
               "type": "string",
               "format": "Proc_JobTtid",
-              "example": "proc_job_01h9d8r0vte3hz8tykdj329t7r"
+              "example": "example"
             }
           },
           {
@@ -2948,34 +2948,34 @@
                   "$ref": "#/components/schemas/InsightsQueryResponse"
                 },
                 "example": {
-                  "domain": "Conversations",
+                  "domain": "example",
                   "items": [
                     {
-                      "Id": "conv1",
+                      "Id": "example",
                       "Languages": [
-                        "en"
+                        "example"
                       ],
                       "Channels": [
-                        "voice"
+                        "example"
                       ],
-                      "OperatorResult.Value": "positive"
+                      "OperatorResult.Value": "example"
                     },
                     {
-                      "Id": "conv2",
+                      "Id": "example",
                       "Languages": [
-                        "en",
-                        "es"
+                        "example",
+                        "example"
                       ],
                       "Channels": [
-                        "chat"
+                        "example"
                       ],
-                      "OperatorResult.Value": "negative"
+                      "OperatorResult.Value": "example"
                     }
                   ],
                   "meta": {
-                    "key": "items",
+                    "key": "example",
                     "pageSize": 2,
-                    "nextToken": "eyJwYWdlIjoyLCJxdWVyeSI6ImJvb2tzIn0="
+                    "nextToken": "example"
                   }
                 }
               }
@@ -3169,17 +3169,17 @@
               },
               "examples": {
                 "measure_from_intelligence_operator": {
-                  "summary": "Register a custom measure sourced from an Intelligence operator",
+                  "summary": "example",
                   "value": {
                     "category": "MEASURE",
-                    "name": "LeadScore",
-                    "description": "Lead quality score derived from sentiment analysis",
+                    "name": "example",
+                    "description": "example",
                     "entityMetadata": {
                       "sourceType": "INTELLIGENCE_OPERATOR",
                       "intelligenceOperator": {
-                        "operatorId": "intelligence_operator_01kcgy1ew0e9x8re6jq542zt8b",
-                        "operatorName": "Sentiment Analysis",
-                        "field": "leadScore"
+                        "operatorId": "example",
+                        "operatorName": "example",
+                        "field": "example"
                       }
                     }
                   }
@@ -3196,7 +3196,7 @@
                 "description": "ETag of the new mapping; supply it as `If-Match` on `PATCH`.",
                 "schema": {
                   "type": "string",
-                  "example": "\"2026-08-13T14:30:00Z\""
+                  "example": "example"
                 }
               }
             },
@@ -3249,7 +3249,7 @@
                 },
                 "example": {
                   "code": 20050,
-                  "message": "The 'field' value 'leadScore' does not resolve on the latest active version of operator 'intelligence_operator_01kcgy1ew0e9x8re6jq542zt8b'.",
+                  "message": "example",
                   "httpStatusCode": 400,
                   "userError": true
                 }
@@ -3339,7 +3339,7 @@
                 },
                 "example": {
                   "code": 20051,
-                  "message": "The account has reached its custom mapping capacity for category 'MEASURE'.",
+                  "message": "example",
                   "httpStatusCode": 403,
                   "userError": true
                 }
@@ -3387,13 +3387,13 @@
                 },
                 "example": {
                   "code": 20052,
-                  "message": "A custom field mapping named 'LeadScore' already exists for this account.",
+                  "message": "example",
                   "httpStatusCode": 409,
                   "userError": true,
                   "params": {
                     "category": "MEASURE",
-                    "name": "LeadScore",
-                    "id": "convinsights_mapping_01m31967b7em08vh1pqgbam3mj"
+                    "name": "example",
+                    "id": "example"
                   }
                 }
               }
@@ -3565,7 +3565,7 @@
                 },
                 "example": {
                   "code": 20503,
-                  "message": "The service is temporarily unavailable. Please retry after a short delay.",
+                  "message": "example",
                   "httpStatusCode": 503,
                   "userError": false
                 }
@@ -3891,7 +3891,7 @@
             "description": "The unique identifier of the custom field mapping, as returned in `id` when the mapping was created.",
             "schema": {
               "type": "string",
-              "example": "convinsights_mapping_01m31967b7em08vh1pqgbam3mj"
+              "example": "example"
             }
           }
         ],
@@ -3903,7 +3903,7 @@
                 "description": "Current ETag of the mapping; supply it as `If-Match` on `PATCH`.",
                 "schema": {
                   "type": "string",
-                  "example": "\"2026-08-13T14:30:00Z\""
+                  "example": "example"
                 }
               }
             },
@@ -4179,7 +4179,7 @@
             "description": "The unique identifier of the custom field mapping, as returned in `id` when the mapping was created.",
             "schema": {
               "type": "string",
-              "example": "convinsights_mapping_01m31967b7em08vh1pqgbam3mj"
+              "example": "example"
             }
           },
           {
@@ -4189,7 +4189,7 @@
             "description": "ETag of the custom field mapping, as returned in the `ETag` response header.\nWhen supplied, the update is applied only if the mapping has not changed\nsince that ETag was issued; otherwise `412` is returned.\n",
             "schema": {
               "type": "string",
-              "example": "\"2026-08-13T14:30:00Z\""
+              "example": "example"
             }
           }
         ],
@@ -4202,12 +4202,12 @@
               },
               "examples": {
                 "update_intelligence_operator_field": {
-                  "summary": "Point a custom measure at a different operator output field",
+                  "summary": "example",
                   "value": {
                     "entityMetadata": {
                       "sourceType": "INTELLIGENCE_OPERATOR",
                       "intelligenceOperator": {
-                        "field": "scores.leadScore"
+                        "field": "example"
                       }
                     }
                   }
@@ -4224,7 +4224,7 @@
                 "description": "Current ETag of the mapping; supply it as `If-Match` on the next update.",
                 "schema": {
                   "type": "string",
-                  "example": "\"2026-09-30T10:00:00Z\""
+                  "example": "example"
                 }
               }
             },
@@ -4279,7 +4279,7 @@
                   "field_not_resolvable": {
                     "value": {
                       "code": 20050,
-                      "message": "The 'field' value 'scores.leadScore' does not resolve on the latest active version of operator 'intelligence_operator_01kcgy1ew0e9x8re6jq542zt8b'.",
+                      "message": "example",
                       "httpStatusCode": 400,
                       "userError": true
                     }
@@ -4287,23 +4287,23 @@
                   "field_not_updatable": {
                     "value": {
                       "code": 20053,
-                      "message": "The property 'name' cannot be updated.",
+                      "message": "example",
                       "httpStatusCode": 400,
                       "userError": true,
                       "params": {
-                        "field": "name"
+                        "field": "example"
                       }
                     }
                   },
                   "source_type_mismatch": {
                     "value": {
                       "code": 20054,
-                      "message": "The 'sourceType' does not match the mapping's current source type.",
+                      "message": "example",
                       "httpStatusCode": 400,
                       "userError": true,
                       "params": {
                         "expected": "INTELLIGENCE_OPERATOR",
-                        "actual": "OTHER_SOURCE"
+                        "actual": "example"
                       }
                     }
                   }
@@ -4478,7 +4478,7 @@
                 },
                 "example": {
                   "code": 20409,
-                  "message": "The custom field mapping was modified concurrently. Please retry.",
+                  "message": "example",
                   "httpStatusCode": 409,
                   "userError": true
                 }
@@ -4526,7 +4526,7 @@
                 },
                 "example": {
                   "code": 20412,
-                  "message": "The custom field mapping has changed since the supplied ETag was issued.",
+                  "message": "example",
                   "httpStatusCode": 412,
                   "userError": true
                 }
@@ -4699,7 +4699,7 @@
                 },
                 "example": {
                   "code": 20503,
-                  "message": "The service is temporarily unavailable. Please retry after a short delay.",
+                  "message": "example",
                   "httpStatusCode": 503,
                   "userError": false
                 }
@@ -4722,7 +4722,7 @@
       ],
       "get": {
         "summary": "Get custom field mapping capacity for an account",
-        "description": "Returns the account's custom measure slot capacity \u2014 slots consumed and\nremaining. Only the `measure` category is supported for now.\n",
+        "description": "Returns the account's custom measure slot capacity — slots consumed and\nremaining. Only the `measure` category is supported for now.\n",
         "tags": [
           "TwilioInsightsConfig"
         ],

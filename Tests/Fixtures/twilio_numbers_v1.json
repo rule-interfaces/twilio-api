@@ -39,7 +39,7 @@
             "type": "array",
             "items": {},
             "nullable": true,
-            "description": "The result set that contains the eligibility check response for each requested number, each result has at least the following attributes:  phone_number: The requested phone number ,hosting_account_sid: The account sid where the phone number will be hosted, country: Phone number\u2019s country, eligibility_status: Indicates the eligibility status of the PN (Eligible/Ineligible), eligibility_sub_status: Indicates the sub status of the eligibility , ineligibility_reason: Reason for number's ineligibility (if applicable), next_step: Suggested next step in the hosting process based on the eligibility status."
+            "description": "The result set that contains the eligibility check response for each requested number, each result has at least the following attributes:  phone_number: The requested phone number ,hosting_account_sid: The account sid where the phone number will be hosted, country: Phone number’s country, eligibility_status: Indicates the eligibility status of the PN (Eligible/Ineligible), eligibility_sub_status: Indicates the sub status of the eligibility , ineligibility_reason: Reason for number's ineligibility (if applicable), next_step: Suggested next step in the hosting process based on the eligibility status."
           },
           "friendly_name": {
             "type": "string",
@@ -116,7 +116,7 @@
             "type": "array",
             "items": {},
             "nullable": true,
-            "description": "The result set that contains the eligibility check response for the requested number, each result has at least the following attributes:  phone_number: The requested phone number ,hosting_account_sid: The account sid where the phone number will be hosted, date_last_checked: Datetime (ISO 8601) when the PN was last checked for eligibility, country: Phone number\u2019s country, eligibility_status: Indicates the eligibility status of the PN (Eligible/Ineligible), eligibility_sub_status: Indicates the sub status of the eligibility , ineligibility_reason: Reason for number's ineligibility (if applicable), next_step: Suggested next step in the hosting process based on the eligibility status."
+            "description": "The result set that contains the eligibility check response for the requested number, each result has at least the following attributes:  phone_number: The requested phone number ,hosting_account_sid: The account sid where the phone number will be hosted, date_last_checked: Datetime (ISO 8601) when the PN was last checked for eligibility, country: Phone number’s country, eligibility_status: Indicates the eligibility status of the PN (Eligible/Ineligible), eligibility_sub_status: Indicates the sub status of the eligibility , ineligibility_reason: Reason for number's ineligibility (if applicable), next_step: Suggested next step in the hosting process based on the eligibility status."
           }
         }
       },
@@ -202,17 +202,17 @@
             "type": "string",
             "format": "date",
             "nullable": true,
-            "description": "Target date to port the number. We cannot guarantee that this date will be honored by the other carriers, please work with Ops to get a confirmation of the firm order commitment (FOC) date. Expected format is ISO Local Date, example: \u20182011-12-03`. This date must be at least 7 days in the future for US ports and 10 days in the future for Japanese ports. If a start and end range is provided, the date will be converted to its UTC equivalent with the ranges as reference and stored in UTC. We can't guarantee the exact date and time, as this depends on the losing carrier."
+            "description": "Target date to port the number. We cannot guarantee that this date will be honored by the other carriers, please work with Ops to get a confirmation of the firm order commitment (FOC) date. Expected format is ISO Local Date, example: ‘2011-12-03`. This date must be at least 7 days in the future for US ports and 10 days in the future for Japanese ports. If a start and end range is provided, the date will be converted to its UTC equivalent with the ranges as reference and stored in UTC. We can't guarantee the exact date and time, as this depends on the losing carrier."
           },
           "target_port_in_time_range_start": {
             "type": "string",
             "nullable": true,
-            "description": "The earliest time that the port should occur on the target port in date. Expected format is ISO Offset Time, example: \u201810:15:00-08:00'. We can't guarantee the exact date and time, as this depends on the losing carrier. The time will be stored and returned as UTC standard timezone."
+            "description": "The earliest time that the port should occur on the target port in date. Expected format is ISO Offset Time, example: ‘10:15:00-08:00'. We can't guarantee the exact date and time, as this depends on the losing carrier. The time will be stored and returned as UTC standard timezone."
           },
           "target_port_in_time_range_end": {
             "type": "string",
             "nullable": true,
-            "description": "The latest time that the port should occur on the target port in date. Expected format is ISO Offset Time, example: \u201810:15:00-08:00'. We can't guarantee the exact date and time, as this depends on the losing carrier. The time will be stored and returned as UTC standard timezone."
+            "description": "The latest time that the port should occur on the target port in date. Expected format is ISO Offset Time, example: ‘10:15:00-08:00'. We can't guarantee the exact date and time, as this depends on the losing carrier. The time will be stored and returned as UTC standard timezone."
           },
           "port_in_request_status": {
             "type": "string",
@@ -227,7 +227,7 @@
           "losing_carrier_information": {
             "nullable": true,
             "$ref": "#/components/schemas/numbers.v1.porting_losing_carrier_information",
-            "description": "Details regarding the customer\u2019s information with the losing carrier. These values will be used to generate the letter of authorization and should match the losing carrier\u2019s data as closely as possible to ensure the port is accepted."
+            "description": "Details regarding the customer’s information with the losing carrier. These values will be used to generate the letter of authorization and should match the losing carrier’s data as closely as possible to ensure the port is accepted."
           },
           "phone_numbers": {
             "type": "array",
@@ -509,7 +509,7 @@
             "type": "string",
             "format": "phone-number",
             "nullable": true,
-            "description": "The phone number which portability is to be checked. Phone numbers are in E.164 format (e.g. +16175551212).",
+            "description": "The phone number which portability is to be checked. Phone numbers are in E.164 format (e.g. +14155550100).",
             "x-twilio": {
               "pii": {
                 "handling": "standard",
@@ -523,7 +523,7 @@
             "maxLength": 34,
             "pattern": "^AC[0-9a-fA-F]{32}$",
             "nullable": true,
-            "description": "Account Sid that the phone number belongs to in Twilio. This is only returned for phone numbers that already exist in Twilio\u2019s inventory and belong to your account or sub account."
+            "description": "Account Sid that the phone number belongs to in Twilio. This is only returned for phone numbers that already exist in Twilio’s inventory and belong to your account or sub account."
           },
           "portable": {
             "type": "boolean",
@@ -698,12 +698,12 @@
           "email_subject": {
             "type": "string",
             "nullable": true,
-            "description": "Subject of the email that the end client will receive ex: \u201cTwilio Hosting Request\u201d, maximum length of 255 characters."
+            "description": "Subject of the email that the end client will receive ex: “Twilio Hosting Request”, maximum length of 255 characters."
           },
           "email_message": {
             "type": "string",
             "nullable": true,
-            "description": "Content of the email that the end client will receive ex: \u201cThis is a Hosting request from Twilio, please check the document and sign it\u201d, maximum length of 5,000 characters."
+            "description": "Content of the email that the end client will receive ex: “This is a Hosting request from Twilio, please check the document and sign it”, maximum length of 5,000 characters."
           },
           "url_redirection": {
             "type": "string",
@@ -826,17 +826,17 @@
             "type": "string",
             "format": "date",
             "nullable": true,
-            "description": "Target date to port the number. We cannot guarantee that this date will be honored by the other carriers, please work with Ops to get a confirmation of the firm order commitment (FOC) date. Expected format is ISO Local Date, example: \u20182011-12-03`. This date must be at least 7 days in the future for US ports and 10 days in the future for Japanese ports. We can't guarantee the exact date and time, as this depends on the losing carrier"
+            "description": "Target date to port the number. We cannot guarantee that this date will be honored by the other carriers, please work with Ops to get a confirmation of the firm order commitment (FOC) date. Expected format is ISO Local Date, example: ‘2011-12-03`. This date must be at least 7 days in the future for US ports and 10 days in the future for Japanese ports. We can't guarantee the exact date and time, as this depends on the losing carrier"
           },
           "target_port_in_time_range_start": {
             "type": "string",
             "nullable": true,
-            "description": "The earliest time that the port should occur on the target port in date. Expected format is ISO Offset Time, example: \u201810:15:00-08:00'. We can't guarantee the exact date and time, as this depends on the losing carrier"
+            "description": "The earliest time that the port should occur on the target port in date. Expected format is ISO Offset Time, example: ‘10:15:00-08:00'. We can't guarantee the exact date and time, as this depends on the losing carrier"
           },
           "target_port_in_time_range_end": {
             "type": "string",
             "nullable": true,
-            "description": "The latest time that the port should occur on the target port in date. Expected format is ISO Offset Time, example: \u201810:15:00-08:00'. We can't guarantee the exact date and time, as this depends on the losing carrier"
+            "description": "The latest time that the port should occur on the target port in date. Expected format is ISO Offset Time, example: ‘10:15:00-08:00'. We can't guarantee the exact date and time, as this depends on the losing carrier"
           },
           "bundle_sid": {
             "type": "string",
@@ -883,7 +883,7 @@
           },
           "address": {
             "$ref": "#/components/schemas/numbers.v1.porting_address",
-            "description": "The customer\u2019s billing address with the losing carrier. It must match the address they have registered with the losing carrier."
+            "description": "The customer’s billing address with the losing carrier. It must match the address they have registered with the losing carrier."
           },
           "authorized_representative": {
             "type": "string",
@@ -939,7 +939,7 @@
           },
           "state": {
             "type": "string",
-            "description": "The state name, ex: CA or California. Note this should match the losing carrier\u2019s information exactly. So if they spell out the entire state\u2019s name instead of abbreviating it, please do so."
+            "description": "The state name, ex: CA or California. Note this should match the losing carrier’s information exactly. So if they spell out the entire state’s name instead of abbreviating it, please do so."
           },
           "zip": {
             "type": "string",
@@ -1228,7 +1228,7 @@
             "maxLength": 34,
             "pattern": "^AC[0-9a-fA-F]{32}$",
             "nullable": false,
-            "description": "Account Sid that the phone number belongs to in Twilio. This is only returned for phone numbers that already exist in Twilio\u2019s inventory and belong to your account or sub account."
+            "description": "Account Sid that the phone number belongs to in Twilio. This is only returned for phone numbers that already exist in Twilio’s inventory and belong to your account or sub account."
           },
           "phoneNumberSid": {
             "type": "string",
@@ -1320,7 +1320,7 @@
             "maxLength": 34,
             "pattern": "^AC[0-9a-fA-F]{32}$",
             "nullable": false,
-            "description": "Account Sid that the phone number belongs to in Twilio. This is only returned for phone numbers that already exist in Twilio\u2019s inventory and belong to your account or sub account."
+            "description": "Account Sid that the phone number belongs to in Twilio. This is only returned for phone numbers that already exist in Twilio’s inventory and belong to your account or sub account."
           },
           "phoneNumberSid": {
             "type": "string",
@@ -1837,13 +1837,13 @@
                 "examples": {
                   "create": {
                     "value": {
-                      "friendly_name": "Test",
-                      "status": "QUEUED",
+                      "friendly_name": "example",
+                      "status": "example",
                       "date_created": "2023-05-03T03:12:30Z",
                       "date_completed": null,
                       "request_id": "ECaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "results": [],
-                      "url": "https://numbers.twilio.com/v1/HostedNumber/Eligibility/Bulk/ECaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -1855,21 +1855,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1881,7 +1881,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1949,29 +1949,29 @@
                 "examples": {
                   "fetch": {
                     "value": {
-                      "friendly_name": "Foo",
-                      "status": "SUCCESSFUL",
+                      "friendly_name": "example",
+                      "status": "example",
                       "date_created": "2023-04-24T14:47:04Z",
                       "date_completed": "2023-04-24T14:47:06Z",
                       "results": [
                         {
-                          "phone_number": "+14155550123",
+                          "phone_number": "+14155550100",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "eligibility_status": "INELIGIBLE",
-                          "eligibility_sub_status": "ALREADY_IN_TWILIO",
-                          "ineligibility_reason": "ALREADY_IN_TWILIO_BUT_NOT_IN_USE",
-                          "next_step": "CONTACT_SUPPORT_INELIGIBLE_INVENTORY_STATUS",
+                          "eligibility_status": "example",
+                          "eligibility_sub_status": "example",
+                          "ineligibility_reason": "example",
+                          "next_step": "example",
                           "voice_provider": null,
                           "messaging_provider": null,
-                          "phone_number_type": "TOLL_FREE",
+                          "phone_number_type": "example",
                           "hosting_order_sid": null,
                           "hosting_order_status": null,
                           "iso_country_code": "US",
-                          "inventory_status": "in-testing",
+                          "inventory_status": "example",
                           "inventory_account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                         }
                       ],
-                      "url": "https://numbers.twilio.com/v1/HostedNumber/Eligibility/Bulk/ECaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "request_id": "ECaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                     }
                   }
@@ -1984,21 +1984,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2010,7 +2010,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2055,28 +2055,28 @@
                     "value": {
                       "results": [
                         {
-                          "phone_number": "+14155550123",
+                          "phone_number": "+14155550100",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "eligibility_status": "INELIGIBLE",
-                          "eligibility_sub_status": "ALREADY_IN_TWILIO",
-                          "ineligibility_reason": "ALREADY_IN_TWILIO_BUT_NOT_IN_USE",
-                          "next_step": "CONTACT_SUPPORT_INELIGIBLE_INVENTORY_STATUS",
+                          "eligibility_status": "example",
+                          "eligibility_sub_status": "example",
+                          "ineligibility_reason": "example",
+                          "next_step": "example",
                           "voice_provider": null,
                           "messaging_provider": null,
-                          "phone_number_type": "TOLL_FREE",
+                          "phone_number_type": "example",
                           "hosting_order_sid": null,
                           "hosting_order_status": null,
                           "iso_country_code": "US",
-                          "inventory_status": "in-testing",
+                          "inventory_status": "example",
                           "inventory_account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                         },
                         {
-                          "phone_number": "4565433456",
+                          "phone_number": "(415) 555-0100",
                           "account_sid": null,
-                          "eligibility_status": "INELIGIBLE",
-                          "eligibility_sub_status": "NUMBER_FORMAT_INELIGIBLE",
-                          "ineligibility_reason": "NUMBER_FORMAT_INELIGIBLE",
-                          "next_step": "EDIT_INELIGIBLE_NUMBER",
+                          "eligibility_status": "example",
+                          "eligibility_sub_status": "example",
+                          "ineligibility_reason": "example",
+                          "next_step": "example",
                           "voice_provider": null,
                           "messaging_provider": null,
                           "phone_number_type": null,
@@ -2098,21 +2098,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2124,7 +2124,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2183,39 +2183,39 @@
                       "port_in_request_sid": "KWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "notification_emails": [
-                        "user@domain.com"
+                        "user@example.com"
                       ],
                       "target_port_in_date": "2023-09-10",
-                      "target_port_in_time_range_start": "10:00:00+01:00",
-                      "target_port_in_time_range_end": "20:00:00+01:00",
+                      "target_port_in_time_range_start": "example",
+                      "target_port_in_time_range_end": "example",
                       "support_ticket_id": 123456,
-                      "port_in_request_status": "pending",
+                      "port_in_request_status": "example",
                       "order_cancellation_reason": null,
                       "date_created": "2023-09-10T06:52:21Z",
                       "losing_carrier_information": {
                         "customer_type": "Business",
-                        "customer_name": "Customer name for carrier",
-                        "authorized_representative": "John Smith",
-                        "authorized_representative_email": "signer@domain.com",
+                        "customer_name": "example",
+                        "authorized_representative": "example",
+                        "authorized_representative_email": "user@example.com",
                         "account_number": "123456",
-                        "account_telephone_number": "+133232323",
+                        "account_telephone_number": "+14155550100",
                         "address_sid": "ADaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                         "address": {
-                          "street": "Your Street",
-                          "street_2": "Other Street or null",
-                          "city": "City",
-                          "state": "State",
+                          "street": "example",
+                          "street_2": "example",
+                          "city": "example",
+                          "state": "example",
                           "zip": "000000",
                           "country": "US"
                         }
                       },
                       "phone_numbers": [
                         {
-                          "phone_number": "+16175551212",
+                          "phone_number": "+14155550100",
                           "portable": true,
-                          "not_portability_reason": "string",
+                          "not_portability_reason": "example",
                           "port_in_phone_number_sid": "PUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "port_in_phone_number_status": "In Review",
+                          "port_in_phone_number_status": "example",
                           "not_portability_reason_code": 0,
                           "external_porting_vendor_phone_number_id": null
                         }
@@ -2227,7 +2227,7 @@
                         "RDaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                       ],
                       "signature_request_url": null,
-                      "url": "https://numbers.twilio.com/v1/Porting/PortIn/KWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -2239,21 +2239,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2265,7 +2265,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2367,54 +2367,54 @@
                   "fetch": {
                     "value": {
                       "port_in_request_sid": "KWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "url": "https://numbers.twilio.com/v1/Porting/PortIn/KWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "bundle_sid": null,
                       "portability_advance_carrier": null,
                       "auto_cancel_approval_numbers": null,
                       "notification_emails": [
-                        "user@domain.com"
+                        "user@example.com"
                       ],
                       "target_port_in_date": "2023-09-10",
-                      "target_port_in_time_range_start": "10:00:00+01:00",
-                      "target_port_in_time_range_end": "20:00:00+01:00",
-                      "port_in_request_status": "pending",
+                      "target_port_in_time_range_start": "example",
+                      "target_port_in_time_range_end": "example",
+                      "port_in_request_status": "example",
                       "support_ticket_id": 123456,
                       "order_cancellation_reason": null,
                       "date_created": "2023-09-10T06:52:21Z",
                       "losing_carrier_information": {
                         "customer_type": "Business",
-                        "customer_name": "Customer name for carrier",
-                        "authorized_representative": "John Smith",
-                        "authorized_representative_email": "signer@domain.com",
+                        "customer_name": "example",
+                        "authorized_representative": "example",
+                        "authorized_representative_email": "user@example.com",
                         "account_number": "123456",
-                        "account_telephone_number": "+133232323",
+                        "account_telephone_number": "+14155550100",
                         "address_sid": "ADaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                        "authorized_representative_katakana": "\u30b8\u30e7\u30f3 \u30b9\u30df\u30b9",
+                        "authorized_representative_katakana": "example",
                         "building": null,
                         "katakana_name": null,
                         "sub_municipality": null,
                         "address": {
-                          "street": "Your Street",
-                          "street_2": "Other Street or null",
-                          "city": "City",
-                          "state": "State",
+                          "street": "example",
+                          "street_2": "example",
+                          "city": "example",
+                          "state": "example",
                           "zip": "000000",
                           "country": "US"
                         }
                       },
                       "phone_numbers": [
                         {
-                          "phone_number": "+16175551212",
+                          "phone_number": "+14155550100",
                           "number_type": "LOCAL",
                           "rejection_reason": null,
                           "rejection_reason_code": null,
                           "status_last_time_updated_timestamp": "2025-01-01T00:52:21Z",
                           "portable": true,
-                          "not_portability_reason": "string",
+                          "not_portability_reason": "example",
                           "not_portability_reason_code": 0,
                           "port_in_phone_number_sid": "PUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "port_in_phone_number_status": "In Review",
+                          "port_in_phone_number_status": "example",
                           "port_date": "2023-09-17T00:00:00Z",
                           "external_porting_vendor_phone_number_id": null
                         }
@@ -2434,21 +2434,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2460,7 +2460,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2504,7 +2504,7 @@
             },
             "examples": {
               "readEmpty": {
-                "value": "KWbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+                "value": "KWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
               }
             }
           },
@@ -2536,7 +2536,7 @@
             },
             "examples": {
               "readEmpty": {
-                "value": "KW123abc12345678901234567890abcd"
+                "value": "example"
               }
             }
           },
@@ -2550,7 +2550,7 @@
             },
             "examples": {
               "readEmpty": {
-                "value": "Completed"
+                "value": "example"
               }
             }
           },
@@ -2608,7 +2608,7 @@
                       "port_in_requests": [
                         {
                           "port_in_request_sid": "KWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "port_in_request_status": "Completed",
+                          "port_in_request_status": "example",
                           "status_last_updated_timestamp": "2025-04-30",
                           "phone_numbers_requested": 1,
                           "phone_numbers_ported": 0,
@@ -2616,7 +2616,7 @@
                         }
                       ],
                       "meta": {
-                        "next_token": "KWbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+                        "next_token": "example",
                         "previous_token": null
                       }
                     }
@@ -2639,21 +2639,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2665,7 +2665,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2788,9 +2788,9 @@
                       "country": "US",
                       "missing_required_fields": false,
                       "last_updated": "2024-03-12T06:52:21Z",
-                      "phone_number": "+14155550127",
+                      "phone_number": "+14155550100",
                       "portable": true,
-                      "not_portability_reason": "ALREADY_IN_TWILIO_DIFFERENT_OWNER",
+                      "not_portability_reason": "example",
                       "not_portability_reason_code": 22132,
                       "port_in_phone_number_status": "in_review",
                       "phone_number_sid": "PUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
@@ -2798,7 +2798,7 @@
                       "rejection_reason": null,
                       "rejection_reason_code": null,
                       "port_date": "2024-05-17T00:00:00Z",
-                      "url": "https://numbers.twilio.com/v1/Porting/PortIn/KWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/PhoneNumber/PUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -2810,21 +2810,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2836,7 +2836,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2898,7 +2898,7 @@
             },
             "examples": {
               "fetch": {
-                "value": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa02"
+                "value": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
               }
             }
           },
@@ -2914,7 +2914,7 @@
             },
             "examples": {
               "fetch": {
-                "value": "ADaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa02"
+                "value": "ADaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
               }
             }
           }
@@ -2929,15 +2929,15 @@
                 "examples": {
                   "fetch": {
                     "value": {
-                      "phone_number": "+18001234567",
-                      "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa01",
+                      "phone_number": "+14155550100",
+                      "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "portable": false,
                       "pin_and_account_number_required": false,
-                      "not_portable_reason": "MANUAL_PORTING_AVAILABLE",
+                      "not_portable_reason": "example",
                       "not_portable_reason_code": 22133,
                       "number_type": "TOLL-FREE",
                       "country": "US",
-                      "url": "https://numbers.twilio.com/v1/Porting/Portability/PhoneNumber/+18001234567"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -2949,21 +2949,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2975,7 +2975,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3017,23 +3017,23 @@
                 "examples": {
                   "create": {
                     "value": {
-                      "port_in_target_url": "https://www.example.com/port-in",
-                      "port_out_target_url": "https://www.example.com/port-out",
+                      "port_in_target_url": "https://example.com",
+                      "port_out_target_url": "https://example.com",
                       "notifications_of": [
-                        "PortInWaitingForSignature",
-                        "PortInInProgress",
-                        "PortInCompleted",
-                        "PortInActionRequired",
-                        "PortInCanceled",
-                        "PortInExpired",
-                        "PortInPhoneNumberWaitingForSignature",
-                        "PortInPhoneNumberSubmitted",
-                        "PortInPhoneNumberPending",
-                        "PortInPhoneNumberCompleted",
-                        "PortInPhoneNumberRejected",
-                        "PortOutPhoneNumberCompleted"
+                        "example",
+                        "example",
+                        "example",
+                        "example",
+                        "example",
+                        "example",
+                        "example",
+                        "example",
+                        "example",
+                        "example",
+                        "example",
+                        "example"
                       ],
-                      "url": "https://numbers.twilio.com/v1/Porting/Configuration/Webhook"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -3045,21 +3045,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3071,7 +3071,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3115,25 +3115,25 @@
                 "examples": {
                   "fetch": {
                     "value": {
-                      "port_in_target_url": "https://www.example.com/port-in",
-                      "port_out_target_url": "https://www.example.com/port-out",
+                      "port_in_target_url": "https://example.com",
+                      "port_out_target_url": "https://example.com",
                       "notifications_of": [
-                        "PortInWaitingForSignature",
-                        "PortInInProgress",
-                        "PortInCompleted",
-                        "PortInActionRequired",
-                        "PortInCanceled",
-                        "PortInExpired",
-                        "PortInPhoneNumberWaitingForSignature",
-                        "PortInPhoneNumberSubmitted",
-                        "PortInPhoneNumberPending",
-                        "PortInPhoneNumberCompleted",
-                        "PortInPhoneNumberRejected",
-                        "PortOutPhoneNumberCompleted"
+                        "example",
+                        "example",
+                        "example",
+                        "example",
+                        "example",
+                        "example",
+                        "example",
+                        "example",
+                        "example",
+                        "example",
+                        "example",
+                        "example"
                       ],
                       "port_in_target_date_created": "2024-05-14T13:49:04Z",
                       "port_out_target_date_created": "2024-05-14T13:49:07Z",
-                      "url": "https://numbers.twilio.com/v1/Porting/Configuration/Webhook"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -3145,21 +3145,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3171,7 +3171,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3261,14 +3261,14 @@
                 "examples": {
                   "create": {
                     "value": {
-                      "logo_sid": "RD00000000000000000000000000000000",
-                      "friendly_name": "Configuration",
-                      "product": "Porting",
+                      "logo_sid": "RDaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "friendly_name": "example",
+                      "product": "example",
                       "country": "US",
-                      "email_subject": "Twilio Porting Request",
-                      "email_message": "This is a signature request from Twilio, please check the document and sign it",
-                      "url_redirection": "https://www.twilio.com/redirect-url",
-                      "url": "https://numbers.twilio.com/v1/SigningRequest/Configuration"
+                      "email_subject": "example",
+                      "email_message": "example",
+                      "url_redirection": "https://example.com",
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -3280,21 +3280,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3306,7 +3306,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3360,7 +3360,7 @@
             },
             "examples": {
               "readWithQueryParams": {
-                "value": "Porting"
+                "value": "example"
               }
             }
           },
@@ -3447,23 +3447,23 @@
                       "configurations": [
                         {
                           "logo_sid": "RDaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "friendly_name": "Hosting CL",
-                          "product": "Hosting",
+                          "friendly_name": "example",
+                          "product": "example",
                           "country": "CL",
-                          "email_subject": "Email Subject",
-                          "email_message": "Email Message",
-                          "url_redirection": "https://www.twilio.com/redirect-url",
-                          "url": "https://numbers.twilio.com/v1/SigningRequest/Configuration"
+                          "email_subject": "example",
+                          "email_message": "example",
+                          "url_redirection": "https://example.com",
+                          "url": "https://example.com"
                         }
                       ],
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://numbers.twilio.com/v1/SigningRequest/Configuration?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://numbers.twilio.com/v1/SigningRequest/Configuration?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "configurations"
+                        "key": "example"
                       }
                     }
                   },
@@ -3472,23 +3472,23 @@
                       "configurations": [
                         {
                           "logo_sid": "RDaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "friendly_name": "friendly name",
-                          "product": "Porting",
+                          "friendly_name": "example",
+                          "product": "example",
                           "country": "MX",
-                          "email_subject": "Email Subject",
-                          "email_message": "Email Message",
-                          "url_redirection": "https://my-redirection-url.com/redirect",
-                          "url": "https://numbers.twilio.com/v1/SigningRequest/Configuration"
+                          "email_subject": "example",
+                          "email_message": "example",
+                          "url_redirection": "https://example.com",
+                          "url": "https://example.com"
                         }
                       ],
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://numbers.twilio.com/v1/SigningRequest/Configuration?Product=Porting&Country=MX&PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://numbers.twilio.com/v1/SigningRequest/Configuration?Product=Porting&Country=MX&PageSize=50&Page=0&PageToken=PTtestPageToken",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "configurations"
+                        "key": "example"
                       }
                     }
                   }
@@ -3501,21 +3501,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3527,7 +3527,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3586,28 +3586,28 @@
                       "id": "BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "regulationId": "RNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "regulationVersion": 1,
-                      "friendlyName": "AU Registration - MyBrand",
-                      "status": "DRAFT",
-                      "statusNotificationEmail": "registrations@example.com",
-                      "statusCallbackUrl": "https://example.com/webhooks/sender-id-status",
+                      "friendlyName": "example",
+                      "status": "example",
+                      "statusNotificationEmail": "user@example.com",
+                      "statusCallbackUrl": "https://example.com",
                       "comments": null,
                       "embeddedSession": {
-                        "sessionId": "inq_aJK3bb5ti4Cj1PvQz7ZLTXXX",
-                        "sessionToken": "eyJhbGciOiJIUzI1NiJ9..."
+                        "sessionId": "example",
+                        "sessionToken": "example"
                       },
                       "data": {
                         "alphanumericSender": {
-                          "senderId": "MyBrand",
-                          "proofOfSenderId": "Company Extract"
+                          "senderId": "example",
+                          "proofOfSenderId": "example"
                         },
                         "business": {
                           "businessIdentity": "ISV",
                           "isSubassigned": "NO",
                           "headquartersCountry": "AU",
-                          "businessName": "Acme Corp Pty Ltd"
+                          "businessName": "example"
                         },
                         "useCase": {
-                          "category": "TRANSACTIONAL"
+                          "category": "example"
                         }
                       },
                       "dateCreated": "2026-02-17T10:00:00Z",
@@ -3623,21 +3623,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3649,7 +3649,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3779,8 +3779,8 @@
                   "create": {
                     "value": {
                       "id": "BUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "sessionId": "inq_aJK3bb5ti4Cj1PvQz7ZLTXXX",
-                      "sessionToken": "eyJhbGciOiJIUzI1NiJ9..."
+                      "sessionId": "example",
+                      "sessionToken": "example"
                     }
                   }
                 }
@@ -3792,21 +3792,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3818,7 +3818,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },

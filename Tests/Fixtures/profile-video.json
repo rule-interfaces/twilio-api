@@ -1,4 +1,6 @@
 {
+  "description": "Tests/Fixtures/twilio_video_v1.json",
+  "anonymized": true,
   "namespace": "Twilio.Video",
   "outer": "Twilio",
   "module": "Twilio API Video",

@@ -272,7 +272,7 @@ extension TwilioVerifyContracts.API.V2.Services.Entities.Challenges.Reply {
 }
 
 extension TwilioVerifyContracts.API.V2.Services.Entities.Challenges.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var twilioVerifySignatureFields: String?
 
         public init(twilioVerifySignatureFields: String? = nil) {
@@ -282,7 +282,7 @@ extension TwilioVerifyContracts.API.V2.Services.Entities.Challenges.Reply {
 }
 
 extension TwilioVerifyContracts.API.V2.Services.Entities.Challenges.Reply {
-    public struct UpdateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateHeaders: Hashable, HTTP.Header.Record {
         public var twilioVerifyChallengeSignature: String?
 
         public init(twilioVerifyChallengeSignature: String? = nil) {

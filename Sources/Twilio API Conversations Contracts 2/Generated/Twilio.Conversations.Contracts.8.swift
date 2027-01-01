@@ -198,13 +198,13 @@ extension TwilioConversationsContracts2.V2.Conversations.Request {
         public var name: String?
         public var status: TwilioConversationsContracts2.V2.Conversations.Request.Patch.Status?
         public var configuration: TwilioConversationsContracts2.V2.Conversations.Request.Patch.Configuration?
-        public var metadata: [String: String]?
+        public var metadata: [String: String?]?
 
         public init(
             name: String? = nil,
             status: TwilioConversationsContracts2.V2.Conversations.Request.Patch.Status? = nil,
             configuration: TwilioConversationsContracts2.V2.Conversations.Request.Patch.Configuration? = nil,
-            metadata: [String: String]? = nil
+            metadata: [String: String?]? = nil
         ) {
             self.name = name
             self.status = status
@@ -215,7 +215,7 @@ extension TwilioConversationsContracts2.V2.Conversations.Request {
 }
 
 extension TwilioConversationsContracts2.V2.Conversations.Request {
-    public struct DeleteHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct DeleteHeaders: Hashable, HTTP.Header.Record {
         public var idempotencyKey: String?
 
         public init(idempotencyKey: String? = nil) {
@@ -434,7 +434,7 @@ extension TwilioConversationsContracts2.V2.Conversations.Reply {
 }
 
 extension TwilioConversationsContracts2.V2.Conversations.Reply {
-    public struct DeleteHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct DeleteHeaders: Hashable, HTTP.Header.Record {
         public var operationId: String?
         public var retryAfter: Int64?
         public var location: Coder::Coder.Text<IETF.RFC.`3986`.URI>?

@@ -176,7 +176,7 @@ extension TwilioTaskrouterContracts.API.V1.Workspaces.Tasks.Reservations.Request
 }
 
 extension TwilioTaskrouterContracts.API.V1.Workspaces.Tasks.Reservations.Request {
-    public struct UpdateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateHeaders: Hashable, HTTP.Header.Record {
         public var ifMatch: String?
 
         public init(ifMatch: String? = nil) {
@@ -417,7 +417,7 @@ extension TwilioTaskrouterContracts.API.V1.Workspaces.Tasks.Reservations {
 }
 
 extension TwilioTaskrouterContracts.API.V1.Workspaces.Tasks.Reservations.Reply {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var eTag: String?
         public var xRateLimitLimit: String?
         public var xRateLimitRemaining: String?
@@ -446,7 +446,7 @@ extension TwilioTaskrouterContracts.API.V1.Workspaces.Tasks.Reservations.Reply {
 }
 
 extension TwilioTaskrouterContracts.API.V1.Workspaces.Tasks.Reservations.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var etag: String?
         public var xRateLimitLimit: String?
         public var xRateLimitRemaining: String?
@@ -462,7 +462,7 @@ extension TwilioTaskrouterContracts.API.V1.Workspaces.Tasks.Reservations.Reply {
 }
 
 extension TwilioTaskrouterContracts.API.V1.Workspaces.Tasks.Reservations.Reply {
-    public struct UpdateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateHeaders: Hashable, HTTP.Header.Record {
         public var eTag: String?
         public var xRateLimitLimit: String?
         public var xRateLimitRemaining: String?

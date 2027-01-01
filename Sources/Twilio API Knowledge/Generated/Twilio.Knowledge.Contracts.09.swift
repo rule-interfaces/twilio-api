@@ -51,7 +51,7 @@ extension TwilioKnowledgeContracts.API.V2.ControlPlane.Operations {
 }
 
 extension TwilioKnowledgeContracts.API.V2.ControlPlane.Operations.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var operationId: String?
         public var retryAfter: Int64?
 

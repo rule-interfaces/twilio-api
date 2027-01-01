@@ -991,14 +991,14 @@
                   "post": {
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "report_id": "voiceinsights_report_01jmzm99cte5rrbbhv8bctd4av",
+                      "report_id": "example",
                       "status": "created",
                       "request_meta": {
                         "start_datetime": "2024-11-01T00:00:00Z",
                         "end_datetime": "2024-11-07T00:00:00Z",
                         "filters": []
                       },
-                      "url": "https://insights.twilio.com/v2/Voice/Reports/voiceinsights_report_01jmzm99cte5rrbbhv8bctd4av"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -1010,21 +1010,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1036,7 +1036,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1094,7 +1094,7 @@
                   "fetch": {
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "report_id": "voiceinsights_report_01jmzm99cte5rrbbhv8bctd4av",
+                      "report_id": "example",
                       "status": "completed",
                       "request_meta": {
                         "start_datetime": "2024-11-01T00:00:00Z",
@@ -1165,19 +1165,19 @@
                                 "country": "US",
                                 "carriers": [
                                   {
-                                    "carrier": "att",
+                                    "carrier": "example",
                                     "total_calls": 1000,
                                     "blocked_calls": 3,
                                     "blocked_calls_percentage": 0.3
                                   },
                                   {
-                                    "carrier": "tmobile",
+                                    "carrier": "example",
                                     "total_calls": 1000,
                                     "blocked_calls": 0,
                                     "blocked_calls_percentage": 0.0
                                   },
                                   {
-                                    "carrier": "verizon",
+                                    "carrier": "example",
                                     "total_calls": 1000,
                                     "blocked_calls": 4,
                                     "blocked_calls_percentage": 0.4
@@ -1196,7 +1196,7 @@
                               "engagement_rate": 60.0,
                               "by_use_case": [
                                 {
-                                  "use_case": "Marketing",
+                                  "use_case": "example",
                                   "enabled_phonenumbers": 50,
                                   "total_calls": 200,
                                   "answer_rate": 85.0,
@@ -1204,7 +1204,7 @@
                                   "engagement_rate": 70.0
                                 },
                                 {
-                                  "use_case": "Customer Support",
+                                  "use_case": "example",
                                   "enabled_phonenumbers": 30,
                                   "total_calls": 150,
                                   "answer_rate": 78.0,
@@ -1218,14 +1218,14 @@
                               "enabled_percentage": 1.47,
                               "calls_per_bundle": [
                                 {
-                                  "bundle_sid": "BUxxxxxxxxxxxxxxxxxxxx",
+                                  "bundle_sid": "example",
                                   "enabled_phonenumbers": 3,
                                   "total_calls": 100,
                                   "answer_rate": 85.0,
                                   "human_answer_rate": 80.0
                                 },
                                 {
-                                  "bundle_sid": "BUyyyyyyyyyyyyyyyyyyyy",
+                                  "bundle_sid": "example",
                                   "enabled_phonenumbers": 2,
                                   "total_calls": 150,
                                   "answer_rate": 78.0,
@@ -1258,7 +1258,7 @@
                           "answered_by_machine_percentage": 28.01
                         }
                       },
-                      "url": "https://insights.twilio.com/v2/Voice/Reports/voiceinsights_report_01jmzm99cte5rrbbhv8bctd4av"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -1270,21 +1270,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1296,7 +1296,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1354,14 +1354,14 @@
                   "post": {
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "report_id": "voiceinsights_report_01jmzm99cte5rrbbhv8bctd4av",
+                      "report_id": "example",
                       "status": "created",
                       "request_meta": {
                         "start_datetime": "2024-11-01T00:00:00Z",
                         "end_datetime": "2024-11-07T00:00:00Z",
                         "filters": []
                       },
-                      "url": "https://insights.twilio.com/v2/Voice/Reports/PhoneNumbers/Inbound/voiceinsights_report_01jmzm99cte5rrbbhv8bctd4av"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -1373,21 +1373,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1399,7 +1399,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1527,11 +1527,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://insights.twilio.com/v2/Voice/Reports/PhoneNumbers/Inbound/voiceinsights_report_01jmzm99cte5rrbbhv8bctd4av?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://insights.twilio.com/v2/Voice/Reports/PhoneNumbers/Inbound/voiceinsights_report_01jmzm99cte5rrbbhv8bctd4av?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "reports"
+                        "key": "example"
                       },
                       "reports": []
                     }
@@ -1541,15 +1541,15 @@
                       "meta": {
                         "page": 0,
                         "page_size": 1,
-                        "first_page_url": "https://insights.twilio.com/v2/Voice/Reports/PhoneNumbers/Inbound/voiceinsights_report_01jmzm99cte5rrbbhv8bctd4av?PageSize=1&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://insights.twilio.com/v2/Voice/Reports/PhoneNumbers/Inbound/voiceinsights_report_01jmzm99cte5rrbbhv8bctd4av?PageSize=1&Page=0",
-                        "next_page_url": "https://insights.twilio.com/v2/Voice/Reports/PhoneNumbers/Inbound/voiceinsights_report_01jmzm99cte5rrbbhv8bctd4av?PageSize=1&PageToken=PTeyJwYWdlT2Zmc2V0IjoxfQ==&Page=1",
-                        "key": "reports"
+                        "url": "https://example.com",
+                        "next_page_url": "https://example.com",
+                        "key": "example"
                       },
                       "reports": [
                         {
-                          "handle": "+11111111111",
+                          "handle": "+14155550100",
                           "total_calls": 1234,
                           "call_answer_score": 83.4,
                           "call_state_percentage": {
@@ -1569,15 +1569,15 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://insights.twilio.com/v2/Voice/Reports/PhoneNumbers/Inbound/voiceinsights_report_01jmzm99cte5rrbbhv8bctd4av?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://insights.twilio.com/v2/Voice/Reports/PhoneNumbers/Inbound/voiceinsights_report_01jmzm99cte5rrbbhv8bctd4av?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "reports"
+                        "key": "example"
                       },
                       "reports": [
                         {
-                          "handle": "+10123456789",
+                          "handle": "+14155550100",
                           "total_calls": 1234,
                           "call_answer_score": 83.4,
                           "call_state_percentage": {
@@ -1601,21 +1601,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1627,7 +1627,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1685,14 +1685,14 @@
                   "post": {
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "report_id": "voiceinsights_report_01jmzm99cte5rrbbhv8bctd4av",
+                      "report_id": "example",
                       "status": "created",
                       "request_meta": {
                         "start_datetime": "2024-11-01T00:00:00Z",
                         "end_datetime": "2024-11-07T00:00:00Z",
                         "filters": []
                       },
-                      "url": "https://insights.twilio.com/v2/Voice/Reports/PhoneNumbers/Outbound/voiceinsights_report_01jmzm99cte5rrbbhv8bctd4av"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -1704,21 +1704,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1730,7 +1730,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1858,11 +1858,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://insights.twilio.com/v2/Voice/Reports/PhoneNumbers/Outbound/voiceinsights_report_01jmzm99cte5rrbbhv8bctd4av?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://insights.twilio.com/v2/Voice/Reports/PhoneNumbers/Outbound/voiceinsights_report_01jmzm99cte5rrbbhv8bctd4av?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "reports"
+                        "key": "example"
                       },
                       "reports": []
                     }
@@ -1872,15 +1872,15 @@
                       "meta": {
                         "page": 0,
                         "page_size": 1,
-                        "first_page_url": "https://insights.twilio.com/v2/Voice/Reports/PhoneNumbers/Outbound/voiceinsights_report_01jmzm99cte5rrbbhv8bctd4av?PageSize=1&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://insights.twilio.com/v2/Voice/Reports/PhoneNumbers/Outbound/voiceinsights_report_01jmzm99cte5rrbbhv8bctd4av?PageSize=1&Page=0",
-                        "next_page_url": "https://insights.twilio.com/v2/Voice/Reports/PhoneNumbers/Outbound/voiceinsights_report_01jmzm99cte5rrbbhv8bctd4av?PageSize=1&PageToken=PTeyJwYWdlT2Zmc2V0IjoxfQ==&Page=1",
-                        "key": "reports"
+                        "url": "https://example.com",
+                        "next_page_url": "https://example.com",
+                        "key": "example"
                       },
                       "reports": [
                         {
-                          "handle": "+11111111111",
+                          "handle": "+14155550100",
                           "total_calls": 1234,
                           "call_answer_score": 83.4,
                           "calls_by_device_type": {
@@ -1907,19 +1907,19 @@
                               "country": "US",
                               "carriers": [
                                 {
-                                  "carrier": "att",
+                                  "carrier": "example",
                                   "total_calls": 1000,
                                   "blocked_calls": 3,
                                   "blocked_calls_percentage": 0.3
                                 },
                                 {
-                                  "carrier": "tmobile",
+                                  "carrier": "example",
                                   "total_calls": 1000,
                                   "blocked_calls": 0,
                                   "blocked_calls_percentage": 0.0
                                 },
                                 {
-                                  "carrier": "verizon",
+                                  "carrier": "example",
                                   "total_calls": 1000,
                                   "blocked_calls": 4,
                                   "blocked_calls_percentage": 0.4
@@ -1945,15 +1945,15 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://insights.twilio.com/v2/Voice/Reports/PhoneNumbers/Outbound/voiceinsights_report_01jmzm99cte5rrbbhv8bctd4av?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://insights.twilio.com/v2/Voice/Reports/PhoneNumbers/Outbound/voiceinsights_report_01jmzm99cte5rrbbhv8bctd4av?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "reports"
+                        "key": "example"
                       },
                       "reports": [
                         {
-                          "handle": "+10123456789",
+                          "handle": "+14155550100",
                           "total_calls": 1234,
                           "call_answer_score": 83.4,
                           "calls_by_device_type": {
@@ -1980,19 +1980,19 @@
                               "country": "US",
                               "carriers": [
                                 {
-                                  "carrier": "att",
+                                  "carrier": "example",
                                   "total_calls": 1000,
                                   "blocked_calls": 3,
                                   "blocked_calls_percentage": 0.3
                                 },
                                 {
-                                  "carrier": "tmobile",
+                                  "carrier": "example",
                                   "total_calls": 1000,
                                   "blocked_calls": 0,
                                   "blocked_calls_percentage": 0.0
                                 },
                                 {
-                                  "carrier": "verizon",
+                                  "carrier": "example",
                                   "total_calls": 1000,
                                   "blocked_calls": 4,
                                   "blocked_calls_percentage": 0.4
@@ -2022,21 +2022,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2048,7 +2048,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },

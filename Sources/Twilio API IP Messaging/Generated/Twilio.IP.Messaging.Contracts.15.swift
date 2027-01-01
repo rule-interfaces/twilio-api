@@ -128,7 +128,7 @@ extension TwilioIPMessagingContracts.API.V2.Services.Channels.Messages {
 }
 
 extension TwilioIPMessagingContracts.API.V2.Services.Channels.Messages.Request {
-    public struct UpdateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateHeaders: Hashable, HTTP.Header.Record {
         public var xTwilioWebhookEnabled: TwilioIPMessagingContracts.API.V2.Services.Channels.Messages.Request.UpdateHeaders.Values.XTwilioWebhookEnabled?
 
         public init(xTwilioWebhookEnabled: TwilioIPMessagingContracts.API.V2.Services.Channels.Messages.Request.UpdateHeaders.Values.XTwilioWebhookEnabled? = nil) {
@@ -172,7 +172,7 @@ extension TwilioIPMessagingContracts.API.V2.Services.Channels.Messages.Request {
 }
 
 extension TwilioIPMessagingContracts.API.V2.Services.Channels.Messages.Request {
-    public struct DeleteHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct DeleteHeaders: Hashable, HTTP.Header.Record {
         public var xTwilioWebhookEnabled: TwilioIPMessagingContracts.API.V2.Services.Channels.Messages.Request.DeleteHeaders.Values.XTwilioWebhookEnabled?
 
         public init(xTwilioWebhookEnabled: TwilioIPMessagingContracts.API.V2.Services.Channels.Messages.Request.DeleteHeaders.Values.XTwilioWebhookEnabled? = nil) {
@@ -203,7 +203,7 @@ extension TwilioIPMessagingContracts.API.V2.Services.Channels.Messages.Request {
 }
 
 extension TwilioIPMessagingContracts.API.V2.Services.Channels.Messages.Request {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var xTwilioWebhookEnabled: TwilioIPMessagingContracts.API.V2.Services.Channels.Messages.Request.CreateHeaders.Values.XTwilioWebhookEnabled?
 
         public init(xTwilioWebhookEnabled: TwilioIPMessagingContracts.API.V2.Services.Channels.Messages.Request.CreateHeaders.Values.XTwilioWebhookEnabled? = nil) {

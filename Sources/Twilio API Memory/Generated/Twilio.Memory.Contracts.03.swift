@@ -88,7 +88,7 @@ extension TwilioMemoryContracts.API.V1.Stores.Profiles.Observations.Revisions.Re
 }
 
 extension TwilioMemoryContracts.API.V1.Stores.Profiles.Observations.Revisions.Request {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var acceptEncoding: String?
 
         public init(acceptEncoding: String? = nil) {
@@ -102,7 +102,7 @@ extension TwilioMemoryContracts.API.V1.Stores.Profiles.Observations.Revisions {
 }
 
 extension TwilioMemoryContracts.API.V1.Stores.Profiles.Observations.Revisions.Reply {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var contentEncoding: TwilioMemoryContracts.API.V1.Stores.Profiles.Observations.Revisions.Reply.ListHeaders.Values.ContentEncoding?
         public var canonicalProfileId: String?
 

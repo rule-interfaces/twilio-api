@@ -133,12 +133,12 @@
                   "fetch": {
                     "value": {
                       "sid": "USaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "identity": "john@example.com",
-                      "friendly_name": "John Doe",
-                      "avatar": "https://example.com/profile.png",
+                      "identity": "user@example.com",
+                      "friendly_name": "example",
+                      "avatar": "https://example.com",
                       "state": "active",
                       "is_available": true,
-                      "url": "https://frontline-api.twilio.com/v1/Users/USaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -150,21 +150,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -176,7 +176,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -218,12 +218,12 @@
                   "update": {
                     "value": {
                       "sid": "USaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "identity": "john@example.com",
-                      "friendly_name": "John Doe",
-                      "avatar": "https://example.com/profile.png",
+                      "identity": "user@example.com",
+                      "friendly_name": "example",
+                      "avatar": "https://example.com",
                       "state": "active",
                       "is_available": true,
-                      "url": "https://frontline-api.twilio.com/v1/Users/USaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -235,21 +235,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -261,7 +261,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -302,8 +302,8 @@
                 "update": {
                   "value": {
                     "State": "active",
-                    "FriendlyName": "Name",
-                    "Avatar": "https://example.com/avatar.png",
+                    "FriendlyName": "example",
+                    "Avatar": "https://example.com",
                     "IsAvailable": true
                   }
                 }

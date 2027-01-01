@@ -1,4 +1,6 @@
 {
+  "description": "Tests/Fixtures/twilio_notify_v1.json",
+  "anonymized": true,
   "namespace": "Twilio.Notify",
   "outer": "Twilio",
   "module": "Twilio API Notify",

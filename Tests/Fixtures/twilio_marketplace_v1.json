@@ -549,34 +549,34 @@
                       "available_add_ons": [
                         {
                           "sid": "XBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "friendly_name": "VoiceBase High Accuracy Transcription",
-                          "description": "Automatic Transcription and Keyword Extract...",
-                          "pricing_type": "per minute",
+                          "friendly_name": "example",
+                          "description": "example",
+                          "pricing_type": "example",
                           "configuration_schema": {
-                            "type": "object",
+                            "type": "example",
                             "properties": {
                               "bad_words": {
-                                "type": "boolean"
+                                "type": "example"
                               }
                             },
                             "required": [
-                              "bad_words"
+                              "example"
                             ]
                           },
-                          "url": "https://marketplace.twilio.com/v1/AvailableAddOns/XBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "url": "https://example.com",
                           "links": {
-                            "extensions": "https://marketplace.twilio.com/v1/AvailableAddOns/XBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Extensions"
+                            "extensions": "https://example.com"
                           }
                         }
                       ],
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://marketplace.twilio.com/v1/AvailableAddOns?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://marketplace.twilio.com/v1/AvailableAddOns?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "available_add_ons"
+                        "key": "example"
                       }
                     }
                   },
@@ -586,11 +586,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://marketplace.twilio.com/v1/AvailableAddOns?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://marketplace.twilio.com/v1/AvailableAddOns?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "available_add_ons"
+                        "key": "example"
                       }
                     }
                   }
@@ -603,21 +603,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -629,7 +629,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -693,23 +693,23 @@
                   "fetch": {
                     "value": {
                       "sid": "XBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "VoiceBase High Accuracy Transcription",
-                      "description": "Automatic Transcription and Keyword Extract...",
-                      "pricing_type": "per minute",
+                      "friendly_name": "example",
+                      "description": "example",
+                      "pricing_type": "example",
                       "configuration_schema": {
-                        "type": "object",
+                        "type": "example",
                         "properties": {
                           "bad_words": {
-                            "type": "boolean"
+                            "type": "example"
                           }
                         },
                         "required": [
-                          "bad_words"
+                          "example"
                         ]
                       },
-                      "url": "https://marketplace.twilio.com/v1/AvailableAddOns/XBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "links": {
-                        "extensions": "https://marketplace.twilio.com/v1/AvailableAddOns/XBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Extensions"
+                        "extensions": "https://example.com"
                       }
                     }
                   }
@@ -722,21 +722,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -748,7 +748,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -877,20 +877,20 @@
                         {
                           "sid": "XFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "available_add_on_sid": "XBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "friendly_name": "Incoming Voice Call",
-                          "product_name": "Programmable Voice",
-                          "unique_name": "voice-incoming",
-                          "url": "https://marketplace.twilio.com/v1/AvailableAddOns/XBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Extensions/XFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                          "friendly_name": "example",
+                          "product_name": "example",
+                          "unique_name": "example",
+                          "url": "https://example.com"
                         }
                       ],
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://marketplace.twilio.com/v1/AvailableAddOns/XBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Extensions?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://marketplace.twilio.com/v1/AvailableAddOns/XBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Extensions?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "extensions"
+                        "key": "example"
                       }
                     }
                   },
@@ -900,11 +900,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://marketplace.twilio.com/v1/AvailableAddOns/XBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Extensions?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://marketplace.twilio.com/v1/AvailableAddOns/XBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Extensions?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "extensions"
+                        "key": "example"
                       }
                     }
                   }
@@ -917,21 +917,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -943,7 +943,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1014,10 +1014,10 @@
                     "value": {
                       "sid": "XFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "available_add_on_sid": "XBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "Incoming Voice Call",
-                      "product_name": "Programmable Voice",
-                      "unique_name": "voice-incoming",
-                      "url": "https://marketplace.twilio.com/v1/AvailableAddOns/XBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Extensions/XFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "friendly_name": "example",
+                      "product_name": "example",
+                      "unique_name": "example",
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -1029,21 +1029,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1055,7 +1055,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1112,18 +1112,18 @@
                     "value": {
                       "sid": "XEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "VoiceBase High Accuracy Transcription",
-                      "description": "Automatic Transcription and Keyword Extract...",
+                      "friendly_name": "example",
+                      "description": "example",
                       "configuration": {
                         "bad_words": true
                       },
-                      "unique_name": "voicebase_high_accuracy_transcription_1",
+                      "unique_name": "example",
                       "date_created": "2016-04-07T23:52:28Z",
                       "date_updated": "2016-04-07T23:52:28Z",
-                      "url": "https://marketplace.twilio.com/v1/InstalledAddOns/XEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "links": {
-                        "extensions": "https://marketplace.twilio.com/v1/InstalledAddOns/XEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Extensions",
-                        "available_add_on": "https://marketplace.twilio.com/v1/AvailableAddOns/XBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                        "extensions": "https://example.com",
+                        "available_add_on": "https://example.com"
                       }
                     }
                   }
@@ -1136,21 +1136,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1162,7 +1162,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1222,8 +1222,8 @@
                   "value": {
                     "AvailableAddOnSid": "XBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                     "AcceptTermsOfService": true,
-                    "Configuration": "{\"bad_words\": true}",
-                    "UniqueName": "voicebase_high_accuracy_transcription_1"
+                    "Configuration": "example",
+                    "UniqueName": "example"
                   }
                 }
               }
@@ -1320,29 +1320,29 @@
                         {
                           "sid": "XEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "friendly_name": "VoiceBase High Accuracy Transcription",
-                          "description": "Automatic Transcription and Keyword Extract...",
+                          "friendly_name": "example",
+                          "description": "example",
                           "configuration": {
                             "bad_words": true
                           },
-                          "unique_name": "voicebase_high_accuracy_transcription",
+                          "unique_name": "example",
                           "date_created": "2016-04-07T23:52:28Z",
                           "date_updated": "2016-04-07T23:52:28Z",
-                          "url": "https://marketplace.twilio.com/v1/InstalledAddOns/XEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "url": "https://example.com",
                           "links": {
-                            "extensions": "https://marketplace.twilio.com/v1/InstalledAddOns/XEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Extensions",
-                            "available_add_on": "https://marketplace.twilio.com/v1/AvailableAddOns/XBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                            "extensions": "https://example.com",
+                            "available_add_on": "https://example.com"
                           }
                         }
                       ],
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://marketplace.twilio.com/v1/InstalledAddOns?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://marketplace.twilio.com/v1/InstalledAddOns?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "installed_add_ons"
+                        "key": "example"
                       }
                     }
                   },
@@ -1352,11 +1352,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://marketplace.twilio.com/v1/InstalledAddOns?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://marketplace.twilio.com/v1/InstalledAddOns?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "installed_add_ons"
+                        "key": "example"
                       }
                     }
                   }
@@ -1369,21 +1369,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1395,7 +1395,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1497,18 +1497,18 @@
                     "value": {
                       "sid": "XEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "VoiceBase High Accuracy Transcription",
-                      "description": "Automatic Transcription and Keyword Extract...",
+                      "friendly_name": "example",
+                      "description": "example",
                       "configuration": {
                         "bad_words": true
                       },
-                      "unique_name": "voicebase_high_accuracy_transcription",
+                      "unique_name": "example",
                       "date_created": "2016-04-07T23:52:28Z",
                       "date_updated": "2016-04-07T23:52:28Z",
-                      "url": "https://marketplace.twilio.com/v1/InstalledAddOns/XEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "links": {
-                        "extensions": "https://marketplace.twilio.com/v1/InstalledAddOns/XEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Extensions",
-                        "available_add_on": "https://marketplace.twilio.com/v1/AvailableAddOns/XBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                        "extensions": "https://example.com",
+                        "available_add_on": "https://example.com"
                       }
                     }
                   }
@@ -1521,21 +1521,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1547,7 +1547,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1592,18 +1592,18 @@
                     "value": {
                       "sid": "XEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "VoiceBase High Accuracy Transcription",
-                      "description": "Automatic Transcription and Keyword Extract...",
+                      "friendly_name": "example",
+                      "description": "example",
                       "configuration": {
                         "bad_words": true
                       },
-                      "unique_name": "voicebase_high_accuracy_transcription_2",
+                      "unique_name": "example",
                       "date_created": "2016-04-07T23:52:28Z",
                       "date_updated": "2016-04-07T23:52:28Z",
-                      "url": "https://marketplace.twilio.com/v1/InstalledAddOns/XEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "links": {
-                        "extensions": "https://marketplace.twilio.com/v1/InstalledAddOns/XEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Extensions",
-                        "available_add_on": "https://marketplace.twilio.com/v1/AvailableAddOns/XBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                        "extensions": "https://example.com",
+                        "available_add_on": "https://example.com"
                       }
                     }
                   }
@@ -1616,21 +1616,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1642,7 +1642,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1674,8 +1674,8 @@
               "examples": {
                 "update": {
                   "value": {
-                    "Configuration": "{\"bad_words\": true}",
-                    "UniqueName": "voicebase_high_accuracy_transcription_2"
+                    "Configuration": "example",
+                    "UniqueName": "example"
                   }
                 }
               }
@@ -1798,21 +1798,21 @@
                         {
                           "sid": "XFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "installed_add_on_sid": "XEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "friendly_name": "Incoming Voice Call",
-                          "product_name": "Programmable Voice",
-                          "unique_name": "voice-incoming",
+                          "friendly_name": "example",
+                          "product_name": "example",
+                          "unique_name": "example",
                           "enabled": true,
-                          "url": "https://marketplace.twilio.com/v1/InstalledAddOns/XEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Extensions/XFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                          "url": "https://example.com"
                         }
                       ],
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://marketplace.twilio.com/v1/InstalledAddOns/XEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Extensions?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://marketplace.twilio.com/v1/InstalledAddOns/XEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Extensions?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "extensions"
+                        "key": "example"
                       }
                     }
                   },
@@ -1822,11 +1822,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://marketplace.twilio.com/v1/InstalledAddOns/XEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Extensions?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://marketplace.twilio.com/v1/InstalledAddOns/XEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Extensions?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "extensions"
+                        "key": "example"
                       }
                     }
                   }
@@ -1839,21 +1839,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1865,7 +1865,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1936,11 +1936,11 @@
                     "value": {
                       "sid": "XFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "installed_add_on_sid": "XEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "Incoming Voice Call",
-                      "product_name": "Programmable Voice",
-                      "unique_name": "voice-incoming",
+                      "friendly_name": "example",
+                      "product_name": "example",
+                      "unique_name": "example",
                       "enabled": true,
-                      "url": "https://marketplace.twilio.com/v1/InstalledAddOns/XEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Extensions/XFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -1952,21 +1952,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1978,7 +1978,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2035,11 +2035,11 @@
                     "value": {
                       "sid": "XFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "installed_add_on_sid": "XEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "Incoming Voice Call",
-                      "product_name": "Programmable Voice",
-                      "unique_name": "voice-incoming",
+                      "friendly_name": "example",
+                      "product_name": "example",
+                      "unique_name": "example",
                       "enabled": false,
-                      "url": "https://marketplace.twilio.com/v1/InstalledAddOns/XEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Extensions/XFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -2051,21 +2051,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2077,7 +2077,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2254,21 +2254,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2280,7 +2280,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2307,21 +2307,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2333,7 +2333,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2354,21 +2354,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2380,7 +2380,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2449,54 +2449,54 @@
                   "created": {
                     "value": {
                       "sid": "XBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "url": "https://marketplace.twilio.com/v1/Listing/XBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "description": {
-                        "body": "aBody",
+                        "body": "example",
                         "highlights": [
                           {
-                            "title": "aTitle",
-                            "description": "aDescription"
+                            "title": "example",
+                            "description": "example"
                           }
                         ],
                         "code_samples": [
                           {
-                            "title": "aTitle",
-                            "description": "aDescription",
-                            "code": "aCode"
+                            "title": "example",
+                            "description": "example",
+                            "code": "example"
                           }
                         ]
                       },
                       "support": {
-                        "customer_support_email": "anEmail",
-                        "customer_support_phone": "+1 888-888-8888",
-                        "support_description": "aDescription",
-                        "billing_email": "anEmail",
-                        "billing_phone": "+1 888-888-8888",
-                        "technical_email": "anEmail",
-                        "technical_phone": "+1 888-888-8888"
+                        "customer_support_email": "example",
+                        "customer_support_phone": "+14155550100",
+                        "support_description": "example",
+                        "billing_email": "example",
+                        "billing_phone": "+14155550100",
+                        "technical_email": "example",
+                        "technical_phone": "+14155550100"
                       },
                       "policies": {
-                        "privacy": "someUrl",
-                        "legal": "someOtherUrl"
+                        "privacy": "example",
+                        "legal": "example"
                       },
                       "module_info": {
-                        "tag": "Description",
-                        "tagline": "aTagline",
-                        "logo_url": "aUrl",
-                        "logo_bg_color_hex": "#ff5722"
+                        "tag": "example",
+                        "tagline": "example",
+                        "logo_url": "example",
+                        "logo_bg_color_hex": "example"
                       },
                       "documentation": {
-                        "body": "aBody"
+                        "body": "example"
                       },
                       "pricing": {
-                        "body": "Basic plan - $10/month"
+                        "body": "example"
                       },
                       "configuration": {
                         "buttons": [
                           {
                             "url": "https://example.com",
-                            "label": "Configurable button text",
-                            "help_text": "The button text, url, and help text are now configurable via self service"
+                            "label": "example",
+                            "help_text": "example"
                           }
                         ],
                         "notification_configuration": {
@@ -2514,21 +2514,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2540,7 +2540,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2574,26 +2574,26 @@
                 "create": {
                   "value": {
                     "ModuleInfo": {
-                      "name": "My Company Marketplace Listing",
-                      "short_description": "Short description on what the Company does.",
-                      "tagline": "My Company Subheadline",
-                      "logo_url": "https://mycompany.com/image.png",
-                      "provider_web_url": "https://www.sampleurl.com",
-                      "provider_name": "My Company Name",
-                      "logo_bg_color_hex": "#ff5722"
+                      "name": "example",
+                      "short_description": "example",
+                      "tagline": "example",
+                      "logo_url": "https://example.com",
+                      "provider_web_url": "https://example.com",
+                      "provider_name": "example",
+                      "logo_bg_color_hex": "example"
                     },
                     "Configuration": {
                       "buttons": [
                         {
-                          "url": "https://mycompanysignup.com",
-                          "label": "Setup Account",
-                          "help_text": "Help caption for the button"
+                          "url": "https://example.com",
+                          "label": "example",
+                          "help_text": "example"
                         }
                       ],
                       "notification_configuration": {
                         "callback_url": "https://example.com",
                         "notification_events": [
-                          "module_install"
+                          "example"
                         ]
                       }
                     }
@@ -2631,16 +2631,16 @@
                     "value": {
                       "listings": [
                         {
-                          "tag": "Description1",
-                          "tagline": "aTagline1",
-                          "logo_url": "aUrl1",
-                          "logo_bg_color_hex": "#ff5722"
+                          "tag": "example",
+                          "tagline": "example",
+                          "logo_url": "example",
+                          "logo_bg_color_hex": "example"
                         },
                         {
-                          "tag": "Description2",
-                          "tagline": "aTagline2",
-                          "logo_url": "aUrl2",
-                          "logo_bg_color_hex": "#ff5722"
+                          "tag": "example",
+                          "tagline": "example",
+                          "logo_url": "example",
+                          "logo_bg_color_hex": "example"
                         }
                       ]
                     }
@@ -2654,21 +2654,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2680,7 +2680,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2737,54 +2737,54 @@
                   "update": {
                     "value": {
                       "sid": "XBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "url": "https://marketplace.twilio.com/v1/Listing/XBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "description": {
-                        "body": "aBody",
+                        "body": "example",
                         "highlights": [
                           {
-                            "title": "aTitle",
-                            "description": "aDescription"
+                            "title": "example",
+                            "description": "example"
                           }
                         ],
                         "code_samples": [
                           {
-                            "title": "aTitle",
-                            "description": "aDescription",
-                            "code": "aCode"
+                            "title": "example",
+                            "description": "example",
+                            "code": "example"
                           }
                         ]
                       },
                       "support": {
-                        "customer_support_email": "anEmail",
-                        "customer_support_phone": "+1 888-888-8888",
-                        "support_description": "aDescription",
-                        "billing_email": "anEmail",
-                        "billing_phone": "+1 888-888-8888",
-                        "technical_email": "anEmail",
-                        "technical_phone": "+1 888-888-8888"
+                        "customer_support_email": "example",
+                        "customer_support_phone": "+14155550100",
+                        "support_description": "example",
+                        "billing_email": "example",
+                        "billing_phone": "+14155550100",
+                        "technical_email": "example",
+                        "technical_phone": "+14155550100"
                       },
                       "policies": {
-                        "privacy": "someUrl",
-                        "legal": "someOtherUrl"
+                        "privacy": "example",
+                        "legal": "example"
                       },
                       "module_info": {
-                        "tag": "Description",
-                        "tagline": "aTagline",
-                        "logo_url": "aUrl",
-                        "logo_bg_color_hex": "#ff5722"
+                        "tag": "example",
+                        "tagline": "example",
+                        "logo_url": "example",
+                        "logo_bg_color_hex": "example"
                       },
                       "documentation": {
-                        "body": "aBody"
+                        "body": "example"
                       },
                       "pricing": {
-                        "body": "Basic plan - $10/month"
+                        "body": "example"
                       },
                       "configuration": {
                         "buttons": [
                           {
                             "url": "https://example.com",
-                            "label": "Configurable button text",
-                            "help_text": "The button text, url, and help text are now configurable via self service"
+                            "label": "example",
+                            "help_text": "example"
                           }
                         ],
                         "notification_configuration": {
@@ -2802,21 +2802,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2828,7 +2828,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2885,67 +2885,67 @@
                 "update": {
                   "value": {
                     "ModuleInfo": {
-                      "name": "My Company Marketplace Listing",
-                      "short_description": "Short description on what the Company does.",
-                      "tagline": "My Company Subheadline",
-                      "logo_url": "https://mycompany.com/image.png",
-                      "provider_web_url": "https://www.sampleurl.com",
-                      "provider_name": "My Company Name",
-                      "logo_bg_color_hex": "#ff5722"
+                      "name": "example",
+                      "short_description": "example",
+                      "tagline": "example",
+                      "logo_url": "https://example.com",
+                      "provider_web_url": "https://example.com",
+                      "provider_name": "example",
+                      "logo_bg_color_hex": "example"
                     },
                     "Description": {
-                      "body": "Long Description about the Listing/Company",
+                      "body": "example",
                       "highlights": [
                         {
-                          "title": "Feature 1",
-                          "description": "Feature 1 Description"
+                          "title": "example",
+                          "description": "example"
                         },
                         {
-                          "title": "Feature 2",
-                          "description": "Feature 2 Description"
+                          "title": "example",
+                          "description": "example"
                         }
                       ],
                       "code_samples": [
                         {
-                          "title": "Example 1",
-                          "description": "This is just a code sample",
-                          "code": "console.log(\u2018Hello, World\u2019);"
+                          "title": "example",
+                          "description": "example",
+                          "code": "example"
                         }
                       ]
                     },
                     "Documentation": {
-                      "body": "### Large documentation body."
+                      "body": "example"
                     },
                     "Policies": {
-                      "privacy": "[Link Custom Name](https://www.mycompany.privacy.com)",
-                      "legal": "[Link Custom Name](https://www.mycompany.legal)"
+                      "privacy": "example",
+                      "legal": "example"
                     },
                     "Support": {
-                      "billing_email": "billing@billing.com",
-                      "billing_phone": "+1 888-888-8888",
-                      "technical_email": "support@support.com",
-                      "technical_phone": "+1 888-888-8888",
-                      "customer_support_email": "support@support.com",
-                      "customer_support_phone": "+1 888-888-8888",
-                      "support_description": "Call Support for any help."
+                      "billing_email": "user@example.com",
+                      "billing_phone": "+14155550100",
+                      "technical_email": "user@example.com",
+                      "technical_phone": "+14155550100",
+                      "customer_support_email": "user@example.com",
+                      "customer_support_phone": "+14155550100",
+                      "support_description": "example"
                     },
                     "Configuration": {
                       "buttons": [
                         {
-                          "url": "https://mycompanysignup.com",
-                          "label": "Setup Account",
-                          "help_text": "Help caption for the button"
+                          "url": "https://example.com",
+                          "label": "example",
+                          "help_text": "example"
                         }
                       ],
                       "notification_configuration": {
                         "callback_url": "https://example.com",
                         "notification_events": [
-                          "module_install"
+                          "example"
                         ]
                       }
                     },
                     "Pricing": {
-                      "body": "### Basic plan - $15/month"
+                      "body": "example"
                     }
                   }
                 }
@@ -2984,54 +2984,54 @@
                   "fetch": {
                     "value": {
                       "sid": "XBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "url": "https://marketplace.twilio.com/v1/Listing/XBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "description": {
-                        "body": "aBody",
+                        "body": "example",
                         "highlights": [
                           {
-                            "title": "aTitle",
-                            "description": "aDescription"
+                            "title": "example",
+                            "description": "example"
                           }
                         ],
                         "code_samples": [
                           {
-                            "title": "aTitle",
-                            "description": "aDescription",
-                            "code": "aCode"
+                            "title": "example",
+                            "description": "example",
+                            "code": "example"
                           }
                         ]
                       },
                       "support": {
-                        "customer_support_email": "anEmail",
-                        "customer_support_phone": "+1 888-888-8888",
-                        "support_description": "aDescription",
-                        "billing_email": "anEmail",
-                        "billing_phone": "+1 888-888-8888",
-                        "technical_email": "anEmail",
-                        "technical_phone": "+1 888-888-8888"
+                        "customer_support_email": "example",
+                        "customer_support_phone": "+14155550100",
+                        "support_description": "example",
+                        "billing_email": "example",
+                        "billing_phone": "+14155550100",
+                        "technical_email": "example",
+                        "technical_phone": "+14155550100"
                       },
                       "policies": {
-                        "privacy": "someUrl",
-                        "legal": "someOtherUrl"
+                        "privacy": "example",
+                        "legal": "example"
                       },
                       "module_info": {
-                        "tag": "Description",
-                        "tagline": "aTagline",
-                        "logo_url": "aUrl",
-                        "logo_bg_color_hex": "#ff5722"
+                        "tag": "example",
+                        "tagline": "example",
+                        "logo_url": "example",
+                        "logo_bg_color_hex": "example"
                       },
                       "documentation": {
-                        "body": "aBody"
+                        "body": "example"
                       },
                       "pricing": {
-                        "body": "Basic plan - $10/month"
+                        "body": "example"
                       },
                       "configuration": {
                         "buttons": [
                           {
                             "url": "https://example.com",
-                            "label": "Configurable button text",
-                            "help_text": "The button text, url, and help text are now configurable via self service"
+                            "label": "example",
+                            "help_text": "example"
                           }
                         ],
                         "notification_configuration": {
@@ -3049,21 +3049,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3075,7 +3075,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },

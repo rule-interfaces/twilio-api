@@ -1,4 +1,6 @@
 {
+  "description": "Tests/Fixtures/twilio_chat_v1.json",
+  "anonymized": true,
   "namespace": "Twilio.Chat",
   "outer": "Twilio",
   "module": "Twilio API Chat",

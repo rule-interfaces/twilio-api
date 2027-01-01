@@ -1,4 +1,6 @@
 {
+  "description": "Tests/Fixtures/twilio_accounts_v1.json",
+  "anonymized": true,
   "namespace": "Twilio.Accounts",
   "outer": "Twilio",
   "module": "Twilio API Accounts",

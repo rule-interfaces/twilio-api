@@ -338,7 +338,7 @@
             "type": "string",
             "format": "phone-number",
             "nullable": true,
-            "description": "Phone number to be hosted. This must be in [E.164](https://en.wikipedia.org/wiki/E.164) format, e.g., +16175551212"
+            "description": "Phone number to be hosted. This must be in [E.164](https://en.wikipedia.org/wiki/E.164) format, e.g., +14155550100"
           },
           "capabilities": {
             "type": "object",
@@ -1078,20 +1078,20 @@
                 "examples": {
                   "fetch": {
                     "value": {
-                      "address_sid": "AD11111111111111111111111111111111",
+                      "address_sid": "ADaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "cc_emails": [
-                        "aaa@twilio.com",
-                        "bbb@twilio.com"
+                        "user@example.com",
+                        "user@example.com"
                       ],
                       "date_created": "2017-03-28T20:06:39Z",
                       "date_updated": "2017-03-28T20:06:39Z",
-                      "email": "test@twilio.com",
+                      "email": "user@example.com",
                       "links": {
-                        "dependent_hosted_number_orders": "https://preview.twilio.com/HostedNumbers/AuthorizationDocuments/PXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/DependentHostedNumberOrders"
+                        "dependent_hosted_number_orders": "https://example.com"
                       },
                       "sid": "PXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "status": "signing",
-                      "url": "https://preview.twilio.com/HostedNumbers/AuthorizationDocuments/PXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -1103,21 +1103,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1129,7 +1129,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1175,18 +1175,18 @@
                     "value": {
                       "address_sid": "ADaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "cc_emails": [
-                        "test1@twilio.com",
-                        "test2@twilio.com"
+                        "user@example.com",
+                        "user@example.com"
                       ],
                       "date_created": "2017-03-28T20:06:39Z",
                       "date_updated": "2017-03-28T20:06:39Z",
-                      "email": "test+hosted@twilio.com",
+                      "email": "user@example.com",
                       "links": {
-                        "dependent_hosted_number_orders": "https://preview.twilio.com/HostedNumbers/AuthorizationDocuments/PXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/DependentHostedNumberOrders"
+                        "dependent_hosted_number_orders": "https://example.com"
                       },
                       "sid": "PXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "status": "signing",
-                      "url": "https://preview.twilio.com/HostedNumbers/AuthorizationDocuments/PXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -1198,21 +1198,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1224,7 +1224,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1286,18 +1286,18 @@
                 "update": {
                   "value": {
                     "AddressSid": "ADaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                    "Email": "test+hosted@twilio.com",
+                    "Email": "user@example.com",
                     "CcEmails": [
-                      "test1@twilio.com",
-                      "test2@twilio.com"
+                      "user@example.com",
+                      "user@example.com"
                     ],
                     "HostedNumberOrderSids": [
-                      "HRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa01",
-                      "HRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa02"
+                      "HRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "HRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                     ],
                     "Status": "signing",
-                    "ContactTitle": "Mr.",
-                    "ContactPhoneNumber": "+14155555555"
+                    "ContactTitle": "example",
+                    "ContactPhoneNumber": "+14155550100"
                   }
                 }
               }
@@ -1379,7 +1379,7 @@
             },
             "examples": {
               "readEmpty": {
-                "value": "test+hosted@twilio.com"
+                "value": "user@example.com"
               }
             }
           },
@@ -1477,13 +1477,13 @@
                   "readEmpty": {
                     "value": {
                       "meta": {
-                        "first_page_url": "https://preview.twilio.com/HostedNumbers/AuthorizationDocuments?Status=signed&Email=test%2Bhosted%40twilio.com&PageSize=50&Page=0",
-                        "key": "items",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://preview.twilio.com/HostedNumbers/AuthorizationDocuments?Status=signed&Email=test%2Bhosted%40twilio.com&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       },
                       "items": []
                     }
@@ -1491,30 +1491,30 @@
                   "readFull": {
                     "value": {
                       "meta": {
-                        "first_page_url": "https://preview.twilio.com/HostedNumbers/AuthorizationDocuments?PageSize=50&Page=0",
-                        "key": "items",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://preview.twilio.com/HostedNumbers/AuthorizationDocuments?PageSize=50&Page=0"
+                        "url": "https://example.com"
                       },
                       "items": [
                         {
                           "address_sid": "ADaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "cc_emails": [
-                            "test1@twilio.com",
-                            "test2@twilio.com"
+                            "user@example.com",
+                            "user@example.com"
                           ],
                           "date_created": "2017-03-28T20:06:39Z",
                           "date_updated": "2017-03-28T20:06:39Z",
-                          "email": "test+hosted@twilio.com",
+                          "email": "user@example.com",
                           "links": {
-                            "dependent_hosted_number_orders": "https://preview.twilio.com/HostedNumbers/AuthorizationDocuments/PXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/DependentHostedNumberOrders"
+                            "dependent_hosted_number_orders": "https://example.com"
                           },
                           "sid": "PXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "status": "signing",
-                          "url": "https://preview.twilio.com/HostedNumbers/AuthorizationDocuments/PXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                          "url": "https://example.com"
                         }
                       ]
                     }
@@ -1528,21 +1528,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1554,7 +1554,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1586,18 +1586,18 @@
                     "value": {
                       "address_sid": "ADaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "cc_emails": [
-                        "test1@twilio.com",
-                        "test2@twilio.com"
+                        "user@example.com",
+                        "user@example.com"
                       ],
                       "date_created": "2017-03-28T20:06:39Z",
                       "date_updated": "2017-03-28T20:06:39Z",
-                      "email": "test+hosted@twilio.com",
+                      "email": "user@example.com",
                       "links": {
-                        "dependent_hosted_number_orders": "https://preview.twilio.com/HostedNumbers/AuthorizationDocuments/PXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/DependentHostedNumberOrders"
+                        "dependent_hosted_number_orders": "https://example.com"
                       },
                       "sid": "PXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "status": "signing",
-                      "url": "https://preview.twilio.com/HostedNumbers/AuthorizationDocuments/PXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -1609,21 +1609,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1635,7 +1635,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1701,17 +1701,17 @@
                 "create": {
                   "value": {
                     "AddressSid": "ADaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                    "Email": "test+hosted@twilio.com",
+                    "Email": "user@example.com",
                     "CcEmails": [
-                      "test1@twilio.com",
-                      "test2@twilio.com"
+                      "user@example.com",
+                      "user@example.com"
                     ],
                     "HostedNumberOrderSids": [
-                      "HRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa01",
-                      "HRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa02"
+                      "HRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "HRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                     ],
-                    "ContactTitle": "Mr.",
-                    "ContactPhoneNumber": "+14155555555"
+                    "ContactTitle": "example",
+                    "ContactPhoneNumber": "+14155550100"
                   }
                 }
               }
@@ -1774,7 +1774,7 @@
             },
             "examples": {
               "readEmpty": {
-                "value": "+14155550111"
+                "value": "+14155550100"
               }
             }
           },
@@ -1828,7 +1828,7 @@
             },
             "examples": {
               "readEmpty": {
-                "value": "something123"
+                "value": "example"
               }
             }
           },
@@ -1913,13 +1913,13 @@
                   "readEmpty": {
                     "value": {
                       "meta": {
-                        "first_page_url": "https://preview.twilio.com/HostedNumbers/AuthorizationDocuments/PXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/DependentHostedNumberOrders?Status=completed&FriendlyName=example&PhoneNumber=%2B19193608000&UniqueName=something123&IncomingPhoneNumberSid=PNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&PageSize=50&Page=0",
-                        "key": "items",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://preview.twilio.com/HostedNumbers/AuthorizationDocuments/PXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/DependentHostedNumberOrders?Status=completed&FriendlyName=example&PhoneNumber=%2B19193608000&UniqueName=something123&IncomingPhoneNumberSid=PNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       },
                       "items": []
                     }
@@ -1927,43 +1927,43 @@
                   "readFull": {
                     "value": {
                       "meta": {
-                        "first_page_url": "https://preview.twilio.com/HostedNumbers/AuthorizationDocuments/PXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/DependentHostedNumberOrders?PageSize=50&Page=0",
-                        "key": "items",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://preview.twilio.com/HostedNumbers/AuthorizationDocuments/PXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/DependentHostedNumberOrders?PageSize=50&Page=0"
+                        "url": "https://example.com"
                       },
                       "items": [
                         {
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "address_sid": "AD11111111111111111111111111111111",
+                          "address_sid": "ADaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "call_delay": 15,
                           "capabilities": {
                             "sms": true,
                             "voice": false
                           },
                           "cc_emails": [
-                            "aaa@twilio.com",
-                            "bbb@twilio.com"
+                            "user@example.com",
+                            "user@example.com"
                           ],
                           "date_created": "2017-03-28T20:06:39Z",
                           "date_updated": "2017-03-28T20:06:39Z",
-                          "email": "test@twilio.com",
+                          "email": "user@example.com",
                           "extension": "1234",
-                          "friendly_name": "friendly_name",
-                          "incoming_phone_number_sid": "PN11111111111111111111111111111111",
-                          "phone_number": "+14155550101",
+                          "friendly_name": "example",
+                          "incoming_phone_number_sid": "PNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "phone_number": "+14155550100",
                           "sid": "HRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "signing_document_sid": "PX11111111111111111111111111111111",
+                          "signing_document_sid": "PXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "status": "received",
                           "failure_reason": "",
-                          "unique_name": "foobar",
+                          "unique_name": "example",
                           "verification_attempts": 0,
                           "verification_call_sids": [
                             "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                            "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab"
+                            "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                           ],
                           "verification_code": "8794",
                           "verification_document_sid": null,
@@ -1981,21 +1981,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2007,7 +2007,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2064,33 +2064,33 @@
                   "fetch": {
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "address_sid": "AD11111111111111111111111111111111",
+                      "address_sid": "ADaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "call_delay": 15,
                       "capabilities": {
                         "sms": true,
                         "voice": false
                       },
                       "cc_emails": [
-                        "aaa@twilio.com",
-                        "bbb@twilio.com"
+                        "user@example.com",
+                        "user@example.com"
                       ],
                       "date_created": "2017-03-28T20:06:39Z",
                       "date_updated": "2017-03-28T20:06:39Z",
-                      "email": "test@twilio.com",
+                      "email": "user@example.com",
                       "extension": "5105",
                       "failure_reason": "",
-                      "friendly_name": "friendly_name",
-                      "incoming_phone_number_sid": "PN11111111111111111111111111111111",
-                      "phone_number": "+14155550101",
+                      "friendly_name": "example",
+                      "incoming_phone_number_sid": "PNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "phone_number": "+14155550100",
                       "sid": "HRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "signing_document_sid": "PX11111111111111111111111111111111",
+                      "signing_document_sid": "PXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "status": "received",
-                      "unique_name": "foobar",
-                      "url": "https://preview.twilio.com/HostedNumbers/HostedNumberOrders/HRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "unique_name": "example",
+                      "url": "https://example.com",
                       "verification_attempts": 0,
                       "verification_call_sids": [
                         "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                        "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab"
+                        "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                       ],
                       "verification_code": "8794",
                       "verification_document_sid": null,
@@ -2106,21 +2106,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2132,7 +2132,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2209,33 +2209,33 @@
                   "update": {
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "address_sid": "AD11111111111111111111111111111111",
+                      "address_sid": "ADaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "call_delay": 15,
                       "capabilities": {
                         "sms": true,
                         "voice": false
                       },
                       "cc_emails": [
-                        "test1@twilio.com",
-                        "test2@twilio.com"
+                        "user@example.com",
+                        "user@example.com"
                       ],
                       "date_created": "2017-03-28T20:06:39Z",
                       "date_updated": "2017-03-28T20:06:39Z",
-                      "email": "test+hosted@twilio.com",
+                      "email": "user@example.com",
                       "extension": "1234",
                       "failure_reason": "",
-                      "friendly_name": "new friendly name",
-                      "incoming_phone_number_sid": "PN11111111111111111111111111111111",
-                      "phone_number": "+14155550101",
+                      "friendly_name": "example",
+                      "incoming_phone_number_sid": "PNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "phone_number": "+14155550100",
                       "sid": "HRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "signing_document_sid": "PX11111111111111111111111111111111",
+                      "signing_document_sid": "PXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "status": "pending-loa",
-                      "unique_name": "new unique name",
-                      "url": "https://preview.twilio.com/HostedNumbers/HostedNumberOrders/HRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "unique_name": "example",
+                      "url": "https://example.com",
                       "verification_attempts": 1,
                       "verification_call_sids": [
                         "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                        "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab"
+                        "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                       ],
                       "verification_code": "8794",
                       "verification_document_sid": null,
@@ -2251,21 +2251,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2277,7 +2277,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2346,12 +2346,12 @@
               "examples": {
                 "update": {
                   "value": {
-                    "FriendlyName": "new friendly name",
-                    "UniqueName": "new unique name",
-                    "Email": "test+hosted@twilio.com",
+                    "FriendlyName": "example",
+                    "UniqueName": "example",
+                    "Email": "user@example.com",
                     "CcEmails": [
-                      "test1@twilio.com",
-                      "test2@twilio.com"
+                      "user@example.com",
+                      "user@example.com"
                     ],
                     "Status": "pending-loa",
                     "Extension": "1234",
@@ -2405,7 +2405,7 @@
             },
             "examples": {
               "readEmpty": {
-                "value": "+14155550111"
+                "value": "+14155550100"
               }
             }
           },
@@ -2459,7 +2459,7 @@
             },
             "examples": {
               "readEmpty": {
-                "value": "something123"
+                "value": "example"
               }
             }
           },
@@ -2544,13 +2544,13 @@
                   "readEmpty": {
                     "value": {
                       "meta": {
-                        "first_page_url": "https://preview.twilio.com/HostedNumbers/HostedNumberOrders?Status=completed&FriendlyName=example&PhoneNumber=%2B19193608000&UniqueName=something123&IncomingPhoneNumberSid=PNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&PageSize=50&Page=0",
-                        "key": "items",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://preview.twilio.com/HostedNumbers/HostedNumberOrders?Status=completed&FriendlyName=example&PhoneNumber=%2B19193608000&UniqueName=something123&IncomingPhoneNumberSid=PNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       },
                       "items": []
                     }
@@ -2558,44 +2558,44 @@
                   "readFull": {
                     "value": {
                       "meta": {
-                        "first_page_url": "https://preview.twilio.com/HostedNumbers/HostedNumberOrders?PageSize=50&Page=0",
-                        "key": "items",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://preview.twilio.com/HostedNumbers/HostedNumberOrders?PageSize=50&Page=0"
+                        "url": "https://example.com"
                       },
                       "items": [
                         {
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "address_sid": "AD11111111111111111111111111111111",
+                          "address_sid": "ADaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "call_delay": 15,
                           "capabilities": {
                             "sms": true,
                             "voice": false
                           },
                           "cc_emails": [
-                            "aaa@twilio.com",
-                            "bbb@twilio.com"
+                            "user@example.com",
+                            "user@example.com"
                           ],
                           "date_created": "2017-03-28T20:06:39Z",
                           "date_updated": "2017-03-28T20:06:39Z",
-                          "email": "test@twilio.com",
+                          "email": "user@example.com",
                           "extension": "1234",
                           "failure_reason": "",
-                          "friendly_name": "friendly_name",
-                          "incoming_phone_number_sid": "PN11111111111111111111111111111111",
-                          "phone_number": "+14155550101",
+                          "friendly_name": "example",
+                          "incoming_phone_number_sid": "PNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "phone_number": "+14155550100",
                           "sid": "HRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "signing_document_sid": "PX11111111111111111111111111111111",
+                          "signing_document_sid": "PXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "status": "received",
-                          "unique_name": "foobar",
-                          "url": "https://preview.twilio.com/HostedNumbers/HostedNumberOrders/HRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "unique_name": "example",
+                          "url": "https://example.com",
                           "verification_attempts": 0,
                           "verification_call_sids": [
                             "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                            "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab"
+                            "CAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                           ],
                           "verification_code": "8794",
                           "verification_document_sid": null,
@@ -2613,21 +2613,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2639,7 +2639,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2670,7 +2670,7 @@
                   "create": {
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "address_sid": "AD11111111111111111111111111111111",
+                      "address_sid": "ADaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "call_delay": 0,
                       "capabilities": {
                         "sms": true,
@@ -2679,17 +2679,17 @@
                       "cc_emails": [],
                       "date_created": "2017-03-28T20:06:39Z",
                       "date_updated": "2017-03-28T20:06:39Z",
-                      "email": "test@twilio.com",
+                      "email": "user@example.com",
                       "extension": null,
                       "failure_reason": "",
                       "friendly_name": null,
-                      "incoming_phone_number_sid": "PN11111111111111111111111111111111",
-                      "phone_number": "+14155550101",
+                      "incoming_phone_number_sid": "PNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "phone_number": "+14155550100",
                       "sid": "HRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "signing_document_sid": null,
                       "status": "received",
                       "unique_name": null,
-                      "url": "https://preview.twilio.com/HostedNumbers/HostedNumberOrders/HRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "verification_attempts": 0,
                       "verification_call_sids": null,
                       "verification_code": null,
@@ -2713,13 +2713,13 @@
                       "extension": null,
                       "failure_reason": "",
                       "friendly_name": null,
-                      "incoming_phone_number_sid": "PN11111111111111111111111111111111",
-                      "phone_number": "+14155550101",
+                      "incoming_phone_number_sid": "PNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "phone_number": "+14155550100",
                       "sid": "HRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "signing_document_sid": null,
                       "status": "received",
                       "unique_name": null,
-                      "url": "https://preview.twilio.com/HostedNumbers/HostedNumberOrders/HRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "verification_attempts": 0,
                       "verification_call_sids": null,
                       "verification_code": null,
@@ -2743,13 +2743,13 @@
                       "extension": null,
                       "failure_reason": "",
                       "friendly_name": null,
-                      "incoming_phone_number_sid": "PN11111111111111111111111111111111",
-                      "phone_number": "+14155550101",
+                      "incoming_phone_number_sid": "PNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "phone_number": "+14155550100",
                       "sid": "HRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "signing_document_sid": null,
                       "status": "received",
                       "unique_name": null,
-                      "url": "https://preview.twilio.com/HostedNumbers/HostedNumberOrders/HRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "verification_attempts": 0,
                       "verification_call_sids": null,
                       "verification_code": null,
@@ -2766,21 +2766,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2792,7 +2792,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2922,21 +2922,21 @@
               "examples": {
                 "create": {
                   "value": {
-                    "AddressSid": "AD11111111111111111111111111111111",
-                    "PhoneNumber": "+14155550101",
+                    "AddressSid": "ADaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                    "PhoneNumber": "+14155550100",
                     "SmsCapability": true,
-                    "Email": "test@twilio.com"
+                    "Email": "user@example.com"
                   }
                 },
                 "createWithoutOptionalLoaFields": {
                   "value": {
-                    "PhoneNumber": "+14155550101",
+                    "PhoneNumber": "+14155550100",
                     "SmsCapability": true
                   }
                 },
                 "createWithPhoneBillVerification": {
                   "value": {
-                    "PhoneNumber": "+14155550101",
+                    "PhoneNumber": "+14155550100",
                     "SmsCapability": true,
                     "VerificationType": "phone-bill",
                     "VerificationDocumentSid": "RIaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
@@ -2998,23 +2998,23 @@
                   "fetch": {
                     "value": {
                       "sid": "XBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "VoiceBase High Accuracy Transcription",
-                      "description": "Automatic Transcription and Keyword Extract...",
-                      "pricing_type": "per minute",
+                      "friendly_name": "example",
+                      "description": "example",
+                      "pricing_type": "example",
                       "configuration_schema": {
-                        "type": "object",
+                        "type": "example",
                         "properties": {
                           "bad_words": {
-                            "type": "boolean"
+                            "type": "example"
                           }
                         },
                         "required": [
-                          "bad_words"
+                          "example"
                         ]
                       },
-                      "url": "https://preview.twilio.com/marketplace/AvailableAddOns/XBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "links": {
-                        "extensions": "https://preview.twilio.com/marketplace/AvailableAddOns/XBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Extensions"
+                        "extensions": "https://example.com"
                       }
                     }
                   }
@@ -3027,21 +3027,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3053,7 +3053,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3177,34 +3177,34 @@
                       "available_add_ons": [
                         {
                           "sid": "XBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "friendly_name": "VoiceBase High Accuracy Transcription",
-                          "description": "Automatic Transcription and Keyword Extract...",
-                          "pricing_type": "per minute",
+                          "friendly_name": "example",
+                          "description": "example",
+                          "pricing_type": "example",
                           "configuration_schema": {
-                            "type": "object",
+                            "type": "example",
                             "properties": {
                               "bad_words": {
-                                "type": "boolean"
+                                "type": "example"
                               }
                             },
                             "required": [
-                              "bad_words"
+                              "example"
                             ]
                           },
-                          "url": "https://preview.twilio.com/marketplace/AvailableAddOns/XBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "url": "https://example.com",
                           "links": {
-                            "extensions": "https://preview.twilio.com/marketplace/AvailableAddOns/XBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Extensions"
+                            "extensions": "https://example.com"
                           }
                         }
                       ],
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://preview.twilio.com/marketplace/AvailableAddOns?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://preview.twilio.com/marketplace/AvailableAddOns?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "available_add_ons"
+                        "key": "example"
                       }
                     }
                   },
@@ -3214,11 +3214,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://preview.twilio.com/marketplace/AvailableAddOns?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://preview.twilio.com/marketplace/AvailableAddOns?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "available_add_ons"
+                        "key": "example"
                       }
                     }
                   }
@@ -3231,21 +3231,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3257,7 +3257,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3329,10 +3329,10 @@
                     "value": {
                       "sid": "XFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "available_add_on_sid": "XBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "Incoming Voice Call",
-                      "product_name": "Programmable Voice",
-                      "unique_name": "voice-incoming",
-                      "url": "https://preview.twilio.com/marketplace/AvailableAddOns/XBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Extensions/XFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "friendly_name": "example",
+                      "product_name": "example",
+                      "unique_name": "example",
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -3344,21 +3344,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3370,7 +3370,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3501,20 +3501,20 @@
                         {
                           "sid": "XFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "available_add_on_sid": "XBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "friendly_name": "Incoming Voice Call",
-                          "product_name": "Programmable Voice",
-                          "unique_name": "voice-incoming",
-                          "url": "https://preview.twilio.com/marketplace/AvailableAddOns/XBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Extensions/XFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                          "friendly_name": "example",
+                          "product_name": "example",
+                          "unique_name": "example",
+                          "url": "https://example.com"
                         }
                       ],
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://preview.twilio.com/marketplace/AvailableAddOns/XBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Extensions?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://preview.twilio.com/marketplace/AvailableAddOns/XBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Extensions?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "extensions"
+                        "key": "example"
                       }
                     }
                   },
@@ -3524,11 +3524,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://preview.twilio.com/marketplace/AvailableAddOns/XBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Extensions?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://preview.twilio.com/marketplace/AvailableAddOns/XBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Extensions?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "extensions"
+                        "key": "example"
                       }
                     }
                   }
@@ -3541,21 +3541,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3567,7 +3567,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3625,18 +3625,18 @@
                     "value": {
                       "sid": "XEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "VoiceBase High Accuracy Transcription",
-                      "description": "Automatic Transcription and Keyword Extract...",
+                      "friendly_name": "example",
+                      "description": "example",
                       "configuration": {
                         "bad_words": true
                       },
-                      "unique_name": "voicebase_high_accuracy_transcription_1",
+                      "unique_name": "example",
                       "date_created": "2016-04-07T23:52:28Z",
                       "date_updated": "2016-04-07T23:52:28Z",
-                      "url": "https://preview.twilio.com/marketplace/InstalledAddOns/XEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "links": {
-                        "extensions": "https://preview.twilio.com/marketplace/InstalledAddOns/XEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Extensions",
-                        "available_add_on": "https://preview.twilio.com/marketplace/AvailableAddOns/XBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                        "extensions": "https://example.com",
+                        "available_add_on": "https://example.com"
                       }
                     }
                   }
@@ -3649,21 +3649,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3675,7 +3675,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3724,8 +3724,8 @@
                   "value": {
                     "AvailableAddOnSid": "XBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                     "AcceptTermsOfService": true,
-                    "Configuration": "{\"bad_words\": true}",
-                    "UniqueName": "voicebase_high_accuracy_transcription_1"
+                    "Configuration": "example",
+                    "UniqueName": "example"
                   }
                 }
               }
@@ -3824,29 +3824,29 @@
                         {
                           "sid": "XEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "friendly_name": "VoiceBase High Accuracy Transcription",
-                          "description": "Automatic Transcription and Keyword Extract...",
+                          "friendly_name": "example",
+                          "description": "example",
                           "configuration": {
                             "bad_words": true
                           },
-                          "unique_name": "voicebase_high_accuracy_transcription",
+                          "unique_name": "example",
                           "date_created": "2016-04-07T23:52:28Z",
                           "date_updated": "2016-04-07T23:52:28Z",
-                          "url": "https://preview.twilio.com/marketplace/InstalledAddOns/XEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "url": "https://example.com",
                           "links": {
-                            "extensions": "https://preview.twilio.com/marketplace/InstalledAddOns/XEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Extensions",
-                            "available_add_on": "https://preview.twilio.com/marketplace/AvailableAddOns/XBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                            "extensions": "https://example.com",
+                            "available_add_on": "https://example.com"
                           }
                         }
                       ],
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://preview.twilio.com/marketplace/InstalledAddOns?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://preview.twilio.com/marketplace/InstalledAddOns?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "installed_add_ons"
+                        "key": "example"
                       }
                     }
                   },
@@ -3856,11 +3856,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://preview.twilio.com/marketplace/InstalledAddOns?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://preview.twilio.com/marketplace/InstalledAddOns?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "installed_add_ons"
+                        "key": "example"
                       }
                     }
                   }
@@ -3873,21 +3873,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3899,7 +3899,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -4003,18 +4003,18 @@
                     "value": {
                       "sid": "XEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "VoiceBase High Accuracy Transcription",
-                      "description": "Automatic Transcription and Keyword Extract...",
+                      "friendly_name": "example",
+                      "description": "example",
                       "configuration": {
                         "bad_words": true
                       },
-                      "unique_name": "voicebase_high_accuracy_transcription",
+                      "unique_name": "example",
                       "date_created": "2016-04-07T23:52:28Z",
                       "date_updated": "2016-04-07T23:52:28Z",
-                      "url": "https://preview.twilio.com/marketplace/InstalledAddOns/XEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "links": {
-                        "extensions": "https://preview.twilio.com/marketplace/InstalledAddOns/XEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Extensions",
-                        "available_add_on": "https://preview.twilio.com/marketplace/AvailableAddOns/XBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                        "extensions": "https://example.com",
+                        "available_add_on": "https://example.com"
                       }
                     }
                   }
@@ -4027,21 +4027,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -4053,7 +4053,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -4099,18 +4099,18 @@
                     "value": {
                       "sid": "XEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "VoiceBase High Accuracy Transcription",
-                      "description": "Automatic Transcription and Keyword Extract...",
+                      "friendly_name": "example",
+                      "description": "example",
                       "configuration": {
                         "bad_words": true
                       },
-                      "unique_name": "voicebase_high_accuracy_transcription_2",
+                      "unique_name": "example",
                       "date_created": "2016-04-07T23:52:28Z",
                       "date_updated": "2016-04-07T23:52:28Z",
-                      "url": "https://preview.twilio.com/marketplace/InstalledAddOns/XEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "links": {
-                        "extensions": "https://preview.twilio.com/marketplace/InstalledAddOns/XEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Extensions",
-                        "available_add_on": "https://preview.twilio.com/marketplace/AvailableAddOns/XBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                        "extensions": "https://example.com",
+                        "available_add_on": "https://example.com"
                       }
                     }
                   }
@@ -4123,21 +4123,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -4149,7 +4149,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -4181,8 +4181,8 @@
               "examples": {
                 "update": {
                   "value": {
-                    "Configuration": "{\"bad_words\": true}",
-                    "UniqueName": "voicebase_high_accuracy_transcription_2"
+                    "Configuration": "example",
+                    "UniqueName": "example"
                   }
                 }
               }
@@ -4248,11 +4248,11 @@
                     "value": {
                       "sid": "XFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "installed_add_on_sid": "XEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "Incoming Voice Call",
-                      "product_name": "Programmable Voice",
-                      "unique_name": "voice-incoming",
+                      "friendly_name": "example",
+                      "product_name": "example",
+                      "unique_name": "example",
                       "enabled": true,
-                      "url": "https://preview.twilio.com/marketplace/InstalledAddOns/XEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Extensions/XFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -4264,21 +4264,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -4290,7 +4290,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -4348,11 +4348,11 @@
                     "value": {
                       "sid": "XFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "installed_add_on_sid": "XEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "Incoming Voice Call",
-                      "product_name": "Programmable Voice",
-                      "unique_name": "voice-incoming",
+                      "friendly_name": "example",
+                      "product_name": "example",
+                      "unique_name": "example",
                       "enabled": false,
-                      "url": "https://preview.twilio.com/marketplace/InstalledAddOns/XEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Extensions/XFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -4364,21 +4364,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -4390,7 +4390,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -4547,21 +4547,21 @@
                         {
                           "sid": "XFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "installed_add_on_sid": "XEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "friendly_name": "Incoming Voice Call",
-                          "product_name": "Programmable Voice",
-                          "unique_name": "voice-incoming",
+                          "friendly_name": "example",
+                          "product_name": "example",
+                          "unique_name": "example",
                           "enabled": true,
-                          "url": "https://preview.twilio.com/marketplace/InstalledAddOns/XEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Extensions/XFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                          "url": "https://example.com"
                         }
                       ],
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://preview.twilio.com/marketplace/InstalledAddOns/XEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Extensions?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://preview.twilio.com/marketplace/InstalledAddOns/XEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Extensions?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "extensions"
+                        "key": "example"
                       }
                     }
                   },
@@ -4571,11 +4571,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://preview.twilio.com/marketplace/InstalledAddOns/XEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Extensions?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://preview.twilio.com/marketplace/InstalledAddOns/XEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Extensions?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "extensions"
+                        "key": "example"
                       }
                     }
                   }
@@ -4588,21 +4588,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -4614,7 +4614,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -4671,16 +4671,16 @@
                   "fetch": {
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "command": "command",
-                      "command_mode": "command_mode",
+                      "command": "example",
+                      "command_mode": "example",
                       "date_created": "2015-07-30T20:00:00Z",
                       "date_updated": "2015-07-30T20:00:00Z",
                       "device_sid": "DEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "sim_sid": "DEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "direction": "direction",
+                      "direction": "example",
                       "sid": "DCaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "status": "status",
-                      "url": "https://preview.twilio.com/wireless/Commands/DCaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "status": "example",
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -4692,21 +4692,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -4718,7 +4718,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -4760,10 +4760,10 @@
             },
             "examples": {
               "readEmpty": {
-                "value": "device"
+                "value": "example"
               },
               "readFull": {
-                "value": "device"
+                "value": "example"
               }
             }
           },
@@ -4776,10 +4776,10 @@
             },
             "examples": {
               "readEmpty": {
-                "value": "sim"
+                "value": "example"
               },
               "readFull": {
-                "value": "sim"
+                "value": "example"
               }
             }
           },
@@ -4792,10 +4792,10 @@
             },
             "examples": {
               "readEmpty": {
-                "value": "status"
+                "value": "example"
               },
               "readFull": {
-                "value": "status"
+                "value": "example"
               }
             }
           },
@@ -4808,10 +4808,10 @@
             },
             "examples": {
               "readEmpty": {
-                "value": "direction"
+                "value": "example"
               },
               "readFull": {
-                "value": "direction"
+                "value": "example"
               }
             }
           },
@@ -4897,13 +4897,13 @@
                     "value": {
                       "commands": [],
                       "meta": {
-                        "first_page_url": "https://preview.twilio.com/wireless/Commands?Device=device&Status=status&Direction=direction&Sim=sim&PageSize=50&Page=0",
-                        "key": "commands",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://preview.twilio.com/wireless/Commands?Device=device&Status=status&Direction=direction&Sim=sim&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   },
@@ -4912,26 +4912,26 @@
                       "commands": [
                         {
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "command": "command",
-                          "command_mode": "command_mode",
+                          "command": "example",
+                          "command_mode": "example",
                           "date_created": "2015-07-30T20:00:00Z",
                           "date_updated": "2015-07-30T20:00:00Z",
                           "device_sid": "DEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "sim_sid": "DEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "direction": "direction",
+                          "direction": "example",
                           "sid": "DCaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "status": "status",
-                          "url": "https://preview.twilio.com/wireless/Commands/DCaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                          "status": "example",
+                          "url": "https://example.com"
                         }
                       ],
                       "meta": {
-                        "first_page_url": "https://preview.twilio.com/wireless/Commands?Device=device&Status=status&Direction=direction&Sim=sim&PageSize=50&Page=0",
-                        "key": "commands",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://preview.twilio.com/wireless/Commands?Device=device&Status=status&Direction=direction&Sim=sim&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   }
@@ -4944,21 +4944,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -4970,7 +4970,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -5001,16 +5001,16 @@
                   "create": {
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "command": "command",
-                      "command_mode": "command_mode",
+                      "command": "example",
+                      "command_mode": "example",
                       "date_created": "2015-07-30T20:00:00Z",
                       "date_updated": "2015-07-30T20:00:00Z",
                       "device_sid": "DEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "sim_sid": "DEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "direction": "direction",
+                      "direction": "example",
                       "sid": "DCaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "status": "status",
-                      "url": "https://preview.twilio.com/wireless/Commands/DCaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "status": "example",
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -5022,21 +5022,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -5048,7 +5048,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -5105,13 +5105,13 @@
               "examples": {
                 "create": {
                   "value": {
-                    "CallbackMethod": "callback_method",
-                    "CallbackUrl": "http://www.example.com",
-                    "Command": "command",
-                    "CommandMode": "command_mode",
-                    "Device": "device",
-                    "Sim": "sim",
-                    "IncludeSid": "include_sid"
+                    "CallbackMethod": "example",
+                    "CallbackUrl": "https://example.com",
+                    "Command": "example",
+                    "CommandMode": "example",
+                    "Device": "example",
+                    "Sim": "example",
+                    "IncludeSid": "example"
                   }
                 }
               }
@@ -5219,13 +5219,13 @@
                   "readEmpty": {
                     "value": {
                       "meta": {
-                        "first_page_url": "https://preview.twilio.com/wireless/RatePlans?PageSize=50&Page=0",
-                        "key": "rate_plans",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://preview.twilio.com/wireless/RatePlans?PageSize=50&Page=0"
+                        "url": "https://example.com"
                       },
                       "rate_plans": []
                     }
@@ -5233,34 +5233,34 @@
                   "readFull": {
                     "value": {
                       "meta": {
-                        "first_page_url": "https://preview.twilio.com/wireless/RatePlans?PageSize=50&Page=0",
-                        "key": "rate_plans",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://preview.twilio.com/wireless/RatePlans?PageSize=50&Page=0"
+                        "url": "https://example.com"
                       },
                       "rate_plans": [
                         {
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "unique_name": "unique_name",
+                          "unique_name": "example",
                           "data_enabled": true,
                           "data_limit": 1000,
-                          "data_metering": "pooled",
+                          "data_metering": "example",
                           "date_created": "2015-07-30T20:00:00Z",
                           "date_updated": "2015-07-30T20:00:00Z",
-                          "friendly_name": "friendly_name",
+                          "friendly_name": "example",
                           "messaging_enabled": true,
                           "voice_enabled": true,
                           "national_roaming_enabled": true,
                           "international_roaming": [
-                            "data",
-                            "messaging",
-                            "voice"
+                            "example",
+                            "example",
+                            "example"
                           ],
                           "sid": "WPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "url": "https://preview.twilio.com/wireless/RatePlans/WPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                          "url": "https://example.com"
                         }
                       ]
                     }
@@ -5274,21 +5274,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -5300,7 +5300,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -5331,23 +5331,23 @@
                   "create": {
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "unique_name": "unique_name",
+                      "unique_name": "example",
                       "data_enabled": true,
                       "data_limit": 1000,
-                      "data_metering": "pooled",
+                      "data_metering": "example",
                       "date_created": "2015-07-30T20:00:00Z",
                       "date_updated": "2015-07-30T20:00:00Z",
-                      "friendly_name": "friendly_name",
+                      "friendly_name": "example",
                       "messaging_enabled": true,
                       "voice_enabled": true,
                       "national_roaming_enabled": true,
                       "international_roaming": [
-                        "data",
-                        "messaging",
-                        "voice"
+                        "example",
+                        "example",
+                        "example"
                       ],
                       "sid": "WPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "url": "https://preview.twilio.com/wireless/RatePlans/WPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -5359,21 +5359,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -5385,7 +5385,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -5453,20 +5453,20 @@
               "examples": {
                 "create": {
                   "value": {
-                    "UniqueName": "unique_name",
+                    "UniqueName": "example",
                     "DataEnabled": true,
                     "DataLimit": 1000,
-                    "DataMetering": "pooled",
+                    "DataMetering": "example",
                     "MessagingEnabled": true,
                     "VoiceEnabled": true,
-                    "FriendlyName": "friendly_name",
+                    "FriendlyName": "example",
                     "NationalRoamingEnabled": true,
                     "InternationalRoaming": [
-                      "data",
-                      "voice",
-                      "messaging"
+                      "example",
+                      "example",
+                      "example"
                     ],
-                    "Status": "status"
+                    "Status": "example"
                   }
                 }
               }
@@ -5514,23 +5514,23 @@
                   "fetch": {
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "unique_name": "unique_name",
+                      "unique_name": "example",
                       "data_enabled": true,
                       "data_limit": 1000,
-                      "data_metering": "pooled",
+                      "data_metering": "example",
                       "date_created": "2015-07-30T20:00:00Z",
                       "date_updated": "2015-07-30T20:00:00Z",
-                      "friendly_name": "friendly_name",
+                      "friendly_name": "example",
                       "messaging_enabled": true,
                       "voice_enabled": true,
                       "national_roaming_enabled": true,
                       "international_roaming": [
-                        "data",
-                        "messaging",
-                        "voice"
+                        "example",
+                        "example",
+                        "example"
                       ],
                       "sid": "WPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "url": "https://preview.twilio.com/wireless/RatePlans/WPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -5542,21 +5542,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -5568,7 +5568,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -5610,23 +5610,23 @@
                   "update": {
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "unique_name": "unique_name",
+                      "unique_name": "example",
                       "data_enabled": true,
                       "data_limit": 1000,
-                      "data_metering": "pooled",
+                      "data_metering": "example",
                       "date_created": "2015-07-30T20:00:00Z",
                       "date_updated": "2015-07-30T20:00:00Z",
-                      "friendly_name": "friendly_name",
+                      "friendly_name": "example",
                       "messaging_enabled": true,
                       "voice_enabled": true,
                       "national_roaming_enabled": true,
                       "international_roaming": [
-                        "data",
-                        "messaging",
-                        "voice"
+                        "example",
+                        "example",
+                        "example"
                       ],
                       "sid": "WPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "url": "https://preview.twilio.com/wireless/RatePlans/WPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -5638,21 +5638,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -5664,7 +5664,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -5697,8 +5697,8 @@
               "examples": {
                 "update": {
                   "value": {
-                    "UniqueName": "unique_name",
-                    "FriendlyName": "friendly_name"
+                    "UniqueName": "example",
+                    "FriendlyName": "example"
                   }
                 }
               }
@@ -5783,30 +5783,30 @@
                   "fetch": {
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "unique_name": "unique_name",
-                      "commands_callback_method": "http_method",
-                      "commands_callback_url": "http://www.example.com",
+                      "unique_name": "example",
+                      "commands_callback_method": "example",
+                      "commands_callback_url": "https://example.com",
                       "date_created": "2015-07-30T20:00:00Z",
                       "date_updated": "2015-07-30T20:00:00Z",
-                      "friendly_name": "friendly_name",
-                      "sms_fallback_method": "http_method",
-                      "sms_fallback_url": "http://www.example.com",
-                      "sms_method": "http_method",
-                      "sms_url": "http://www.example.com",
-                      "voice_fallback_method": "http_method",
-                      "voice_fallback_url": "http://www.example.com",
-                      "voice_method": "http_method",
-                      "voice_url": "http://www.example.com",
+                      "friendly_name": "example",
+                      "sms_fallback_method": "example",
+                      "sms_fallback_url": "https://example.com",
+                      "sms_method": "example",
+                      "sms_url": "https://example.com",
+                      "voice_fallback_method": "example",
+                      "voice_fallback_url": "https://example.com",
+                      "voice_method": "example",
+                      "voice_url": "https://example.com",
                       "links": {
-                        "usage": "https://preview.twilio.com/wireless/Sims/DEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Usage",
-                        "rate_plan": "https://preview.twilio.com/wireless/RatePlans/WPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                        "usage": "https://example.com",
+                        "rate_plan": "https://example.com"
                       },
                       "rate_plan_sid": "WPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "sid": "DEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "iccid": "iccid",
-                      "e_id": "e_id",
-                      "status": "status",
-                      "url": "https://preview.twilio.com/wireless/Sims/DEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "iccid": "example",
+                      "e_id": "example",
+                      "status": "example",
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -5818,21 +5818,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -5844,7 +5844,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -5886,30 +5886,30 @@
                   "update": {
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "unique_name": "unique_name",
-                      "commands_callback_method": "http_method",
-                      "commands_callback_url": "http://www.example.com",
+                      "unique_name": "example",
+                      "commands_callback_method": "example",
+                      "commands_callback_url": "https://example.com",
                       "date_created": "2015-07-30T20:00:00Z",
                       "date_updated": "2015-07-30T20:00:00Z",
-                      "friendly_name": "friendly_name",
+                      "friendly_name": "example",
                       "links": {
-                        "usage": "https://preview.twilio.com/wireless/Sims/DEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Usage",
-                        "rate_plan": "https://preview.twilio.com/wireless/RatePlans/WPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                        "usage": "https://example.com",
+                        "rate_plan": "https://example.com"
                       },
                       "rate_plan_sid": "WPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "sid": "DEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "iccid": "iccid",
-                      "e_id": "e_id",
-                      "status": "status",
-                      "sms_fallback_method": "http_method",
-                      "sms_fallback_url": "http://www.example.com",
-                      "sms_method": "http_method",
-                      "sms_url": "http://www.example.com",
-                      "voice_fallback_method": "http_method",
-                      "voice_fallback_url": "http://www.example.com",
-                      "voice_method": "http_method",
-                      "voice_url": "http://www.example.com",
-                      "url": "https://preview.twilio.com/wireless/Sims/DEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "iccid": "example",
+                      "e_id": "example",
+                      "status": "example",
+                      "sms_fallback_method": "example",
+                      "sms_fallback_url": "https://example.com",
+                      "sms_method": "example",
+                      "sms_url": "https://example.com",
+                      "voice_fallback_method": "example",
+                      "voice_fallback_url": "https://example.com",
+                      "voice_method": "example",
+                      "voice_url": "https://example.com",
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -5921,21 +5921,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -5947,7 +5947,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -6067,22 +6067,22 @@
               "examples": {
                 "update": {
                   "value": {
-                    "UniqueName": "unique_name",
-                    "CallbackMethod": "callback_method",
-                    "CallbackUrl": "http://www.example.com",
-                    "CommandsCallbackMethod": "http_method",
-                    "CommandsCallbackUrl": "http://www.example.com",
-                    "VoiceMethod": "http_method",
-                    "VoiceUrl": "http://www.example.com",
-                    "VoiceFallbackMethod": "http_method",
-                    "VoiceFallbackUrl": "http://www.example.com",
-                    "SmsMethod": "http_method",
-                    "SmsUrl": "http://www.example.com",
-                    "SmsFallbackMethod": "http_method",
-                    "SmsFallbackUrl": "http://www.example.com",
-                    "FriendlyName": "friendly_name",
+                    "UniqueName": "example",
+                    "CallbackMethod": "example",
+                    "CallbackUrl": "https://example.com",
+                    "CommandsCallbackMethod": "example",
+                    "CommandsCallbackUrl": "https://example.com",
+                    "VoiceMethod": "example",
+                    "VoiceUrl": "https://example.com",
+                    "VoiceFallbackMethod": "example",
+                    "VoiceFallbackUrl": "https://example.com",
+                    "SmsMethod": "example",
+                    "SmsUrl": "https://example.com",
+                    "SmsFallbackMethod": "example",
+                    "SmsFallbackUrl": "https://example.com",
+                    "FriendlyName": "example",
                     "RatePlan": "WPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                    "Status": "status"
+                    "Status": "example"
                   }
                 }
               }
@@ -6126,10 +6126,10 @@
             },
             "examples": {
               "readEmpty": {
-                "value": "status"
+                "value": "example"
               },
               "readFull": {
-                "value": "status"
+                "value": "example"
               }
             }
           },
@@ -6142,10 +6142,10 @@
             },
             "examples": {
               "readEmpty": {
-                "value": "iccid"
+                "value": "example"
               },
               "readFull": {
-                "value": "iccid"
+                "value": "example"
               }
             }
           },
@@ -6158,10 +6158,10 @@
             },
             "examples": {
               "readEmpty": {
-                "value": "rate_plan"
+                "value": "example"
               },
               "readFull": {
-                "value": "rate_plan"
+                "value": "example"
               }
             }
           },
@@ -6263,13 +6263,13 @@
                     "value": {
                       "sims": [],
                       "meta": {
-                        "first_page_url": "https://preview.twilio.com/wireless/Sims?Status=status&Iccid=iccid&RatePlan=rate_plan&PageSize=50&Page=0",
-                        "key": "sims",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://preview.twilio.com/wireless/Sims?Status=status&Iccid=iccid&RatePlan=rate_plan&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   },
@@ -6278,40 +6278,40 @@
                       "sims": [
                         {
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "unique_name": "unique_name",
-                          "commands_callback_method": "http_method",
-                          "commands_callback_url": "http://www.example.com",
+                          "unique_name": "example",
+                          "commands_callback_method": "example",
+                          "commands_callback_url": "https://example.com",
                           "date_created": "2015-07-30T20:00:00Z",
                           "date_updated": "2015-07-30T20:00:00Z",
-                          "friendly_name": "friendly_name",
+                          "friendly_name": "example",
                           "links": {
-                            "usage": "https://preview.twilio.com/wireless/Sims/DEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Usage",
-                            "rate_plan": "https://preview.twilio.com/wireless/RatePlans/WPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                            "usage": "https://example.com",
+                            "rate_plan": "https://example.com"
                           },
                           "rate_plan_sid": "WPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "sid": "DEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "iccid": "iccid",
-                          "e_id": "e_id",
-                          "status": "status",
-                          "sms_fallback_method": "http_method",
-                          "sms_fallback_url": "http://www.example.com",
-                          "sms_method": "http_method",
-                          "sms_url": "http://www.example.com",
-                          "voice_fallback_method": "http_method",
-                          "voice_fallback_url": "http://www.example.com",
-                          "voice_method": "http_method",
-                          "voice_url": "http://www.example.com",
-                          "url": "https://preview.twilio.com/wireless/Sims/DEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                          "iccid": "example",
+                          "e_id": "example",
+                          "status": "example",
+                          "sms_fallback_method": "example",
+                          "sms_fallback_url": "https://example.com",
+                          "sms_method": "example",
+                          "sms_url": "https://example.com",
+                          "voice_fallback_method": "example",
+                          "voice_fallback_url": "https://example.com",
+                          "voice_method": "example",
+                          "voice_url": "https://example.com",
+                          "url": "https://example.com"
                         }
                       ],
                       "meta": {
-                        "first_page_url": "https://preview.twilio.com/wireless/Sims?Status=status&Iccid=iccid&RatePlan=rate_plan&PageSize=50&Page=0",
-                        "key": "sims",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://preview.twilio.com/wireless/Sims?Status=status&Iccid=iccid&RatePlan=rate_plan&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   }
@@ -6324,21 +6324,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -6350,7 +6350,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -6402,7 +6402,7 @@
             },
             "examples": {
               "fetch": {
-                "value": "end"
+                "value": "example"
               }
             }
           },
@@ -6415,7 +6415,7 @@
             },
             "examples": {
               "fetch": {
-                "value": "start"
+                "value": "example"
               }
             }
           }
@@ -6435,10 +6435,10 @@
                       "commands_usage": {},
                       "data_costs": {},
                       "data_usage": {},
-                      "sim_unique_name": "sim_unique_name",
+                      "sim_unique_name": "example",
                       "sim_sid": "DEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "period": {},
-                      "url": "https://preview.twilio.com/wireless/Sims/DEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Usage"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -6450,21 +6450,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -6476,7 +6476,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },

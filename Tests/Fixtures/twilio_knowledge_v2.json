@@ -94,13 +94,13 @@
                   "example": {
                     "knowledge": [
                       {
-                        "id": "know_knowledge_00000000000000000000000000",
-                        "name": "Company FAQ Knowledge Base",
-                        "description": "Frequently asked questions and answers for customer support",
+                        "id": "example",
+                        "name": "example",
+                        "description": "example",
                         "status": "COMPLETED",
                         "source": {
                           "type": "Web",
-                          "url": "https://example.com/faq",
+                          "url": "https://example.com",
                           "crawlDepth": 2,
                           "crawlPeriod": "NEVER"
                         },
@@ -110,8 +110,8 @@
                     ],
                     "meta": {
                       "pageSize": 50,
-                      "nextToken": "eyJlYXN0ZXIiOiJlZ2cifQ",
-                      "previousToken": "eyJlYXN0ZXIiOiJlZ2cifQ"
+                      "nextToken": "example",
+                      "previousToken": "example"
                     }
                   }
                 }
@@ -150,11 +150,11 @@
                 "$ref": "#/components/schemas/KnowledgeCore"
               },
               "example": {
-                "name": "Product Documentation",
-                "description": "Comprehensive product documentation and user guides",
+                "name": "example",
+                "description": "example",
                 "source": {
                   "type": "Web",
-                  "url": "https://docs.example.com",
+                  "url": "https://example.com",
                   "crawlDepth": 3
                 }
               }
@@ -171,15 +171,15 @@
                 },
                 "examples": {
                   "webSource": {
-                    "summary": "Web-based knowledge source",
+                    "summary": "example",
                     "value": {
-                      "id": "know_knowledge_00000000000000000000000000",
-                      "name": "Product Documentation",
-                      "description": "Comprehensive product documentation and user guides",
+                      "id": "example",
+                      "name": "example",
+                      "description": "example",
                       "status": "QUEUED",
                       "source": {
                         "type": "Web",
-                        "url": "https://docs.example.com",
+                        "url": "https://example.com",
                         "crawlDepth": 3
                       },
                       "createdAt": "2026-01-15T12:00:00Z",
@@ -187,18 +187,18 @@
                     }
                   },
                   "fileSource": {
-                    "summary": "File-based knowledge source with presigned upload URL",
+                    "summary": "example",
                     "value": {
-                      "id": "know_knowledge_00000000000000000000000000",
-                      "name": "Company Handbook",
-                      "description": "Employee handbook and policies",
+                      "id": "example",
+                      "name": "example",
+                      "description": "example",
                       "status": "SCHEDULED",
                       "source": {
                         "type": "File",
-                        "fileName": "company-handbook.pdf",
+                        "fileName": "example",
                         "fileSize": 2048576,
                         "mimeType": "application/pdf",
-                        "importUrl": "https://s3.amazonaws.com/knowledge/uploads/abc123.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=...",
+                        "importUrl": "https://example.com",
                         "uploadExpiration": "2026-01-15T13:00:00Z"
                       },
                       "createdAt": "2026-01-15T12:00:00Z",
@@ -255,10 +255,10 @@
                 "$ref": "#/components/schemas/KnowledgeSearch"
               },
               "example": {
-                "query": "How do I reset my password?",
+                "query": "example",
                 "top": 5,
                 "knowledgeIds": [
-                  "know_knowledge_00000000000000000000000000"
+                  "example"
                 ]
               }
             }
@@ -284,20 +284,20 @@
                 "example": {
                   "chunks": [
                     {
-                      "content": "To reset your password, go to the login page and click 'Forgot Password'. Enter your email address and follow the instructions in the reset email.",
-                      "knowledgeId": "know_knowledge_00000000000000000000000001",
+                      "content": "example",
+                      "knowledgeId": "example",
                       "createdAt": "2026-01-15T10:30:00Z",
                       "chunkIndex": 3,
-                      "documentTitle": "Account Help \u2014 Example Docs",
-                      "documentUrl": "https://docs.example.com/account/password-reset"
+                      "documentTitle": "example",
+                      "documentUrl": "https://example.com"
                     },
                     {
-                      "content": "If you're having trouble with password reset, contact support at help@example.com or call 1-800-HELP.",
-                      "knowledgeId": "know_knowledge_00000000000000000000000002",
+                      "content": "example",
+                      "knowledgeId": "example",
                       "createdAt": "2026-01-15T10:30:00Z",
                       "chunkIndex": 7,
-                      "documentTitle": "Contact Support \u2014 Example Docs",
-                      "documentUrl": "https://docs.example.com/support/contact"
+                      "documentTitle": "example",
+                      "documentUrl": "https://example.com"
                     }
                   ]
                 }
@@ -360,13 +360,13 @@
                   "$ref": "#/components/schemas/Knowledge"
                 },
                 "example": {
-                  "id": "know_knowledge_00000000000000000000000000",
-                  "name": "Company FAQ Knowledge Base",
-                  "description": "Frequently asked questions and answers for customer support",
+                  "id": "example",
+                  "name": "example",
+                  "description": "example",
                   "status": "COMPLETED",
                   "source": {
                     "type": "Web",
-                    "url": "https://example.com/faq",
+                    "url": "https://example.com",
                     "crawlDepth": 2
                   },
                   "createdAt": "2026-01-15T10:30:00Z",
@@ -419,11 +419,11 @@
                 "$ref": "#/components/schemas/KnowledgeCore"
               },
               "example": {
-                "name": "Updated FAQ Knowledge Base",
-                "description": "Updated frequently asked questions and answers for customer support",
+                "name": "example",
+                "description": "example",
                 "source": {
                   "type": "Web",
-                  "url": "https://example.com/faq",
+                  "url": "https://example.com",
                   "crawlDepth": 2
                 }
               }
@@ -451,7 +451,7 @@
                     "message": {
                       "type": "string",
                       "maxLength": 512,
-                      "example": "Knowledge update accepted"
+                      "example": "example"
                     }
                   },
                   "required": [
@@ -709,7 +709,7 @@
                     "message": {
                       "type": "string",
                       "maxLength": 512,
-                      "example": "Knowledge Base creation request accepted for processing."
+                      "example": "example"
                     },
                     "statusUrl": {
                       "type": "string",
@@ -818,14 +818,14 @@
                     "description": "Provides a unique and addressable name to be assigned to this Knowledge Base. This name is assigned by the developer and can be used in addition to the ID. It is intended to be human-readable and unique within the account.",
                     "pattern": "^[a-zA-Z0-9-]+$",
                     "maxLength": 64,
-                    "example": "product-docs"
+                    "example": "example"
                   },
                   "description": {
                     "type": "string",
                     "description": "A human readable description of this resource, up to 128 characters.",
                     "minLength": 1,
                     "maxLength": 128,
-                    "example": "Product documentation knowledge base for customer support"
+                    "example": "example"
                   }
                 }
               }
@@ -855,7 +855,7 @@
                     "message": {
                       "type": "string",
                       "maxLength": 512,
-                      "example": "Knowledge Base update request accepted for processing."
+                      "example": "example"
                     },
                     "statusUrl": {
                       "type": "string",
@@ -914,7 +914,7 @@
                     "message": {
                       "type": "string",
                       "maxLength": 512,
-                      "example": "Knowledge Base deletion request accepted for processing."
+                      "example": "example"
                     },
                     "statusUrl": {
                       "type": "string",
@@ -1028,9 +1028,9 @@
         "additionalProperties": false,
         "description": "Pagination metadata for list operations",
         "example": {
-          "key": "knowledge",
+          "key": "example",
           "pageSize": 50,
-          "nextToken": "eyJlYXN0ZXIiOiJlZ2cifQ",
+          "nextToken": "example",
           "previousToken": ""
         },
         "properties": {
@@ -1039,7 +1039,7 @@
             "nullable": false,
             "maxLength": 64,
             "description": "The key of the list property contains the actual data items.\nThis enables programmatic iteration over paginated results.\n",
-            "example": "knowledge"
+            "example": "example"
           },
           "pageSize": {
             "type": "integer",
@@ -1048,12 +1048,12 @@
           "nextToken": {
             "type": "string",
             "maxLength": 4096,
-            "example": "eyJlYXN0ZXIiOiJlZ2cifQ"
+            "example": "example"
           },
           "previousToken": {
             "type": "string",
             "maxLength": 4096,
-            "example": "eyJlYXN0ZXIiOiJlZ2cifQ"
+            "example": "example"
           }
         }
       },
@@ -1061,7 +1061,7 @@
         "type": "string",
         "pattern": "^know_knowledge_[0-7][0-9a-z]{25}$",
         "description": "The unique identifier of knowledge source.",
-        "example": "know_knowledge_00000000000000000000000000"
+        "example": "example"
       },
       "KnowledgeCore": {
         "type": "object",
@@ -1069,7 +1069,7 @@
         "properties": {
           "name": {
             "description": "The name of the knowledge source.",
-            "example": "Company FAQ Knowledge Base",
+            "example": "example",
             "type": "string",
             "maxLength": 30
           },
@@ -1088,13 +1088,13 @@
       },
       "Knowledge": {
         "example": {
-          "id": "know_knowledge_00000000000000000000000000",
-          "name": "Company FAQ Knowledge Base",
-          "description": "Frequently asked questions and answers for customer support",
+          "id": "example",
+          "name": "example",
+          "description": "example",
           "status": "COMPLETED",
           "source": {
             "type": "Web",
-            "url": "https://example.com/faq",
+            "url": "https://example.com",
             "crawlDepth": 2,
             "crawlPeriod": "NEVER"
           },
@@ -1105,7 +1105,7 @@
         "properties": {
           "name": {
             "description": "The name of the knowledge source.",
-            "example": "Company FAQ Knowledge Base",
+            "example": "example",
             "type": "string",
             "maxLength": 30
           },
@@ -1175,13 +1175,13 @@
             "type": "string",
             "maxLength": 512,
             "description": "Human-readable title of the source document.\nWeb: HTML <title> from the crawled page.\nFile: filename from Unstructured metadata.\nText: knowledge name from the knowledge source.",
-            "example": "Authentication \u2014 Twilio Docs"
+            "example": "example"
           },
           "documentUrl": {
             "type": "string",
             "format": "uri",
             "description": "Specific page URL this chunk was crawled from. Web sources only; null for File and Text sources.",
-            "example": "https://docs.twilio.com/en/api/authentication"
+            "example": "https://example.com"
           },
           "documentNumber": {
             "type": "integer",
@@ -1195,10 +1195,10 @@
         "additionalProperties": false,
         "description": "Request payload for performing semantic search across knowledge sources within the knowledge base..  Allows\nquerying with natural language text and filtering by specific knowledge  sources to find the most relevant content\nchunks.",
         "example": {
-          "query": "How do I reset my password?",
+          "query": "example",
           "top": 5,
           "knowledgeIds": [
-            "know_knowledge_00000000000000000000000000"
+            "example"
           ]
         },
         "properties": {
@@ -1249,13 +1249,13 @@
             "type": "string",
             "maxLength": 512,
             "description": "Human-readable title of the source document.\nWeb: HTML <title> from the crawled page.\nFile: filename from Unstructured metadata.\nText: knowledge name from the knowledge source.",
-            "example": "Authentication \u2014 Twilio Docs"
+            "example": "example"
           },
           "documentUrl": {
             "type": "string",
             "format": "uri",
             "description": "Specific page URL this chunk was crawled from. Web sources only; null for File and Text sources.",
-            "example": "https://docs.twilio.com/en/api/authentication"
+            "example": "https://example.com"
           },
           "documentNumber": {
             "type": "integer",
@@ -1303,7 +1303,7 @@
             "type": "string",
             "description": "A URI reference identifying the problem type, resolving to human-readable documentation (e.g., https://www.twilio.com/docs/api/errors/420018).",
             "maxLength": 200,
-            "example": "https://www.twilio.com/docs/api/errors/420018"
+            "example": "https://example.com"
           },
           "code": {
             "type": "integer",
@@ -1314,13 +1314,13 @@
             "type": "string",
             "description": "The specific URL or resource that caused the error.",
             "maxLength": 500,
-            "example": "https://docs.example.com/old-page"
+            "example": "https://example.com"
           },
           "detail": {
             "type": "string",
             "description": "Detailed explanation of the error.",
             "maxLength": 1000,
-            "example": "Page does not exist"
+            "example": "example"
           }
         },
         "required": [
@@ -1337,7 +1337,7 @@
             "type": "string",
             "description": "The error type or reason (e.g., \"404 Not Found\", \"500 Internal Server Error\").",
             "maxLength": 100,
-            "example": "404 Not Found"
+            "example": "example"
           },
           "instances": {
             "type": "array",
@@ -1370,7 +1370,7 @@
             "type": "string",
             "format": "uri",
             "description": "The URL to crawl for web content",
-            "example": "https://docs.example.com"
+            "example": "https://example.com"
           },
           "crawlDepth": {
             "type": "integer",
@@ -1410,7 +1410,7 @@
         ],
         "example": {
           "type": "Web",
-          "url": "https://docs.example.com",
+          "url": "https://example.com",
           "crawlDepth": 3
         }
       },
@@ -1429,7 +1429,7 @@
               "maxLength": 1000
             },
             "example": [
-              "^/guides/"
+              "example"
             ]
           },
           "excludePatterns": {
@@ -1442,7 +1442,7 @@
               "maxLength": 1000
             },
             "example": [
-              "/archive/"
+              "example"
             ]
           }
         }
@@ -1464,7 +1464,7 @@
             "type": "string",
             "maxLength": 185000,
             "description": "The raw text content to be processed",
-            "example": "This is the raw text content that will be processed as knowledge."
+            "example": "example"
           }
         },
         "required": [
@@ -1473,7 +1473,7 @@
         ],
         "example": {
           "type": "Text",
-          "content": "This is the raw text content that will be processed as knowledge."
+          "content": "example"
         }
       },
       "TwilioError": {
@@ -1508,8 +1508,8 @@
         },
         "example": {
           "code": 21614,
-          "message": "The address specified in the request is not a valid phone number.",
-          "more_info": "https://www.twilio.com/docs/api/errors/21614",
+          "message": "example",
+          "more_info": "https://example.com",
           "status": 400
         }
       },
@@ -1530,12 +1530,12 @@
           "nextToken": {
             "type": "string",
             "maxLength": 4096,
-            "example": "eyJlYXN0ZXIiOiJlZ2cifQ"
+            "example": "example"
           },
           "previousToken": {
             "type": "string",
             "maxLength": 4096,
-            "example": "eyJlYXN0ZXIiOiJlZ2cifQ"
+            "example": "example"
           }
         }
       },
@@ -1547,14 +1547,14 @@
             "description": "Provides a unique and addressable name to be assigned to this Knowledge Base. This name is assigned\nby the developer and can be used in addition to the ID. It is intended to be human-readable and unique within\nthe account.",
             "pattern": "^[a-zA-Z0-9-]+$",
             "maxLength": 64,
-            "example": "product-docs"
+            "example": "example"
           },
           "description": {
             "type": "string",
             "description": "A human readable description of this resource, up to 128 characters.",
             "minLength": 1,
             "maxLength": 128,
-            "example": "Product documentation knowledge base for customer support"
+            "example": "example"
           }
         },
         "required": [
@@ -1569,20 +1569,20 @@
             "description": "Provides a unique and addressable name to be assigned to this Knowledge Base. This name is assigned\nby the developer and can be used in addition to the ID. It is intended to be human-readable and unique within\nthe account.",
             "pattern": "^[a-zA-Z0-9-]+$",
             "maxLength": 64,
-            "example": "product-docs"
+            "example": "example"
           },
           "description": {
             "type": "string",
             "description": "A human readable description of this resource, up to 128 characters.",
             "minLength": 1,
             "maxLength": 128,
-            "example": "Product documentation knowledge base for customer support"
+            "example": "example"
           },
           "id": {
             "type": "string",
             "description": "The unique identifier for the Knowledge Base",
             "pattern": "^know_knowledgebase_[0-7][0-9a-z]{25}$",
-            "example": "know_knowledgebase_00000000000000000000000000"
+            "example": "example"
           },
           "status": {
             "type": "string",
@@ -1643,7 +1643,7 @@
       },
       "SupportedFileMimeType": {
         "type": "string",
-        "description": "Supported MIME types for knowledge file imports. Maximum file size for any file is 16MB (16 * 1024 * 1024 bytes). Extensions \u2192 MIME:\n  .csv \u2192 text/csv\n  .md \u2192 text/markdown\n  .pdf \u2192 application/pdf\n  .tsv \u2192 text/tab-separated-values\n  .txt \u2192 text/plain",
+        "description": "Supported MIME types for knowledge file imports. Maximum file size for any file is 16MB (16 * 1024 * 1024 bytes). Extensions → MIME:\n  .csv → text/csv\n  .md → text/markdown\n  .pdf → application/pdf\n  .tsv → text/tab-separated-values\n  .txt → text/plain",
         "enum": [
           "text/csv",
           "text/markdown",
@@ -1655,7 +1655,7 @@
       "FileSourceDetails": {
         "type": "object",
         "additionalProperties": false,
-        "description": "Configuration details for file based knowledge sources. Supported file formats (extension \u2192 MIME type):\n  .csv \u2192 text/csv\n  .md \u2192 text/markdown\n  .pdf \u2192 application/pdf\n  .tsv \u2192 text/tab-separated-values\n  .txt \u2192 text/plain\nMaximum file size: 16MB (16 * 1024 * 1024 bytes).",
+        "description": "Configuration details for file based knowledge sources. Supported file formats (extension → MIME type):\n  .csv → text/csv\n  .md → text/markdown\n  .pdf → application/pdf\n  .tsv → text/tab-separated-values\n  .txt → text/plain\nMaximum file size: 16MB (16 * 1024 * 1024 bytes).",
         "properties": {
           "type": {
             "type": "string",
@@ -1669,7 +1669,7 @@
             "type": "string",
             "maxLength": 256,
             "description": "Name of the file to be uploaded",
-            "example": "company-handbook.pdf"
+            "example": "example"
           },
           "fileSize": {
             "type": "integer",
@@ -1683,7 +1683,7 @@
             "type": "string",
             "format": "uri",
             "description": "Presigned S3 URL for file upload (when status is SCHEDULED). \nUse PUT method to upload the file to this URL when status is SCHEDULED.",
-            "example": "https://s3.amazonaws.com/knowledge/uploads/abc123.pdf",
+            "example": "https://example.com",
             "readOnly": true
           },
           "uploadExpiration": {
@@ -1702,10 +1702,10 @@
         ],
         "example": {
           "type": "File",
-          "fileName": "company-handbook.pdf",
+          "fileName": "example",
           "fileSize": 2048576,
           "mimeType": "application/pdf",
-          "importUrl": "https://s3.amazonaws.com/knowledge/uploads/abc123.pdf",
+          "importUrl": "https://example.com",
           "uploadExpiration": "2026-01-15T13:00:00Z"
         }
       },
@@ -1832,13 +1832,13 @@
             "type": "string",
             "maxLength": 512,
             "description": "Human-readable title of the source document.\nWeb: HTML <title> from the crawled page.\nFile: filename from Unstructured metadata.\nText: knowledge name from the knowledge source.",
-            "example": "Authentication \u2014 Twilio Docs"
+            "example": "example"
           },
           "documentUrl": {
             "type": "string",
             "format": "uri",
             "description": "Specific page URL this chunk was crawled from. Web sources only; null for File and Text sources.",
-            "example": "https://docs.twilio.com/en/api/authentication"
+            "example": "https://example.com"
           },
           "documentNumber": {
             "type": "integer",
@@ -1857,7 +1857,7 @@
         "schema": {
           "type": "string",
           "pattern": "^know_knowledgebase_[0-7][0-9a-z]{25}$",
-          "example": "know_knowledgebase_00000000000000000000000000"
+          "example": "example"
         }
       },
       "PageSize": {
@@ -1890,7 +1890,7 @@
         "schema": {
           "type": "string",
           "pattern": "^know_knowledge_[0-7][0-9a-z]{25}$",
-          "example": "know_knowledge_00000000000000000000000000"
+          "example": "example"
         }
       },
       "ControlPlanePageSize": {
@@ -1926,7 +1926,7 @@
         "schema": {
           "type": "string",
           "maxLength": 100,
-          "example": "\"eyJpZCI6ImFuX2lkIiwidiI6MX0\""
+          "example": "example"
         }
       }
     },
@@ -1940,8 +1940,8 @@
             },
             "example": {
               "code": 400,
-              "message": "Failed to complete request due to a bad request",
-              "more_info": "https://www.twilio.com/docs/api/errors/400",
+              "message": "example",
+              "more_info": "https://example.com",
               "status": 400
             }
           }
@@ -1956,8 +1956,8 @@
             },
             "example": {
               "code": 20404,
-              "message": "Not Found",
-              "more_info": "https://www.twilio.com/docs/api/errors/20404",
+              "message": "example",
+              "more_info": "https://example.com",
               "status": 404
             }
           }
@@ -1972,8 +1972,8 @@
             },
             "example": {
               "code": 20429,
-              "message": "Too many requests. Please retry according to the Retry-After response header.",
-              "more_info": "https://www.twilio.com/docs/api/errors/20429",
+              "message": "example",
+              "more_info": "https://example.com",
               "status": 429
             }
           }
@@ -1997,8 +1997,8 @@
             },
             "example": {
               "code": 20500,
-              "message": "Internal Server Error",
-              "more_info": "https://www.twilio.com/docs/api/errors/20500",
+              "message": "example",
+              "more_info": "https://example.com",
               "status": 500
             }
           }
@@ -2013,8 +2013,8 @@
             },
             "example": {
               "code": 20503,
-              "message": "Service Unavailable",
-              "more_info": "https://www.twilio.com/docs/api/errors/20503",
+              "message": "example",
+              "more_info": "https://example.com",
               "status": 503
             }
           }
@@ -2029,8 +2029,8 @@
             },
             "example": {
               "code": 20003,
-              "message": "Failed to complete request due to lack of authentication credentials",
-              "more_info": "https://www.twilio.com/docs/api/errors/20003",
+              "message": "example",
+              "more_info": "https://example.com",
               "status": 401
             }
           }
@@ -2045,8 +2045,8 @@
             },
             "example": {
               "code": 403,
-              "message": "Permission to access resource denied",
-              "more_info": "https://www.twilio.com/docs/api/errors/403",
+              "message": "example",
+              "more_info": "https://example.com",
               "status": 403
             }
           }
@@ -2060,7 +2060,7 @@
           "type": "string",
           "maxLength": 512
         },
-        "example": "eyJpZCI6ImFuX2lkIiwidiI6MX0"
+        "example": "example"
       },
       "OperationId": {
         "description": "The operation identifier.",

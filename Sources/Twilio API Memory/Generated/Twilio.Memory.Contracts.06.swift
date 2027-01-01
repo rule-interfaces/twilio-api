@@ -73,7 +73,7 @@ extension TwilioMemoryContracts.API.V1.Stores.Profiles.Bulk {
 }
 
 extension TwilioMemoryContracts.API.V1.Stores.Profiles.Bulk.Reply {
-    public struct UpdateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateHeaders: Hashable, HTTP.Header.Record {
         public var operationId: String?
         public var location: String?
         public var retryAfter: Int64?

@@ -126,7 +126,7 @@ extension TwilioIPMessagingContracts.API.V2.Services.Users.Request {
 }
 
 extension TwilioIPMessagingContracts.API.V2.Services.Users.Request {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var xTwilioWebhookEnabled: TwilioIPMessagingContracts.API.V2.Services.Users.Request.CreateHeaders.Values.XTwilioWebhookEnabled?
 
         public init(xTwilioWebhookEnabled: TwilioIPMessagingContracts.API.V2.Services.Users.Request.CreateHeaders.Values.XTwilioWebhookEnabled? = nil) {
@@ -157,7 +157,7 @@ extension TwilioIPMessagingContracts.API.V2.Services.Users.Request {
 }
 
 extension TwilioIPMessagingContracts.API.V2.Services.Users.Request {
-    public struct UpdateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateHeaders: Hashable, HTTP.Header.Record {
         public var xTwilioWebhookEnabled: TwilioIPMessagingContracts.API.V2.Services.Users.Request.UpdateHeaders.Values.XTwilioWebhookEnabled?
 
         public init(xTwilioWebhookEnabled: TwilioIPMessagingContracts.API.V2.Services.Users.Request.UpdateHeaders.Values.XTwilioWebhookEnabled? = nil) {

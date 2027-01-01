@@ -1,4 +1,6 @@
 {
+  "description": "Tests/Fixtures/twilio_preview.json",
+  "anonymized": true,
   "namespace": "Twilio.Preview",
   "outer": "Twilio",
   "module": "Twilio API Preview",

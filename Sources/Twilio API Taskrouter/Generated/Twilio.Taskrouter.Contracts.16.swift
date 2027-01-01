@@ -102,7 +102,7 @@ extension TwilioTaskrouterContracts.API.V1.Workspaces.Workflows.CumulativeStatis
 }
 
 extension TwilioTaskrouterContracts.API.V1.Workspaces.Workflows.CumulativeStatistics.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var xRateLimitLimit: String?
         public var xRateLimitRemaining: String?
         public var xRateLimitConfig: String?

@@ -77,7 +77,7 @@ extension TwilioTaskrouterContracts.API.V1.Workspaces.Workers.RealTimeStatistics
 }
 
 extension TwilioTaskrouterContracts.API.V1.Workspaces.Workers.RealTimeStatistics.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var xRateLimitLimit: String?
         public var xRateLimitRemaining: String?
         public var xRateLimitConfig: String?

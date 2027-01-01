@@ -45,7 +45,7 @@ extension TwilioChatContracts.API.V3.Services.Channels {
 }
 
 extension TwilioChatContracts.API.V3.Services.Channels.Request {
-    public struct UpdateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateHeaders: Hashable, HTTP.Header.Record {
         public var xTwilioWebhookEnabled: TwilioChatContracts.API.V3.Services.Channels.Request.UpdateHeaders.Values.XTwilioWebhookEnabled?
 
         public init(xTwilioWebhookEnabled: TwilioChatContracts.API.V3.Services.Channels.Request.UpdateHeaders.Values.XTwilioWebhookEnabled? = nil) {

@@ -211,7 +211,7 @@ extension TwilioConversationsContracts2.V2.ControlPlane.Configurations.Request {
 }
 
 extension TwilioConversationsContracts2.V2.ControlPlane.Configurations.Request {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var idempotencyKey: String?
 
         public init(idempotencyKey: String? = nil) {
@@ -270,7 +270,7 @@ extension TwilioConversationsContracts2.V2.ControlPlane.Configurations.Request {
 }
 
 extension TwilioConversationsContracts2.V2.ControlPlane.Configurations.Request {
-    public struct UpdateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateHeaders: Hashable, HTTP.Header.Record {
         public var idempotencyKey: String?
 
         public init(idempotencyKey: String? = nil) {
@@ -329,7 +329,7 @@ extension TwilioConversationsContracts2.V2.ControlPlane.Configurations.Request {
 }
 
 extension TwilioConversationsContracts2.V2.ControlPlane.Configurations.Request {
-    public struct PatchHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct PatchHeaders: Hashable, HTTP.Header.Record {
         public var idempotencyKey: String?
 
         public init(idempotencyKey: String? = nil) {
@@ -349,7 +349,7 @@ extension TwilioConversationsContracts2.V2.ControlPlane.Configurations.Request {
         @Named("memoryStoreId")
         public var memoryStoreId: String?
         @Named("channelSettings")
-        public var channelSettings: [String: TwilioConversationsContracts2.V2.ControlPlane.Configurations.Request.Patch.ChannelSettings]?
+        public var channelSettings: [String: TwilioConversationsContracts2.V2.ControlPlane.Configurations.Request.Patch.ChannelSettings?]?
         @Named("statusCallbacks")
         public var statusCallbacks: [TwilioConversationsContracts2.V2.ControlPlane.Configurations.Request.Patch.StatusCallbacks]?
         @Named("intelligenceConfigurationIds")
@@ -366,7 +366,7 @@ extension TwilioConversationsContracts2.V2.ControlPlane.Configurations.Request {
             description: String? = nil,
             conversationGroupingType: TwilioConversationsContracts2.V2.ControlPlane.Configurations.Request.Patch.ConversationGroupingType? = nil,
             memoryStoreId: String? = nil,
-            channelSettings: [String: TwilioConversationsContracts2.V2.ControlPlane.Configurations.Request.Patch.ChannelSettings]? = nil,
+            channelSettings: [String: TwilioConversationsContracts2.V2.ControlPlane.Configurations.Request.Patch.ChannelSettings?]? = nil,
             statusCallbacks: [TwilioConversationsContracts2.V2.ControlPlane.Configurations.Request.Patch.StatusCallbacks]? = nil,
             intelligenceConfigurationIds: [String]? = nil,
             memoryExtractionEnabled: Bool? = nil,
@@ -388,7 +388,7 @@ extension TwilioConversationsContracts2.V2.ControlPlane.Configurations.Request {
 }
 
 extension TwilioConversationsContracts2.V2.ControlPlane.Configurations.Request {
-    public struct DeleteHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct DeleteHeaders: Hashable, HTTP.Header.Record {
         public var idempotencyKey: String?
 
         public init(idempotencyKey: String? = nil) {
@@ -418,7 +418,7 @@ extension TwilioConversationsContracts2.V2.ControlPlane.Configurations.Reply {
 }
 
 extension TwilioConversationsContracts2.V2.ControlPlane.Configurations.Reply {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var operationId: String?
         public var retryAfter: Int64?
         public var location: Coder::Coder.Text<IETF.RFC.`3986`.URI>?
@@ -520,7 +520,7 @@ extension TwilioConversationsContracts2.V2.ControlPlane.Configurations.Reply {
 }
 
 extension TwilioConversationsContracts2.V2.ControlPlane.Configurations.Reply {
-    public struct UpdateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateHeaders: Hashable, HTTP.Header.Record {
         public var operationId: String?
         public var retryAfter: Int64?
         public var location: Coder::Coder.Text<IETF.RFC.`3986`.URI>?
@@ -551,7 +551,7 @@ extension TwilioConversationsContracts2.V2.ControlPlane.Configurations.Reply {
 }
 
 extension TwilioConversationsContracts2.V2.ControlPlane.Configurations.Reply {
-    public struct PatchHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct PatchHeaders: Hashable, HTTP.Header.Record {
         public var operationId: String?
         public var retryAfter: Int64?
         public var location: Coder::Coder.Text<IETF.RFC.`3986`.URI>?
@@ -582,7 +582,7 @@ extension TwilioConversationsContracts2.V2.ControlPlane.Configurations.Reply {
 }
 
 extension TwilioConversationsContracts2.V2.ControlPlane.Configurations.Reply {
-    public struct DeleteHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct DeleteHeaders: Hashable, HTTP.Header.Record {
         public var operationId: String?
         public var retryAfter: Int64?
         public var location: Coder::Coder.Text<IETF.RFC.`3986`.URI>?

@@ -1,4 +1,6 @@
 {
+  "description": "Tests/Fixtures/twilio_bulkexports_v1.json",
+  "anonymized": true,
   "namespace": "Twilio.Bulkexports",
   "outer": "Twilio",
   "module": "Twilio API Bulkexports",

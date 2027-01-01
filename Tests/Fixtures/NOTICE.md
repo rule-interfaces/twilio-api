@@ -1,8 +1,8 @@
 # Notice
 
-The fifty-eight `twilio_*.json` files in this folder are Twilio's descriptions of its API, copied from
-https://github.com/twilio/twilio-oai at commit `a3e114330c3a` (committed 15 December 2026), where they stand in the
-folder `spec/json` under the same names. They were copied on 30 December 2026.
+The fifty-eight `twilio_*.json` files in this folder are Twilio's descriptions of its API, taken from
+https://github.com/twilio/twilio-oai, where they stand in the folder `spec/json` under the same names. The weekly
+update takes the newest.
 
 The repository is licensed under the MIT License, Copyright (C) 2023, Twilio, Inc., whose text stands in `LICENSE`
 beside them as it stands there. Fifty-six of the files name the Apache License 2.0 as their licence, whose text stands
@@ -12,32 +12,12 @@ in `LICENSE-APACHE`. This package is not affiliated with Twilio.
 
 ## Changed
 
-Examples and descriptions that hold what may be a real person's telephone number, name or e-mail address hold an
-invented one instead: a number from +1 415 555 0100 on, `Second Supervisor`, `John Doe`, or an address at
-`example.com`. Examples of an account's or a key's identifier that GitHub's secret scanner takes for real ones hold
-Twilio's own placeholder, `AC` or `SK` with thirty-two times `a`. Nothing that describes a call is changed. The number
-of places in each file:
-
-| File | Personal details | Identifiers |
-|---|---|---|
-| `twilio_accounts_v1.json` | 1 | 0 |
-| `twilio_api_v2010.json` | 94 | 0 |
-| `twilio_content_v1.json` | 0 | 2 |
-| `twilio_content_v2.json` | 0 | 2 |
-| `twilio_conversations_v1.json` | 4 | 0 |
-| `twilio_flex_v1.json` | 14 | 0 |
-| `twilio_iam_v1.json` | 0 | 2 |
-| `twilio_insights_v1.json` | 0 | 15 |
-| `twilio_lookups_v1.json` | 12 | 0 |
-| `twilio_lookups_v2.json` | 43 | 0 |
-| `twilio_messaging_v1.json` | 3 | 12 |
-| `twilio_numbers_v1.json` | 3 | 4 |
-| `twilio_numbers_v2.json` | 10 | 1 |
-| `twilio_preview.json` | 12 | 0 |
-| `twilio_trusthub_v1.json` | 6 | 0 |
-| `twilio_verify_v2.json` | 2 | 0 |
-
-The other files are unchanged.
+The files are not kept as Twilio publishes them. Their examples hold what may be a real person's telephone number,
+name or e-mail address, and identifiers that a secret scanner takes for real ones. `generate` therefore replaces every
+string in an example by an invented one, unless it is a value of an enumeration, a date, a short number or a country,
+currency or language code. In descriptions it puts an invented telephone number, an `example.com` address or a
+placeholder identifier in place of such a value. The profiles ask for this with `anonymized`, and the weekly update
+does it on each fetch. Nothing that describes a call is changed.
 
 ## Parts
 

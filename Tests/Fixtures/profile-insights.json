@@ -1,4 +1,6 @@
 {
+  "description": "Tests/Fixtures/twilio_insights_v1.json",
+  "anonymized": true,
   "namespace": "Twilio.Insights",
   "outer": "Twilio",
   "module": "Twilio API Insights",

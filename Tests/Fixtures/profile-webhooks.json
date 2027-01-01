@@ -1,4 +1,6 @@
 {
+  "description": "Tests/Fixtures/twilio_webhooks_v1.json",
+  "anonymized": true,
   "namespace": "Twilio.Webhooks",
   "outer": "Twilio",
   "module": "Twilio API Webhooks",

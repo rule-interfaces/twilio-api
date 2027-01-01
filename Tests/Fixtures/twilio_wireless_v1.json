@@ -777,14 +777,14 @@
                             "total": 3494609,
                             "upload": 731560,
                             "download": 2763049,
-                            "units": "bytes",
+                            "units": "example",
                             "home": {
                               "billing_units": "USD",
                               "billed": 0.35,
                               "total": 3494609,
                               "upload": 731560,
                               "download": 2763049,
-                              "units": "bytes"
+                              "units": "example"
                             },
                             "national_roaming": {
                               "billing_units": "USD",
@@ -792,7 +792,7 @@
                               "total": 0,
                               "upload": 0,
                               "download": 0,
-                              "units": "bytes"
+                              "units": "example"
                             },
                             "international_roaming": []
                           },
@@ -809,13 +809,13 @@
                         }
                       ],
                       "meta": {
-                        "first_page_url": "https://wireless.twilio.com/v1/UsageRecords?Start=2015-07-30T20%3A00%3A00Z&End=2015-07-30T20%3A00%3A00Z&PageSize=50&Page=0",
-                        "key": "usage_records",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://wireless.twilio.com/v1/UsageRecords?Start=2015-07-30T20%3A00%3A00Z&End=2015-07-30T20%3A00%3A00Z&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   }
@@ -828,21 +828,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -854,7 +854,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -918,7 +918,7 @@
                   "fetchCommandSms": {
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "command": "command",
+                      "command": "example",
                       "command_mode": "text",
                       "date_created": "2015-07-30T20:00:00Z",
                       "date_updated": "2015-07-30T20:00:00Z",
@@ -928,13 +928,13 @@
                       "sid": "DCaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "status": "queued",
                       "transport": "sms",
-                      "url": "https://wireless.twilio.com/v1/Commands/DCaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   },
                   "fetchCommandIp": {
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "command": "command",
+                      "command": "example",
                       "command_mode": "text",
                       "date_created": "2015-07-30T20:00:00Z",
                       "date_updated": "2015-07-30T20:00:00Z",
@@ -944,7 +944,7 @@
                       "sid": "DCaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "status": "queued",
                       "transport": "ip",
-                      "url": "https://wireless.twilio.com/v1/Commands/DCaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -956,21 +956,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -982,7 +982,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1063,13 +1063,13 @@
             },
             "examples": {
               "readEmpty": {
-                "value": "sim"
+                "value": "example"
               },
               "readFull": {
-                "value": "sim"
+                "value": "example"
               },
               "readIp": {
-                "value": "sim"
+                "value": "example"
               }
             }
           },
@@ -1206,13 +1206,13 @@
                     "value": {
                       "commands": [],
                       "meta": {
-                        "first_page_url": "https://wireless.twilio.com/v1/Commands?Status=queued&Direction=from_sim&Sim=sim&PageSize=50&Page=0",
-                        "key": "commands",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://wireless.twilio.com/v1/Commands?Status=queued&Direction=from_sim&Sim=sim&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   },
@@ -1221,7 +1221,7 @@
                       "commands": [
                         {
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "command": "command",
+                          "command": "example",
                           "command_mode": "text",
                           "date_created": "2015-07-30T20:00:00Z",
                           "date_updated": "2015-07-30T20:00:00Z",
@@ -1231,17 +1231,17 @@
                           "sid": "DCaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "status": "queued",
                           "transport": "sms",
-                          "url": "https://wireless.twilio.com/v1/Commands/DCaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                          "url": "https://example.com"
                         }
                       ],
                       "meta": {
-                        "first_page_url": "https://wireless.twilio.com/v1/Commands?Status=queued&Direction=from_sim&Sim=sim&PageSize=50&Page=0",
-                        "key": "commands",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://wireless.twilio.com/v1/Commands?Status=queued&Direction=from_sim&Sim=sim&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   },
@@ -1250,7 +1250,7 @@
                       "commands": [
                         {
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "command": "command",
+                          "command": "example",
                           "command_mode": "binary",
                           "date_created": "2015-07-30T20:00:00Z",
                           "date_updated": "2015-07-30T20:00:00Z",
@@ -1260,17 +1260,17 @@
                           "sid": "DCaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "status": "queued",
                           "transport": "ip",
-                          "url": "https://wireless.twilio.com/v1/Commands/DCaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                          "url": "https://example.com"
                         }
                       ],
                       "meta": {
-                        "first_page_url": "https://wireless.twilio.com/v1/Commands?Status=queued&Direction=to_sim&Transport=ip&Sim=sim&PageSize=50&Page=0",
-                        "key": "commands",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://wireless.twilio.com/v1/Commands?Status=queued&Direction=to_sim&Transport=ip&Sim=sim&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   }
@@ -1283,21 +1283,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1309,7 +1309,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1340,7 +1340,7 @@
                   "createCommandSms": {
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "command": "command",
+                      "command": "example",
                       "command_mode": "text",
                       "date_created": "2015-07-30T20:00:00Z",
                       "date_updated": "2015-07-30T20:00:00Z",
@@ -1350,13 +1350,13 @@
                       "sid": "DCaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "status": "queued",
                       "transport": "sms",
-                      "url": "https://wireless.twilio.com/v1/Commands/DCaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   },
                   "createCommandIp": {
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "command": "command",
+                      "command": "example",
                       "command_mode": "binary",
                       "date_created": "2015-07-30T20:00:00Z",
                       "date_updated": "2015-07-30T20:00:00Z",
@@ -1366,7 +1366,7 @@
                       "sim_sid": "DEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "status": "queued",
                       "transport": "ip",
-                      "url": "https://wireless.twilio.com/v1/Commands/DCaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -1378,21 +1378,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1404,7 +1404,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1465,23 +1465,23 @@
               "examples": {
                 "createCommandSms": {
                   "value": {
-                    "CallbackMethod": "callback_method",
-                    "CallbackUrl": "http://www.example.com",
-                    "Command": "command",
+                    "CallbackMethod": "example",
+                    "CallbackUrl": "https://example.com",
+                    "Command": "example",
                     "CommandMode": "text",
-                    "Sim": "sim",
-                    "IncludeSid": "include_sid"
+                    "Sim": "example",
+                    "IncludeSid": "example"
                   }
                 },
                 "createCommandIp": {
                   "value": {
-                    "CallbackMethod": "callback_method",
-                    "CallbackUrl": "http://www.example.com",
-                    "Command": "command",
+                    "CallbackMethod": "example",
+                    "CallbackUrl": "https://example.com",
+                    "Command": "example",
                     "CommandMode": "binary",
                     "DeliveryReceiptRequested": true,
-                    "Sim": "sim",
-                    "IncludeSid": "include_sid"
+                    "Sim": "example",
+                    "IncludeSid": "example"
                   }
                 }
               }
@@ -1627,7 +1627,7 @@
                           "sid": "WNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "sim_sid": "DEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "radio_link": "3G",
+                          "radio_link": "example",
                           "operator_mcc": "",
                           "operator_mnc": "",
                           "operator_country": "",
@@ -1639,17 +1639,17 @@
                           "last_updated": "2015-07-30T20:00:00Z",
                           "start": "2015-07-30T20:00:00Z",
                           "end": "2015-07-30T20:00:00Z",
-                          "imei": "014931000129700"
+                          "imei": "(415) 555-0100"
                         }
                       ],
                       "meta": {
-                        "first_page_url": "https://wireless.twilio.com/v1/Sims/DEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/DataSessions?PageSize=50&Page=0",
-                        "key": "data_sessions",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://wireless.twilio.com/v1/Sims/DEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/DataSessions?PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   }
@@ -1662,21 +1662,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1688,7 +1688,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1807,13 +1807,13 @@
                   "readEmpty": {
                     "value": {
                       "meta": {
-                        "first_page_url": "https://wireless.twilio.com/v1/RatePlans?PageSize=50&Page=0",
-                        "key": "rate_plans",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://wireless.twilio.com/v1/RatePlans?PageSize=50&Page=0"
+                        "url": "https://example.com"
                       },
                       "rate_plans": []
                     }
@@ -1821,36 +1821,36 @@
                   "readFull": {
                     "value": {
                       "meta": {
-                        "first_page_url": "https://wireless.twilio.com/v1/RatePlans?PageSize=50&Page=0",
-                        "key": "rate_plans",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://wireless.twilio.com/v1/RatePlans?PageSize=50&Page=0"
+                        "url": "https://example.com"
                       },
                       "rate_plans": [
                         {
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "unique_name": "unique_name",
+                          "unique_name": "example",
                           "data_enabled": true,
                           "data_limit": 1000,
-                          "data_metering": "payg",
+                          "data_metering": "example",
                           "date_created": "2019-07-30T20:00:00Z",
                           "date_updated": "2019-07-30T20:00:00Z",
-                          "friendly_name": "friendly_name",
+                          "friendly_name": "example",
                           "messaging_enabled": true,
                           "voice_enabled": true,
                           "national_roaming_enabled": true,
                           "national_roaming_data_limit": 1000,
                           "international_roaming": [
-                            "data",
-                            "messaging",
-                            "voice"
+                            "example",
+                            "example",
+                            "example"
                           ],
                           "international_roaming_data_limit": 1000,
                           "sid": "WPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "url": "https://wireless.twilio.com/v1/RatePlans/WPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                          "url": "https://example.com"
                         }
                       ]
                     }
@@ -1864,21 +1864,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1890,7 +1890,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1921,25 +1921,25 @@
                   "create": {
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "unique_name": "unique_name",
+                      "unique_name": "example",
                       "data_enabled": true,
                       "data_limit": 1000,
-                      "data_metering": "payg",
+                      "data_metering": "example",
                       "date_created": "2019-07-30T20:00:00Z",
                       "date_updated": "2019-07-30T20:00:00Z",
-                      "friendly_name": "friendly_name",
+                      "friendly_name": "example",
                       "messaging_enabled": true,
                       "voice_enabled": true,
                       "national_roaming_enabled": true,
                       "national_roaming_data_limit": 1000,
                       "international_roaming": [
-                        "data",
-                        "messaging",
-                        "voice"
+                        "example",
+                        "example",
+                        "example"
                       ],
                       "international_roaming_data_limit": 1000,
                       "sid": "WPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "url": "https://wireless.twilio.com/v1/RatePlans/WPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -1951,21 +1951,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1977,7 +1977,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2052,22 +2052,22 @@
               "examples": {
                 "create": {
                   "value": {
-                    "UniqueName": "unique_name",
+                    "UniqueName": "example",
                     "DataEnabled": true,
                     "DataLimit": 1000,
-                    "DataMetering": "payg",
+                    "DataMetering": "example",
                     "MessagingEnabled": true,
                     "VoiceEnabled": true,
-                    "FriendlyName": "friendly_name",
+                    "FriendlyName": "example",
                     "NationalRoamingEnabled": true,
                     "InternationalRoaming": [
-                      "data",
-                      "voice",
-                      "messaging"
+                      "example",
+                      "example",
+                      "example"
                     ],
                     "NationalRoamingDataLimit": 1000,
                     "InternationalRoamingDataLimit": 1000,
-                    "Status": "status"
+                    "Status": "example"
                   }
                 }
               }
@@ -2120,25 +2120,25 @@
                   "fetch": {
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "unique_name": "unique_name",
+                      "unique_name": "example",
                       "data_enabled": true,
                       "data_limit": 1000,
-                      "data_metering": "payg",
+                      "data_metering": "example",
                       "date_created": "2019-07-30T20:00:00Z",
                       "date_updated": "2019-07-30T20:00:00Z",
-                      "friendly_name": "friendly_name",
+                      "friendly_name": "example",
                       "messaging_enabled": true,
                       "voice_enabled": true,
                       "national_roaming_enabled": true,
                       "national_roaming_data_limit": 1000,
                       "international_roaming": [
-                        "data",
-                        "messaging",
-                        "voice"
+                        "example",
+                        "example",
+                        "example"
                       ],
                       "international_roaming_data_limit": 1000,
                       "sid": "WPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "url": "https://wireless.twilio.com/v1/RatePlans/WPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -2150,21 +2150,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2176,7 +2176,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2218,25 +2218,25 @@
                   "update": {
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "unique_name": "unique_name",
+                      "unique_name": "example",
                       "data_enabled": true,
                       "data_limit": 1000,
-                      "data_metering": "payg",
+                      "data_metering": "example",
                       "date_created": "2019-07-30T20:00:00Z",
                       "date_updated": "2019-07-30T20:00:00Z",
-                      "friendly_name": "friendly_name",
+                      "friendly_name": "example",
                       "messaging_enabled": true,
                       "voice_enabled": true,
                       "national_roaming_enabled": true,
                       "national_roaming_data_limit": 1000,
                       "international_roaming": [
-                        "data",
-                        "messaging",
-                        "voice"
+                        "example",
+                        "example",
+                        "example"
                       ],
                       "international_roaming_data_limit": 1000,
                       "sid": "WPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "url": "https://wireless.twilio.com/v1/RatePlans/WPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -2248,21 +2248,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2274,7 +2274,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2307,10 +2307,10 @@
               "examples": {
                 "update": {
                   "value": {
-                    "UniqueName": "unique_name",
-                    "FriendlyName": "friendly_name",
+                    "UniqueName": "example",
+                    "FriendlyName": "example",
                     "UsageNotificationMethod": "POST",
-                    "UsageNotificationUrl": "https://callback.com"
+                    "UsageNotificationUrl": "https://example.com"
                   }
                 }
               }
@@ -2406,33 +2406,33 @@
                   "fetch": {
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "unique_name": "unique_name",
+                      "unique_name": "example",
                       "commands_callback_method": "POST",
-                      "commands_callback_url": "http://www.example.com",
+                      "commands_callback_url": "https://example.com",
                       "date_created": "2015-07-30T20:00:00Z",
                       "date_updated": "2015-07-30T20:00:00Z",
-                      "friendly_name": "friendly_name",
+                      "friendly_name": "example",
                       "sms_fallback_method": "POST",
-                      "sms_fallback_url": "http://www.example.com",
+                      "sms_fallback_url": "https://example.com",
                       "sms_method": "POST",
-                      "sms_url": "http://www.example.com",
+                      "sms_url": "https://example.com",
                       "voice_fallback_method": "POST",
-                      "voice_fallback_url": "http://www.example.com",
+                      "voice_fallback_url": "https://example.com",
                       "voice_method": "POST",
-                      "voice_url": "http://www.example.com",
+                      "voice_url": "https://example.com",
                       "links": {
-                        "data_sessions": "https://wireless.twilio.com/v1/Sims/DEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/DataSessions",
-                        "rate_plan": "https://wireless.twilio.com/v1/RatePlans/WPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                        "usage_records": "https://wireless.twilio.com/v1/Sims/DEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/UsageRecords"
+                        "data_sessions": "https://example.com",
+                        "rate_plan": "https://example.com",
+                        "usage_records": "https://example.com"
                       },
                       "rate_plan_sid": "WPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "sid": "DEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "iccid": "iccid",
-                      "e_id": "e_id",
+                      "iccid": "example",
+                      "e_id": "example",
                       "status": "new",
                       "reset_status": null,
-                      "url": "https://wireless.twilio.com/v1/Sims/DEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "ip_address": "192.168.1.1"
+                      "url": "https://example.com",
+                      "ip_address": "(415) 555-0100"
                     }
                   }
                 }
@@ -2444,21 +2444,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2470,7 +2470,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2512,97 +2512,97 @@
                   "update": {
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "unique_name": "unique_name",
+                      "unique_name": "example",
                       "commands_callback_method": "POST",
-                      "commands_callback_url": "http://www.example.com",
+                      "commands_callback_url": "https://example.com",
                       "date_created": "2015-07-30T20:00:00Z",
                       "date_updated": "2015-07-30T20:00:00Z",
-                      "friendly_name": "friendly_name",
+                      "friendly_name": "example",
                       "links": {
-                        "data_sessions": "https://wireless.twilio.com/v1/Sims/DEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/DataSessions",
-                        "rate_plan": "https://wireless.twilio.com/v1/RatePlans/WPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                        "usage_records": "https://wireless.twilio.com/v1/Sims/DEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/UsageRecords"
+                        "data_sessions": "https://example.com",
+                        "rate_plan": "https://example.com",
+                        "usage_records": "https://example.com"
                       },
                       "rate_plan_sid": "WPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "sid": "DEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "iccid": "iccid",
-                      "e_id": "e_id",
+                      "iccid": "example",
+                      "e_id": "example",
                       "status": "new",
                       "reset_status": null,
                       "sms_fallback_method": "POST",
-                      "sms_fallback_url": "http://www.example.com",
+                      "sms_fallback_url": "https://example.com",
                       "sms_method": "POST",
-                      "sms_url": "http://www.example.com",
+                      "sms_url": "https://example.com",
                       "voice_fallback_method": "POST",
-                      "voice_fallback_url": "http://www.example.com",
+                      "voice_fallback_url": "https://example.com",
                       "voice_method": "POST",
-                      "voice_url": "http://www.example.com",
-                      "url": "https://wireless.twilio.com/v1/Sims/DEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "ip_address": "192.168.1.30"
+                      "voice_url": "https://example.com",
+                      "url": "https://example.com",
+                      "ip_address": "(415) 555-0100"
                     }
                   },
                   "updateMoveToSubaccount": {
                     "value": {
-                      "account_sid": "ACbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
-                      "unique_name": "unique_name",
+                      "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "unique_name": "example",
                       "commands_callback_method": "POST",
-                      "commands_callback_url": "http://www.example.com",
+                      "commands_callback_url": "https://example.com",
                       "date_created": "2015-07-30T20:00:00Z",
                       "date_updated": "2015-07-30T20:00:00Z",
-                      "friendly_name": "friendly_name",
+                      "friendly_name": "example",
                       "links": {
-                        "data_sessions": "https://wireless.twilio.com/v1/Sims/DEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/DataSessions",
-                        "rate_plan": "https://wireless.twilio.com/v1/RatePlans/WPbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
-                        "usage_records": "https://wireless.twilio.com/v1/Sims/DEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/UsageRecords"
+                        "data_sessions": "https://example.com",
+                        "rate_plan": "https://example.com",
+                        "usage_records": "https://example.com"
                       },
-                      "rate_plan_sid": "WPbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+                      "rate_plan_sid": "WPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "sid": "DEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "iccid": "iccid",
-                      "e_id": "e_id",
+                      "iccid": "example",
+                      "e_id": "example",
                       "status": "new",
                       "reset_status": null,
                       "sms_fallback_method": "POST",
-                      "sms_fallback_url": "http://www.example.com",
+                      "sms_fallback_url": "https://example.com",
                       "sms_method": "POST",
-                      "sms_url": "http://www.example.com",
+                      "sms_url": "https://example.com",
                       "voice_fallback_method": "POST",
-                      "voice_fallback_url": "http://www.example.com",
+                      "voice_fallback_url": "https://example.com",
                       "voice_method": "POST",
-                      "voice_url": "http://www.example.com",
-                      "url": "https://wireless.twilio.com/v1/Sims/DEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "ip_address": "192.168.1.30"
+                      "voice_url": "https://example.com",
+                      "url": "https://example.com",
+                      "ip_address": "(415) 555-0100"
                     }
                   },
                   "updateResetConnectivity": {
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "unique_name": "unique_name",
+                      "unique_name": "example",
                       "commands_callback_method": "GET",
-                      "commands_callback_url": "http://www.example.com",
+                      "commands_callback_url": "https://example.com",
                       "date_created": "2015-07-30T20:00:00Z",
                       "date_updated": "2015-07-30T20:00:00Z",
-                      "friendly_name": "friendly_name",
+                      "friendly_name": "example",
                       "links": {
-                        "data_sessions": "https://wireless.twilio.com/v1/Sims/DEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/DataSessions",
-                        "rate_plan": "https://wireless.twilio.com/v1/RatePlans/WPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                        "usage_records": "https://wireless.twilio.com/v1/Sims/DEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/UsageRecords"
+                        "data_sessions": "https://example.com",
+                        "rate_plan": "https://example.com",
+                        "usage_records": "https://example.com"
                       },
                       "rate_plan_sid": "WPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "sid": "DEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "iccid": "iccid",
-                      "e_id": "e_id",
+                      "iccid": "example",
+                      "e_id": "example",
                       "status": "active",
                       "reset_status": "resetting",
                       "sms_fallback_method": "POST",
-                      "sms_fallback_url": "http://www.example.com",
+                      "sms_fallback_url": "https://example.com",
                       "sms_method": "POST",
-                      "sms_url": "http://www.example.com",
+                      "sms_url": "https://example.com",
                       "voice_fallback_method": "POST",
-                      "voice_fallback_url": "http://www.example.com",
+                      "voice_fallback_url": "https://example.com",
                       "voice_method": "POST",
-                      "voice_url": "http://www.example.com",
-                      "url": "https://wireless.twilio.com/v1/Sims/DEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "ip_address": "192.168.1.30"
+                      "voice_url": "https://example.com",
+                      "url": "https://example.com",
+                      "ip_address": "(415) 555-0100"
                     }
                   }
                 }
@@ -2614,21 +2614,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2640,7 +2640,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2771,29 +2771,29 @@
               "examples": {
                 "update": {
                   "value": {
-                    "UniqueName": "unique_name",
-                    "CallbackMethod": "callback_method",
-                    "CallbackUrl": "http://www.example.com",
+                    "UniqueName": "example",
+                    "CallbackMethod": "example",
+                    "CallbackUrl": "https://example.com",
                     "CommandsCallbackMethod": "POST",
-                    "CommandsCallbackUrl": "http://www.example.com",
+                    "CommandsCallbackUrl": "https://example.com",
                     "VoiceMethod": "POST",
-                    "VoiceUrl": "http://www.example.com",
+                    "VoiceUrl": "https://example.com",
                     "VoiceFallbackMethod": "POST",
-                    "VoiceFallbackUrl": "http://www.example.com",
+                    "VoiceFallbackUrl": "https://example.com",
                     "SmsMethod": "POST",
-                    "SmsUrl": "http://www.example.com",
+                    "SmsUrl": "https://example.com",
                     "SmsFallbackMethod": "POST",
-                    "SmsFallbackUrl": "http://www.example.com",
-                    "FriendlyName": "friendly_name",
+                    "SmsFallbackUrl": "https://example.com",
+                    "FriendlyName": "example",
                     "RatePlan": "WPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                     "Status": "new"
                   }
                 },
                 "updateMoveToSubaccount": {
                   "value": {
-                    "AccountSid": "ACbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
-                    "UniqueName": "unique_name",
-                    "RatePlan": "WPbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+                    "AccountSid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                    "UniqueName": "example",
+                    "RatePlan": "WPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                     "Status": "new"
                   }
                 },
@@ -2905,10 +2905,10 @@
             },
             "examples": {
               "readEmpty": {
-                "value": "iccid"
+                "value": "example"
               },
               "readFull": {
-                "value": "iccid"
+                "value": "example"
               }
             }
           },
@@ -2921,10 +2921,10 @@
             },
             "examples": {
               "readEmpty": {
-                "value": "rate_plan"
+                "value": "example"
               },
               "readFull": {
-                "value": "rate_plan"
+                "value": "example"
               }
             }
           },
@@ -3026,13 +3026,13 @@
                     "value": {
                       "sims": [],
                       "meta": {
-                        "first_page_url": "https://wireless.twilio.com/v1/Sims?Status=new&Iccid=iccid&RatePlan=rate_plan&PageSize=50&Page=0",
-                        "key": "sims",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://wireless.twilio.com/v1/Sims?Status=new&Iccid=iccid&RatePlan=rate_plan&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   },
@@ -3041,43 +3041,43 @@
                       "sims": [
                         {
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "unique_name": "unique_name",
+                          "unique_name": "example",
                           "commands_callback_method": "POST",
-                          "commands_callback_url": "http://www.example.com",
+                          "commands_callback_url": "https://example.com",
                           "date_created": "2015-07-30T20:00:00Z",
                           "date_updated": "2015-07-30T20:00:00Z",
-                          "friendly_name": "friendly_name",
+                          "friendly_name": "example",
                           "links": {
-                            "data_sessions": "https://wireless.twilio.com/v1/Sims/DEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/DataSessions",
-                            "rate_plan": "https://wireless.twilio.com/v1/RatePlans/WPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                            "usage_records": "https://wireless.twilio.com/v1/Sims/DEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/UsageRecords"
+                            "data_sessions": "https://example.com",
+                            "rate_plan": "https://example.com",
+                            "usage_records": "https://example.com"
                           },
                           "rate_plan_sid": "WPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "sid": "DEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "iccid": "iccid",
-                          "e_id": "e_id",
+                          "iccid": "example",
+                          "e_id": "example",
                           "status": "new",
                           "reset_status": "resetting",
                           "sms_fallback_method": "POST",
-                          "sms_fallback_url": "http://www.example.com",
+                          "sms_fallback_url": "https://example.com",
                           "sms_method": "POST",
-                          "sms_url": "http://www.example.com",
+                          "sms_url": "https://example.com",
                           "voice_fallback_method": "POST",
-                          "voice_fallback_url": "http://www.example.com",
+                          "voice_fallback_url": "https://example.com",
                           "voice_method": "POST",
-                          "voice_url": "http://www.example.com",
-                          "url": "https://wireless.twilio.com/v1/Sims/DEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "ip_address": "192.168.1.30"
+                          "voice_url": "https://example.com",
+                          "url": "https://example.com",
+                          "ip_address": "(415) 555-0100"
                         }
                       ],
                       "meta": {
-                        "first_page_url": "https://wireless.twilio.com/v1/Sims?Status=new&Iccid=iccid&RatePlan=rate_plan&PageSize=50&Page=0",
-                        "key": "sims",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://wireless.twilio.com/v1/Sims?Status=new&Iccid=iccid&RatePlan=rate_plan&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   }
@@ -3090,21 +3090,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3116,7 +3116,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3308,14 +3308,14 @@
                             "total": 3494609,
                             "upload": 731560,
                             "download": 2763049,
-                            "units": "bytes",
+                            "units": "example",
                             "home": {
                               "billing_units": "USD",
                               "billed": 0.35,
                               "total": 3494609,
                               "upload": 731560,
                               "download": 2763049,
-                              "units": "bytes"
+                              "units": "example"
                             },
                             "national_roaming": {
                               "billing_units": "USD",
@@ -3323,7 +3323,7 @@
                               "total": 0,
                               "upload": 0,
                               "download": 0,
-                              "units": "bytes"
+                              "units": "example"
                             },
                             "international_roaming": []
                           },
@@ -3342,13 +3342,13 @@
                         }
                       ],
                       "meta": {
-                        "first_page_url": "https://wireless.twilio.com/v1/Sims/DEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/UsageRecords?Start=2015-07-30T20%3A00%3A00Z&End=2015-07-30T20%3A00%3A00Z&PageSize=50&Page=0",
-                        "key": "usage_records",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://wireless.twilio.com/v1/Sims/DEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/UsageRecords?Start=2015-07-30T20%3A00%3A00Z&End=2015-07-30T20%3A00%3A00Z&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   }
@@ -3361,21 +3361,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3387,7 +3387,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },

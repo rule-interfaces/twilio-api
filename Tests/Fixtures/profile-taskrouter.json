@@ -1,4 +1,6 @@
 {
+  "description": "Tests/Fixtures/twilio_taskrouter_v1.json",
+  "anonymized": true,
   "namespace": "Twilio.Taskrouter",
   "outer": "Twilio",
   "module": "Twilio API Taskrouter",

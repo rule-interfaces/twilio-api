@@ -457,11 +457,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 10,
-                        "first_page_url": "https://content.twilio.com/v2/Content?PageSize=10&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://content.twilio.com/v2/Content?PageSize=10&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "contents"
+                        "key": "example"
                       }
                     }
                   },
@@ -471,90 +471,90 @@
                         {
                           "sid": "HXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "friendly_name": "Some content",
-                          "language": "en",
+                          "friendly_name": "example",
+                          "language": "example",
                           "variables": {
-                            "name": "foo"
+                            "name": "example"
                           },
                           "types": {
                             "twilio/text": {
-                              "body": "Foo Bar Co is located at 39.7392, 104.9903"
+                              "body": "example"
                             },
                             "twilio/location": {
                               "longitude": 104.9903,
                               "latitude": 39.7392,
-                              "label": "Foo Bar Co"
+                              "label": "example"
                             }
                           },
-                          "url": "https://content.twilio.com/v1/Content/HXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "url": "https://example.com",
                           "date_created": "2015-07-30T19:00:00Z",
                           "date_updated": "2015-07-30T19:00:00Z",
                           "links": {
-                            "approval_create": "https://content.twilio.com/v1/Content/HXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/ApprovalRequests/whatsapp",
-                            "approval_fetch": "https://content.twilio.com/v1/Content/HXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/ApprovalRequests"
+                            "approval_create": "https://example.com",
+                            "approval_fetch": "https://example.com"
                           }
                         },
                         {
                           "sid": "HXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "friendly_name": "Anotha content",
-                          "language": "en",
+                          "friendly_name": "example",
+                          "language": "example",
                           "variables": {
-                            "name": "foo"
+                            "name": "example"
                           },
                           "types": {
                             "twilio/text": {
-                              "body": "Foo Bar Co is located at 39.7392, 104.9903"
+                              "body": "example"
                             },
                             "twilio/location": {
                               "longitude": 104.9903,
                               "latitude": 39.7392,
-                              "label": "Foo Bar Co"
+                              "label": "example"
                             }
                           },
-                          "url": "https://content.twilio.com/v1/Content/HXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "url": "https://example.com",
                           "date_created": "2015-07-30T19:00:00Z",
                           "date_updated": "2015-07-30T19:00:00Z",
                           "links": {
-                            "approval_create": "https://content.twilio.com/v1/Content/HXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/ApprovalRequests/whatsapp",
-                            "approval_fetch": "https://content.twilio.com/v1/Content/HXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/ApprovalRequests"
+                            "approval_create": "https://example.com",
+                            "approval_fetch": "https://example.com"
                           }
                         },
                         {
                           "sid": "HXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "friendly_name": "Third content",
-                          "language": "en",
+                          "friendly_name": "example",
+                          "language": "example",
                           "variables": {
-                            "name": "foo"
+                            "name": "example"
                           },
                           "types": {
                             "twilio/text": {
-                              "body": "Foo Bar Co is located at 39.7392, 104.9903"
+                              "body": "example"
                             },
                             "twilio/location": {
                               "longitude": 104.9903,
                               "latitude": 39.7392,
-                              "label": "Foo Bar Co"
+                              "label": "example"
                             }
                           },
-                          "url": "https://content.twilio.com/v1/Content/HXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "url": "https://example.com",
                           "date_created": "2015-07-30T19:00:00Z",
                           "date_updated": "2015-07-30T19:00:00Z",
                           "links": {
-                            "approval_create": "https://content.twilio.com/v1/Content/HXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/ApprovalRequests/whatsapp",
-                            "approval_fetch": "https://content.twilio.com/v1/Content/HXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/ApprovalRequests"
+                            "approval_create": "https://example.com",
+                            "approval_fetch": "https://example.com"
                           }
                         }
                       ],
                       "meta": {
                         "page": 0,
                         "page_size": 20,
-                        "first_page_url": "https://content.twilio.com/v2/Content?PageSize=20&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://content.twilio.com/v2/Content?PageSize=20&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "contents"
+                        "key": "example"
                       }
                     }
                   }
@@ -766,11 +766,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 10,
-                        "first_page_url": "https://content.twilio.com/v2/ContentAndApprovals?PageSize=10&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
                         "next_page_url": null,
-                        "url": "https://content.twilio.com/v2/ContentAndApprovals?PageSize=10&Page=0",
-                        "key": "contents"
+                        "url": "https://example.com",
+                        "key": "example"
                       }
                     }
                   },
@@ -782,84 +782,84 @@
                           "date_updated": "2015-07-30T19:00:00Z",
                           "sid": "HXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "friendly_name": "Some content",
-                          "language": "en",
+                          "friendly_name": "example",
+                          "language": "example",
                           "variables": {
-                            "name": "foo"
+                            "name": "example"
                           },
                           "types": {
                             "twilio/text": {
-                              "body": "Foo Bar Co is located at 39.7392, 104.9903"
+                              "body": "example"
                             },
                             "twilio/location": {
                               "longitude": 104.9903,
                               "latitude": 39.7392,
-                              "label": "Foo Bar Co"
+                              "label": "example"
                             }
                           },
                           "approval_requests": {
                             "name": "",
                             "category": "",
                             "content_type": "",
-                            "status": "unsubmitted",
+                            "status": "example",
                             "rejection_reason": "",
                             "allow_category_change": true
                           }
                         },
                         {
-                          "language": "en",
+                          "language": "example",
                           "date_updated": "2023-01-13T23:33:46Z",
                           "variables": {
-                            "1": "name",
-                            "2": "typedocument"
+                            "1": "example",
+                            "2": "example"
                           },
-                          "friendly_name": "Media Test",
+                          "friendly_name": "example",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "sid": "HX5fcd48a417c1cb59da349ad6d5da4607",
+                          "sid": "HXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "date_created": "2023-01-13T23:33:46Z",
                           "types": {
                             "twilio/media": {
-                              "body": "{{1}}, Congratulations {{2}}! For additional assistance, please contact us at hello@twilio.com",
+                              "body": "example",
                               "media": [
-                                "https://example.com/template"
+                                "https://example.com"
                               ]
                             }
                           },
                           "approval_requests": {
-                            "category": "TRANSACTIONAL",
-                            "status": "approved",
+                            "category": "example",
+                            "status": "example",
                             "rejection_reason": "",
-                            "name": "Media Test",
-                            "content_type": "twilio/media",
+                            "name": "example",
+                            "content_type": "example",
                             "allow_category_change": false
                           }
                         },
                         {
-                          "language": "en",
+                          "language": "example",
                           "date_updated": "2023-01-18T02:46:35Z",
                           "variables": {
-                            "1": "name",
-                            "2": "type_video",
-                            "3": "small.mp4"
+                            "1": "example",
+                            "2": "example",
+                            "3": "example"
                           },
-                          "friendly_name": "Video Highlights",
+                          "friendly_name": "example",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "sid": "HX15c711fcc6d9ea5268d7ab77938a20ff",
+                          "sid": "HXaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "date_created": "2023-01-18T02:46:35Z",
                           "types": {
                             "twilio/media": {
-                              "body": "Hi there, {{1}}, we have received your request to upload {{2}}, and should be uploaded shortly.",
+                              "body": "example",
                               "media": [
-                                "http://example.com/highlights/{{3}}"
+                                "https://example.com"
                               ]
                             }
                           },
                           "approval_requests": {
-                            "category": "TRANSACTIONAL",
-                            "status": "rejected",
-                            "rejection_reason": "INVALID_FORMAT. Facebook is not able to create template with templateName=Video Highlights_hx15c711fcc6d9ea5268d7ab77938a20ff due to the following error: Invalid parameter. More Details: Message template 'components' param is missing expected field(s). component of type HEADER is missing expected field(s) (example)",
-                            "name": "Video Highlights",
-                            "content_type": "twilio/media",
+                            "category": "example",
+                            "status": "example",
+                            "rejection_reason": "example",
+                            "name": "example",
+                            "content_type": "example",
                             "allow_category_change": true
                           }
                         }
@@ -867,11 +867,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 20,
-                        "first_page_url": "https://content.twilio.com/v2/ContentAndApprovals?PageSize=20&Page=0",
-                        "url": "https://content.twilio.com/v2/ContentAndApprovals?PageSize=20&Page=0",
+                        "first_page_url": "https://example.com",
+                        "url": "https://example.com",
                         "previous_page_url": null,
                         "next_page_url": null,
-                        "key": "contents"
+                        "key": "example"
                       }
                     }
                   }

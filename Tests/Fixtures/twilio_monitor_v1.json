@@ -387,24 +387,24 @@
                   "fetch": {
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "alert_text": "alert_text",
+                      "alert_text": "example",
                       "api_version": "2010-04-01",
                       "date_created": "2015-07-30T20:00:00Z",
                       "date_generated": "2015-07-30T20:00:00Z",
                       "date_updated": "2015-07-30T20:00:00Z",
-                      "error_code": "error_code",
-                      "log_level": "log_level",
-                      "more_info": "more_info",
+                      "error_code": "example",
+                      "log_level": "example",
+                      "more_info": "example",
                       "request_method": "GET",
-                      "request_url": "http://www.example.com",
-                      "request_variables": "request_variables",
-                      "resource_sid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "response_body": "response_body",
-                      "response_headers": "response_headers",
-                      "request_headers": "request_headers",
+                      "request_url": "https://example.com",
+                      "request_variables": "example",
+                      "resource_sid": "example",
+                      "response_body": "example",
+                      "response_headers": "example",
+                      "request_headers": "example",
                       "sid": "NOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "url": "https://monitor.twilio.com/v1/Alerts/NOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "service_sid": "PNe2cd757cd5257b0217a447933a0290d2"
+                      "url": "https://example.com",
+                      "service_sid": "PNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                     }
                   }
                 }
@@ -416,21 +416,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -442,7 +442,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -489,10 +489,10 @@
             },
             "examples": {
               "readEmpty": {
-                "value": "log_level"
+                "value": "example"
               },
               "readFull": {
-                "value": "log_level"
+                "value": "example"
               }
             }
           },
@@ -612,13 +612,13 @@
                     "value": {
                       "alerts": [],
                       "meta": {
-                        "first_page_url": "https://monitor.twilio.com/v1/Alerts?LogLevel=log_level&StartDate=2016-01-01T00:00:00Z&EndDate=2016-01-01T00:00:00Z&PageSize=50&Page=0",
-                        "key": "alerts",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://monitor.twilio.com/v1/Alerts?LogLevel=log_level&StartDate=2016-01-01T00:00:00Z&EndDate=2016-01-01T00:00:00Z&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   },
@@ -627,30 +627,30 @@
                       "alerts": [
                         {
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "alert_text": "alert_text",
+                          "alert_text": "example",
                           "api_version": "2010-04-01",
                           "date_created": "2015-07-30T20:00:00Z",
                           "date_generated": "2015-07-30T20:00:00Z",
                           "date_updated": "2015-07-30T20:00:00Z",
-                          "error_code": "error_code",
-                          "log_level": "log_level",
-                          "more_info": "more_info",
+                          "error_code": "example",
+                          "log_level": "example",
+                          "more_info": "example",
                           "request_method": "GET",
-                          "request_url": "http://www.example.com",
-                          "resource_sid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "request_url": "https://example.com",
+                          "resource_sid": "example",
                           "sid": "NOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "url": "https://monitor.twilio.com/v1/Alerts/NOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "service_sid": "PNe2cd757cd5257b0217a447933a0290d2"
+                          "url": "https://example.com",
+                          "service_sid": "PNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                         }
                       ],
                       "meta": {
-                        "first_page_url": "https://monitor.twilio.com/v1/Alerts?LogLevel=log_level&StartDate=2016-01-01T00:00:00Z&EndDate=2016-01-01T00:00:00Z&PageSize=50&Page=0",
-                        "key": "alerts",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://monitor.twilio.com/v1/Alerts?LogLevel=log_level&StartDate=2016-01-01T00:00:00Z&EndDate=2016-01-01T00:00:00Z&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   }
@@ -663,21 +663,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -689,7 +689,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -752,26 +752,26 @@
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "actor_sid": "USaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "actor_type": "account",
+                      "actor_type": "example",
                       "description": null,
                       "event_data": {
                         "friendly_name": {
-                          "previous": "SubAccount Created at 2014-10-03 09:48 am",
-                          "updated": "Mr. Friendly"
+                          "previous": "example",
+                          "updated": "example"
                         }
                       },
                       "event_date": "2014-10-03T16:48:25Z",
-                      "event_type": "account.updated",
+                      "event_type": "example",
                       "links": {
-                        "actor": "https://api.twilio.com/2010-04-01/Accounts/ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                        "resource": "https://api.twilio.com/2010-04-01/Accounts/ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                        "actor": "https://example.com",
+                        "resource": "https://example.com"
                       },
                       "resource_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "resource_type": "account",
+                      "resource_type": "example",
                       "sid": "AEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "source": "api",
-                      "source_ip_address": "10.86.6.250",
-                      "url": "https://monitor.twilio.com/v1/Events/AEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "source": "example",
+                      "source_ip_address": "(415) 555-0100",
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -783,21 +783,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -809,7 +809,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -875,10 +875,10 @@
             },
             "examples": {
               "readFull": {
-                "value": "event_type"
+                "value": "example"
               },
               "readEmpty": {
-                "value": "event_type"
+                "value": "example"
               }
             }
           },
@@ -910,10 +910,10 @@
             },
             "examples": {
               "readFull": {
-                "value": "source_ip_address"
+                "value": "example"
               },
               "readEmpty": {
-                "value": "source_ip_address"
+                "value": "example"
               }
             }
           },
@@ -1035,36 +1035,36 @@
                         {
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "actor_sid": "USaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "actor_type": "account",
+                          "actor_type": "example",
                           "description": null,
                           "event_data": {
                             "friendly_name": {
-                              "previous": "SubAccount Created at 2014-10-03 09:48 am",
-                              "updated": "Mr. Friendly"
+                              "previous": "example",
+                              "updated": "example"
                             }
                           },
                           "event_date": "2014-10-03T16:48:25Z",
-                          "event_type": "account.updated",
+                          "event_type": "example",
                           "resource_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "resource_type": "account",
+                          "resource_type": "example",
                           "sid": "AEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "source": "source",
-                          "source_ip_address": "source_ip_address",
-                          "url": "https://monitor.twilio.com/v1/Events/AEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "source": "example",
+                          "source_ip_address": "example",
+                          "url": "https://example.com",
                           "links": {
-                            "actor": "https://api.twilio.com/2010-04-01/Accounts/ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                            "resource": "https://api.twilio.com/2010-04-01/Accounts/ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                            "actor": "https://example.com",
+                            "resource": "https://example.com"
                           }
                         }
                       ],
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://monitor.twilio.com/v1/Events?StartDate=2015-07-30T20%3A00%3A00Z&SourceIpAddress=source_ip_address&EndDate=2015-07-30T20%3A00%3A00Z&ActorSid=USaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&EventType=event_type&ResourceSid=ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://monitor.twilio.com/v1/Events?StartDate=2015-07-30T20%3A00%3A00Z&SourceIpAddress=source_ip_address&EndDate=2015-07-30T20%3A00%3A00Z&ActorSid=USaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&EventType=event_type&ResourceSid=ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "events"
+                        "key": "example"
                       }
                     }
                   },
@@ -1074,11 +1074,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://monitor.twilio.com/v1/Events?StartDate=2015-07-30T20%3A00%3A00Z&SourceIpAddress=source_ip_address&EndDate=2015-07-30T20%3A00%3A00Z&ActorSid=USaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&EventType=event_type&ResourceSid=ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://monitor.twilio.com/v1/Events?StartDate=2015-07-30T20%3A00%3A00Z&SourceIpAddress=source_ip_address&EndDate=2015-07-30T20%3A00%3A00Z&ActorSid=USaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&EventType=event_type&ResourceSid=ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "events"
+                        "key": "example"
                       }
                     }
                   }
@@ -1091,21 +1091,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1117,7 +1117,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },

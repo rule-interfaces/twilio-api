@@ -1,4 +1,6 @@
 {
+  "description": "Tests/Fixtures/twilio_pricing_v1.json",
+  "anonymized": true,
   "namespace": "Twilio.Pricing",
   "outer": "Twilio",
   "module": "Twilio API Pricing",

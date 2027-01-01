@@ -110,7 +110,7 @@ extension TwilioIntelligenceContracts.API.V2.OperatorTypes {
 }
 
 extension TwilioIntelligenceContracts.API.V2.OperatorTypes.Reply {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var xRateLimitLimit: String?
         public var xRateLimitRemaining: String?
         public var xRateLimitConfig: String?
@@ -137,7 +137,7 @@ extension TwilioIntelligenceContracts.API.V2.OperatorTypes.Reply {
 }
 
 extension TwilioIntelligenceContracts.API.V2.OperatorTypes.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var xRateLimitLimit: String?
         public var xRateLimitRemaining: String?
         public var xRateLimitConfig: String?

@@ -1078,13 +1078,13 @@
                     "value": {
                       "assets": [],
                       "meta": {
-                        "first_page_url": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Assets?PageSize=50&Page=0",
-                        "key": "assets",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Assets?PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   }
@@ -1097,21 +1097,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1123,7 +1123,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1164,15 +1164,15 @@
                 "examples": {
                   "create": {
                     "value": {
-                      "sid": "ZH00000000000000000000000000000000",
+                      "sid": "ZHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "service_sid": "ZS00000000000000000000000000000000",
-                      "friendly_name": "asset-friendly",
+                      "service_sid": "ZSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "friendly_name": "example",
                       "date_created": "2018-11-10T20:00:00Z",
                       "date_updated": "2018-11-10T20:00:00Z",
-                      "url": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Assets/ZH00000000000000000000000000000000",
+                      "url": "https://example.com",
                       "links": {
-                        "asset_versions": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Assets/ZH00000000000000000000000000000000/Versions"
+                        "asset_versions": "https://example.com"
                       }
                     }
                   }
@@ -1185,21 +1185,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1211,7 +1211,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1243,7 +1243,7 @@
               "examples": {
                 "create": {
                   "value": {
-                    "FriendlyName": "asset-friendly"
+                    "FriendlyName": "example"
                   }
                 }
               }
@@ -1316,15 +1316,15 @@
                 "examples": {
                   "fetch": {
                     "value": {
-                      "sid": "ZH00000000000000000000000000000000",
+                      "sid": "ZHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "service_sid": "ZS00000000000000000000000000000000",
-                      "friendly_name": "test-asset",
+                      "service_sid": "ZSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "friendly_name": "example",
                       "date_created": "2018-11-10T20:00:00Z",
                       "date_updated": "2018-11-10T20:00:00Z",
-                      "url": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Assets/ZH00000000000000000000000000000000",
+                      "url": "https://example.com",
                       "links": {
-                        "asset_versions": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Assets/ZH00000000000000000000000000000000/Versions"
+                        "asset_versions": "https://example.com"
                       }
                     }
                   }
@@ -1337,21 +1337,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1363,7 +1363,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1457,15 +1457,15 @@
                 "examples": {
                   "update": {
                     "value": {
-                      "sid": "ZH00000000000000000000000000000000",
+                      "sid": "ZHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "service_sid": "ZS00000000000000000000000000000000",
-                      "friendly_name": "asset-friendly-update",
+                      "service_sid": "ZSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "friendly_name": "example",
                       "date_created": "2018-11-10T20:00:00Z",
                       "date_updated": "2018-11-10T20:00:00Z",
-                      "url": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Assets/ZH00000000000000000000000000000000",
+                      "url": "https://example.com",
                       "links": {
-                        "asset_versions": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Assets/ZH00000000000000000000000000000000/Versions"
+                        "asset_versions": "https://example.com"
                       }
                     }
                   }
@@ -1478,21 +1478,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1504,7 +1504,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1536,7 +1536,7 @@
               "examples": {
                 "update": {
                   "value": {
-                    "FriendlyName": "asset-friendly-update"
+                    "FriendlyName": "example"
                   }
                 }
               }
@@ -1673,13 +1673,13 @@
                     "value": {
                       "asset_versions": [],
                       "meta": {
-                        "first_page_url": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Assets/ZH00000000000000000000000000000000/Versions?PageSize=50&Page=0",
-                        "key": "asset_versions",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Assets/ZH00000000000000000000000000000000/Versions?PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   }
@@ -1692,21 +1692,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1718,7 +1718,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1802,14 +1802,14 @@
                 "examples": {
                   "fetch": {
                     "value": {
-                      "sid": "ZN00000000000000000000000000000000",
+                      "sid": "ZNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "service_sid": "ZS00000000000000000000000000000000",
-                      "asset_sid": "ZH00000000000000000000000000000000",
-                      "path": "/test-path",
+                      "service_sid": "ZSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "asset_sid": "ZHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "path": "example",
                       "visibility": "public",
                       "date_created": "2018-11-10T20:00:00Z",
-                      "url": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Assets/ZH00000000000000000000000000000000/Versions/ZN00000000000000000000000000000000"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -1821,21 +1821,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1847,7 +1847,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1985,13 +1985,13 @@
                     "value": {
                       "builds": [],
                       "meta": {
-                        "first_page_url": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Builds?PageSize=50&Page=0",
-                        "key": "builds",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Builds?PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   }
@@ -2004,21 +2004,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2030,7 +2030,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2071,48 +2071,48 @@
                 "examples": {
                   "create": {
                     "value": {
-                      "sid": "ZB00000000000000000000000000000000",
+                      "sid": "ZBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "service_sid": "ZS00000000000000000000000000000000",
+                      "service_sid": "ZSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "asset_versions": [
                         {
-                          "sid": "ZN00000000000000000000000000000000",
+                          "sid": "ZNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "service_sid": "ZS00000000000000000000000000000000",
-                          "asset_sid": "ZH00000000000000000000000000000000",
+                          "service_sid": "ZSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "asset_sid": "ZHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "date_created": "2018-11-10T20:00:00Z",
-                          "path": "/asset-path",
-                          "visibility": "PUBLIC"
+                          "path": "example",
+                          "visibility": "example"
                         }
                       ],
                       "function_versions": [
                         {
-                          "sid": "ZN00000000000000000000000000000001",
+                          "sid": "ZNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "service_sid": "ZS00000000000000000000000000000000",
-                          "function_sid": "ZH00000000000000000000000000000001",
+                          "service_sid": "ZSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "function_sid": "ZHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "date_created": "2018-11-10T20:00:00Z",
-                          "path": "/function-path",
-                          "visibility": "PUBLIC"
+                          "path": "example",
+                          "visibility": "example"
                         }
                       ],
                       "dependencies": [
                         {
-                          "name": "twilio",
-                          "version": "3.29.2"
+                          "name": "example",
+                          "version": "example"
                         },
                         {
-                          "name": "@twilio/runtime-handler",
-                          "version": "1.0.1"
+                          "name": "example",
+                          "version": "example"
                         }
                       ],
                       "runtime": "node24",
                       "status": "building",
                       "date_created": "2018-11-10T20:00:00Z",
                       "date_updated": "2018-11-10T20:00:00Z",
-                      "url": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Builds/ZB00000000000000000000000000000000",
+                      "url": "https://example.com",
                       "links": {
-                        "build_status": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Builds/ZB00000000000000000000000000000000/Status"
+                        "build_status": "https://example.com"
                       }
                     }
                   }
@@ -2125,21 +2125,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2151,7 +2151,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2205,12 +2205,12 @@
                 "create": {
                   "value": {
                     "AssetVersions": [
-                      "ZN00000000000000000000000000000000"
+                      "ZNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                     ],
                     "FunctionVersions": [
-                      "ZN00000000000000000000000000000001"
+                      "ZNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                     ],
-                    "Dependencies": "[{\"name\":\"twilio\", \"version\":\"3.29.2\"}, {\"name\":\"@twilio/runtime-handler\", \"version\": \"1.0.1\"}]"
+                    "Dependencies": "example"
                   }
                 }
               }
@@ -2283,48 +2283,48 @@
                 "examples": {
                   "fetch": {
                     "value": {
-                      "sid": "ZB00000000000000000000000000000000",
+                      "sid": "ZBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "service_sid": "ZS00000000000000000000000000000000",
+                      "service_sid": "ZSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "asset_versions": [
                         {
-                          "sid": "ZN00000000000000000000000000000000",
+                          "sid": "ZNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "service_sid": "ZS00000000000000000000000000000000",
-                          "asset_sid": "ZH00000000000000000000000000000000",
+                          "service_sid": "ZSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "asset_sid": "ZHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "date_created": "2018-11-10T20:00:00Z",
-                          "path": "/asset-path",
-                          "visibility": "PUBLIC"
+                          "path": "example",
+                          "visibility": "example"
                         }
                       ],
                       "function_versions": [
                         {
-                          "sid": "ZN00000000000000000000000000000001",
+                          "sid": "ZNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "service_sid": "ZS00000000000000000000000000000000",
-                          "function_sid": "ZH00000000000000000000000000000001",
+                          "service_sid": "ZSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "function_sid": "ZHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "date_created": "2018-11-10T20:00:00Z",
-                          "path": "/function-path",
-                          "visibility": "PUBLIC"
+                          "path": "example",
+                          "visibility": "example"
                         }
                       ],
                       "dependencies": [
                         {
-                          "name": "twilio",
-                          "version": "3.29.2"
+                          "name": "example",
+                          "version": "example"
                         },
                         {
-                          "name": "@twilio/runtime-handler",
-                          "version": "1.0.1"
+                          "name": "example",
+                          "version": "example"
                         }
                       ],
                       "runtime": "node24",
                       "status": "building",
                       "date_created": "2018-11-10T20:00:00Z",
                       "date_updated": "2018-11-10T20:00:00Z",
-                      "url": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Builds/ZB00000000000000000000000000000000",
+                      "url": "https://example.com",
                       "links": {
-                        "build_status": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Builds/ZB00000000000000000000000000000000/Status"
+                        "build_status": "https://example.com"
                       }
                     }
                   }
@@ -2337,21 +2337,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2363,7 +2363,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2474,11 +2474,11 @@
                 "examples": {
                   "fetch": {
                     "value": {
-                      "sid": "ZB00000000000000000000000000000000",
+                      "sid": "ZBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "service_sid": "ZS00000000000000000000000000000000",
+                      "service_sid": "ZSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "status": "completed",
-                      "url": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Builds/ZB00000000000000000000000000000000/Status"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -2490,21 +2490,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2516,7 +2516,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2588,35 +2588,35 @@
                 "examples": {
                   "fetch_failed": {
                     "value": {
-                      "sid": "ZB00000000000000000000000000000000",
+                      "sid": "ZBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "service_sid": "ZS00000000000000000000000000000000",
+                      "service_sid": "ZSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "status": "failed",
                       "error_code": 82200,
-                      "error_message": "Package size too big",
-                      "url": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Builds/ZB00000000000000000000000000000000/StatusDetails"
+                      "error_message": "example",
+                      "url": "https://example.com"
                     }
                   },
                   "fetch_completed": {
                     "value": {
-                      "sid": "ZB00000000000000000000000000000000",
+                      "sid": "ZBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "service_sid": "ZS00000000000000000000000000000000",
+                      "service_sid": "ZSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "status": "completed",
                       "error_code": null,
                       "error_message": null,
-                      "url": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Builds/ZB00000000000000000000000000000000/StatusDetails"
+                      "url": "https://example.com"
                     }
                   },
                   "fetch_building": {
                     "value": {
-                      "sid": "ZB00000000000000000000000000000000",
+                      "sid": "ZBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "service_sid": "ZS00000000000000000000000000000000",
+                      "service_sid": "ZSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "status": "building",
                       "error_code": null,
                       "error_message": null,
-                      "url": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Builds/ZB00000000000000000000000000000000/StatusDetails"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -2628,21 +2628,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2654,7 +2654,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2795,13 +2795,13 @@
                     "value": {
                       "deployments": [],
                       "meta": {
-                        "first_page_url": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Environments/ZE00000000000000000000000000000000/Deployments?PageSize=50&Page=0",
-                        "key": "deployments",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Environments/ZE00000000000000000000000000000000/Deployments?PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   }
@@ -2814,21 +2814,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2840,7 +2840,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2893,14 +2893,14 @@
                 "examples": {
                   "create": {
                     "value": {
-                      "sid": "ZD00000000000000000000000000000000",
+                      "sid": "ZDaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "service_sid": "ZS00000000000000000000000000000000",
-                      "environment_sid": "ZE00000000000000000000000000000000",
-                      "build_sid": "ZB00000000000000000000000000000000",
+                      "service_sid": "ZSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "environment_sid": "ZEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "build_sid": "ZBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "date_created": "2018-11-10T20:00:00Z",
                       "date_updated": "2018-11-10T20:00:00Z",
-                      "url": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Environments/ZE00000000000000000000000000000000/Deployments/ZD00000000000000000000000000000000"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -2912,21 +2912,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2938,7 +2938,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2974,7 +2974,7 @@
               "examples": {
                 "create": {
                   "value": {
-                    "BuildSid": "ZB00000000000000000000000000000000",
+                    "BuildSid": "ZBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                     "IsPlugin": false
                   }
                 }
@@ -3051,14 +3051,14 @@
                 "examples": {
                   "fetch": {
                     "value": {
-                      "sid": "ZD00000000000000000000000000000000",
+                      "sid": "ZDaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "service_sid": "ZS00000000000000000000000000000000",
-                      "environment_sid": "ZE00000000000000000000000000000000",
-                      "build_sid": "ZB00000000000000000000000000000000",
+                      "service_sid": "ZSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "environment_sid": "ZEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "build_sid": "ZBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "date_created": "2018-11-10T20:00:00Z",
                       "date_updated": "2018-11-10T20:00:00Z",
-                      "url": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Environments/ZE00000000000000000000000000000000/Deployments/ZD00000000000000000000000000000000"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -3070,21 +3070,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3096,7 +3096,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3249,13 +3249,13 @@
                     "value": {
                       "environments": [],
                       "meta": {
-                        "first_page_url": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Environments?PageSize=50&Page=0",
-                        "key": "environments",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Environments?PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   }
@@ -3268,21 +3268,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3294,7 +3294,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3335,20 +3335,20 @@
                 "examples": {
                   "create": {
                     "value": {
-                      "sid": "ZE00000000000000000000000000000000",
+                      "sid": "ZEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "service_sid": "ZS00000000000000000000000000000000",
+                      "service_sid": "ZSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "build_sid": null,
-                      "unique_name": "staging",
-                      "domain_suffix": "stage",
-                      "domain_name": "foobar-1234-stage.twil.io",
+                      "unique_name": "example",
+                      "domain_suffix": "example",
+                      "domain_name": "example",
                       "date_created": "2018-11-10T20:00:00Z",
                       "date_updated": "2018-11-10T20:00:00Z",
-                      "url": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Environments/ZE00000000000000000000000000000000",
+                      "url": "https://example.com",
                       "links": {
-                        "variables": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Environments/ZE00000000000000000000000000000000/Variables",
-                        "deployments": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Environments/ZE00000000000000000000000000000000/Deployments",
-                        "logs": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Environments/ZE00000000000000000000000000000000/Logs"
+                        "variables": "https://example.com",
+                        "deployments": "https://example.com",
+                        "logs": "https://example.com"
                       }
                     }
                   }
@@ -3361,21 +3361,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3387,7 +3387,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3423,8 +3423,8 @@
               "examples": {
                 "create": {
                   "value": {
-                    "UniqueName": "staging",
-                    "DomainSuffix": "stage"
+                    "UniqueName": "example",
+                    "DomainSuffix": "example"
                   }
                 }
               }
@@ -3512,20 +3512,20 @@
                 "examples": {
                   "fetch": {
                     "value": {
-                      "sid": "ZE00000000000000000000000000000000",
+                      "sid": "ZEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "service_sid": "ZS00000000000000000000000000000000",
-                      "build_sid": "ZB00000000000000000000000000000000",
-                      "unique_name": "testing-environment",
-                      "domain_suffix": "testing",
-                      "domain_name": "foobar-1234-testing.twil.io",
+                      "service_sid": "ZSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "build_sid": "ZBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "unique_name": "example",
+                      "domain_suffix": "example",
+                      "domain_name": "example",
                       "date_created": "2018-11-10T20:00:00Z",
                       "date_updated": "2018-11-10T20:00:00Z",
-                      "url": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Environments/ZE00000000000000000000000000000000",
+                      "url": "https://example.com",
                       "links": {
-                        "variables": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Environments/ZE00000000000000000000000000000000/Variables",
-                        "deployments": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Environments/ZE00000000000000000000000000000000/Deployments",
-                        "logs": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Environments/ZE00000000000000000000000000000000/Logs"
+                        "variables": "https://example.com",
+                        "deployments": "https://example.com",
+                        "logs": "https://example.com"
                       }
                     }
                   }
@@ -3538,21 +3538,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3564,7 +3564,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3743,13 +3743,13 @@
                     "value": {
                       "functions": [],
                       "meta": {
-                        "first_page_url": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Functions?PageSize=50&Page=0",
-                        "key": "functions",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Functions?PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   }
@@ -3762,21 +3762,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3788,7 +3788,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3829,15 +3829,15 @@
                 "examples": {
                   "create": {
                     "value": {
-                      "sid": "ZH00000000000000000000000000000000",
+                      "sid": "ZHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "service_sid": "ZS00000000000000000000000000000000",
-                      "friendly_name": "function-friendly",
+                      "service_sid": "ZSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "friendly_name": "example",
                       "date_created": "2018-11-10T20:00:00Z",
                       "date_updated": "2018-11-10T20:00:00Z",
-                      "url": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Functions/ZH00000000000000000000000000000000",
+                      "url": "https://example.com",
                       "links": {
-                        "function_versions": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Functions/ZH00000000000000000000000000000000/Versions"
+                        "function_versions": "https://example.com"
                       }
                     }
                   }
@@ -3850,21 +3850,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3876,7 +3876,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3908,7 +3908,7 @@
               "examples": {
                 "create": {
                   "value": {
-                    "FriendlyName": "function-friendly"
+                    "FriendlyName": "example"
                   }
                 }
               }
@@ -3981,15 +3981,15 @@
                 "examples": {
                   "fetch": {
                     "value": {
-                      "sid": "ZH00000000000000000000000000000000",
+                      "sid": "ZHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "service_sid": "ZS00000000000000000000000000000000",
-                      "friendly_name": "test-function",
+                      "service_sid": "ZSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "friendly_name": "example",
                       "date_created": "2018-11-10T20:00:00Z",
                       "date_updated": "2018-11-10T20:00:00Z",
-                      "url": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Functions/ZH00000000000000000000000000000000",
+                      "url": "https://example.com",
                       "links": {
-                        "function_versions": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Functions/ZH00000000000000000000000000000000/Versions"
+                        "function_versions": "https://example.com"
                       }
                     }
                   }
@@ -4002,21 +4002,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -4028,7 +4028,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -4122,15 +4122,15 @@
                 "examples": {
                   "update": {
                     "value": {
-                      "sid": "ZH00000000000000000000000000000000",
+                      "sid": "ZHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "service_sid": "ZS00000000000000000000000000000000",
-                      "friendly_name": "function-friendly-update",
+                      "service_sid": "ZSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "friendly_name": "example",
                       "date_created": "2018-11-10T20:00:00Z",
                       "date_updated": "2018-11-10T20:00:00Z",
-                      "url": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Functions/ZH00000000000000000000000000000000",
+                      "url": "https://example.com",
                       "links": {
-                        "function_versions": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Functions/ZH00000000000000000000000000000000/Versions"
+                        "function_versions": "https://example.com"
                       }
                     }
                   }
@@ -4143,21 +4143,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -4169,7 +4169,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -4201,7 +4201,7 @@
               "examples": {
                 "update": {
                   "value": {
-                    "FriendlyName": "function-friendly-update"
+                    "FriendlyName": "example"
                   }
                 }
               }
@@ -4348,13 +4348,13 @@
                     "value": {
                       "function_versions": [],
                       "meta": {
-                        "first_page_url": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Functions/ZH00000000000000000000000000000000/Versions?PageSize=50&Page=0",
-                        "key": "function_versions",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Functions/ZH00000000000000000000000000000000/Versions?PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   }
@@ -4367,21 +4367,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -4393,7 +4393,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -4487,16 +4487,16 @@
                 "examples": {
                   "fetch": {
                     "value": {
-                      "sid": "ZN00000000000000000000000000000000",
+                      "sid": "ZNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "service_sid": "ZS00000000000000000000000000000000",
-                      "function_sid": "ZH00000000000000000000000000000000",
-                      "path": "/test-path",
+                      "service_sid": "ZSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "function_sid": "ZHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "path": "example",
                       "visibility": "public",
                       "date_created": "2018-11-10T20:00:00Z",
-                      "url": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Functions/ZH00000000000000000000000000000000/Versions/ZN00000000000000000000000000000000",
+                      "url": "https://example.com",
                       "links": {
-                        "function_version_content": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Functions/ZH00000000000000000000000000000000/Versions/ZN00000000000000000000000000000000/Content"
+                        "function_version_content": "https://example.com"
                       }
                     }
                   }
@@ -4509,21 +4509,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -4535,7 +4535,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -4617,12 +4617,12 @@
                 "examples": {
                   "fetch": {
                     "value": {
-                      "sid": "ZN00000000000000000000000000000000",
+                      "sid": "ZNaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "service_sid": "ZS00000000000000000000000000000000",
-                      "function_sid": "ZH00000000000000000000000000000000",
-                      "content": "exports.handler = function (context, event, callback) {\n    const request = require(\"request\");\n    return request(\"http://www.google.com\", function (error, response, body) {\n        callback(null, response.statusCode);\n    });\n};",
-                      "url": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Functions/ZH00000000000000000000000000000000/Versions/ZN00000000000000000000000000000000/Content"
+                      "service_sid": "ZSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "function_sid": "ZHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "content": "example",
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -4634,21 +4634,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -4660,7 +4660,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -4727,7 +4727,7 @@
             },
             "examples": {
               "readEmpty": {
-                "value": "ZH00000000000000000000000000000000"
+                "value": "ZHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
               }
             }
           },
@@ -4841,13 +4841,13 @@
                     "value": {
                       "logs": [],
                       "meta": {
-                        "first_page_url": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Environments/ZE00000000000000000000000000000000/Logs?StartDate=2018-11-10T20%3A00%3A00Z&EndDate=2018-12-10T20%3A00%3A00Z&FunctionSid=ZH00000000000000000000000000000000&PageSize=50&Page=0",
-                        "key": "logs",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Environments/ZE00000000000000000000000000000000/Logs?StartDate=2018-11-10T20%3A00%3A00Z&EndDate=2018-12-10T20%3A00%3A00Z&FunctionSid=ZH00000000000000000000000000000000&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   }
@@ -4860,21 +4860,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -4886,7 +4886,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -4964,18 +4964,18 @@
                 "examples": {
                   "fetch": {
                     "value": {
-                      "sid": "NO00000000000000000000000000000000",
+                      "sid": "NOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "service_sid": "ZS00000000000000000000000000000000",
-                      "environment_sid": "ZE00000000000000000000000000000000",
-                      "build_sid": "ZB00000000000000000000000000000000",
-                      "deployment_sid": "ZD00000000000000000000000000000000",
-                      "function_sid": "ZH00000000000000000000000000000000",
-                      "request_sid": "RQ00000000000000000000000000000000",
-                      "level": "warning",
-                      "message": "This is a warning",
+                      "service_sid": "ZSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "environment_sid": "ZEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "build_sid": "ZBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "deployment_sid": "ZDaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "function_sid": "ZHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "request_sid": "RQaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "level": "example",
+                      "message": "example",
                       "date_created": "2018-11-10T20:00:00Z",
-                      "url": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Environments/ZE00000000000000000000000000000000/Logs/NO00000000000000000000000000000000"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -4987,21 +4987,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -5013,7 +5013,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -5158,13 +5158,13 @@
                     "value": {
                       "services": [],
                       "meta": {
-                        "first_page_url": "https://serverless.twilio.com/v1/Services?PageSize=50&Page=0",
-                        "key": "services",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://serverless.twilio.com/v1/Services?PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   }
@@ -5177,21 +5177,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -5203,7 +5203,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -5233,21 +5233,21 @@
                 "examples": {
                   "create": {
                     "value": {
-                      "sid": "ZS00000000000000000000000000000000",
+                      "sid": "ZSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "service-friendly",
-                      "unique_name": "service-unique",
+                      "friendly_name": "example",
+                      "unique_name": "example",
                       "include_credentials": true,
                       "ui_editable": false,
-                      "domain_base": "service-unique-1234",
+                      "domain_base": "example",
                       "date_created": "2018-11-10T20:00:00Z",
                       "date_updated": "2018-11-10T20:00:00Z",
-                      "url": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000",
+                      "url": "https://example.com",
                       "links": {
-                        "environments": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Environments",
-                        "functions": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Functions",
-                        "assets": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Assets",
-                        "builds": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Builds"
+                        "environments": "https://example.com",
+                        "functions": "https://example.com",
+                        "assets": "https://example.com",
+                        "builds": "https://example.com"
                       }
                     }
                   }
@@ -5260,21 +5260,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -5286,7 +5286,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -5331,8 +5331,8 @@
               "examples": {
                 "create": {
                   "value": {
-                    "FriendlyName": "service-friendly",
-                    "UniqueName": "service-unique"
+                    "FriendlyName": "example",
+                    "UniqueName": "example"
                   }
                 }
               }
@@ -5409,21 +5409,21 @@
                 "examples": {
                   "fetch": {
                     "value": {
-                      "sid": "ZS00000000000000000000000000000000",
+                      "sid": "ZSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "test-service",
-                      "unique_name": "test-service-1",
+                      "friendly_name": "example",
+                      "unique_name": "example",
                       "include_credentials": true,
                       "ui_editable": false,
-                      "domain_base": "test-service-1-1234",
+                      "domain_base": "example",
                       "date_created": "2018-11-10T20:00:00Z",
                       "date_updated": "2018-11-10T20:00:00Z",
-                      "url": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000",
+                      "url": "https://example.com",
                       "links": {
-                        "environments": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Environments",
-                        "functions": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Functions",
-                        "assets": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Assets",
-                        "builds": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Builds"
+                        "environments": "https://example.com",
+                        "functions": "https://example.com",
+                        "assets": "https://example.com",
+                        "builds": "https://example.com"
                       }
                     }
                   }
@@ -5436,21 +5436,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -5462,7 +5462,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -5532,21 +5532,21 @@
                 "examples": {
                   "update": {
                     "value": {
-                      "sid": "ZS00000000000000000000000000000000",
+                      "sid": "ZSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "service-friendly-update",
-                      "unique_name": "service-unique-update",
+                      "friendly_name": "example",
+                      "unique_name": "example",
                       "include_credentials": true,
                       "ui_editable": true,
-                      "domain_base": "service-unique-update-1234",
+                      "domain_base": "example",
                       "date_created": "2018-11-10T20:00:00Z",
                       "date_updated": "2018-11-10T20:00:00Z",
-                      "url": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000",
+                      "url": "https://example.com",
                       "links": {
-                        "environments": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Environments",
-                        "functions": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Functions",
-                        "assets": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Assets",
-                        "builds": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Builds"
+                        "environments": "https://example.com",
+                        "functions": "https://example.com",
+                        "assets": "https://example.com",
+                        "builds": "https://example.com"
                       }
                     }
                   }
@@ -5559,21 +5559,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -5585,7 +5585,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -5622,7 +5622,7 @@
               "examples": {
                 "update": {
                   "value": {
-                    "FriendlyName": "service-friendly-update",
+                    "FriendlyName": "example",
                     "IncludeCredentials": true,
                     "UiEditable": true
                   }
@@ -5759,13 +5759,13 @@
                     "value": {
                       "variables": [],
                       "meta": {
-                        "first_page_url": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Environments/ZE00000000000000000000000000000000/Variables?PageSize=50&Page=0",
-                        "key": "variables",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Environments/ZE00000000000000000000000000000000/Variables?PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   }
@@ -5778,21 +5778,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -5804,7 +5804,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -5857,15 +5857,15 @@
                 "examples": {
                   "create": {
                     "value": {
-                      "sid": "ZV00000000000000000000000000000000",
+                      "sid": "ZVaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "service_sid": "ZS00000000000000000000000000000000",
-                      "environment_sid": "ZE00000000000000000000000000000000",
-                      "key": "new-key",
-                      "value": "new-value",
+                      "service_sid": "ZSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "environment_sid": "ZEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "key": "example",
+                      "value": "example",
                       "date_created": "2018-11-10T20:00:00Z",
                       "date_updated": "2018-11-10T20:00:00Z",
-                      "url": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Environments/ZE00000000000000000000000000000000/Variables/ZV00000000000000000000000000000000"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -5877,21 +5877,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -5903,7 +5903,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -5940,8 +5940,8 @@
               "examples": {
                 "create": {
                   "value": {
-                    "Key": "new-key",
-                    "Value": "new-value"
+                    "Key": "example",
+                    "Value": "example"
                   }
                 }
               }
@@ -6017,15 +6017,15 @@
                 "examples": {
                   "fetch": {
                     "value": {
-                      "sid": "ZV00000000000000000000000000000000",
+                      "sid": "ZVaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "service_sid": "ZS00000000000000000000000000000000",
-                      "environment_sid": "ZE00000000000000000000000000000000",
-                      "key": "test-key",
-                      "value": "test-value",
+                      "service_sid": "ZSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "environment_sid": "ZEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "key": "example",
+                      "value": "example",
                       "date_created": "2018-11-10T20:00:00Z",
                       "date_updated": "2018-11-10T20:00:00Z",
-                      "url": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Environments/ZE00000000000000000000000000000000/Variables/ZV00000000000000000000000000000000"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -6037,21 +6037,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -6063,7 +6063,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -6128,15 +6128,15 @@
                 "examples": {
                   "update": {
                     "value": {
-                      "sid": "ZV00000000000000000000000000000000",
+                      "sid": "ZVaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "service_sid": "ZS00000000000000000000000000000000",
-                      "environment_sid": "ZE00000000000000000000000000000000",
-                      "key": "update-key",
-                      "value": "update-value",
+                      "service_sid": "ZSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "environment_sid": "ZEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "key": "example",
+                      "value": "example",
                       "date_created": "2018-11-10T20:00:00Z",
                       "date_updated": "2018-11-11T20:00:00Z",
-                      "url": "https://serverless.twilio.com/v1/Services/ZS00000000000000000000000000000000/Environments/ZE00000000000000000000000000000000/Variables/ZV00000000000000000000000000000000"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -6148,21 +6148,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -6174,7 +6174,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -6207,8 +6207,8 @@
               "examples": {
                 "update": {
                   "value": {
-                    "Key": "update-key",
-                    "Value": "update-value"
+                    "Key": "example",
+                    "Value": "example"
                   }
                 }
               }

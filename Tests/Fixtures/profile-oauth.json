@@ -1,4 +1,6 @@
 {
+  "description": "Tests/Fixtures/twilio_oauth_v1.json",
+  "anonymized": true,
   "namespace": "Twilio.OAuth",
   "outer": "Twilio",
   "module": "Twilio API OAuth",

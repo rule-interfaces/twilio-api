@@ -1,4 +1,6 @@
 {
+  "description": "Tests/Fixtures/twilio_serverless_v1.json",
+  "anonymized": true,
   "namespace": "Twilio.Serverless",
   "outer": "Twilio",
   "module": "Twilio API Serverless",

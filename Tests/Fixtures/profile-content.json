@@ -1,4 +1,6 @@
 {
+  "description": "Tests/Fixtures/twilio_content_v1.json",
+  "anonymized": true,
   "namespace": "Twilio.Content",
   "outer": "Twilio",
   "module": "Twilio API Content",

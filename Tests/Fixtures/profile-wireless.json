@@ -1,4 +1,6 @@
 {
+  "description": "Tests/Fixtures/twilio_wireless_v1.json",
+  "anonymized": true,
   "namespace": "Twilio.Wireless",
   "outer": "Twilio",
   "module": "Twilio API Wireless",

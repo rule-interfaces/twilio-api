@@ -1,4 +1,6 @@
 {
+  "description": "Tests/Fixtures/twilio_monitor_v1.json",
+  "anonymized": true,
   "namespace": "Twilio.Monitor",
   "outer": "Twilio",
   "module": "Twilio API Monitor",

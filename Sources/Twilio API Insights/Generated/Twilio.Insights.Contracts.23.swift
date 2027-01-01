@@ -158,7 +158,7 @@ extension TwilioInsightsContracts.API.V3.InsightsDomains.Conversations.QueryJobs
 }
 
 extension TwilioInsightsContracts.API.V3.InsightsDomains.Conversations.QueryJobs.Request {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var idempotencyKey: Coder::Coder.Text<IETF.RFC.`9562`.UUID>?
 
         public init(idempotencyKey: Coder::Coder.Text<IETF.RFC.`9562`.UUID>? = nil) {
@@ -191,7 +191,7 @@ extension TwilioInsightsContracts.API.V3.InsightsDomains.Conversations.QueryJobs
 }
 
 extension TwilioInsightsContracts.API.V3.InsightsDomains.Conversations.QueryJobs.Reply {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var location: Coder::Coder.Text<IETF.RFC.`3986`.URI>?
         public var retryAfter: Int64?
 
@@ -203,7 +203,7 @@ extension TwilioInsightsContracts.API.V3.InsightsDomains.Conversations.QueryJobs
 }
 
 extension TwilioInsightsContracts.API.V3.InsightsDomains.Conversations.QueryJobs.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var retryAfter: Int64?
 
         public init(retryAfter: Int64? = nil) {
@@ -213,7 +213,7 @@ extension TwilioInsightsContracts.API.V3.InsightsDomains.Conversations.QueryJobs
 }
 
 extension TwilioInsightsContracts.API.V3.InsightsDomains.Conversations.QueryJobs.Reply {
-    public struct DeleteHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct DeleteHeaders: Hashable, HTTP.Header.Record {
         public var retryAfter: Int64?
 
         public init(retryAfter: Int64? = nil) {

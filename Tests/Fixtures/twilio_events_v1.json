@@ -366,7 +366,7 @@
             },
             "examples": {
               "readResultsWithSchemaId": {
-                "value": "Messaging.MessageStatus"
+                "value": "example"
               }
             }
           },
@@ -454,11 +454,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 10,
-                        "first_page_url": "https://events.twilio.com/v1/Types?PageSize=10&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://events.twilio.com/v1/Types?PageSize=10&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "types"
+                        "key": "example"
                       }
                     }
                   },
@@ -468,38 +468,38 @@
                         {
                           "date_created": "2020-08-13T13:28:20Z",
                           "date_updated": "2020-08-13T13:28:20Z",
-                          "type": "com.twilio.messaging.message.delivered",
-                          "schema_id": "Messaging.MessageStatus",
-                          "status": "available",
+                          "type": "example",
+                          "schema_id": "example",
+                          "status": "example",
                           "documentation_url": null,
-                          "description": "Messaging- delivered message",
-                          "url": "https://events.twilio.com/v1/Types/com.twilio.messaging.message.delivered",
+                          "description": "example",
+                          "url": "https://example.com",
                           "links": {
-                            "schema": "https://events.twilio.com/v1/Schemas/Messaging.MessageStatus/Versions"
+                            "schema": "https://example.com"
                           }
                         },
                         {
                           "date_created": "2020-08-13T13:28:19Z",
                           "date_updated": "2020-08-13T13:28:19Z",
-                          "type": "com.twilio.messaging.message.failed",
-                          "schema_id": "Messaging.MessageStatus",
-                          "status": "deprecated",
-                          "documentation_url": "https://www.twilio.com/docs/voice/voice-insights/event-streams",
-                          "description": "Messaging- failed message",
-                          "url": "https://events.twilio.com/v1/Types/com.twilio.messaging.message.failed",
+                          "type": "example",
+                          "schema_id": "example",
+                          "status": "example",
+                          "documentation_url": "https://example.com",
+                          "description": "example",
+                          "url": "https://example.com",
                           "links": {
-                            "schema": "https://events.twilio.com/v1/Schemas/Messaging.MessageStatus/Versions"
+                            "schema": "https://example.com"
                           }
                         }
                       ],
                       "meta": {
                         "page": 0,
                         "page_size": 20,
-                        "first_page_url": "https://events.twilio.com/v1/Types?PageSize=20&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://events.twilio.com/v1/Types?PageSize=20&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "types"
+                        "key": "example"
                       }
                     }
                   },
@@ -509,38 +509,38 @@
                         {
                           "date_created": "2020-08-13T13:28:20Z",
                           "date_updated": "2020-08-13T13:28:20Z",
-                          "type": "com.twilio.messaging.message.delivered",
-                          "schema_id": "Messaging.MessageStatus",
-                          "status": "available",
+                          "type": "example",
+                          "schema_id": "example",
+                          "status": "example",
                           "documentation_url": null,
-                          "description": "Messaging- delivered message",
-                          "url": "https://events.twilio.com/v1/Types/com.twilio.messaging.message.delivered",
+                          "description": "example",
+                          "url": "https://example.com",
                           "links": {
-                            "schema": "https://events.twilio.com/v1/Schemas/Messaging.MessageStatus/Versions"
+                            "schema": "https://example.com"
                           }
                         },
                         {
                           "date_created": "2020-08-13T13:28:19Z",
                           "date_updated": "2020-08-13T13:28:19Z",
-                          "type": "com.twilio.messaging.message.failed",
-                          "schema_id": "Messaging.MessageStatus",
-                          "status": "available",
+                          "type": "example",
+                          "schema_id": "example",
+                          "status": "example",
                           "documentation_url": null,
-                          "description": "Messaging- failed message",
-                          "url": "https://events.twilio.com/v1/Types/com.twilio.messaging.message.failed",
+                          "description": "example",
+                          "url": "https://example.com",
                           "links": {
-                            "schema": "https://events.twilio.com/v1/Schemas/Messaging.MessageStatus/Versions"
+                            "schema": "https://example.com"
                           }
                         }
                       ],
                       "meta": {
                         "page": 0,
                         "page_size": 20,
-                        "first_page_url": "https://events.twilio.com/v1/Types?PageSize=20&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://events.twilio.com/v1/Types?PageSize=20&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "types"
+                        "key": "example"
                       }
                     }
                   },
@@ -550,38 +550,38 @@
                         {
                           "date_created": "2020-08-13T13:28:20Z",
                           "date_updated": "2020-08-13T13:28:20Z",
-                          "type": "com.twilio.messaging.message.delivered",
-                          "schema_id": "Messaging.MessageStatus",
-                          "status": "available",
+                          "type": "example",
+                          "schema_id": "example",
+                          "status": "example",
                           "documentation_url": null,
-                          "description": "Messaging- delivered message",
-                          "url": "https://events.twilio.com/v1/Types/com.twilio.messaging.message.delivered",
+                          "description": "example",
+                          "url": "https://example.com",
                           "links": {
-                            "schema": "https://events.twilio.com/v1/Schemas/Messaging.MessageStatus/Versions"
+                            "schema": "https://example.com"
                           }
                         },
                         {
                           "date_created": "2020-08-13T13:28:19Z",
                           "date_updated": "2020-08-13T13:28:19Z",
-                          "type": "com.twilio.messaging.message.failed",
-                          "schema_id": "Messaging.MessageStatus",
-                          "status": "deprecated",
-                          "documentation_url": "https://www.twilio.com/docs/voice/voice-insights/event-streams",
-                          "description": "Messaging- failed message",
-                          "url": "https://events.twilio.com/v1/Types/com.twilio.messaging.message.failed",
+                          "type": "example",
+                          "schema_id": "example",
+                          "status": "example",
+                          "documentation_url": "https://example.com",
+                          "description": "example",
+                          "url": "https://example.com",
                           "links": {
-                            "schema": "https://events.twilio.com/v1/Schemas/Messaging.MessageStatus/Versions"
+                            "schema": "https://example.com"
                           }
                         }
                       ],
                       "meta": {
                         "page": 0,
                         "page_size": 20,
-                        "first_page_url": "https://events.twilio.com/v1/Types?SchemaId=Messaging.MessageStatus&PageSize=20&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://events.twilio.com/v1/Types?SchemaId=Messaging.MessageStatus&PageSize=20&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "types"
+                        "key": "example"
                       }
                     }
                   }
@@ -594,21 +594,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -620,7 +620,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -680,14 +680,14 @@
                     "value": {
                       "date_created": "2020-08-13T13:28:20Z",
                       "date_updated": "2020-08-13T13:28:20Z",
-                      "type": "com.twilio.messaging.message.delivered",
-                      "schema_id": "Messaging.MessageStatus",
-                      "status": "available",
+                      "type": "example",
+                      "schema_id": "example",
+                      "status": "example",
                       "documentation_url": null,
-                      "description": "Messaging- delivered message",
-                      "url": "https://events.twilio.com/v1/Types/com.twilio.messaging.message.delivered",
+                      "description": "example",
+                      "url": "https://example.com",
                       "links": {
-                        "schema": "https://events.twilio.com/v1/Schemas/Messaging.MessageStatus/Versions"
+                        "schema": "https://example.com"
                       }
                     }
                   },
@@ -695,14 +695,14 @@
                     "value": {
                       "date_created": "2020-08-13T13:28:20Z",
                       "date_updated": "2020-08-13T13:28:20Z",
-                      "type": "com.twilio.messaging.message.delivered",
-                      "schema_id": "Messaging.MessageStatus",
-                      "status": "available",
-                      "documentation_url": "https://www.twilio.com/docs/voice/voice-insights/event-streams",
-                      "description": "Messaging- delivered message",
-                      "url": "https://events.twilio.com/v1/Types/com.twilio.messaging.message.delivered",
+                      "type": "example",
+                      "schema_id": "example",
+                      "status": "example",
+                      "documentation_url": "https://example.com",
+                      "description": "example",
+                      "url": "https://example.com",
                       "links": {
-                        "schema": "https://events.twilio.com/v1/Schemas/Messaging.MessageStatus/Versions"
+                        "schema": "https://example.com"
                       }
                     }
                   },
@@ -710,14 +710,14 @@
                     "value": {
                       "date_created": "2020-08-13T13:28:20Z",
                       "date_updated": "2020-08-13T13:28:20Z",
-                      "type": "com.twilio.messaging.message.delivered",
-                      "schema_id": "Messaging.MessageStatus",
-                      "status": "available",
+                      "type": "example",
+                      "schema_id": "example",
+                      "status": "example",
                       "documentation_url": null,
-                      "description": "Messaging- delivered message",
-                      "url": "https://events.twilio.com/v1/Types/com.twilio.messaging.message.delivered",
+                      "description": "example",
+                      "url": "https://example.com",
                       "links": {
-                        "schema": "https://events.twilio.com/v1/Schemas/Messaging.MessageStatus/Versions"
+                        "schema": "https://example.com"
                       }
                     }
                   }
@@ -730,21 +730,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -756,7 +756,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -819,12 +819,12 @@
                 "examples": {
                   "fetch": {
                     "value": {
-                      "id": "Messaging.MessageStatus",
-                      "url": "https://events.twilio.com/v1/Schemas/Messaging.MessageStatus",
+                      "id": "example",
+                      "url": "https://example.com",
                       "latest_version_date_created": "2020-07-30T20:00:00Z",
                       "latest_version": 1,
                       "links": {
-                        "versions": "https://events.twilio.com/v1/Schemas/Messaging.MessageStatus/Versions"
+                        "versions": "https://example.com"
                       }
                     }
                   }
@@ -837,21 +837,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -863,7 +863,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -995,11 +995,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 10,
-                        "first_page_url": "https://events.twilio.com/v1/Schemas/Messaging.MessageStatus/Versions?PageSize=10&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://events.twilio.com/v1/Schemas/Messaging.MessageStatus/Versions?PageSize=10&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "schema_versions"
+                        "key": "example"
                       }
                     }
                   },
@@ -1007,28 +1007,28 @@
                     "value": {
                       "schema_versions": [
                         {
-                          "id": "Messaging.MessageStatus",
+                          "id": "example",
                           "schema_version": 1,
                           "date_created": "2015-07-30T20:00:00Z",
-                          "url": "https://events.twilio.com/v1/Schemas/Messaging.MessageStatus/Versions/1",
-                          "raw": "https://events-schemas.twilio.com/Messaging.MessageStatus/1"
+                          "url": "https://example.com",
+                          "raw": "https://example.com"
                         },
                         {
-                          "id": "Messaging.MessageStatus",
+                          "id": "example",
                           "schema_version": 2,
                           "date_created": "2015-07-30T20:00:00Z",
-                          "url": "https://events.twilio.com/v1/Schemas/Messaging.MessageStatus/Versions/2",
-                          "raw": "https://events-schemas.twilio.com/Messaging.MessageStatus/2"
+                          "url": "https://example.com",
+                          "raw": "https://example.com"
                         }
                       ],
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://events.twilio.com/v1/Schemas/Messaging.MessageStatus/Versions?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://events.twilio.com/v1/Schemas/Messaging.MessageStatus/Versions?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "schema_versions"
+                        "key": "example"
                       }
                     }
                   }
@@ -1041,21 +1041,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1067,7 +1067,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1135,11 +1135,11 @@
                 "examples": {
                   "fetch": {
                     "value": {
-                      "id": "Messaging.MessageStatus",
+                      "id": "example",
                       "schema_version": 1,
                       "date_created": "2015-07-30T20:00:00Z",
-                      "url": "https://events.twilio.com/v1/Schemas/Messaging.MessageStatus/Versions/1",
-                      "raw": "https://events-schemas.twilio.com/Messaging.MessageStatus/1"
+                      "url": "https://example.com",
+                      "raw": "https://example.com"
                     }
                   }
                 }
@@ -1151,21 +1151,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1177,7 +1177,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1257,19 +1257,19 @@
                     "value": {
                       "status": "initialized",
                       "sink_configuration": {
-                        "arn": "arn:aws:kinesis:us-east-1:111111111:stream/test",
-                        "role_arn": "arn:aws:iam::111111111:role/Role",
-                        "external_id": "1234567890"
+                        "arn": "example",
+                        "role_arn": "example",
+                        "external_id": "(415) 555-0100"
                       },
-                      "description": "A Sink",
+                      "description": "example",
                       "sid": "DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "date_created": "2015-07-30T20:00:00Z",
                       "sink_type": "kinesis",
                       "date_updated": "2015-07-30T20:00:00Z",
-                      "url": "https://events.twilio.com/v1/Sinks/DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "links": {
-                        "sink_test": "https://events.twilio.com/v1/Sinks/DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Test",
-                        "sink_validate": "https://events.twilio.com/v1/Sinks/DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Validate"
+                        "sink_test": "https://example.com",
+                        "sink_validate": "https://example.com"
                       }
                     }
                   }
@@ -1282,21 +1282,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1308,7 +1308,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1386,19 +1386,19 @@
                     "value": {
                       "status": "initialized",
                       "sink_configuration": {
-                        "arn": "arn:aws:kinesis:us-east-1:111111111:stream/test",
-                        "role_arn": "arn:aws:iam::111111111:role/Role",
-                        "external_id": "1234567890"
+                        "arn": "example",
+                        "role_arn": "example",
+                        "external_id": "(415) 555-0100"
                       },
-                      "description": "My Kinesis Sink",
+                      "description": "example",
                       "sid": "DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "date_created": "2015-07-30T20:00:00Z",
                       "sink_type": "kinesis",
                       "date_updated": "2015-07-30T20:00:00Z",
-                      "url": "https://events.twilio.com/v1/Sinks/DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "links": {
-                        "sink_test": "https://events.twilio.com/v1/Sinks/DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Test",
-                        "sink_validate": "https://events.twilio.com/v1/Sinks/DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Validate"
+                        "sink_test": "https://example.com",
+                        "sink_validate": "https://example.com"
                       }
                     }
                   }
@@ -1411,21 +1411,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1437,7 +1437,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1469,7 +1469,7 @@
               "examples": {
                 "update": {
                   "value": {
-                    "Description": "My Kinesis Sink"
+                    "Description": "example"
                   }
                 }
               }
@@ -1529,19 +1529,19 @@
                     "value": {
                       "status": "initialized",
                       "sink_configuration": {
-                        "arn": "arn:aws:kinesis:us-east-1:111111111:stream/test",
-                        "role_arn": "arn:aws:iam::111111111:role/Role",
-                        "external_id": "1234567890"
+                        "arn": "example",
+                        "role_arn": "example",
+                        "external_id": "(415) 555-0100"
                       },
-                      "description": "My Kinesis Sink",
+                      "description": "example",
                       "sid": "DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "date_created": "2015-07-30T20:00:00Z",
                       "sink_type": "kinesis",
                       "date_updated": "2015-07-30T20:00:00Z",
-                      "url": "https://events.twilio.com/v1/Sinks/DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "links": {
-                        "sink_test": "https://events.twilio.com/v1/Sinks/DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Test",
-                        "sink_validate": "https://events.twilio.com/v1/Sinks/DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Validate"
+                        "sink_test": "https://example.com",
+                        "sink_validate": "https://example.com"
                       }
                     }
                   },
@@ -1549,17 +1549,17 @@
                     "value": {
                       "status": "initialized",
                       "sink_configuration": {
-                        "write_key": "MY_WRITEKEY"
+                        "write_key": "example"
                       },
-                      "description": "My segment Sink",
+                      "description": "example",
                       "sid": "DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "date_created": "2015-07-30T20:00:00Z",
                       "sink_type": "segment",
                       "date_updated": "2015-07-30T20:00:00Z",
-                      "url": "https://events.twilio.com/v1/Sinks/DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "links": {
-                        "sink_test": "https://events.twilio.com/v1/Sinks/DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Test",
-                        "sink_validate": "https://events.twilio.com/v1/Sinks/DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Validate"
+                        "sink_test": "https://example.com",
+                        "sink_validate": "https://example.com"
                       }
                     }
                   }
@@ -1572,21 +1572,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1598,7 +1598,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1638,16 +1638,16 @@
               "examples": {
                 "create": {
                   "value": {
-                    "Description": "My Kinesis Sink",
+                    "Description": "example",
                     "SinkType": "kinesis",
-                    "SinkConfiguration": "{\"arn\": \"arn:aws:kinesis:us-east-1:111111111:stream/test\",\"role_arn\": \"arn:aws:iam::111111111:role/Role\",\"external_id\": \"1234567890\"}"
+                    "SinkConfiguration": "example"
                   }
                 },
                 "createSegment": {
                   "value": {
-                    "Description": "My segment Sink",
+                    "Description": "example",
                     "SinkType": "segment",
-                    "SinkConfiguration": "{\"write_key\": \"MY_WRITEKEY\"}"
+                    "SinkConfiguration": "example"
                   }
                 }
               }
@@ -1772,11 +1772,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 10,
-                        "first_page_url": "https://events.twilio.com/v1/Sinks?PageSize=10&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://events.twilio.com/v1/Sinks?PageSize=10&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "sinks"
+                        "key": "example"
                       }
                     }
                   },
@@ -1786,66 +1786,66 @@
                         {
                           "status": "initialized",
                           "sink_configuration": {
-                            "arn": "arn:aws:kinesis:us-east-1:111111111:stream/test",
-                            "role_arn": "arn:aws:iam::111111111:role/Role",
-                            "external_id": "1234567890"
+                            "arn": "example",
+                            "role_arn": "example",
+                            "external_id": "(415) 555-0100"
                           },
-                          "description": "A Sink",
+                          "description": "example",
                           "sid": "DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "date_created": "2015-07-30T19:00:00Z",
                           "sink_type": "kinesis",
                           "date_updated": "2015-07-30T19:00:00Z",
-                          "url": "https://events.twilio.com/v1/Sinks/DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "url": "https://example.com",
                           "links": {
-                            "sink_test": "https://events.twilio.com/v1/Sinks/DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Test",
-                            "sink_validate": "https://events.twilio.com/v1/Sinks/DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Validate"
+                            "sink_test": "https://example.com",
+                            "sink_validate": "https://example.com"
                           }
                         },
                         {
                           "status": "initialized",
                           "sink_configuration": {
-                            "arn": "arn:aws:kinesis:us-east-1:222222222:stream/test",
-                            "role_arn": "arn:aws:iam::111111111:role/Role",
-                            "external_id": "1234567890"
+                            "arn": "example",
+                            "role_arn": "example",
+                            "external_id": "(415) 555-0100"
                           },
-                          "description": "ANOTHER Sink",
-                          "sid": "DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab",
+                          "description": "example",
+                          "sid": "DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "date_created": "2015-07-30T20:00:00Z",
                           "sink_type": "kinesis",
                           "date_updated": "2015-07-30T20:00:00Z",
-                          "url": "https://events.twilio.com/v1/Sinks/DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab",
+                          "url": "https://example.com",
                           "links": {
-                            "sink_test": "https://events.twilio.com/v1/Sinks/DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab/Test",
-                            "sink_validate": "https://events.twilio.com/v1/Sinks/DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab/Validate"
+                            "sink_test": "https://example.com",
+                            "sink_validate": "https://example.com"
                           }
                         },
                         {
                           "status": "active",
                           "sink_configuration": {
-                            "destination": "http://example.org/webhook",
-                            "method": "POST",
+                            "destination": "https://example.com",
+                            "method": "example",
                             "batch_events": true
                           },
-                          "description": "A webhook Sink",
-                          "sid": "DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaac",
+                          "description": "example",
+                          "sid": "DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "date_created": "2015-07-30T21:00:00Z",
                           "sink_type": "webhook",
                           "date_updated": "2015-07-30T21:00:00Z",
-                          "url": "https://events.twilio.com/v1/Sinks/DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaac",
+                          "url": "https://example.com",
                           "links": {
-                            "sink_test": "https://events.twilio.com/v1/Sinks/DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaac/Test",
-                            "sink_validate": "https://events.twilio.com/v1/Sinks/DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaac/Validate"
+                            "sink_test": "https://example.com",
+                            "sink_validate": "https://example.com"
                           }
                         }
                       ],
                       "meta": {
                         "page": 0,
                         "page_size": 20,
-                        "first_page_url": "https://events.twilio.com/v1/Sinks?PageSize=20&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://events.twilio.com/v1/Sinks?PageSize=20&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "sinks"
+                        "key": "example"
                       }
                     }
                   },
@@ -1855,66 +1855,66 @@
                         {
                           "status": "initialized",
                           "sink_configuration": {
-                            "arn": "arn:aws:kinesis:us-east-1:111111111:stream/test",
-                            "role_arn": "arn:aws:iam::111111111:role/Role",
-                            "external_id": "1234567890"
+                            "arn": "example",
+                            "role_arn": "example",
+                            "external_id": "(415) 555-0100"
                           },
-                          "description": "A Sink",
+                          "description": "example",
                           "sid": "DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "date_created": "2015-07-30T19:00:00Z",
                           "sink_type": "kinesis",
                           "date_updated": "2015-07-30T19:00:00Z",
-                          "url": "https://events.twilio.com/v1/Sinks/DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "url": "https://example.com",
                           "links": {
-                            "sink_test": "https://events.twilio.com/v1/Sinks/DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Test",
-                            "sink_validate": "https://events.twilio.com/v1/Sinks/DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Validate"
+                            "sink_test": "https://example.com",
+                            "sink_validate": "https://example.com"
                           }
                         },
                         {
                           "status": "initialized",
                           "sink_configuration": {
-                            "arn": "arn:aws:kinesis:us-east-1:222222222:stream/test",
-                            "role_arn": "arn:aws:iam::111111111:role/Role",
-                            "external_id": "1234567890"
+                            "arn": "example",
+                            "role_arn": "example",
+                            "external_id": "(415) 555-0100"
                           },
-                          "description": "ANOTHER Sink",
-                          "sid": "DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab",
+                          "description": "example",
+                          "sid": "DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "date_created": "2015-07-30T20:00:00Z",
                           "sink_type": "kinesis",
                           "date_updated": "2015-07-30T20:00:00Z",
-                          "url": "https://events.twilio.com/v1/Sinks/DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab",
+                          "url": "https://example.com",
                           "links": {
-                            "sink_test": "https://events.twilio.com/v1/Sinks/DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab/Test",
-                            "sink_validate": "https://events.twilio.com/v1/Sinks/DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab/Validate"
+                            "sink_test": "https://example.com",
+                            "sink_validate": "https://example.com"
                           }
                         },
                         {
                           "status": "active",
                           "sink_configuration": {
-                            "destination": "http://example.org/webhook",
-                            "method": "POST",
+                            "destination": "https://example.com",
+                            "method": "example",
                             "batch_events": true
                           },
-                          "description": "A webhook Sink",
-                          "sid": "DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaac",
+                          "description": "example",
+                          "sid": "DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "date_created": "2015-07-30T21:00:00Z",
                           "sink_type": "webhook",
                           "date_updated": "2015-07-30T21:00:00Z",
-                          "url": "https://events.twilio.com/v1/Sinks/DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaac",
+                          "url": "https://example.com",
                           "links": {
-                            "sink_test": "https://events.twilio.com/v1/Sinks/DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaac/Test",
-                            "sink_validate": "https://events.twilio.com/v1/Sinks/DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaac/Validate"
+                            "sink_test": "https://example.com",
+                            "sink_validate": "https://example.com"
                           }
                         }
                       ],
                       "meta": {
                         "page": 0,
                         "page_size": 20,
-                        "first_page_url": "https://events.twilio.com/v1/Sinks?InUse=true&PageSize=20&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://events.twilio.com/v1/Sinks?InUse=true&PageSize=20&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "sinks"
+                        "key": "example"
                       }
                     }
                   },
@@ -1924,30 +1924,30 @@
                         {
                           "status": "active",
                           "sink_configuration": {
-                            "destination": "http://example.org/webhook",
-                            "method": "POST",
+                            "destination": "https://example.com",
+                            "method": "example",
                             "batch_events": true
                           },
-                          "description": "A webhook Sink",
-                          "sid": "DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaac",
+                          "description": "example",
+                          "sid": "DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "date_created": "2015-07-30T21:00:00Z",
                           "sink_type": "webhook",
                           "date_updated": "2015-07-30T21:00:00Z",
-                          "url": "https://events.twilio.com/v1/Sinks/DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaac",
+                          "url": "https://example.com",
                           "links": {
-                            "sink_test": "https://events.twilio.com/v1/Sinks/DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaac/Test",
-                            "sink_validate": "https://events.twilio.com/v1/Sinks/DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaac/Validate"
+                            "sink_test": "https://example.com",
+                            "sink_validate": "https://example.com"
                           }
                         }
                       ],
                       "meta": {
                         "page": 0,
                         "page_size": 20,
-                        "first_page_url": "https://events.twilio.com/v1/Sinks?Status=active&PageSize=20&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://events.twilio.com/v1/Sinks?Status=active&PageSize=20&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "sinks"
+                        "key": "example"
                       }
                     }
                   }
@@ -1960,21 +1960,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1986,7 +1986,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2046,7 +2046,7 @@
                 "examples": {
                   "create": {
                     "value": {
-                      "result": "submitted"
+                      "result": "example"
                     }
                   }
                 }
@@ -2058,21 +2058,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2084,7 +2084,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2099,7 +2099,7 @@
                 "examples": {
                   "create200": {
                     "value": {
-                      "result": "submitted"
+                      "result": "example"
                     }
                   }
                 }
@@ -2111,21 +2111,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2137,7 +2137,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2197,7 +2197,7 @@
                 "examples": {
                   "create": {
                     "value": {
-                      "result": "valid"
+                      "result": "example"
                     }
                   }
                 }
@@ -2209,21 +2209,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2235,7 +2235,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2267,7 +2267,7 @@
               "examples": {
                 "create": {
                   "value": {
-                    "TestId": "TestID"
+                    "TestId": "example"
                   }
                 }
               }
@@ -2396,11 +2396,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 10,
-                        "first_page_url": "https://events.twilio.com/v1/Subscriptions/DFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/SubscribedEvents?PageSize=10&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://events.twilio.com/v1/Subscriptions/DFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/SubscribedEvents?PageSize=10&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "types"
+                        "key": "example"
                       }
                     }
                   },
@@ -2409,27 +2409,27 @@
                       "types": [
                         {
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "type": "com.twilio.messaging.message.delivered",
+                          "type": "example",
                           "schema_version": 2,
                           "subscription_sid": "DFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "url": "https://events.twilio.com/v1/Subscriptions/DFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/SubscribedEvents/com.twilio.messaging.message.delivered"
+                          "url": "https://example.com"
                         },
                         {
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "type": "com.twilio.messaging.message.failed",
+                          "type": "example",
                           "schema_version": 15,
                           "subscription_sid": "DFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "url": "https://events.twilio.com/v1/Subscriptions/DFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/SubscribedEvents/com.twilio.messaging.message.failed"
+                          "url": "https://example.com"
                         }
                       ],
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://events.twilio.com/v1/Subscriptions/DFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/SubscribedEvents?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://events.twilio.com/v1/Subscriptions/DFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/SubscribedEvents?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "types"
+                        "key": "example"
                       }
                     }
                   }
@@ -2442,21 +2442,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2468,7 +2468,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2514,9 +2514,9 @@
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "subscription_sid": "DFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "type": "com.twilio.messaging.message.delivered",
+                      "type": "example",
                       "schema_version": 2,
-                      "url": "https://events.twilio.com/v1/Subscriptions/DFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/SubscribedEvents/com.twilio.messaging.message.delivered"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -2528,21 +2528,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2554,7 +2554,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2571,9 +2571,9 @@
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "subscription_sid": "DFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "type": "com.twilio.messaging.message.delivered",
+                      "type": "example",
                       "schema_version": 2,
-                      "url": "https://events.twilio.com/v1/Subscriptions/DFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/SubscribedEvents/com.twilio.messaging.message.delivered"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -2585,21 +2585,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2611,7 +2611,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2647,13 +2647,13 @@
               "examples": {
                 "create": {
                   "value": {
-                    "Type": "com.twilio.messaging.message.delivered",
+                    "Type": "example",
                     "SchemaVersion": 2
                   }
                 },
                 "create200": {
                   "value": {
-                    "Type": "com.twilio.messaging.message.delivered",
+                    "Type": "example",
                     "SchemaVersion": 2
                   }
                 }
@@ -2721,9 +2721,9 @@
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "subscription_sid": "DFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "type": "com.twilio.messaging.message.delivered",
+                      "type": "example",
                       "schema_version": 2,
-                      "url": "https://events.twilio.com/v1/Subscriptions/DFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/SubscribedEvents/com.twilio.messaging.message.delivered"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -2735,21 +2735,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2761,7 +2761,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2816,9 +2816,9 @@
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "subscription_sid": "DFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "type": "com.twilio.messaging.message.delivered",
+                      "type": "example",
                       "schema_version": 2,
-                      "url": "https://events.twilio.com/v1/Subscriptions/DFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/SubscribedEvents/com.twilio.messaging.message.delivered"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -2830,21 +2830,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2856,7 +2856,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3067,11 +3067,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 10,
-                        "first_page_url": "https://events.twilio.com/v1/Subscriptions?PageSize=10&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://events.twilio.com/v1/Subscriptions?PageSize=10&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "subscriptions"
+                        "key": "example"
                       }
                     }
                   },
@@ -3084,33 +3084,33 @@
                           "date_updated": "2015-07-30T20:01:33Z",
                           "sid": "DFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "sink_sid": "DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "description": "A subscription",
-                          "url": "https://events.twilio.com/v1/Subscriptions/DFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "description": "example",
+                          "url": "https://example.com",
                           "links": {
-                            "subscribed_events": "https://events.twilio.com/v1/Subscriptions/DFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/SubscribedEvents"
+                            "subscribed_events": "https://example.com"
                           }
                         },
                         {
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "date_created": "2015-07-30T20:00:00Z",
                           "date_updated": "2015-07-30T20:01:33Z",
-                          "sid": "DFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab",
+                          "sid": "DFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "sink_sid": "DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "description": "Another subscription",
-                          "url": "https://events.twilio.com/v1/Subscriptions/DFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab",
+                          "description": "example",
+                          "url": "https://example.com",
                           "links": {
-                            "subscribed_events": "https://events.twilio.com/v1/Subscriptions/DFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab/SubscribedEvents"
+                            "subscribed_events": "https://example.com"
                           }
                         }
                       ],
                       "meta": {
                         "page": 0,
                         "page_size": 20,
-                        "first_page_url": "https://events.twilio.com/v1/Subscriptions?PageSize=20&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://events.twilio.com/v1/Subscriptions?PageSize=20&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "subscriptions"
+                        "key": "example"
                       }
                     }
                   },
@@ -3123,33 +3123,33 @@
                           "date_updated": "2015-07-30T20:01:33Z",
                           "sid": "DFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "sink_sid": "DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "description": "A subscription",
-                          "url": "https://events.twilio.com/v1/Subscriptions/DFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "description": "example",
+                          "url": "https://example.com",
                           "links": {
-                            "subscribed_events": "https://events.twilio.com/v1/Subscriptions/DFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/SubscribedEvents"
+                            "subscribed_events": "https://example.com"
                           }
                         },
                         {
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "date_created": "2015-07-30T20:00:00Z",
                           "date_updated": "2015-07-30T20:01:33Z",
-                          "sid": "DFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab",
+                          "sid": "DFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "sink_sid": "DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "description": "Another subscription",
-                          "url": "https://events.twilio.com/v1/Subscriptions/DFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab",
+                          "description": "example",
+                          "url": "https://example.com",
                           "links": {
-                            "subscribed_events": "https://events.twilio.com/v1/Subscriptions/DFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab/SubscribedEvents"
+                            "subscribed_events": "https://example.com"
                           }
                         }
                       ],
                       "meta": {
                         "page": 0,
                         "page_size": 10,
-                        "first_page_url": "https://events.twilio.com/v1/Subscriptions?SinkSid=DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&PageSize=10&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://events.twilio.com/v1/Subscriptions?SinkSid=DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&PageSize=10&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "subscriptions"
+                        "key": "example"
                       }
                     }
                   }
@@ -3162,21 +3162,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3188,7 +3188,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3224,10 +3224,10 @@
                       "date_updated": "2015-07-30T20:01:33Z",
                       "sid": "DFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "sink_sid": "DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "description": "A subscription",
-                      "url": "https://events.twilio.com/v1/Subscriptions/DFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "description": "example",
+                      "url": "https://example.com",
                       "links": {
-                        "subscribed_events": "https://events.twilio.com/v1/Subscriptions/DFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/SubscribedEvents"
+                        "subscribed_events": "https://example.com"
                       }
                     }
                   }
@@ -3240,21 +3240,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3266,7 +3266,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3313,12 +3313,12 @@
                 "create": {
                   "value": {
                     "SinkSid": "DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                    "Description": "A subscription",
+                    "Description": "example",
                     "Types": [
-                      "{\"type\": \"com.twilio.messaging.message.delivered\",\"schema_version\": 1}",
-                      "{\"type\": \"com.twilio.messaging.message.failed\",\"schema_version\": 12}"
+                      "example",
+                      "example"
                     ],
-                    "Filter": "messageStatus == 'FAILED' AND errorCode == 30004"
+                    "Filter": "example"
                   }
                 }
               }
@@ -3387,10 +3387,10 @@
                       "date_updated": "2015-07-30T20:01:33Z",
                       "sid": "DFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "sink_sid": "DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "description": "A subscription",
-                      "url": "https://events.twilio.com/v1/Subscriptions/DFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "description": "example",
+                      "url": "https://example.com",
                       "links": {
-                        "subscribed_events": "https://events.twilio.com/v1/Subscriptions/DFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/SubscribedEvents"
+                        "subscribed_events": "https://example.com"
                       }
                     }
                   }
@@ -3403,21 +3403,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3429,7 +3429,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3477,11 +3477,11 @@
                       "date_created": "2015-07-30T20:00:00Z",
                       "date_updated": "2020-07-30T20:01:33Z",
                       "sid": "DFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "sink_sid": "DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab",
-                      "description": "Updated description",
-                      "url": "https://events.twilio.com/v1/Subscriptions/DFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "sink_sid": "DGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "description": "example",
+                      "url": "https://example.com",
                       "links": {
-                        "subscribed_events": "https://events.twilio.com/v1/Subscriptions/DFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/SubscribedEvents"
+                        "subscribed_events": "https://example.com"
                       }
                     }
                   }
@@ -3494,21 +3494,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3520,7 +3520,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3549,8 +3549,8 @@
               "examples": {
                 "update": {
                   "value": {
-                    "Description": "Updated description",
-                    "Filter": "messageStatus == 'FAILED' AND errorCode == 30004"
+                    "Description": "example",
+                    "Filter": "example"
                   }
                 }
               }

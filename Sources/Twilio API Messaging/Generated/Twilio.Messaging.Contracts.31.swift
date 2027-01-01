@@ -237,7 +237,7 @@ extension TwilioMessagingContracts.API.V2.Channels.Senders {
 }
 
 extension TwilioMessagingContracts.API.V2.Channels.Senders.Reply {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var tRequestId: String?
 
         public init(tRequestId: String? = nil) {
@@ -260,7 +260,7 @@ extension TwilioMessagingContracts.API.V2.Channels.Senders.Reply {
 }
 
 extension TwilioMessagingContracts.API.V2.Channels.Senders.Reply {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var tRequestId: String?
 
         public init(tRequestId: String? = nil) {
@@ -270,7 +270,7 @@ extension TwilioMessagingContracts.API.V2.Channels.Senders.Reply {
 }
 
 extension TwilioMessagingContracts.API.V2.Channels.Senders.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var tRequestId: String?
 
         public init(tRequestId: String? = nil) {
@@ -280,7 +280,7 @@ extension TwilioMessagingContracts.API.V2.Channels.Senders.Reply {
 }
 
 extension TwilioMessagingContracts.API.V2.Channels.Senders.Reply {
-    public struct UpdateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateHeaders: Hashable, HTTP.Header.Record {
         public var tRequestId: String?
 
         public init(tRequestId: String? = nil) {
@@ -290,7 +290,7 @@ extension TwilioMessagingContracts.API.V2.Channels.Senders.Reply {
 }
 
 extension TwilioMessagingContracts.API.V2.Channels.Senders.Reply {
-    public struct DeleteHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct DeleteHeaders: Hashable, HTTP.Header.Record {
         public var tRequestId: String?
 
         public init(tRequestId: String? = nil) {

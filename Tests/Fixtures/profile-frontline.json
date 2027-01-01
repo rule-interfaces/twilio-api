@@ -1,4 +1,6 @@
 {
+  "description": "Tests/Fixtures/twilio_frontline_v1.json",
+  "anonymized": true,
   "namespace": "Twilio.Frontline",
   "outer": "Twilio",
   "module": "Twilio API Frontline",

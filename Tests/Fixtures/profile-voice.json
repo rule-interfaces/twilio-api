@@ -1,4 +1,6 @@
 {
+  "description": "Tests/Fixtures/twilio_voice_v1.json",
+  "anonymized": true,
   "namespace": "Twilio.Voice",
   "outer": "Twilio",
   "module": "Twilio API Voice",

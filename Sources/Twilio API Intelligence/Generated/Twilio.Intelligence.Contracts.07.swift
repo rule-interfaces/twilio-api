@@ -95,7 +95,7 @@ extension TwilioIntelligenceContracts.API.V2.Transcripts.Sentences {
 }
 
 extension TwilioIntelligenceContracts.API.V2.Transcripts.Sentences.Reply {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var xRateLimitLimit: String?
         public var xRateLimitRemaining: String?
         public var xRateLimitConfig: String?

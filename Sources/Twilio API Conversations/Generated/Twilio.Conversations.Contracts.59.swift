@@ -33,7 +33,7 @@ extension Twilio.Conversations.Path.V2.Conversation {
         name: String? = nil,
         status: TwilioConversationsContracts2.V2.Conversations.Request.Patch.Status? = nil,
         configuration: TwilioConversationsContracts2.V2.Conversations.Request.Patch.Configuration? = nil,
-        metadata: [String: String]? = nil
+        metadata: [String: String?]? = nil
     ) async throws(Twilio.Conversations.Failure) -> TwilioConversationsContracts2.V2.Conversations.Reply.Patch {
         try await self.contract.v2.conversations.patch(
             conversationId: self.conversationId,

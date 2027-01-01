@@ -117,7 +117,7 @@ extension TwilioWebhooksContracts.API.V1.Webhooks.SharedKeys.Request {
 }
 
 extension TwilioWebhooksContracts.API.V1.Webhooks.SharedKeys.Request {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var idempotencyKey: Coder::Coder.Text<IETF.RFC.`9562`.UUID>?
 
         public init(idempotencyKey: Coder::Coder.Text<IETF.RFC.`9562`.UUID>? = nil) {
@@ -155,7 +155,7 @@ extension TwilioWebhooksContracts.API.V1.Webhooks.SharedKeys {
 }
 
 extension TwilioWebhooksContracts.API.V1.Webhooks.SharedKeys.Reply {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var operationId: String?
 
         public init(operationId: String? = nil) {

@@ -958,20 +958,20 @@
                       "sid": "CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "service_sid": "ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "friendly_name",
-                      "unique_name": "unique_name",
-                      "attributes": "{ \"foo\": \"bar\" }",
+                      "friendly_name": "example",
+                      "unique_name": "example",
+                      "attributes": "example",
                       "type": "public",
                       "date_created": "2015-12-16T22:18:37Z",
                       "date_updated": "2015-12-16T22:18:37Z",
-                      "created_by": "system",
+                      "created_by": "example",
                       "members_count": 0,
                       "messages_count": 0,
-                      "url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels/CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "links": {
-                        "members": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels/CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Members",
-                        "messages": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels/CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Messages",
-                        "invites": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels/CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Invites",
+                        "members": "https://example.com",
+                        "messages": "https://example.com",
+                        "invites": "https://example.com",
                         "last_message": null
                       }
                     }
@@ -985,21 +985,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1011,7 +1011,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1108,20 +1108,20 @@
                       "sid": "CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "service_sid": "ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "friendly_name",
-                      "unique_name": "unique_name",
-                      "attributes": "{ \"foo\": \"bar\" }",
+                      "friendly_name": "example",
+                      "unique_name": "example",
+                      "attributes": "example",
                       "type": "public",
                       "date_created": "2015-12-16T22:18:37Z",
                       "date_updated": "2015-12-16T22:18:37Z",
-                      "created_by": "system",
+                      "created_by": "example",
                       "members_count": 0,
                       "messages_count": 0,
-                      "url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels/CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "links": {
-                        "members": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels/CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Members",
-                        "messages": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels/CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Messages",
-                        "invites": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels/CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Invites",
+                        "members": "https://example.com",
+                        "messages": "https://example.com",
+                        "invites": "https://example.com",
                         "last_message": null
                       }
                     }
@@ -1135,21 +1135,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1161,7 +1161,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1199,9 +1199,9 @@
                 "update": {
                   "value": {
                     "Type": "channel",
-                    "FriendlyName": "friendly_name",
-                    "UniqueName": "unique_name",
-                    "Attributes": "{ \"foo\": \"bar\" }"
+                    "FriendlyName": "example",
+                    "UniqueName": "example",
+                    "Attributes": "example"
                   }
                 }
               }
@@ -1282,20 +1282,20 @@
                       "sid": "CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "service_sid": "ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "friendly_name",
-                      "unique_name": "unique_name",
-                      "attributes": "{ \"foo\": \"bar\" }",
+                      "friendly_name": "example",
+                      "unique_name": "example",
+                      "attributes": "example",
                       "type": "public",
                       "date_created": "2015-12-16T22:18:37Z",
                       "date_updated": "2015-12-16T22:18:37Z",
-                      "created_by": "system",
+                      "created_by": "example",
                       "members_count": 0,
                       "messages_count": 0,
-                      "url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels/CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "links": {
-                        "members": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels/CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Members",
-                        "messages": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels/CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Messages",
-                        "invites": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels/CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Invites",
+                        "members": "https://example.com",
+                        "messages": "https://example.com",
+                        "invites": "https://example.com",
                         "last_message": null
                       }
                     }
@@ -1309,21 +1309,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1335,7 +1335,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1376,9 +1376,9 @@
                 "create": {
                   "value": {
                     "Type": "public",
-                    "FriendlyName": "friendly_name",
-                    "UniqueName": "unique_name",
-                    "Attributes": "{ \"foo\": \"bar\" }"
+                    "FriendlyName": "example",
+                    "UniqueName": "example",
+                    "Attributes": "example"
                   }
                 }
               }
@@ -1501,20 +1501,20 @@
                           "sid": "CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "service_sid": "ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "friendly_name": "friendly_name",
-                          "unique_name": "unique_name",
-                          "attributes": "{ \"foo\": \"bar\" }",
+                          "friendly_name": "example",
+                          "unique_name": "example",
+                          "attributes": "example",
                           "type": "public",
                           "date_created": "2015-12-16T22:18:37Z",
                           "date_updated": "2015-12-16T22:18:37Z",
-                          "created_by": "system",
+                          "created_by": "example",
                           "members_count": 0,
                           "messages_count": 0,
-                          "url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels/CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "url": "https://example.com",
                           "links": {
-                            "members": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels/CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Members",
-                            "messages": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels/CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Messages",
-                            "invites": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels/CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Invites",
+                            "members": "https://example.com",
+                            "messages": "https://example.com",
+                            "invites": "https://example.com",
                             "last_message": null
                           }
                         }
@@ -1522,11 +1522,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "channels"
+                        "key": "example"
                       }
                     }
                   },
@@ -1536,11 +1536,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "channels"
+                        "key": "example"
                       }
                     }
                   }
@@ -1553,21 +1553,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1579,7 +1579,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1700,22 +1700,22 @@
                         {
                           "sid": "CRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "friendly_name": "Test slow create",
+                          "friendly_name": "example",
                           "type": "apn",
-                          "sandbox": "False",
+                          "sandbox": "example",
                           "date_created": "2015-10-07T17:50:01Z",
                           "date_updated": "2015-10-07T17:50:01Z",
-                          "url": "https://chat.twilio.com/v1/Credentials/CRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                          "url": "https://example.com"
                         }
                       ],
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://chat.twilio.com/v1/Credentials?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://chat.twilio.com/v1/Credentials?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "credentials"
+                        "key": "example"
                       }
                     }
                   },
@@ -1725,11 +1725,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://chat.twilio.com/v1/Credentials?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://chat.twilio.com/v1/Credentials?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "credentials"
+                        "key": "example"
                       }
                     }
                   }
@@ -1742,21 +1742,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1768,7 +1768,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1800,12 +1800,12 @@
                     "value": {
                       "sid": "CRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "Test slow create",
+                      "friendly_name": "example",
                       "type": "apn",
-                      "sandbox": "False",
+                      "sandbox": "example",
                       "date_created": "2015-10-07T17:50:01Z",
                       "date_updated": "2015-10-07T17:50:01Z",
-                      "url": "https://chat.twilio.com/v1/Credentials/CRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -1817,21 +1817,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1843,7 +1843,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1954,12 +1954,12 @@
                     "value": {
                       "sid": "CRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "Test slow create",
+                      "friendly_name": "example",
                       "type": "apn",
-                      "sandbox": "False",
+                      "sandbox": "example",
                       "date_created": "2015-10-07T17:50:01Z",
                       "date_updated": "2015-10-07T17:50:01Z",
-                      "url": "https://chat.twilio.com/v1/Credentials/CRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -1971,21 +1971,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1997,7 +1997,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2043,12 +2043,12 @@
                     "value": {
                       "sid": "CRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "Test slow create",
+                      "friendly_name": "example",
                       "type": "apn",
-                      "sandbox": "False",
+                      "sandbox": "example",
                       "date_created": "2015-10-07T17:50:01Z",
                       "date_updated": "2015-10-07T17:50:01Z",
-                      "url": "https://chat.twilio.com/v1/Credentials/CRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -2060,21 +2060,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2086,7 +2086,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2135,7 +2135,7 @@
               "examples": {
                 "update": {
                   "value": {
-                    "FriendlyName": "Test slow create"
+                    "FriendlyName": "example"
                   }
                 }
               }
@@ -2245,14 +2245,14 @@
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "channel_sid": "CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "created_by": "created_by",
+                      "created_by": "example",
                       "date_created": "2015-07-30T20:00:00Z",
                       "date_updated": "2015-07-30T20:00:00Z",
-                      "identity": "identity",
+                      "identity": "example",
                       "role_sid": "RLaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "service_sid": "ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "sid": "INaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels/CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Invites/INaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -2264,21 +2264,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2290,7 +2290,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2415,14 +2415,14 @@
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "channel_sid": "CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "created_by": "created_by",
+                      "created_by": "example",
                       "date_created": "2015-07-30T20:00:00Z",
                       "date_updated": "2015-07-30T20:00:00Z",
-                      "identity": "identity",
+                      "identity": "example",
                       "role_sid": "RLaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "service_sid": "ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "sid": "INaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels/CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Invites/INaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -2434,21 +2434,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2460,7 +2460,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2499,7 +2499,7 @@
               "examples": {
                 "create": {
                   "value": {
-                    "Identity": "identity",
+                    "Identity": "example",
                     "RoleSid": "RLaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                   }
                 }
@@ -2555,12 +2555,12 @@
             "examples": {
               "readEmpty": {
                 "value": [
-                  "identity"
+                  "example"
                 ]
               },
               "readFull": {
                 "value": [
-                  "identity"
+                  "example"
                 ]
               }
             }
@@ -2647,13 +2647,13 @@
                     "value": {
                       "invites": [],
                       "meta": {
-                        "first_page_url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels/CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Invites?Identity=identity&PageSize=50&Page=0",
-                        "key": "invites",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels/CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Invites?Identity=identity&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   },
@@ -2663,24 +2663,24 @@
                         {
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "channel_sid": "CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "created_by": "created_by",
+                          "created_by": "example",
                           "date_created": "2015-07-30T20:00:00Z",
                           "date_updated": "2015-07-30T20:00:00Z",
-                          "identity": "identity",
+                          "identity": "example",
                           "role_sid": "RLaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "service_sid": "ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "sid": "INaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels/CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Invites/INaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                          "url": "https://example.com"
                         }
                       ],
                       "meta": {
-                        "first_page_url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels/CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Invites?Identity=identity&PageSize=50&Page=0",
-                        "key": "invites",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels/CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Invites?Identity=identity&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   }
@@ -2693,21 +2693,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2719,7 +2719,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2805,13 +2805,13 @@
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "channel_sid": "CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "service_sid": "ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "identity": "jing",
+                      "identity": "example",
                       "role_sid": "RLaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "last_consumed_message_index": null,
                       "last_consumption_timestamp": null,
                       "date_created": "2016-03-24T21:05:50Z",
                       "date_updated": "2016-03-24T21:05:50Z",
-                      "url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels/CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Members/MBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -2823,21 +2823,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2849,7 +2849,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2971,13 +2971,13 @@
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "channel_sid": "CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "service_sid": "ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "identity": "jing",
+                      "identity": "example",
                       "role_sid": "RLaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "last_consumed_message_index": null,
                       "last_consumption_timestamp": null,
                       "date_created": "2016-03-24T21:05:50Z",
                       "date_updated": "2016-03-24T21:05:50Z",
-                      "url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels/CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Members/MBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   },
                   "updateLastConsumedMessageIndex": {
@@ -2986,13 +2986,13 @@
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "channel_sid": "CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "service_sid": "ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "identity": "jing",
+                      "identity": "example",
                       "role_sid": "RLaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "last_consumed_message_index": 666,
                       "last_consumption_timestamp": null,
                       "date_created": "2016-03-24T21:05:50Z",
                       "date_updated": "2016-03-24T21:05:50Z",
-                      "url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels/CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Members/MBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -3004,21 +3004,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3030,7 +3030,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3140,13 +3140,13 @@
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "channel_sid": "CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "service_sid": "ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "identity": "jing",
+                      "identity": "example",
                       "role_sid": "RLaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "last_consumed_message_index": null,
                       "last_consumption_timestamp": null,
                       "date_created": "2016-03-24T21:05:50Z",
                       "date_updated": "2016-03-24T21:05:50Z",
-                      "url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels/CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Members/MBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -3158,21 +3158,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3184,7 +3184,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3223,7 +3223,7 @@
               "examples": {
                 "create": {
                   "value": {
-                    "Identity": "Twilio"
+                    "Identity": "example"
                   }
                 }
               }
@@ -3359,11 +3359,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels/CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Members?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels/CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Members?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "members"
+                        "key": "example"
                       },
                       "members": [
                         {
@@ -3371,13 +3371,13 @@
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "channel_sid": "CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "service_sid": "ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "identity": "jing",
+                          "identity": "example",
                           "role_sid": "RLaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "last_consumed_message_index": null,
                           "last_consumption_timestamp": null,
                           "date_created": "2016-03-24T21:05:50Z",
                           "date_updated": "2016-03-24T21:05:50Z",
-                          "url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels/CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Members/MBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                          "url": "https://example.com"
                         }
                       ]
                     }
@@ -3387,11 +3387,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels/CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Members?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels/CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Members?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "members"
+                        "key": "example"
                       },
                       "members": []
                     }
@@ -3405,21 +3405,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3431,7 +3431,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3525,11 +3525,11 @@
                       "date_created": "2016-03-24T20:37:57Z",
                       "date_updated": "2016-03-24T20:37:57Z",
                       "was_edited": false,
-                      "from": "system",
-                      "attributes": "{}",
-                      "body": "Hello",
+                      "from": "example",
+                      "attributes": "example",
+                      "body": "example",
                       "index": 0,
-                      "url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels/CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Messages/IMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -3541,21 +3541,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3567,7 +3567,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3696,14 +3696,14 @@
                       "service_sid": "ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "to": "CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "channel_sid": "CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "attributes": "{\"test\": \"test\"}",
+                      "attributes": "example",
                       "date_created": "2016-03-24T20:37:57Z",
                       "date_updated": "2016-03-24T20:37:57Z",
                       "was_edited": false,
-                      "from": "system",
-                      "body": "Hello",
+                      "from": "example",
+                      "body": "example",
                       "index": 0,
-                      "url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels/CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Messages/IMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -3715,21 +3715,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3741,7 +3741,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3774,7 +3774,7 @@
               "examples": {
                 "update": {
                   "value": {
-                    "Body": "Hello"
+                    "Body": "example"
                   }
                 }
               }
@@ -3851,10 +3851,10 @@
                       "date_created": "2016-03-24T20:37:57Z",
                       "date_updated": "2016-03-24T20:37:57Z",
                       "was_edited": false,
-                      "from": "system",
-                      "body": "Hello",
+                      "from": "example",
+                      "body": "example",
                       "index": 0,
-                      "url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels/CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Messages/IMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   },
                   "createWithAttributes": {
@@ -3867,11 +3867,11 @@
                       "date_created": "2016-03-24T20:37:57Z",
                       "date_updated": "2016-03-24T20:37:57Z",
                       "was_edited": false,
-                      "from": "system",
-                      "attributes": "{}",
-                      "body": "Hello",
+                      "from": "example",
+                      "attributes": "example",
+                      "body": "example",
                       "index": 0,
-                      "url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels/CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Messages/IMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -3883,21 +3883,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3909,7 +3909,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3949,13 +3949,13 @@
               "examples": {
                 "create": {
                   "value": {
-                    "Body": "Hello"
+                    "Body": "example"
                   }
                 },
                 "createWithAttributes": {
                   "value": {
-                    "Body": "Hello",
-                    "Attributes": "{\"test\": \"test\"}"
+                    "Body": "example",
+                    "Attributes": "example"
                   }
                 }
               }
@@ -4085,11 +4085,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels/CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Messages?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels/CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Messages?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "messages"
+                        "key": "example"
                       },
                       "messages": [
                         {
@@ -4101,11 +4101,11 @@
                           "date_created": "2016-03-24T20:37:57Z",
                           "date_updated": "2016-03-24T20:37:57Z",
                           "was_edited": false,
-                          "from": "system",
-                          "attributes": "{}",
-                          "body": "Hello",
+                          "from": "example",
+                          "attributes": "example",
+                          "body": "example",
                           "index": 0,
-                          "url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels/CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Messages/IMaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                          "url": "https://example.com"
                         }
                       ]
                     }
@@ -4115,11 +4115,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels/CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Messages?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels/CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Messages?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "messages"
+                        "key": "example"
                       },
                       "messages": []
                     }
@@ -4133,21 +4133,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -4159,7 +4159,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -4235,17 +4235,17 @@
                       "sid": "RLaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "service_sid": "ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "channel user",
+                      "friendly_name": "example",
                       "type": "channel",
                       "permissions": [
-                        "sendMessage",
-                        "leaveChannel",
-                        "editOwnMessage",
-                        "deleteOwnMessage"
+                        "example",
+                        "example",
+                        "example",
+                        "example"
                       ],
                       "date_created": "2016-03-03T19:47:15Z",
                       "date_updated": "2016-03-03T19:47:15Z",
-                      "url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Roles/RLaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -4257,21 +4257,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -4283,7 +4283,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -4386,17 +4386,17 @@
                       "sid": "RLaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "service_sid": "ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "channel user",
+                      "friendly_name": "example",
                       "type": "channel",
                       "permissions": [
-                        "sendMessage",
-                        "leaveChannel",
-                        "editOwnMessage",
-                        "deleteOwnMessage"
+                        "example",
+                        "example",
+                        "example",
+                        "example"
                       ],
                       "date_created": "2016-03-03T19:47:15Z",
                       "date_updated": "2016-03-03T19:47:15Z",
-                      "url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Roles/RLaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -4408,21 +4408,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -4434,7 +4434,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -4469,7 +4469,7 @@
               "examples": {
                 "update": {
                   "value": {
-                    "Permission": "sendMessage"
+                    "Permission": "example"
                   }
                 }
               }
@@ -4527,17 +4527,17 @@
                       "sid": "RLaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "service_sid": "ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "channel user",
+                      "friendly_name": "example",
                       "type": "channel",
                       "permissions": [
-                        "sendMessage",
-                        "leaveChannel",
-                        "editOwnMessage",
-                        "deleteOwnMessage"
+                        "example",
+                        "example",
+                        "example",
+                        "example"
                       ],
                       "date_created": "2016-03-03T19:47:15Z",
                       "date_updated": "2016-03-03T19:47:15Z",
-                      "url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Roles/RLaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -4549,21 +4549,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -4575,7 +4575,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -4619,9 +4619,9 @@
               "examples": {
                 "create": {
                   "value": {
-                    "FriendlyName": "friendly_name",
+                    "FriendlyName": "example",
                     "Type": "channel",
-                    "Permission": "sendMessage"
+                    "Permission": "example"
                   }
                 }
               }
@@ -4731,28 +4731,28 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Roles?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Roles?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "roles"
+                        "key": "example"
                       },
                       "roles": [
                         {
                           "sid": "RLaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "service_sid": "ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "friendly_name": "channel user",
+                          "friendly_name": "example",
                           "type": "channel",
                           "permissions": [
-                            "sendMessage",
-                            "leaveChannel",
-                            "editOwnMessage",
-                            "deleteOwnMessage"
+                            "example",
+                            "example",
+                            "example",
+                            "example"
                           ],
                           "date_created": "2016-03-03T19:47:15Z",
                           "date_updated": "2016-03-03T19:47:15Z",
-                          "url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Roles/RLaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                          "url": "https://example.com"
                         }
                       ]
                     }
@@ -4762,11 +4762,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Roles?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Roles?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "roles"
+                        "key": "example"
                       },
                       "roles": []
                     }
@@ -4780,21 +4780,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -4806,7 +4806,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -4893,28 +4893,28 @@
                       "default_channel_creator_role_sid": "RLaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "default_channel_role_sid": "RLaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "default_service_role_sid": "RLaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "friendly_name",
+                      "friendly_name": "example",
                       "limits": {
                         "channel_members": 100,
                         "user_channels": 250
                       },
                       "links": {
-                        "channels": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels",
-                        "users": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Users",
-                        "roles": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Roles"
+                        "channels": "https://example.com",
+                        "users": "https://example.com",
+                        "roles": "https://example.com"
                       },
                       "notifications": {},
-                      "post_webhook_url": "post_webhook_url",
-                      "pre_webhook_url": "pre_webhook_url",
+                      "post_webhook_url": "example",
+                      "pre_webhook_url": "example",
                       "reachability_enabled": false,
                       "read_status_enabled": false,
                       "sid": "ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "typing_indicator_timeout": 100,
-                      "url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "webhook_filters": [
-                        "webhook_filters"
+                        "example"
                       ],
-                      "webhook_method": "webhook_method",
+                      "webhook_method": "example",
                       "webhooks": {}
                     }
                   }
@@ -4927,21 +4927,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -4953,7 +4953,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -5036,125 +5036,125 @@
                       "default_channel_creator_role_sid": "RLaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "default_channel_role_sid": "RLaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "default_service_role_sid": "RLaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "friendly_name",
+                      "friendly_name": "example",
                       "limits": {
                         "channel_members": 500,
                         "user_channels": 600
                       },
                       "links": {
-                        "channels": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels",
-                        "users": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Users",
-                        "roles": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Roles"
+                        "channels": "https://example.com",
+                        "users": "https://example.com",
+                        "roles": "https://example.com"
                       },
                       "notifications": {
                         "added_to_channel": {
                           "enabled": false,
-                          "template": "notifications.added_to_channel.template"
+                          "template": "example"
                         },
                         "invited_to_channel": {
                           "enabled": false,
-                          "template": "notifications.invited_to_channel.template"
+                          "template": "example"
                         },
                         "new_message": {
                           "enabled": false,
-                          "template": "notifications.new_message.template"
+                          "template": "example"
                         },
                         "removed_from_channel": {
                           "enabled": false,
-                          "template": "notifications.removed_from_channel.template"
+                          "template": "example"
                         }
                       },
-                      "post_webhook_url": "post_webhook_url",
-                      "pre_webhook_url": "pre_webhook_url",
+                      "post_webhook_url": "example",
+                      "pre_webhook_url": "example",
                       "reachability_enabled": false,
                       "read_status_enabled": false,
                       "sid": "ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "typing_indicator_timeout": 100,
-                      "url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "webhook_filters": [
-                        "webhook_filters"
+                        "example"
                       ],
-                      "webhook_method": "webhook_method",
+                      "webhook_method": "example",
                       "webhooks": {
                         "on_channel_add": {
-                          "format": "webhooks.on_channel_add.format",
-                          "method": "webhooks.on_channel_add.method",
-                          "url": "webhooks.on_channel_add.url"
+                          "format": "example",
+                          "method": "example",
+                          "url": "example"
                         },
                         "on_channel_added": {
-                          "format": "webhooks.on_channel_added.format",
-                          "method": "webhooks.on_channel_added.method",
-                          "url": "webhooks.on_channel_added.url"
+                          "format": "example",
+                          "method": "example",
+                          "url": "example"
                         },
                         "on_channel_destroy": {
-                          "format": "webhooks.on_channel_destroy.format",
-                          "method": "webhooks.on_channel_destroy.method",
-                          "url": "webhooks.on_channel_destroy.url"
+                          "format": "example",
+                          "method": "example",
+                          "url": "example"
                         },
                         "on_channel_destroyed": {
-                          "format": "webhooks.on_channel_destroyed.format",
-                          "method": "webhooks.on_channel_destroyed.method",
-                          "url": "webhooks.on_channel_destroyed.url"
+                          "format": "example",
+                          "method": "example",
+                          "url": "example"
                         },
                         "on_channel_update": {
-                          "format": "webhooks.on_channel_update.format",
-                          "method": "webhooks.on_channel_update.method",
-                          "url": "webhooks.on_channel_update.url"
+                          "format": "example",
+                          "method": "example",
+                          "url": "example"
                         },
                         "on_channel_updated": {
-                          "format": "webhooks.on_channel_updated.format",
-                          "method": "webhooks.on_channel_updated.method",
-                          "url": "webhooks.on_channel_updated.url"
+                          "format": "example",
+                          "method": "example",
+                          "url": "example"
                         },
                         "on_member_add": {
-                          "format": "webhooks.on_member_add.format",
-                          "method": "webhooks.on_member_add.method",
-                          "url": "webhooks.on_member_add.url"
+                          "format": "example",
+                          "method": "example",
+                          "url": "example"
                         },
                         "on_member_added": {
-                          "format": "webhooks.on_member_added.format",
-                          "method": "webhooks.on_member_added.method",
-                          "url": "webhooks.on_member_added.url"
+                          "format": "example",
+                          "method": "example",
+                          "url": "example"
                         },
                         "on_member_remove": {
-                          "format": "webhooks.on_member_remove.format",
-                          "method": "webhooks.on_member_remove.method",
-                          "url": "webhooks.on_member_remove.url"
+                          "format": "example",
+                          "method": "example",
+                          "url": "example"
                         },
                         "on_member_removed": {
-                          "format": "webhooks.on_member_removed.format",
-                          "method": "webhooks.on_member_removed.method",
-                          "url": "webhooks.on_member_removed.url"
+                          "format": "example",
+                          "method": "example",
+                          "url": "example"
                         },
                         "on_message_remove": {
-                          "format": "webhooks.on_message_remove.format",
-                          "method": "webhooks.on_message_remove.method",
-                          "url": "webhooks.on_message_remove.url"
+                          "format": "example",
+                          "method": "example",
+                          "url": "example"
                         },
                         "on_message_removed": {
-                          "format": "webhooks.on_message_removed.format",
-                          "method": "webhooks.on_message_removed.method",
-                          "url": "webhooks.on_message_removed.url"
+                          "format": "example",
+                          "method": "example",
+                          "url": "example"
                         },
                         "on_message_send": {
-                          "format": "webhooks.on_message_send.format",
-                          "method": "webhooks.on_message_send.method",
-                          "url": "webhooks.on_message_send.url"
+                          "format": "example",
+                          "method": "example",
+                          "url": "example"
                         },
                         "on_message_sent": {
-                          "format": "webhooks.on_message_sent.format",
-                          "method": "webhooks.on_message_sent.method",
-                          "url": "webhooks.on_message_sent.url"
+                          "format": "example",
+                          "method": "example",
+                          "url": "example"
                         },
                         "on_message_update": {
-                          "format": "webhooks.on_message_update.format",
-                          "method": "webhooks.on_message_update.method",
-                          "url": "webhooks.on_message_update.url"
+                          "format": "example",
+                          "method": "example",
+                          "url": "example"
                         },
                         "on_message_updated": {
-                          "format": "webhooks.on_message_updated.format",
-                          "method": "webhooks.on_message_updated.method",
-                          "url": "webhooks.on_message_updated.url"
+                          "format": "example",
+                          "method": "example",
+                          "url": "example"
                         }
                       }
                     }
@@ -5168,21 +5168,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -5194,7 +5194,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -5554,74 +5554,74 @@
                     "DefaultChannelCreatorRoleSid": "RLaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                     "DefaultChannelRoleSid": "RLaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                     "DefaultServiceRoleSid": "RLaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                    "FriendlyName": "friendly_name",
+                    "FriendlyName": "example",
                     "Notifications.AddedToChannel.Enabled": false,
-                    "Notifications.AddedToChannel.Template": "notifications.added_to_channel.template",
+                    "Notifications.AddedToChannel.Template": "example",
                     "Notifications.InvitedToChannel.Enabled": false,
-                    "Notifications.InvitedToChannel.Template": "notifications.invited_to_channel.template",
+                    "Notifications.InvitedToChannel.Template": "example",
                     "Notifications.NewMessage.Enabled": false,
-                    "Notifications.NewMessage.Template": "notifications.new_message.template",
+                    "Notifications.NewMessage.Template": "example",
                     "Notifications.RemovedFromChannel.Enabled": false,
-                    "Notifications.RemovedFromChannel.Template": "notifications.removed_from_channel.template",
+                    "Notifications.RemovedFromChannel.Template": "example",
                     "Limits.ChannelMembers": 600,
                     "Limits.UserChannels": 500,
-                    "PostWebhookUrl": "post_webhook_url",
-                    "PreWebhookUrl": "pre_webhook_url",
+                    "PostWebhookUrl": "example",
+                    "PreWebhookUrl": "example",
                     "ReachabilityEnabled": false,
                     "ReadStatusEnabled": false,
                     "TypingIndicatorTimeout": 100,
                     "WebhookFilters": [
-                      "webhook_filters"
+                      "example"
                     ],
-                    "WebhookMethod": "webhook_method",
-                    "Webhooks.OnChannelAdd.Format": "webhooks.on_channel_add.format",
-                    "Webhooks.OnChannelAdd.Method": "webhooks.on_channel_add.method",
-                    "Webhooks.OnChannelAdd.Url": "webhooks.on_channel_add.url",
-                    "Webhooks.OnChannelAdded.Format": "webhooks.on_channel_added.format",
-                    "Webhooks.OnChannelAdded.Method": "webhooks.on_channel_added.method",
-                    "Webhooks.OnChannelAdded.Url": "webhooks.on_channel_added.url",
-                    "Webhooks.OnChannelDestroy.Format": "webhooks.on_channel_destroy.format",
-                    "Webhooks.OnChannelDestroy.Method": "webhooks.on_channel_destroy.method",
-                    "Webhooks.OnChannelDestroy.Url": "webhooks.on_channel_destroy.url",
-                    "Webhooks.OnChannelDestroyed.Format": "webhooks.on_channel_destroyed.format",
-                    "Webhooks.OnChannelDestroyed.Method": "webhooks.on_channel_destroyed.method",
-                    "Webhooks.OnChannelDestroyed.Url": "webhooks.on_channel_destroyed.url",
-                    "Webhooks.OnChannelUpdate.Format": "webhooks.on_channel_update.format",
-                    "Webhooks.OnChannelUpdate.Method": "webhooks.on_channel_update.method",
-                    "Webhooks.OnChannelUpdate.Url": "webhooks.on_channel_update.url",
-                    "Webhooks.OnChannelUpdated.Format": "webhooks.on_channel_updated.format",
-                    "Webhooks.OnChannelUpdated.Method": "webhooks.on_channel_updated.method",
-                    "Webhooks.OnChannelUpdated.Url": "webhooks.on_channel_updated.url",
-                    "Webhooks.OnMemberAdd.Format": "webhooks.on_member_add.format",
-                    "Webhooks.OnMemberAdd.Method": "webhooks.on_member_add.method",
-                    "Webhooks.OnMemberAdd.Url": "webhooks.on_member_add.url",
-                    "Webhooks.OnMemberAdded.Format": "webhooks.on_member_added.format",
-                    "Webhooks.OnMemberAdded.Method": "webhooks.on_member_added.method",
-                    "Webhooks.OnMemberAdded.Url": "webhooks.on_member_added.url",
-                    "Webhooks.OnMemberRemove.Format": "webhooks.on_member_remove.format",
-                    "Webhooks.OnMemberRemove.Method": "webhooks.on_member_remove.method",
-                    "Webhooks.OnMemberRemove.Url": "webhooks.on_member_remove.url",
-                    "Webhooks.OnMemberRemoved.Format": "webhooks.on_member_removed.format",
-                    "Webhooks.OnMemberRemoved.Method": "webhooks.on_member_removed.method",
-                    "Webhooks.OnMemberRemoved.Url": "webhooks.on_member_removed.url",
-                    "Webhooks.OnMessageRemove.Format": "webhooks.on_message_remove.format",
-                    "Webhooks.OnMessageRemove.Method": "webhooks.on_message_remove.method",
-                    "Webhooks.OnMessageRemove.Url": "webhooks.on_message_remove.url",
-                    "Webhooks.OnMessageRemoved.Format": "webhooks.on_message_removed.format",
-                    "Webhooks.OnMessageRemoved.Method": "webhooks.on_message_removed.method",
-                    "Webhooks.OnMessageRemoved.Url": "webhooks.on_message_removed.url",
-                    "Webhooks.OnMessageSend.Format": "webhooks.on_message_send.format",
-                    "Webhooks.OnMessageSend.Method": "webhooks.on_message_send.method",
-                    "Webhooks.OnMessageSend.Url": "webhooks.on_message_send.url",
-                    "Webhooks.OnMessageSent.Format": "webhooks.on_message_sent.format",
-                    "Webhooks.OnMessageSent.Method": "webhooks.on_message_sent.method",
-                    "Webhooks.OnMessageSent.Url": "webhooks.on_message_sent.url",
-                    "Webhooks.OnMessageUpdate.Format": "webhooks.on_message_update.format",
-                    "Webhooks.OnMessageUpdate.Method": "webhooks.on_message_update.method",
-                    "Webhooks.OnMessageUpdate.Url": "webhooks.on_message_update.url",
-                    "Webhooks.OnMessageUpdated.Format": "webhooks.on_message_updated.format",
-                    "Webhooks.OnMessageUpdated.Method": "webhooks.on_message_updated.method",
-                    "Webhooks.OnMessageUpdated.Url": "webhooks.on_message_updated.url"
+                    "WebhookMethod": "example",
+                    "Webhooks.OnChannelAdd.Format": "example",
+                    "Webhooks.OnChannelAdd.Method": "example",
+                    "Webhooks.OnChannelAdd.Url": "example",
+                    "Webhooks.OnChannelAdded.Format": "example",
+                    "Webhooks.OnChannelAdded.Method": "example",
+                    "Webhooks.OnChannelAdded.Url": "example",
+                    "Webhooks.OnChannelDestroy.Format": "example",
+                    "Webhooks.OnChannelDestroy.Method": "example",
+                    "Webhooks.OnChannelDestroy.Url": "example",
+                    "Webhooks.OnChannelDestroyed.Format": "example",
+                    "Webhooks.OnChannelDestroyed.Method": "example",
+                    "Webhooks.OnChannelDestroyed.Url": "example",
+                    "Webhooks.OnChannelUpdate.Format": "example",
+                    "Webhooks.OnChannelUpdate.Method": "example",
+                    "Webhooks.OnChannelUpdate.Url": "example",
+                    "Webhooks.OnChannelUpdated.Format": "example",
+                    "Webhooks.OnChannelUpdated.Method": "example",
+                    "Webhooks.OnChannelUpdated.Url": "example",
+                    "Webhooks.OnMemberAdd.Format": "example",
+                    "Webhooks.OnMemberAdd.Method": "example",
+                    "Webhooks.OnMemberAdd.Url": "example",
+                    "Webhooks.OnMemberAdded.Format": "example",
+                    "Webhooks.OnMemberAdded.Method": "example",
+                    "Webhooks.OnMemberAdded.Url": "example",
+                    "Webhooks.OnMemberRemove.Format": "example",
+                    "Webhooks.OnMemberRemove.Method": "example",
+                    "Webhooks.OnMemberRemove.Url": "example",
+                    "Webhooks.OnMemberRemoved.Format": "example",
+                    "Webhooks.OnMemberRemoved.Method": "example",
+                    "Webhooks.OnMemberRemoved.Url": "example",
+                    "Webhooks.OnMessageRemove.Format": "example",
+                    "Webhooks.OnMessageRemove.Method": "example",
+                    "Webhooks.OnMessageRemove.Url": "example",
+                    "Webhooks.OnMessageRemoved.Format": "example",
+                    "Webhooks.OnMessageRemoved.Method": "example",
+                    "Webhooks.OnMessageRemoved.Url": "example",
+                    "Webhooks.OnMessageSend.Format": "example",
+                    "Webhooks.OnMessageSend.Method": "example",
+                    "Webhooks.OnMessageSend.Url": "example",
+                    "Webhooks.OnMessageSent.Format": "example",
+                    "Webhooks.OnMessageSent.Method": "example",
+                    "Webhooks.OnMessageSent.Url": "example",
+                    "Webhooks.OnMessageUpdate.Format": "example",
+                    "Webhooks.OnMessageUpdate.Method": "example",
+                    "Webhooks.OnMessageUpdate.Url": "example",
+                    "Webhooks.OnMessageUpdated.Format": "example",
+                    "Webhooks.OnMessageUpdated.Method": "example",
+                    "Webhooks.OnMessageUpdated.Url": "example"
                   }
                 }
               }
@@ -5688,28 +5688,28 @@
                       "default_channel_creator_role_sid": "RLaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "default_channel_role_sid": "RLaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "default_service_role_sid": "RLaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "friendly_name",
+                      "friendly_name": "example",
                       "limits": {
                         "channel_members": 100,
                         "user_channels": 250
                       },
                       "links": {
-                        "channels": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels",
-                        "users": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Users",
-                        "roles": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Roles"
+                        "channels": "https://example.com",
+                        "users": "https://example.com",
+                        "roles": "https://example.com"
                       },
                       "notifications": {},
-                      "post_webhook_url": "post_webhook_url",
-                      "pre_webhook_url": "pre_webhook_url",
+                      "post_webhook_url": "example",
+                      "pre_webhook_url": "example",
                       "reachability_enabled": false,
                       "read_status_enabled": false,
                       "sid": "ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "typing_indicator_timeout": 100,
-                      "url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "webhook_filters": [
-                        "webhook_filters"
+                        "example"
                       ],
-                      "webhook_method": "webhook_method",
+                      "webhook_method": "example",
                       "webhooks": {}
                     }
                   }
@@ -5722,21 +5722,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -5748,7 +5748,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -5780,7 +5780,7 @@
               "examples": {
                 "create": {
                   "value": {
-                    "FriendlyName": "friendly_name"
+                    "FriendlyName": "example"
                   }
                 }
               }
@@ -5876,13 +5876,13 @@
                   "readEmpty": {
                     "value": {
                       "meta": {
-                        "first_page_url": "https://chat.twilio.com/v1/Services?PageSize=50&Page=0",
-                        "key": "services",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://chat.twilio.com/v1/Services?PageSize=50&Page=0"
+                        "url": "https://example.com"
                       },
                       "services": []
                     }
@@ -5890,13 +5890,13 @@
                   "readFull": {
                     "value": {
                       "meta": {
-                        "first_page_url": "https://chat.twilio.com/v1/Services?PageSize=50&Page=0",
-                        "key": "services",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://chat.twilio.com/v1/Services?PageSize=50&Page=0"
+                        "url": "https://example.com"
                       },
                       "services": [
                         {
@@ -5907,127 +5907,127 @@
                           "default_channel_creator_role_sid": "RLaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "default_channel_role_sid": "RLaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "default_service_role_sid": "RLaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "friendly_name": "friendly_name",
+                          "friendly_name": "example",
                           "limits": {
                             "user_channels": 250,
                             "channel_members": 100,
                             "actions_per_second": 30
                           },
                           "links": {
-                            "channels": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels",
-                            "users": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Users",
-                            "roles": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Roles"
+                            "channels": "https://example.com",
+                            "users": "https://example.com",
+                            "roles": "https://example.com"
                           },
                           "notifications": {
                             "added_to_channel": {
                               "enabled": false,
-                              "template": "notifications.added_to_channel.template"
+                              "template": "example"
                             },
                             "invited_to_channel": {
                               "enabled": false,
-                              "template": "notifications.invited_to_channel.template"
+                              "template": "example"
                             },
                             "log_enabled": true,
                             "new_message": {
                               "enabled": false,
-                              "template": "notifications.new_message.template"
+                              "template": "example"
                             },
                             "removed_from_channel": {
                               "enabled": false,
-                              "template": "notifications.removed_from_channel.template"
+                              "template": "example"
                             }
                           },
-                          "post_webhook_url": "post_webhook_url",
-                          "pre_webhook_url": "pre_webhook_url",
+                          "post_webhook_url": "example",
+                          "pre_webhook_url": "example",
                           "reachability_enabled": false,
                           "read_status_enabled": false,
                           "sid": "ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "typing_indicator_timeout": 100,
-                          "url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "url": "https://example.com",
                           "webhook_filters": [
-                            "webhook_filters"
+                            "example"
                           ],
-                          "webhook_method": "webhook_method",
+                          "webhook_method": "example",
                           "webhooks": {
                             "on_channel_add": {
-                              "format": "webhooks.on_channel_add.format",
-                              "method": "webhooks.on_channel_add.method",
-                              "url": "webhooks.on_channel_add.url"
+                              "format": "example",
+                              "method": "example",
+                              "url": "example"
                             },
                             "on_channel_added": {
-                              "format": "webhooks.on_channel_added.format",
-                              "method": "webhooks.on_channel_added.method",
-                              "url": "webhooks.on_channel_added.url"
+                              "format": "example",
+                              "method": "example",
+                              "url": "example"
                             },
                             "on_channel_destroy": {
-                              "format": "webhooks.on_channel_destroy.format",
-                              "method": "webhooks.on_channel_destroy.method",
-                              "url": "webhooks.on_channel_destroy.url"
+                              "format": "example",
+                              "method": "example",
+                              "url": "example"
                             },
                             "on_channel_destroyed": {
-                              "format": "webhooks.on_channel_destroyed.format",
-                              "method": "webhooks.on_channel_destroyed.method",
-                              "url": "webhooks.on_channel_destroyed.url"
+                              "format": "example",
+                              "method": "example",
+                              "url": "example"
                             },
                             "on_channel_update": {
-                              "format": "webhooks.on_channel_update.format",
-                              "method": "webhooks.on_channel_update.method",
-                              "url": "webhooks.on_channel_update.url"
+                              "format": "example",
+                              "method": "example",
+                              "url": "example"
                             },
                             "on_channel_updated": {
-                              "format": "webhooks.on_channel_updated.format",
-                              "method": "webhooks.on_channel_updated.method",
-                              "url": "webhooks.on_channel_updated.url"
+                              "format": "example",
+                              "method": "example",
+                              "url": "example"
                             },
                             "on_member_add": {
-                              "format": "webhooks.on_member_add.format",
-                              "method": "webhooks.on_member_add.method",
-                              "url": "webhooks.on_member_add.url"
+                              "format": "example",
+                              "method": "example",
+                              "url": "example"
                             },
                             "on_member_added": {
-                              "format": "webhooks.on_member_added.format",
-                              "method": "webhooks.on_member_added.method",
-                              "url": "webhooks.on_member_added.url"
+                              "format": "example",
+                              "method": "example",
+                              "url": "example"
                             },
                             "on_member_remove": {
-                              "format": "webhooks.on_member_remove.format",
-                              "method": "webhooks.on_member_remove.method",
-                              "url": "webhooks.on_member_remove.url"
+                              "format": "example",
+                              "method": "example",
+                              "url": "example"
                             },
                             "on_member_removed": {
-                              "format": "webhooks.on_member_removed.format",
-                              "method": "webhooks.on_member_removed.method",
-                              "url": "webhooks.on_member_removed.url"
+                              "format": "example",
+                              "method": "example",
+                              "url": "example"
                             },
                             "on_message_remove": {
-                              "format": "webhooks.on_message_remove.format",
-                              "method": "webhooks.on_message_remove.method",
-                              "url": "webhooks.on_message_remove.url"
+                              "format": "example",
+                              "method": "example",
+                              "url": "example"
                             },
                             "on_message_removed": {
-                              "format": "webhooks.on_message_removed.format",
-                              "method": "webhooks.on_message_removed.method",
-                              "url": "webhooks.on_message_removed.url"
+                              "format": "example",
+                              "method": "example",
+                              "url": "example"
                             },
                             "on_message_send": {
-                              "format": "webhooks.on_message_send.format",
-                              "method": "webhooks.on_message_send.method",
-                              "url": "webhooks.on_message_send.url"
+                              "format": "example",
+                              "method": "example",
+                              "url": "example"
                             },
                             "on_message_sent": {
-                              "format": "webhooks.on_message_sent.format",
-                              "method": "webhooks.on_message_sent.method",
-                              "url": "webhooks.on_message_sent.url"
+                              "format": "example",
+                              "method": "example",
+                              "url": "example"
                             },
                             "on_message_update": {
-                              "format": "webhooks.on_message_update.format",
-                              "method": "webhooks.on_message_update.method",
-                              "url": "webhooks.on_message_update.url"
+                              "format": "example",
+                              "method": "example",
+                              "url": "example"
                             },
                             "on_message_updated": {
-                              "format": "webhooks.on_message_updated.format",
-                              "method": "webhooks.on_message_updated.method",
-                              "url": "webhooks.on_message_updated.url"
+                              "format": "example",
+                              "method": "example",
+                              "url": "example"
                             }
                           }
                         }
@@ -6043,21 +6043,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -6069,7 +6069,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -6152,7 +6152,7 @@
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "service_sid": "ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "role_sid": "RLaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "identity": "jing",
+                      "identity": "example",
                       "attributes": null,
                       "is_online": true,
                       "is_notifiable": null,
@@ -6161,9 +6161,9 @@
                       "date_created": "2016-03-24T21:05:19Z",
                       "date_updated": "2016-03-24T21:05:19Z",
                       "links": {
-                        "user_channels": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Users/USaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels"
+                        "user_channels": "https://example.com"
                       },
-                      "url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Users/USaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -6175,21 +6175,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -6201,7 +6201,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -6299,7 +6299,7 @@
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "service_sid": "ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "role_sid": "RLaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "identity": "jing",
+                      "identity": "example",
                       "attributes": null,
                       "is_online": true,
                       "is_notifiable": null,
@@ -6308,9 +6308,9 @@
                       "date_created": "2016-03-24T21:05:19Z",
                       "date_updated": "2016-03-24T21:05:19Z",
                       "links": {
-                        "user_channels": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Users/USaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels"
+                        "user_channels": "https://example.com"
                       },
-                      "url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Users/USaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -6322,21 +6322,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -6348,7 +6348,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -6389,8 +6389,8 @@
                 "update": {
                   "value": {
                     "RoleSid": "RLaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                    "Attributes": "{\"test\":\"test\"}",
-                    "FriendlyName": "friendly_name"
+                    "Attributes": "example",
+                    "FriendlyName": "example"
                   }
                 }
               }
@@ -6458,7 +6458,7 @@
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "service_sid": "ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "role_sid": "RLaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "identity": "jing",
+                      "identity": "example",
                       "attributes": null,
                       "is_online": true,
                       "is_notifiable": null,
@@ -6467,9 +6467,9 @@
                       "date_created": "2016-03-24T21:05:19Z",
                       "date_updated": "2016-03-24T21:05:19Z",
                       "links": {
-                        "user_channels": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Users/USaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels"
+                        "user_channels": "https://example.com"
                       },
-                      "url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Users/USaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -6481,21 +6481,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -6507,7 +6507,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -6554,10 +6554,10 @@
               "examples": {
                 "create": {
                   "value": {
-                    "Identity": "jing",
+                    "Identity": "example",
                     "RoleSid": "RLaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                    "Attributes": "{\"test\":\"test\"}",
-                    "FriendlyName": "friendly_name"
+                    "Attributes": "example",
+                    "FriendlyName": "example"
                   }
                 }
               }
@@ -6667,11 +6667,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Users?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Users?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "users"
+                        "key": "example"
                       },
                       "users": [
                         {
@@ -6679,7 +6679,7 @@
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "service_sid": "ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "role_sid": "RLaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "identity": "jing",
+                          "identity": "example",
                           "attributes": null,
                           "is_online": true,
                           "is_notifiable": null,
@@ -6688,9 +6688,9 @@
                           "date_updated": "2016-03-24T21:05:19Z",
                           "joined_channels_count": 0,
                           "links": {
-                            "user_channels": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Users/USaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels"
+                            "user_channels": "https://example.com"
                           },
-                          "url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Users/USaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                          "url": "https://example.com"
                         }
                       ]
                     }
@@ -6700,11 +6700,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Users?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Users?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "users"
+                        "key": "example"
                       },
                       "users": []
                     }
@@ -6718,21 +6718,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -6744,7 +6744,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -6886,11 +6886,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Users/USaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Users/USaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "channels"
+                        "key": "example"
                       },
                       "channels": [
                         {
@@ -6902,8 +6902,8 @@
                           "last_consumed_message_index": 5,
                           "unread_messages_count": 5,
                           "links": {
-                            "channel": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels/CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                            "member": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels/CHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Members/MBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                            "channel": "https://example.com",
+                            "member": "https://example.com"
                           }
                         }
                       ]
@@ -6914,11 +6914,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Users/USaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://chat.twilio.com/v1/Services/ISaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Users/USaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Channels?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "channels"
+                        "key": "example"
                       },
                       "channels": []
                     }
@@ -6932,21 +6932,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -6958,7 +6958,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },

@@ -281,22 +281,22 @@
             },
             "examples": {
               "fetchCarrier": {
-                "value": "country_code"
+                "value": "example"
               },
               "fetchCarrierInternational": {
-                "value": "country_code"
+                "value": "example"
               },
               "fetchCallerName": {
-                "value": "country_code"
+                "value": "example"
               },
               "fetchCarrierAndCallerName": {
-                "value": "country_code"
+                "value": "example"
               },
               "fetchAddonsWhitepagesPro": {
-                "value": "country_code"
+                "value": "example"
               },
               "fetchAddonsPayfone": {
-                "value": "country_code"
+                "value": "example"
               }
             }
           },
@@ -316,38 +316,38 @@
               },
               "fetchCarrier": {
                 "value": [
-                  "carrier"
+                  "example"
                 ]
               },
               "fetchCarrierInternational": {
                 "value": [
-                  "carrier"
+                  "example"
                 ]
               },
               "fetchCallerName": {
                 "value": [
-                  "caller-name"
+                  "example"
                 ]
               },
               "fetchCarrierAndCallerName": {
                 "value": [
-                  "carrier",
-                  "caller-name"
+                  "example",
+                  "example"
                 ]
               },
               "fetchAddonsWhitepagesPro": {
                 "value": [
-                  "caller-name"
+                  "example"
                 ]
               },
               "fetchAddonsNomorobo": {
                 "value": [
-                  "carrier"
+                  "example"
                 ]
               },
               "fetchAddonsPayfone": {
                 "value": [
-                  "carrier"
+                  "example"
                 ]
               }
             }
@@ -371,17 +371,17 @@
             "examples": {
               "fetchAddonsWhitepagesPro": {
                 "value": [
-                  "whitepages_pro_caller_id"
+                  "example"
                 ]
               },
               "fetchAddonsNomorobo": {
                 "value": [
-                  "nomorobo_spamscore"
+                  "example"
                 ]
               },
               "fetchAddonsPayfone": {
                 "value": [
-                  "payfone_tcpa_compliance"
+                  "example"
                 ]
               }
             }
@@ -410,9 +410,9 @@
                       "carrier": null,
                       "add_ons": null,
                       "country_code": "US",
-                      "national_format": "(510) 867-5310",
-                      "phone_number": "+15108675310",
-                      "url": "https://lookups.twilio.com/v1/PhoneNumbers/+15108675310"
+                      "national_format": "(415) 555-0100",
+                      "phone_number": "+14155550100",
+                      "url": "https://example.com"
                     }
                   },
                   "fetchCarrier": {
@@ -422,14 +422,14 @@
                         "error_code": null,
                         "mobile_country_code": "310",
                         "mobile_network_code": "456",
-                        "name": "verizon",
+                        "name": "example",
                         "type": "mobile"
                       },
                       "country_code": "US",
-                      "national_format": "(510) 867-5310",
-                      "phone_number": "+15108675310",
+                      "national_format": "(415) 555-0100",
+                      "phone_number": "+14155550100",
                       "add_ons": null,
-                      "url": "https://lookups.twilio.com/v1/PhoneNumbers/+15108675310"
+                      "url": "https://example.com"
                     }
                   },
                   "fetchCarrierInternational": {
@@ -439,80 +439,80 @@
                         "error_code": null,
                         "mobile_country_code": null,
                         "mobile_network_code": null,
-                        "name": "Vodafone Business Solutions",
+                        "name": "example",
                         "type": "landline"
                       },
                       "country_code": "GB",
-                      "national_format": "020 7765 1182",
-                      "phone_number": "+14155550119",
+                      "national_format": "(415) 555-0100",
+                      "phone_number": "+14155550100",
                       "add_ons": null,
-                      "url": "https://lookups.twilio.com/v1/PhoneNumbers/+14155550119"
+                      "url": "https://example.com"
                     }
                   },
                   "fetchCallerName": {
                     "value": {
                       "caller_name": {
-                        "caller_name": "Delicious Cheese Cake",
-                        "caller_type": "CONSUMER",
+                        "caller_name": "example",
+                        "caller_type": "example",
                         "error_code": null
                       },
                       "carrier": null,
                       "country_code": "US",
-                      "national_format": "(510) 867-5310",
-                      "phone_number": "+15108675310",
+                      "national_format": "(415) 555-0100",
+                      "phone_number": "+14155550100",
                       "add_ons": null,
-                      "url": "https://lookups.twilio.com/v1/PhoneNumbers/+15108675310"
+                      "url": "https://example.com"
                     }
                   },
                   "fetchCarrierAndCallerName": {
                     "value": {
                       "caller_name": {
-                        "caller_name": "Delicious Cheese Cake",
-                        "caller_type": "CONSUMER",
+                        "caller_name": "example",
+                        "caller_type": "example",
                         "error_code": null
                       },
                       "carrier": {
                         "error_code": null,
                         "mobile_country_code": "310",
                         "mobile_network_code": "456",
-                        "name": "verizon",
+                        "name": "example",
                         "type": "mobile"
                       },
                       "country_code": "US",
-                      "national_format": "(510) 867-5310",
-                      "phone_number": "+15108675310",
+                      "national_format": "(415) 555-0100",
+                      "phone_number": "+14155550100",
                       "add_ons": {
-                        "status": "successful",
+                        "status": "example",
                         "message": null,
                         "code": null,
                         "results": {}
                       },
-                      "url": "https://lookups.twilio.com/v1/PhoneNumbers/+15108675310"
+                      "url": "https://example.com"
                     }
                   },
                   "fetchAddonsWhitepagesPro": {
                     "value": {
                       "caller_name": {
-                        "caller_name": "EMPIRE STATE BUILDING",
-                        "caller_type": "BUSINESS",
+                        "caller_name": "example",
+                        "caller_type": "example",
                         "error_code": null
                       },
                       "country_code": "US",
-                      "phone_number": "+14155550120",
-                      "national_format": "(415) 555-0120",
+                      "phone_number": "+14155550100",
+                      "national_format": "(415) 555-0100",
                       "carrier": null,
                       "add_ons": {
-                        "status": "successful",
+                        "status": "example",
                         "message": null,
                         "code": null,
                         "results": {
                           "whitepages_pro_caller_id": {
-                            "status": "successful",
-                            "request_sid": "XR28b8f152ae12345605b0b3cc34123456",
+                            "status": "example",
+                            "request_sid": "XRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                             "message": null,
                             "code": null,
                             "result": {
-                              "phone_number": "4155550120",
+                              "phone_number": "(415) 555-0100",
                               "warnings": [],
                               "historical_addresses": [],
                               "alternate_phones": [],
@@ -522,109 +522,109 @@
                               "country_calling_code": "1",
                               "belongs_to": [],
                               "is_valid": true,
-                              "line_type": "NonFixedVOIP",
-                              "carrier": "Level 3 Communications",
+                              "line_type": "example",
+                              "carrier": "example",
                               "current_addresses": [
                                 {
-                                  "city": "New York",
+                                  "city": "example",
                                   "lat_long": {
                                     "latitude": 40.748731,
                                     "longitude": -73.986413,
-                                    "accuracy": "RoofTop"
+                                    "accuracy": "example"
                                   },
                                   "is_active": null,
-                                  "location_type": "Address",
+                                  "location_type": "example",
                                   "street_line_2": null,
                                   "link_to_person_start_date": "2018-08-28",
-                                  "street_line_1": "350 5th Ave",
+                                  "street_line_1": "example",
                                   "postal_code": "10118",
-                                  "delivery_point": "MultiUnit",
+                                  "delivery_point": "example",
                                   "country_code": "US",
                                   "state_code": "NY",
-                                  "id": "Location.4e81b857-1234-5678-31d29a3301e1",
+                                  "id": "example",
                                   "zip4": "0110"
                                 }
                               ],
-                              "id": "Phone.f8396fef-1234-5678-bc7128b6fd99",
+                              "id": "example",
                               "is_prepaid": false
                             }
                           }
                         }
                       },
-                      "url": "https://lookups.twilio.com/v1/PhoneNumbers/+14155550120"
+                      "url": "https://example.com"
                     }
                   },
                   "fetchAddonsNomorobo": {
                     "value": {
                       "caller_name": null,
                       "country_code": "US",
-                      "phone_number": "+14155550121",
-                      "national_format": "(415) 555-0121",
+                      "phone_number": "+14155550100",
+                      "national_format": "(415) 555-0100",
                       "carrier": {
                         "mobile_country_code": "310",
                         "mobile_network_code": null,
-                        "name": "Ytel/Blitz",
+                        "name": "example",
                         "type": "mobile",
                         "error_code": null
                       },
                       "add_ons": {
-                        "status": "successful",
+                        "status": "example",
                         "message": null,
                         "code": null,
                         "results": {
                           "nomorobo_spamscore": {
-                            "status": "successful",
-                            "request_sid": "XR763c8acc4c56d5e3e18d2f0f12345bc1",
+                            "status": "example",
+                            "request_sid": "XRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                             "message": null,
                             "code": null,
                             "result": {
-                              "status": "success",
-                              "message": "success",
+                              "status": "example",
+                              "message": "example",
                               "score": 1
                             }
                           }
                         }
                       },
-                      "url": "https://lookups.twilio.com/v1/PhoneNumbers/+14155550121"
+                      "url": "https://example.com"
                     }
                   },
                   "fetchAddonsPayfone": {
                     "value": {
                       "caller_name": null,
                       "country_code": "US",
-                      "phone_number": "+14155550112",
-                      "national_format": "(415) 555-0112",
+                      "phone_number": "+14155550100",
+                      "national_format": "(415) 555-0100",
                       "carrier": {
                         "mobile_country_code": null,
                         "mobile_network_code": null,
-                        "name": "Level 3 Communications, LLC",
+                        "name": "example",
                         "type": "landline",
                         "error_code": null
                       },
                       "add_ons": {
-                        "status": "successful",
+                        "status": "example",
                         "message": null,
                         "code": null,
                         "results": {
                           "payfone_tcpa_compliance": {
-                            "status": "successful",
-                            "request_sid": "XRd3a2991c9108bde3ca9589ed84d31463",
+                            "status": "example",
+                            "request_sid": "XRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                             "message": null,
                             "code": null,
                             "result": {
                               "Status": 0,
                               "Response": {
-                                "MSISDNType": "NonFixedVoIP",
-                                "NumberMatch": "I",
-                                "VerifyNumberTransactionId": "2019459819"
+                                "MSISDNType": "example",
+                                "NumberMatch": "example",
+                                "VerifyNumberTransactionId": "(415) 555-0100"
                               },
-                              "RequestId": "XRd3a2991c9108bde3ca9589ed84d31463",
-                              "Description": "Success."
+                              "RequestId": "XRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                              "Description": "example"
                             }
                           }
                         }
                       },
-                      "url": "https://lookups.twilio.com/v1/PhoneNumbers/+14155550112"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -636,21 +636,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -662,7 +662,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },

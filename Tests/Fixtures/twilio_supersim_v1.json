@@ -325,7 +325,7 @@
           "device_ip": {
             "type": "string",
             "nullable": true,
-            "description": "The IP address of the device that the IP Command was sent to or received from. For an IP Command sent to a Super SIM, `device_ip` starts out as `null`, and once the IP Command is \u201csent\u201d, the `device_ip` will be filled out. An IP Command sent from a Super SIM have its `device_ip` always set."
+            "description": "The IP address of the device that the IP Command was sent to or received from. For an IP Command sent to a Super SIM, `device_ip` starts out as `null`, and once the IP Command is “sent”, the `device_ip` will be filled out. An IP Command sent from a Super SIM have its `device_ip` always set."
           },
           "device_port": {
             "type": "integer",
@@ -338,7 +338,7 @@
           "payload": {
             "type": "string",
             "nullable": true,
-            "description": "The payload that is carried in the IP/UDP message. The payload can be encoded in either text or binary format. For text payload, UTF-8 encoding must be used.\n\nFor an IP Command sent to a Super SIM, the payload is appended to the IP/UDP message \u201cas is\u201d. The payload should not exceed 1300 bytes.\n\nFor an IP Command sent from a Super SIM, the payload from the received IP/UDP message is extracted and sent in binary encoding. For an IP Command sent from a Super SIM, the payload should not exceed 1300 bytes. If it is larger than 1300 bytes, there might be fragmentation on the upstream and the message may appear truncated.",
+            "description": "The payload that is carried in the IP/UDP message. The payload can be encoded in either text or binary format. For text payload, UTF-8 encoding must be used.\n\nFor an IP Command sent to a Super SIM, the payload is appended to the IP/UDP message “as is”. The payload should not exceed 1300 bytes.\n\nFor an IP Command sent from a Super SIM, the payload from the received IP/UDP message is extracted and sent in binary encoding. For an IP Command sent from a Super SIM, the payload should not exceed 1300 bytes. If it is larger than 1300 bytes, there might be fragmentation on the upstream and the message may appear truncated.",
             "x-twilio": {
               "pii": {
                 "handling": "standard",
@@ -374,7 +374,7 @@
           "received",
           "failed"
         ],
-        "description": "The delivery status of the IP Command. This is one of the following: \u201cqueued\u201d, \u201csent\u201d, \u201cfailed\u201d or \u201creceived\u201d."
+        "description": "The delivery status of the IP Command. This is one of the following: “queued”, “sent”, “failed” or “received”."
       },
       "ip_command_enum_direction": {
         "type": "string",
@@ -390,7 +390,7 @@
           "text",
           "binary"
         ],
-        "description": "Either \u201ctext\u201d or \u201cbinary\u201d. For an IP Command sent to a Super SIM, `payload_type` is configurable. For an IP Command sent from a Super SIM, `payload_type` is always \u201cbinary\u201d."
+        "description": "Either “text” or “binary”. For an IP Command sent to a Super SIM, `payload_type` is configurable. For an IP Command sent from a Super SIM, `payload_type` is always “binary”."
       },
       "supersim.v1.network": {
         "type": "object",
@@ -1017,11 +1017,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://supersim.twilio.com/v1/Sims/HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/BillingPeriods?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://supersim.twilio.com/v1/Sims/HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/BillingPeriods?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "billing_periods"
+                        "key": "example"
                       }
                     }
                   },
@@ -1042,11 +1042,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://supersim.twilio.com/v1/Sims/HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/BillingPeriods?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://supersim.twilio.com/v1/Sims/HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/BillingPeriods?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "billing_periods"
+                        "key": "example"
                       }
                     }
                   },
@@ -1067,11 +1067,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://supersim.twilio.com/v1/Sims/HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/BillingPeriods?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://supersim.twilio.com/v1/Sims/HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/BillingPeriods?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "billing_periods"
+                        "key": "example"
                       }
                     }
                   }
@@ -1084,21 +1084,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1110,7 +1110,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1161,7 +1161,7 @@
                       "iccid": null,
                       "sim_sid": null,
                       "status": "new",
-                      "eid": "89049032005008882600033489aaaaaa",
+                      "eid": "example",
                       "smdp_plus_address": null,
                       "matching_id": null,
                       "activation_code": null,
@@ -1169,7 +1169,7 @@
                       "error_message": null,
                       "date_created": "2020-09-01T20:00:00Z",
                       "date_updated": "2020-09-01T20:00:00Z",
-                      "url": "https://supersim.twilio.com/v1/ESimProfiles/HPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   },
                   "createActivationCode": {
@@ -1187,7 +1187,7 @@
                       "error_message": null,
                       "date_created": "2020-09-01T20:00:00Z",
                       "date_updated": "2020-09-01T20:00:00Z",
-                      "url": "https://supersim.twilio.com/v1/ESimProfiles/HPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   },
                   "createWithCallback": {
@@ -1197,7 +1197,7 @@
                       "iccid": null,
                       "sim_sid": null,
                       "status": "reserving",
-                      "eid": "89049032005008882600033489aaaaaa",
+                      "eid": "example",
                       "smdp_plus_address": null,
                       "matching_id": null,
                       "activation_code": null,
@@ -1205,7 +1205,7 @@
                       "error_message": null,
                       "date_created": "2020-09-01T20:00:00Z",
                       "date_updated": "2020-09-01T20:00:00Z",
-                      "url": "https://supersim.twilio.com/v1/ESimProfiles/HPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -1217,21 +1217,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1243,7 +1243,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1289,7 +1289,7 @@
               "examples": {
                 "createDefaultSmdp": {
                   "value": {
-                    "Eid": "89049032005008882600033489aaaaaa"
+                    "Eid": "example"
                   }
                 },
                 "createActivationCode": {
@@ -1299,8 +1299,8 @@
                 },
                 "createWithCallback": {
                   "value": {
-                    "Eid": "89049032005008882600033489aaaaaa",
-                    "CallbackUrl": "http://callback.twilio.com",
+                    "Eid": "example",
+                    "CallbackUrl": "https://example.com",
                     "CallbackMethod": "POST"
                   }
                 }
@@ -1325,7 +1325,7 @@
             },
             "examples": {
               "readByEid": {
-                "value": "89049032005008882600033489aaaaaa"
+                "value": "example"
               }
             }
           },
@@ -1439,28 +1439,28 @@
                         {
                           "sid": "HPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "iccid": "8988307aaaaaaaaaaaaa",
+                          "iccid": "example",
                           "sim_sid": "HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "status": "available",
-                          "eid": "89049032005008882600033489aaaaaa",
-                          "smdp_plus_address": "sm-dp-plus.twilio.com",
+                          "eid": "example",
+                          "smdp_plus_address": "example",
                           "matching_id": null,
                           "activation_code": null,
                           "error_code": null,
                           "error_message": null,
                           "date_created": "2020-09-01T20:00:00Z",
                           "date_updated": "2020-09-01T20:00:00Z",
-                          "url": "https://supersim.twilio.com/v1/ESimProfiles/HPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                          "url": "https://example.com"
                         }
                       ],
                       "meta": {
-                        "first_page_url": "https://supersim.twilio.com/v1/ESimProfiles?PageSize=50&Page=0",
-                        "key": "esim_profiles",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://supersim.twilio.com/v1/ESimProfiles?PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   },
@@ -1470,28 +1470,28 @@
                         {
                           "sid": "HPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "iccid": "8988307aaaaaaaaaaaaa",
+                          "iccid": "example",
                           "sim_sid": "HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "status": "available",
-                          "eid": "89049032005008882600033489aaaaaa",
-                          "smdp_plus_address": "sm-dp-plus.twilio.com",
+                          "eid": "example",
+                          "smdp_plus_address": "example",
                           "matching_id": null,
                           "activation_code": null,
                           "error_code": null,
                           "error_message": null,
                           "date_created": "2020-09-01T20:00:00Z",
                           "date_updated": "2020-09-01T20:00:00Z",
-                          "url": "https://supersim.twilio.com/v1/ESimProfiles/HPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                          "url": "https://example.com"
                         }
                       ],
                       "meta": {
-                        "first_page_url": "https://supersim.twilio.com/v1/ESimProfiles?Eid=89049032005008882600033489aaaaaa&PageSize=50&Page=0",
-                        "key": "esim_profiles",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://supersim.twilio.com/v1/ESimProfiles?Eid=89049032005008882600033489aaaaaa&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   },
@@ -1501,28 +1501,28 @@
                         {
                           "sid": "HPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "iccid": "8988307aaaaaaaaaaaaa",
+                          "iccid": "example",
                           "sim_sid": "HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "status": "available",
-                          "eid": "89049032005008882600033489aaaaaa",
-                          "smdp_plus_address": "sm-dp-plus.twilio.com",
+                          "eid": "example",
+                          "smdp_plus_address": "example",
                           "matching_id": null,
                           "activation_code": null,
                           "error_code": null,
                           "error_message": null,
                           "date_created": "2020-09-01T20:00:00Z",
                           "date_updated": "2020-09-01T20:00:00Z",
-                          "url": "https://supersim.twilio.com/v1/ESimProfiles/HPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                          "url": "https://example.com"
                         }
                       ],
                       "meta": {
-                        "first_page_url": "https://supersim.twilio.com/v1/ESimProfiles?SimSid=HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&PageSize=50&Page=0",
-                        "key": "esim_profiles",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://supersim.twilio.com/v1/ESimProfiles?SimSid=HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   },
@@ -1532,28 +1532,28 @@
                         {
                           "sid": "HPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "iccid": "8988307aaaaaaaaaaaaa",
+                          "iccid": "example",
                           "sim_sid": "HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "status": "downloaded",
-                          "eid": "89049032005008882600033489aaaaaa",
-                          "smdp_plus_address": "sm-dp-plus.twilio.com",
+                          "eid": "example",
+                          "smdp_plus_address": "example",
                           "matching_id": null,
                           "activation_code": null,
                           "error_code": null,
                           "error_message": null,
                           "date_created": "2020-09-01T20:00:00Z",
                           "date_updated": "2020-09-01T20:00:00Z",
-                          "url": "https://supersim.twilio.com/v1/ESimProfiles/HPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                          "url": "https://example.com"
                         }
                       ],
                       "meta": {
-                        "first_page_url": "https://supersim.twilio.com/v1/ESimProfiles?Status=downloaded&PageSize=50&Page=0",
-                        "key": "esim_profiles",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://supersim.twilio.com/v1/ESimProfiles?Status=downloaded&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   }
@@ -1566,21 +1566,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1592,7 +1592,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1651,36 +1651,36 @@
                     "value": {
                       "sid": "HPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "iccid": "8988307aaaaaaaaaaaaa",
+                      "iccid": "example",
                       "sim_sid": "HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "status": "available",
-                      "eid": "89049032005008882600033489aaaaaa",
-                      "smdp_plus_address": "sm-dp-plus.twilio.com",
+                      "eid": "example",
+                      "smdp_plus_address": "example",
                       "matching_id": null,
                       "activation_code": null,
                       "error_code": null,
                       "error_message": null,
                       "date_created": "2020-09-01T20:00:00Z",
                       "date_updated": "2020-09-01T20:00:00Z",
-                      "url": "https://supersim.twilio.com/v1/ESimProfiles/HPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   },
                   "fetchActivationCode": {
                     "value": {
                       "sid": "HPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "iccid": "8988307aaaaaaaaaaaaa",
+                      "iccid": "example",
                       "sim_sid": "HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "status": "available",
                       "eid": null,
-                      "smdp_plus_address": "sm-dp-plus.twilio.com",
-                      "matching_id": "AAAAA-BBBBB-CCCCC-DDDDD-EEEEE",
-                      "activation_code": "1$SM-DP-PLUS.TWILIO.COM$AAAAA-BBBBB-CCCCC-DDDDD-EEEEE",
+                      "smdp_plus_address": "example",
+                      "matching_id": "example",
+                      "activation_code": "example",
                       "error_code": null,
                       "error_message": null,
                       "date_created": "2020-09-01T20:00:00Z",
                       "date_updated": "2020-09-01T20:00:00Z",
-                      "url": "https://supersim.twilio.com/v1/ESimProfiles/HPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -1692,21 +1692,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1718,7 +1718,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1765,7 +1765,7 @@
                   "create": {
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "unique_name": "unique_name",
+                      "unique_name": "example",
                       "data_enabled": true,
                       "data_limit": 500,
                       "data_metering": "payg",
@@ -1773,12 +1773,12 @@
                       "date_updated": "2019-07-30T20:00:00Z",
                       "sms_commands_enabled": true,
                       "sms_commands_method": "GET",
-                      "sms_commands_url": "https://google.com",
+                      "sms_commands_url": "https://example.com",
                       "ip_commands_method": "GET",
-                      "ip_commands_url": "https://google.com",
+                      "ip_commands_url": "https://example.com",
                       "network_access_profile_sid": "HAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "sid": "HFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "url": "https://supersim.twilio.com/v1/Fleets/HFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -1790,21 +1790,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -1816,7 +1816,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -1892,14 +1892,14 @@
               "examples": {
                 "create": {
                   "value": {
-                    "UniqueName": "unique_name",
+                    "UniqueName": "example",
                     "DataEnabled": true,
                     "DataLimit": 500,
                     "SmsCommandsEnabled": true,
                     "SmsCommandsMethod": "GET",
-                    "SmsCommandsUrl": "https://google.com",
+                    "SmsCommandsUrl": "https://example.com",
                     "IpCommandsMethod": "GET",
-                    "IpCommandsUrl": "https://google.com",
+                    "IpCommandsUrl": "https://example.com",
                     "NetworkAccessProfile": "HAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                   }
                 }
@@ -2013,31 +2013,31 @@
                     "value": {
                       "fleets": [],
                       "meta": {
-                        "first_page_url": "https://supersim.twilio.com/v1/Fleets?NetworkAccessProfile=HAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&PageSize=50&Page=0",
-                        "key": "fleets",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://supersim.twilio.com/v1/Fleets?NetworkAccessProfile=HAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   },
                   "readFull": {
                     "value": {
                       "meta": {
-                        "first_page_url": "https://supersim.twilio.com/v1/Fleets?NetworkAccessProfile=HAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&PageSize=50&Page=0",
-                        "key": "fleets",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://supersim.twilio.com/v1/Fleets?NetworkAccessProfile=HAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       },
                       "fleets": [
                         {
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "unique_name": "Pilot Fleet",
+                          "unique_name": "example",
                           "data_enabled": true,
                           "data_limit": 1000,
                           "data_metering": "payg",
@@ -2050,7 +2050,7 @@
                           "ip_commands_url": null,
                           "network_access_profile_sid": "HAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "sid": "HFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "url": "https://supersim.twilio.com/v1/Fleets/HFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                          "url": "https://example.com"
                         }
                       ]
                     }
@@ -2064,21 +2064,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2090,7 +2090,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2148,7 +2148,7 @@
                   "fetch": {
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "unique_name": "unique_name",
+                      "unique_name": "example",
                       "data_enabled": true,
                       "data_limit": 1000,
                       "data_metering": "payg",
@@ -2161,7 +2161,7 @@
                       "ip_commands_url": null,
                       "network_access_profile_sid": "HAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "sid": "HFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "url": "https://supersim.twilio.com/v1/Fleets/HFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -2173,21 +2173,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2199,7 +2199,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2241,7 +2241,7 @@
                   "updateUniqueNameAndDataLimit": {
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "unique_name": "GPS Trackers Fleet 5GB",
+                      "unique_name": "example",
                       "data_enabled": true,
                       "data_limit": 5000,
                       "data_metering": "payg",
@@ -2254,7 +2254,7 @@
                       "ip_commands_url": null,
                       "network_access_profile_sid": "HAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "sid": "HFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "url": "https://supersim.twilio.com/v1/Fleets/HFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -2266,21 +2266,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2292,7 +2292,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2357,7 +2357,7 @@
               "examples": {
                 "updateUniqueNameAndDataLimit": {
                   "value": {
-                    "UniqueName": "GPS Trackers Fleet 5GB",
+                    "UniqueName": "example",
                     "NetworkAccessProfile": "HAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                     "DataLimit": 5000
                   }
@@ -2402,16 +2402,16 @@
                       "sid": "HGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "sim_sid": "HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "sim_iccid": "89883070000123456789",
+                      "sim_iccid": "(415) 555-0100",
                       "status": "queued",
                       "direction": "to_sim",
-                      "device_ip": "100.64.0.123",
+                      "device_ip": "(415) 555-0100",
                       "device_port": 100,
                       "payload_type": "text",
-                      "payload": "checkin: firmware update",
+                      "payload": "example",
                       "date_created": "2015-07-30T20:00:00Z",
                       "date_updated": "2015-07-30T20:00:00Z",
-                      "url": "https://supersim.twilio.com/v1/IpCommands/HGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   },
                   "createMinimal": {
@@ -2419,16 +2419,16 @@
                       "sid": "HGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "sim_sid": "HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "sim_iccid": "89883070000123456789",
+                      "sim_iccid": "(415) 555-0100",
                       "status": "queued",
                       "direction": "to_sim",
-                      "device_ip": "100.64.0.123",
+                      "device_ip": "(415) 555-0100",
                       "device_port": 100,
                       "payload_type": "text",
-                      "payload": "checkin: firmware update",
+                      "payload": "example",
                       "date_created": "2015-07-30T20:00:00Z",
                       "date_updated": "2015-07-30T20:00:00Z",
-                      "url": "https://supersim.twilio.com/v1/IpCommands/HGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -2440,21 +2440,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2466,7 +2466,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2526,17 +2526,17 @@
                 "createFull": {
                   "value": {
                     "Sim": "sim",
-                    "Payload": "checkin: firmware update",
+                    "Payload": "example",
                     "DevicePort": 100,
                     "PayloadType": "text",
-                    "CallbackUrl": "http://www.example.com",
+                    "CallbackUrl": "https://example.com",
                     "CallbackMethod": "GET"
                   }
                 },
                 "createMinimal": {
                   "value": {
                     "Sim": "sim",
-                    "Payload": "checkin: firmware update",
+                    "Payload": "example",
                     "DevicePort": 100
                   }
                 }
@@ -2682,42 +2682,42 @@
                     "value": {
                       "ip_commands": [],
                       "meta": {
-                        "first_page_url": "https://supersim.twilio.com/v1/IpCommands?Status=received&Sim=HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&PageSize=50&Page=0",
-                        "key": "ip_commands",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://supersim.twilio.com/v1/IpCommands?Status=received&Sim=HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   },
                   "readFull": {
                     "value": {
                       "meta": {
-                        "first_page_url": "https://supersim.twilio.com/v1/IpCommands?Status=received&Sim=HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&PageSize=50&Page=0",
-                        "key": "ip_commands",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://supersim.twilio.com/v1/IpCommands?Status=received&Sim=HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       },
                       "ip_commands": [
                         {
                           "sid": "HGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "sim_sid": "HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "sim_iccid": "89883070000123456789",
+                          "sim_iccid": "(415) 555-0100",
                           "status": "received",
                           "direction": "from_sim",
-                          "device_ip": "100.64.0.123",
+                          "device_ip": "(415) 555-0100",
                           "device_port": 100,
                           "payload_type": "text",
-                          "payload": "checkin: firmware update",
+                          "payload": "example",
                           "date_created": "2015-07-30T20:00:00Z",
                           "date_updated": "2015-07-30T20:00:00Z",
-                          "url": "https://supersim.twilio.com/v1/IpCommands/HGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                          "url": "https://example.com"
                         }
                       ]
                     }
@@ -2731,21 +2731,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2757,7 +2757,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2820,16 +2820,16 @@
                       "sid": "HGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "sim_sid": "HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "sim_iccid": "89883070000123456789",
+                      "sim_iccid": "(415) 555-0100",
                       "status": "queued",
                       "direction": "to_sim",
-                      "device_ip": "100.64.0.123",
+                      "device_ip": "(415) 555-0100",
                       "device_port": 100,
                       "payload_type": "text",
-                      "payload": "checkin: firmware update",
+                      "payload": "example",
                       "date_created": "2015-07-30T20:00:00Z",
                       "date_updated": "2015-07-30T20:00:00Z",
-                      "url": "https://supersim.twilio.com/v1/IpCommands/HGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -2841,21 +2841,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2867,7 +2867,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -2925,7 +2925,7 @@
                 "examples": {
                   "fetch": {
                     "value": {
-                      "friendly_name": "AT&T",
+                      "friendly_name": "example",
                       "iso_country": "US",
                       "identifiers": [
                         {
@@ -2934,7 +2934,7 @@
                         }
                       ],
                       "sid": "HWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "url": "https://supersim.twilio.com/v1/Networks/HWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -2946,21 +2946,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -2972,7 +2972,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3127,17 +3127,17 @@
                   "read": {
                     "value": {
                       "meta": {
-                        "first_page_url": "https://supersim.twilio.com/v1/Networks?PageSize=50&Page=0",
-                        "key": "networks",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://supersim.twilio.com/v1/Networks?PageSize=50&Page=0"
+                        "url": "https://example.com"
                       },
                       "networks": [
                         {
-                          "friendly_name": "AT&T",
+                          "friendly_name": "example",
                           "iso_country": "US",
                           "identifiers": [
                             {
@@ -3146,7 +3146,7 @@
                             }
                           ],
                           "sid": "HWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "url": "https://supersim.twilio.com/v1/Networks/HWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                          "url": "https://example.com"
                         }
                       ]
                     }
@@ -3154,17 +3154,17 @@
                   "readWithFilters": {
                     "value": {
                       "meta": {
-                        "first_page_url": "https://supersim.twilio.com/v1/Networks?IsoCountry=US&Mnc=410&Mcc=310&PageSize=50&Page=0",
-                        "key": "networks",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://supersim.twilio.com/v1/Networks?IsoCountry=US&Mnc=410&Mcc=310&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       },
                       "networks": [
                         {
-                          "friendly_name": "AT&T",
+                          "friendly_name": "example",
                           "iso_country": "US",
                           "identifiers": [
                             {
@@ -3173,7 +3173,7 @@
                             }
                           ],
                           "sid": "HWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "url": "https://supersim.twilio.com/v1/Networks/HWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                          "url": "https://example.com"
                         }
                       ]
                     }
@@ -3187,21 +3187,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3213,7 +3213,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3272,22 +3272,22 @@
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "date_created": "2020-05-01T20:00:00Z",
                       "date_updated": "2020-05-01T20:00:00Z",
-                      "url": "https://supersim.twilio.com/v1/NetworkAccessProfiles/HAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "links": {
-                        "networks": "https://supersim.twilio.com/v1/NetworkAccessProfiles/HAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Networks"
+                        "networks": "https://example.com"
                       }
                     }
                   },
                   "createWithNameAndNetworks": {
                     "value": {
-                      "unique_name": "My Network Access Profile",
+                      "unique_name": "example",
                       "sid": "HAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "date_created": "2020-05-01T20:00:00Z",
                       "date_updated": "2020-05-01T20:00:00Z",
-                      "url": "https://supersim.twilio.com/v1/NetworkAccessProfiles/HAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "links": {
-                        "networks": "https://supersim.twilio.com/v1/NetworkAccessProfiles/HAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Networks"
+                        "networks": "https://example.com"
                       }
                     }
                   }
@@ -3300,21 +3300,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3326,7 +3326,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3365,10 +3365,10 @@
                 },
                 "createWithNameAndNetworks": {
                   "value": {
-                    "UniqueName": "My Network Access Profile",
+                    "UniqueName": "example",
                     "Networks": [
                       "HWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "HWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab"
+                      "HWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                     ]
                   }
                 }
@@ -3466,37 +3466,37 @@
                     "value": {
                       "network_access_profiles": [],
                       "meta": {
-                        "first_page_url": "https://supersim.twilio.com/v1/NetworkAccessProfiles?PageSize=50&Page=0",
-                        "key": "network_access_profiles",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://supersim.twilio.com/v1/NetworkAccessProfiles?PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   },
                   "readFull": {
                     "value": {
                       "meta": {
-                        "first_page_url": "https://supersim.twilio.com/v1/NetworkAccessProfiles?PageSize=50&Page=0",
-                        "key": "network_access_profiles",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://supersim.twilio.com/v1/NetworkAccessProfiles?PageSize=50&Page=0"
+                        "url": "https://example.com"
                       },
                       "network_access_profiles": [
                         {
-                          "unique_name": "My Network Access Profile",
+                          "unique_name": "example",
                           "sid": "HAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "date_created": "2020-05-01T20:00:00Z",
                           "date_updated": "2020-05-01T20:00:00Z",
-                          "url": "https://supersim.twilio.com/v1/NetworkAccessProfiles/HAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "url": "https://example.com",
                           "links": {
-                            "networks": "https://supersim.twilio.com/v1/NetworkAccessProfiles/HAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Networks"
+                            "networks": "https://example.com"
                           }
                         }
                       ]
@@ -3511,21 +3511,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3537,7 +3537,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3602,14 +3602,14 @@
                 "examples": {
                   "fetch": {
                     "value": {
-                      "unique_name": "My Network Access Profile",
+                      "unique_name": "example",
                       "sid": "HAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "date_created": "2020-05-01T20:00:00Z",
                       "date_updated": "2020-05-01T20:00:00Z",
-                      "url": "https://supersim.twilio.com/v1/NetworkAccessProfiles/HAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "links": {
-                        "networks": "https://supersim.twilio.com/v1/NetworkAccessProfiles/HAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Networks"
+                        "networks": "https://example.com"
                       }
                     }
                   }
@@ -3622,21 +3622,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3648,7 +3648,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3689,14 +3689,14 @@
                 "examples": {
                   "updateUniqueName": {
                     "value": {
-                      "unique_name": "My Network Access Profile",
+                      "unique_name": "example",
                       "sid": "HAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "date_created": "2020-05-01T20:00:00Z",
                       "date_updated": "2020-05-01T20:00:00Z",
-                      "url": "https://supersim.twilio.com/v1/NetworkAccessProfiles/HAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "links": {
-                        "networks": "https://supersim.twilio.com/v1/NetworkAccessProfiles/HAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Networks"
+                        "networks": "https://example.com"
                       }
                     }
                   }
@@ -3709,21 +3709,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3735,7 +3735,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3764,7 +3764,7 @@
               "examples": {
                 "updateUniqueName": {
                   "value": {
-                    "UniqueName": "My Network Access Profile"
+                    "UniqueName": "example"
                   }
                 }
               }
@@ -3885,27 +3885,27 @@
                   "readFull": {
                     "value": {
                       "meta": {
-                        "first_page_url": "https://supersim.twilio.com/v1/NetworkAccessProfiles/HAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Networks?PageSize=50&Page=0",
-                        "key": "networks",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://supersim.twilio.com/v1/NetworkAccessProfiles/HAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Networks?PageSize=50&Page=0"
+                        "url": "https://example.com"
                       },
                       "networks": [
                         {
                           "sid": "HWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "network_access_profile_sid": "HAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "friendly_name": "AT&T",
-                          "iso_country": "us",
+                          "friendly_name": "example",
+                          "iso_country": "example",
                           "identifiers": [
                             {
                               "mcc": "310",
                               "mnc": "410"
                             }
                           ],
-                          "url": "https://supersim.twilio.com/v1/NetworkAccessProfiles/HAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Networks/HWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                          "url": "https://example.com"
                         }
                       ]
                     }
@@ -3919,21 +3919,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -3945,7 +3945,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -3988,15 +3988,15 @@
                     "value": {
                       "sid": "HWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "network_access_profile_sid": "HAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "AT&T",
-                      "iso_country": "us",
+                      "friendly_name": "example",
+                      "iso_country": "example",
                       "identifiers": [
                         {
                           "mcc": "310",
                           "mnc": "410"
                         }
                       ],
-                      "url": "https://supersim.twilio.com/v1/NetworkAccessProfiles/HAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Networks/HWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -4008,21 +4008,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -4034,7 +4034,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -4178,15 +4178,15 @@
                     "value": {
                       "sid": "HWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "network_access_profile_sid": "HAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "friendly_name": "AT&T",
-                      "iso_country": "us",
+                      "friendly_name": "example",
+                      "iso_country": "example",
                       "identifiers": [
                         {
                           "mcc": "310",
                           "mnc": "410"
                         }
                       ],
-                      "url": "https://supersim.twilio.com/v1/NetworkAccessProfiles/HAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Networks/HWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -4198,21 +4198,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -4224,7 +4224,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -4378,11 +4378,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://supersim.twilio.com/v1/SettingsUpdates?PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://supersim.twilio.com/v1/SettingsUpdates?PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "settings_updates"
+                        "key": "example"
                       }
                     }
                   },
@@ -4391,14 +4391,14 @@
                       "settings_updates": [
                         {
                           "sid": "OBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "iccid": "89883070000123456789",
+                          "iccid": "(415) 555-0100",
                           "sim_sid": "HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "status": "successful",
                           "packages": [
                             {
-                              "name": "base-settings",
-                              "version": "1.0.0",
-                              "more_info": "https://twilio.com/docs/iot/supersim/settings-packages/base-settings"
+                              "name": "example",
+                              "version": "example",
+                              "more_info": "https://example.com"
                             }
                           ],
                           "date_completed": "2015-07-30T20:00:00Z",
@@ -4409,11 +4409,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://supersim.twilio.com/v1/SettingsUpdates?Sim=HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://supersim.twilio.com/v1/SettingsUpdates?Sim=HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "settings_updates"
+                        "key": "example"
                       }
                     }
                   },
@@ -4422,14 +4422,14 @@
                       "settings_updates": [
                         {
                           "sid": "OBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "iccid": "89883070000123456789",
+                          "iccid": "(415) 555-0100",
                           "sim_sid": "HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "status": "scheduled",
                           "packages": [
                             {
-                              "name": "base-settings",
-                              "version": "1.0.0",
-                              "more_info": "https://twilio.com/docs/iot/supersim/settings-packages/base-settings"
+                              "name": "example",
+                              "version": "example",
+                              "more_info": "https://example.com"
                             }
                           ],
                           "date_completed": null,
@@ -4440,11 +4440,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://supersim.twilio.com/v1/SettingsUpdates?Status=scheduled&PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://supersim.twilio.com/v1/SettingsUpdates?Status=scheduled&PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "settings_updates"
+                        "key": "example"
                       }
                     }
                   },
@@ -4453,14 +4453,14 @@
                       "settings_updates": [
                         {
                           "sid": "OBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "iccid": "89883070000123456789",
+                          "iccid": "(415) 555-0100",
                           "sim_sid": "HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "status": "scheduled",
                           "packages": [
                             {
-                              "name": "base-settings",
-                              "version": "1.0.0",
-                              "more_info": "https://twilio.com/docs/iot/supersim/settings-packages/base-settings"
+                              "name": "example",
+                              "version": "example",
+                              "more_info": "https://example.com"
                             }
                           ],
                           "date_completed": null,
@@ -4471,11 +4471,11 @@
                       "meta": {
                         "page": 0,
                         "page_size": 50,
-                        "first_page_url": "https://supersim.twilio.com/v1/SettingsUpdates?Status=scheduled&Sim=HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&PageSize=50&Page=0",
+                        "first_page_url": "https://example.com",
                         "previous_page_url": null,
-                        "url": "https://supersim.twilio.com/v1/SettingsUpdates?Status=scheduled&Sim=HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&PageSize=50&Page=0",
+                        "url": "https://example.com",
                         "next_page_url": null,
-                        "key": "settings_updates"
+                        "key": "example"
                       }
                     }
                   }
@@ -4488,21 +4488,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -4514,7 +4514,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -4579,13 +4579,13 @@
                       "unique_name": "",
                       "status": "new",
                       "fleet_sid": null,
-                      "iccid": "89883070000123456789",
+                      "iccid": "(415) 555-0100",
                       "date_created": "2015-07-30T20:00:00Z",
                       "date_updated": "2015-07-30T20:00:00Z",
-                      "url": "https://supersim.twilio.com/v1/Sims/HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "links": {
-                        "billing_periods": "https://supersim.twilio.com/v1/Sims/HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/BillingPeriods",
-                        "sim_ip_addresses": "https://supersim.twilio.com/v1/Sims/HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/IpAddresses"
+                        "billing_periods": "https://example.com",
+                        "sim_ip_addresses": "https://example.com"
                       }
                     }
                   }
@@ -4598,21 +4598,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -4624,7 +4624,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -4661,8 +4661,8 @@
               "examples": {
                 "create": {
                   "value": {
-                    "Iccid": "89883070000123456789",
-                    "RegistrationCode": "H3LL0W0RLD"
+                    "Iccid": "(415) 555-0100",
+                    "RegistrationCode": "example"
                   }
                 }
               }
@@ -4711,7 +4711,7 @@
                 "value": "HFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
               },
               "readFullByFleetName": {
-                "value": "MyFleet"
+                "value": "example"
               }
             }
           },
@@ -4730,7 +4730,7 @@
             },
             "examples": {
               "readByIccid": {
-                "value": "89883070000123456789"
+                "value": "(415) 555-0100"
               }
             }
           },
@@ -4816,41 +4816,41 @@
                     "value": {
                       "sims": [],
                       "meta": {
-                        "first_page_url": "https://supersim.twilio.com/v1/Sims?Status=new&Fleet=HFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&PageSize=50&Page=0",
-                        "key": "sims",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://supersim.twilio.com/v1/Sims?Status=new&Fleet=HFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   },
                   "readFullByFleetSid": {
                     "value": {
                       "meta": {
-                        "first_page_url": "https://supersim.twilio.com/v1/Sims?Status=new&Fleet=HFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&PageSize=50&Page=0",
-                        "key": "sims",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://supersim.twilio.com/v1/Sims?Status=new&Fleet=HFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       },
                       "sims": [
                         {
                           "sid": "HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "unique_name": "My SIM",
+                          "unique_name": "example",
                           "status": "new",
                           "fleet_sid": "HFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "iccid": "89883070000123456789",
+                          "iccid": "(415) 555-0100",
                           "date_created": "2015-07-30T20:00:00Z",
                           "date_updated": "2015-07-30T20:00:00Z",
-                          "url": "https://supersim.twilio.com/v1/Sims/HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "url": "https://example.com",
                           "links": {
-                            "billing_periods": "https://supersim.twilio.com/v1/Sims/HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/BillingPeriods",
-                            "sim_ip_addresses": "https://supersim.twilio.com/v1/Sims/HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/IpAddresses"
+                            "billing_periods": "https://example.com",
+                            "sim_ip_addresses": "https://example.com"
                           }
                         }
                       ]
@@ -4859,28 +4859,28 @@
                   "readFullByFleetName": {
                     "value": {
                       "meta": {
-                        "first_page_url": "https://supersim.twilio.com/v1/Sims?Status=new&Fleet=MyFleet&PageSize=50&Page=0",
-                        "key": "sims",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://supersim.twilio.com/v1/Sims?Status=new&Fleet=MyFleet&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       },
                       "sims": [
                         {
                           "sid": "HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "unique_name": "My SIM",
+                          "unique_name": "example",
                           "status": "new",
                           "fleet_sid": "HFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "iccid": "89883070000123456789",
+                          "iccid": "(415) 555-0100",
                           "date_created": "2015-07-30T20:00:00Z",
                           "date_updated": "2015-07-30T20:00:00Z",
-                          "url": "https://supersim.twilio.com/v1/Sims/HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "url": "https://example.com",
                           "links": {
-                            "billing_periods": "https://supersim.twilio.com/v1/Sims/HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/BillingPeriods",
-                            "sim_ip_addresses": "https://supersim.twilio.com/v1/Sims/HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/IpAddresses"
+                            "billing_periods": "https://example.com",
+                            "sim_ip_addresses": "https://example.com"
                           }
                         }
                       ]
@@ -4889,28 +4889,28 @@
                   "readByIccid": {
                     "value": {
                       "meta": {
-                        "first_page_url": "https://supersim.twilio.com/v1/Sims?Iccid=89883070000123456789&PageSize=50&Page=0",
-                        "key": "sims",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://supersim.twilio.com/v1/Sims?Iccid=89883070000123456789&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       },
                       "sims": [
                         {
                           "sid": "HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "unique_name": "My SIM",
+                          "unique_name": "example",
                           "status": "new",
                           "fleet_sid": null,
-                          "iccid": "89883070000123456789",
+                          "iccid": "(415) 555-0100",
                           "date_created": "2015-07-30T20:00:00Z",
                           "date_updated": "2015-07-30T20:00:00Z",
-                          "url": "https://supersim.twilio.com/v1/Sims/HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                          "url": "https://example.com",
                           "links": {
-                            "billing_periods": "https://supersim.twilio.com/v1/Sims/HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/BillingPeriods",
-                            "sim_ip_addresses": "https://supersim.twilio.com/v1/Sims/HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/IpAddresses"
+                            "billing_periods": "https://example.com",
+                            "sim_ip_addresses": "https://example.com"
                           }
                         }
                       ]
@@ -4925,21 +4925,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -4951,7 +4951,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -5024,16 +5024,16 @@
                     "value": {
                       "sid": "HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "unique_name": "My SIM",
+                      "unique_name": "example",
                       "status": "new",
                       "fleet_sid": null,
-                      "iccid": "89883070000123456789",
+                      "iccid": "(415) 555-0100",
                       "date_created": "2015-07-30T20:00:00Z",
                       "date_updated": "2015-07-30T20:00:00Z",
-                      "url": "https://supersim.twilio.com/v1/Sims/HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "links": {
-                        "billing_periods": "https://supersim.twilio.com/v1/Sims/HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/BillingPeriods",
-                        "sim_ip_addresses": "https://supersim.twilio.com/v1/Sims/HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/IpAddresses"
+                        "billing_periods": "https://example.com",
+                        "sim_ip_addresses": "https://example.com"
                       }
                     }
                   }
@@ -5046,21 +5046,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -5072,7 +5072,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -5115,16 +5115,16 @@
                     "value": {
                       "sid": "HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "unique_name": "MySIM",
+                      "unique_name": "example",
                       "status": "new",
                       "fleet_sid": null,
-                      "iccid": "89883070000123456789",
+                      "iccid": "(415) 555-0100",
                       "date_created": "2015-07-30T20:00:00Z",
                       "date_updated": "2015-07-30T20:00:00Z",
-                      "url": "https://supersim.twilio.com/v1/Sims/HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "links": {
-                        "billing_periods": "https://supersim.twilio.com/v1/Sims/HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/BillingPeriods",
-                        "sim_ip_addresses": "https://supersim.twilio.com/v1/Sims/HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/IpAddresses"
+                        "billing_periods": "https://example.com",
+                        "sim_ip_addresses": "https://example.com"
                       }
                     }
                   },
@@ -5135,13 +5135,13 @@
                       "unique_name": null,
                       "status": "new",
                       "fleet_sid": "HFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "iccid": "89883070000123456789",
+                      "iccid": "(415) 555-0100",
                       "date_created": "2015-07-30T20:00:00Z",
                       "date_updated": "2015-07-30T20:00:00Z",
-                      "url": "https://supersim.twilio.com/v1/Sims/HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "links": {
-                        "billing_periods": "https://supersim.twilio.com/v1/Sims/HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/BillingPeriods",
-                        "sim_ip_addresses": "https://supersim.twilio.com/v1/Sims/HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/IpAddresses"
+                        "billing_periods": "https://example.com",
+                        "sim_ip_addresses": "https://example.com"
                       }
                     }
                   },
@@ -5152,30 +5152,30 @@
                       "unique_name": null,
                       "status": "new",
                       "fleet_sid": "HFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "iccid": "89883070000123456789",
+                      "iccid": "(415) 555-0100",
                       "date_created": "2015-07-30T20:00:00Z",
                       "date_updated": "2015-07-30T20:00:00Z",
-                      "url": "https://supersim.twilio.com/v1/Sims/HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "links": {
-                        "billing_periods": "https://supersim.twilio.com/v1/Sims/HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/BillingPeriods",
-                        "sim_ip_addresses": "https://supersim.twilio.com/v1/Sims/HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/IpAddresses"
+                        "billing_periods": "https://example.com",
+                        "sim_ip_addresses": "https://example.com"
                       }
                     }
                   },
                   "transferSimToAnotherAccount": {
                     "value": {
                       "sid": "HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "account_sid": "ACbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+                      "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "unique_name": null,
                       "status": "new",
                       "fleet_sid": "HFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "iccid": "89883070000123456789",
+                      "iccid": "(415) 555-0100",
                       "date_created": "2015-07-30T20:00:00Z",
                       "date_updated": "2015-07-30T20:00:00Z",
-                      "url": "https://supersim.twilio.com/v1/Sims/HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "links": {
-                        "billing_periods": "https://supersim.twilio.com/v1/Sims/HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/BillingPeriods",
-                        "sim_ip_addresses": "https://supersim.twilio.com/v1/Sims/HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/IpAddresses"
+                        "billing_periods": "https://example.com",
+                        "sim_ip_addresses": "https://example.com"
                       }
                     }
                   }
@@ -5188,21 +5188,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -5214,7 +5214,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -5234,13 +5234,13 @@
                       "unique_name": null,
                       "status": "scheduled",
                       "fleet_sid": null,
-                      "iccid": "89883070000123456789",
+                      "iccid": "(415) 555-0100",
                       "date_created": "2015-07-30T20:00:00Z",
                       "date_updated": "2015-07-30T20:00:00Z",
-                      "url": "https://supersim.twilio.com/v1/Sims/HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                      "url": "https://example.com",
                       "links": {
-                        "billing_periods": "https://supersim.twilio.com/v1/Sims/HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/BillingPeriods",
-                        "sim_ip_addresses": "https://supersim.twilio.com/v1/Sims/HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/IpAddresses"
+                        "billing_periods": "https://example.com",
+                        "sim_ip_addresses": "https://example.com"
                       }
                     }
                   }
@@ -5253,21 +5253,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -5279,7 +5279,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -5333,34 +5333,34 @@
               "examples": {
                 "updateUniqueName": {
                   "value": {
-                    "UniqueName": "MySIM"
+                    "UniqueName": "example"
                   }
                 },
                 "updateStatus": {
                   "value": {
                     "Status": "active",
-                    "CallbackUrl": "http://127.0.0.1:9876/path",
+                    "CallbackUrl": "https://example.com",
                     "CallbackMethod": "POST"
                   }
                 },
                 "updateFleetWithSid": {
                   "value": {
                     "Fleet": "HFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                    "CallbackUrl": "http://127.0.0.1:9876/path",
+                    "CallbackUrl": "https://example.com",
                     "CallbackMethod": "POST"
                   }
                 },
                 "updateFleetWithUniqueName": {
                   "value": {
-                    "Fleet": "My Fleet",
-                    "CallbackUrl": "http://127.0.0.1:9876/path",
+                    "Fleet": "example",
+                    "CallbackUrl": "https://example.com",
                     "CallbackMethod": "POST"
                   }
                 },
                 "transferSimToAnotherAccount": {
                   "value": {
-                    "AccountSid": "ACbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
-                    "Fleet": "My Fleet"
+                    "AccountSid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                    "Fleet": "example"
                   }
                 }
               }
@@ -5482,13 +5482,13 @@
                   "readEmpty": {
                     "value": {
                       "meta": {
-                        "key": "ip_addresses",
-                        "first_page_url": "https://supersim.twilio.com/v1/Sims/HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/IpAddresses?PageSize=50&Page=0",
+                        "key": "example",
+                        "first_page_url": "https://example.com",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://supersim.twilio.com/v1/Sims/HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/IpAddresses?PageSize=50&Page=0"
+                        "url": "https://example.com"
                       },
                       "ip_addresses": []
                     }
@@ -5496,17 +5496,17 @@
                   "readNonEmpty": {
                     "value": {
                       "meta": {
-                        "key": "ip_addresses",
-                        "first_page_url": "https://supersim.twilio.com/v1/Sims/HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/IpAddresses?PageSize=50&Page=0",
+                        "key": "example",
+                        "first_page_url": "https://example.com",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://supersim.twilio.com/v1/Sims/HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/IpAddresses?PageSize=50&Page=0"
+                        "url": "https://example.com"
                       },
                       "ip_addresses": [
                         {
-                          "ip_address": "8.8.8.8",
+                          "ip_address": "(415) 555-0100",
                           "ip_address_version": "IPv4"
                         }
                       ]
@@ -5521,21 +5521,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -5547,7 +5547,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -5594,27 +5594,27 @@
                   "createCommandMinimal": {
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "payload": "checkin: firmware update",
+                      "payload": "example",
                       "date_created": "2015-07-30T20:00:00Z",
                       "date_updated": "2015-07-30T20:00:00Z",
                       "sim_sid": "HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "sid": "HCaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "status": "queued",
                       "direction": "to_sim",
-                      "url": "https://supersim.twilio.com/v1/SmsCommands/HCaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   },
                   "createCommandFull": {
                     "value": {
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "payload": "Report location: (52.520008, 13.404954)",
+                      "payload": "example",
                       "date_created": "2015-07-30T20:00:00Z",
                       "date_updated": "2015-07-30T20:00:00Z",
                       "sim_sid": "HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "sid": "HCaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "status": "queued",
                       "direction": "to_sim",
-                      "url": "https://supersim.twilio.com/v1/SmsCommands/HCaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -5626,21 +5626,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -5652,7 +5652,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -5703,16 +5703,16 @@
               "examples": {
                 "createCommandMinimal": {
                   "value": {
-                    "Payload": "checkin: firmware update",
-                    "Sim": "SimSidOrUniqueName"
+                    "Payload": "example",
+                    "Sim": "example"
                   }
                 },
                 "createCommandFull": {
                   "value": {
-                    "Payload": "Report location: (52.520008, 13.404954)",
-                    "Sim": "SimSidOrUniqueName",
+                    "Payload": "example",
+                    "Sim": "example",
                     "CallbackMethod": "POST",
-                    "CallbackUrl": "http://blahblah.com/go"
+                    "CallbackUrl": "https://example.com"
                   }
                 }
               }
@@ -5849,38 +5849,38 @@
                     "value": {
                       "sms_commands": [],
                       "meta": {
-                        "first_page_url": "https://supersim.twilio.com/v1/SmsCommands?Status=received&Sim=HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&PageSize=50&Page=0",
-                        "key": "sms_commands",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://supersim.twilio.com/v1/SmsCommands?Status=received&Sim=HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   },
                   "readFull": {
                     "value": {
                       "meta": {
-                        "first_page_url": "https://supersim.twilio.com/v1/SmsCommands?Status=received&Sim=HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&PageSize=50&Page=0",
-                        "key": "sms_commands",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://supersim.twilio.com/v1/SmsCommands?Status=received&Sim=HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       },
                       "sms_commands": [
                         {
                           "sid": "HCaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                          "payload": "content of the command",
+                          "payload": "example",
                           "sim_sid": "HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "status": "received",
                           "direction": "from_sim",
                           "date_created": "2015-07-30T20:00:00Z",
                           "date_updated": "2015-07-30T20:00:00Z",
-                          "url": "https://supersim.twilio.com/v1/SmsCommands/HCaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                          "url": "https://example.com"
                         }
                       ]
                     }
@@ -5894,21 +5894,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -5920,7 +5920,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -5982,13 +5982,13 @@
                     "value": {
                       "sid": "HCaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "account_sid": "ACaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-                      "payload": "content of the command",
+                      "payload": "example",
                       "sim_sid": "HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                       "status": "queued",
                       "direction": "to_sim",
                       "date_created": "2015-07-30T20:00:00Z",
                       "date_updated": "2015-07-30T20:00:00Z",
-                      "url": "https://supersim.twilio.com/v1/SmsCommands/HCaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                      "url": "https://example.com"
                     }
                   }
                 }
@@ -6000,21 +6000,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -6026,7 +6026,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
@@ -6291,13 +6291,13 @@
                         }
                       ],
                       "meta": {
-                        "first_page_url": "https://supersim.twilio.com/v1/UsageRecords?PageSize=50&Page=0",
-                        "key": "usage_records",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://supersim.twilio.com/v1/UsageRecords?PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   },
@@ -6338,13 +6338,13 @@
                         }
                       ],
                       "meta": {
-                        "first_page_url": "https://supersim.twilio.com/v1/UsageRecords?Granularity=day&PageSize=50&Page=0",
-                        "key": "usage_records",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://supersim.twilio.com/v1/UsageRecords?Granularity=day&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   },
@@ -6385,13 +6385,13 @@
                         }
                       ],
                       "meta": {
-                        "first_page_url": "https://supersim.twilio.com/v1/UsageRecords?Granularity=hour&PageSize=50&Page=0",
-                        "key": "usage_records",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://supersim.twilio.com/v1/UsageRecords?Granularity=hour&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   },
@@ -6432,13 +6432,13 @@
                         }
                       ],
                       "meta": {
-                        "first_page_url": "https://supersim.twilio.com/v1/UsageRecords?Sim=HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&Granularity=day&PageSize=50&Page=0",
-                        "key": "usage_records",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://supersim.twilio.com/v1/UsageRecords?Sim=HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&Granularity=day&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   },
@@ -6479,13 +6479,13 @@
                         }
                       ],
                       "meta": {
-                        "first_page_url": "https://supersim.twilio.com/v1/UsageRecords?Network=HWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&Granularity=day&PageSize=50&Page=0",
-                        "key": "usage_records",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://supersim.twilio.com/v1/UsageRecords?Network=HWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&Granularity=day&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   },
@@ -6526,13 +6526,13 @@
                         }
                       ],
                       "meta": {
-                        "first_page_url": "https://supersim.twilio.com/v1/UsageRecords?IsoCountry=FR&Granularity=day&PageSize=50&Page=0",
-                        "key": "usage_records",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://supersim.twilio.com/v1/UsageRecords?IsoCountry=FR&Granularity=day&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   },
@@ -6573,13 +6573,13 @@
                         }
                       ],
                       "meta": {
-                        "first_page_url": "https://supersim.twilio.com/v1/UsageRecords?Fleet=HFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&Granularity=day&PageSize=50&Page=0",
-                        "key": "usage_records",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://supersim.twilio.com/v1/UsageRecords?Fleet=HFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&Granularity=day&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   },
@@ -6613,20 +6613,20 @@
                           "data_total": 300000,
                           "data_total_billed": "0.03",
                           "billed_unit": "USD",
-                          "sim_sid": "HSbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+                          "sim_sid": "HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "fleet_sid": null,
                           "network_sid": null,
                           "iso_country": null
                         }
                       ],
                       "meta": {
-                        "first_page_url": "https://supersim.twilio.com/v1/UsageRecords?Group=sim&PageSize=50&Page=0",
-                        "key": "usage_records",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://supersim.twilio.com/v1/UsageRecords?Group=sim&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   },
@@ -6661,19 +6661,19 @@
                           "data_total_billed": "0.03",
                           "billed_unit": "USD",
                           "sim_sid": null,
-                          "fleet_sid": "HFbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+                          "fleet_sid": "HFaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "network_sid": null,
                           "iso_country": null
                         }
                       ],
                       "meta": {
-                        "first_page_url": "https://supersim.twilio.com/v1/UsageRecords?Group=fleet&PageSize=50&Page=0",
-                        "key": "usage_records",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://supersim.twilio.com/v1/UsageRecords?Group=fleet&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   },
@@ -6709,18 +6709,18 @@
                           "billed_unit": "USD",
                           "sim_sid": null,
                           "fleet_sid": null,
-                          "network_sid": "HWbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+                          "network_sid": "HWaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "iso_country": null
                         }
                       ],
                       "meta": {
-                        "first_page_url": "https://supersim.twilio.com/v1/UsageRecords?Group=network&PageSize=50&Page=0",
-                        "key": "usage_records",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://supersim.twilio.com/v1/UsageRecords?Group=network&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   },
@@ -6761,13 +6761,13 @@
                         }
                       ],
                       "meta": {
-                        "first_page_url": "https://supersim.twilio.com/v1/UsageRecords?Group=isoCountry&PageSize=50&Page=0",
-                        "key": "usage_records",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://supersim.twilio.com/v1/UsageRecords?Group=isoCountry&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   },
@@ -6801,20 +6801,20 @@
                           "data_total": 300000,
                           "data_total_billed": "0.03",
                           "billed_unit": "USD",
-                          "sim_sid": "HSbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+                          "sim_sid": "HSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                           "fleet_sid": null,
                           "network_sid": null,
                           "iso_country": "FR"
                         }
                       ],
                       "meta": {
-                        "first_page_url": "https://supersim.twilio.com/v1/UsageRecords?IsoCountry=FR&Group=sim&PageSize=50&Page=0",
-                        "key": "usage_records",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://supersim.twilio.com/v1/UsageRecords?IsoCountry=FR&Group=sim&PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   },
@@ -6839,13 +6839,13 @@
                         }
                       ],
                       "meta": {
-                        "first_page_url": "https://supersim.twilio.com/v1/UsageRecords?PageSize=50&Page=0",
-                        "key": "usage_records",
+                        "first_page_url": "https://example.com",
+                        "key": "example",
                         "next_page_url": null,
                         "page": 0,
                         "page_size": 50,
                         "previous_page_url": null,
-                        "url": "https://supersim.twilio.com/v1/UsageRecords?PageSize=50&Page=0"
+                        "url": "https://example.com"
                       }
                     }
                   }
@@ -6858,21 +6858,21 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "*"
+                "example": "example"
               },
               "Access-Control-Allow-Methods": {
                 "description": "Specify the HTTP methods allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "POST, OPTIONS"
+                "example": "example"
               },
               "Access-Control-Allow-Headers": {
                 "description": "Specify the headers allowed when accessing the resource",
                 "schema": {
                   "type": "string"
                 },
-                "example": "Content-Type, Authorization"
+                "example": "example"
               },
               "Access-Control-Allow-Credentials": {
                 "description": "Indicates whether the browser should include credentials",
@@ -6884,7 +6884,7 @@
                 "description": "Headers exposed to the client",
                 "schema": {
                   "type": "string",
-                  "example": "X-Custom-Header1, X-Custom-Header2"
+                  "example": "example"
                 }
               }
             },
