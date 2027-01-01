@@ -40,13 +40,13 @@ extension Twilio.Access.Failure.Refusal: Coding {
             buffer.content = nil
             return
         }
-        var text: [UInt8] = []
+        let text: [Byte]
         do throws(JSON.Error) {
-            try Twilio.Access.Failure.Explanation.coder.serialize(Twilio.Access.Failure.Explanation(code: code.map { .number($0) }, message: reason), into: &text)
+            text = try Twilio.Access.Failure.Explanation.coder.serialize(Twilio.Access.Failure.Explanation(code: code.map { .number($0) }, message: reason))
         } catch {
             throw .unprintable
         }
-        buffer.content = text.map(Byte.init(bitPattern:))
+        buffer.content = text
     }
 }
 
