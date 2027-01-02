@@ -51,6 +51,15 @@ Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence),
 - `.product(name: "Twilio API HTTP Client", package: "twilio-api")`, which needs `traits: ["HTTPClient"]` on the `.package` line
 - `.product(name: "Twilio API Test Support", package: "twilio-api")`
 
+## Start
+
+One product for each address of Twilio, so that a program that sends messages takes `Twilio API` alone and builds none
+of the others. `Twilio API` holds the calls at `api.twilio.com`: messages, calls, recordings, numbers and usage. The
+table in `Tests/Fixtures/NOTICE.md` names the address and the descriptions of every other product.
+
+The calls of `Twilio.Organizations` take an OAuth access token (`Twilio.client(at:token:over:)`), the others an account
+or an API key (`Twilio.Credentials`).
+
 ## Products
 
 - `Twilio API Accounts` (library)
@@ -3354,9 +3363,6 @@ Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence),
 
 ## Left out
 
-- One product for each address of Twilio, so that a program that sends messages takes `Twilio API` alone and builds none
-  of the others. `Twilio API` holds the calls at `api.twilio.com`: messages, calls, recordings, numbers and usage. The
-  table in `Tests/Fixtures/NOTICE.md` names the address and the descriptions of every other product.
 - The calls of `voice.twilio.com` under `/v2` and `/v3`, which stand in `twilio_voice_v2.json` and
   `twilio_voice_v3.json` of Twilio's descriptions.
 - SendGrid, which is [twilio-sendgrid](https://github.com/rule-interfaces/twilio-sendgrid).
@@ -3365,8 +3371,6 @@ Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence),
 - The address of a region or an edge, such as `api.dublin.ie1.twilio.com`. `Twilio.origin(of:)` gives the ordinary
   address; `Twilio.client(at:credentials:over:)` takes any other.
 - The `Access-Control-*` headers of a reply.
-- The calls of `Twilio.Organizations` take an OAuth access token (`Twilio.client(at:token:over:)`), the others an account
-  or an API key (`Twilio.Credentials`).
 
 ## Notice
 
